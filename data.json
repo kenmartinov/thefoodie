@@ -48,11 +48,17 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Iets kruimige aardappel",
-     "p": 3.99,
-     "g": 3000,
-     "u": "",
-     "est": "ah"
+     "n": "Kruimige aardappelen",
+     "p": 1.09,
+     "g": 1000,
+     "u": "https://www.aldi.nl/product/kruimige-aardappelen-1220801.html"
+    },
+    "b": {
+     "n": "Biologische vastkokende aardappelen",
+     "p": 2.95,
+     "g": 2000,
+     "u": "https://www.aldi.nl/product/biologische-vastkokende-aardappelen-1218980.html",
+     "note": "vastkokend"
     }
    }
   },
@@ -91,11 +97,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Krieltjes",
-     "p": 1.09,
-     "g": 500,
-     "u": "",
-     "est": "ah"
+     "n": "Mini krieltjes",
+     "p": 1.29,
+     "g": 700,
+     "u": "https://www.aldi.nl/product/mini-krieltjes-1220126.html"
     }
    }
   },
@@ -146,11 +151,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Winterpeen",
-     "p": 0.35,
+     "n": "Wortels",
+     "p": 1.29,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/wortels-1219340.html"
     }
    }
   },
@@ -201,11 +205,16 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Gele uien",
+     "n": "Gele uien",
      "p": 0.89,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/gele-uien-1232384.html"
+    },
+    "b": {
+     "n": "Biologische uien",
+     "p": 0.79,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/biologische-uien-1200343.html"
     }
    }
   },
@@ -238,11 +247,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Sukadelap",
-     "p": 11.89,
-     "g": 700,
-     "u": "",
-     "est": "ah"
+     "n": "Sukadelappen",
+     "p": 7.19,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/sukadelappen-1224122.html",
+     "note": "aanbieding"
     }
    }
   },
@@ -293,11 +302,16 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Roomboter ongezouten",
-     "p": 1.99,
+     "n": "Roomboter",
+     "p": 0.99,
      "g": 250,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/roomboter-1225272.html"
+    },
+    "b": {
+     "n": "Biologische roomboter",
+     "p": 2.59,
+     "g": 250,
+     "u": "https://www.aldi.nl/product/biologische-roomboter-1220331.html"
     }
    }
   },
@@ -343,11 +357,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Boerenkool grootverpakking",
-     "p": 2.19,
+     "n": "Boerenkool fijn",
+     "p": 1.99,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/boerenkool-fijn-1237357.html"
     }
    }
   },
@@ -392,11 +405,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Rookworst Gelders",
-     "p": 1.35,
+     "n": "Gelderse rookworst",
+     "p": 1.33,
      "g": 275,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/gelderse-rookworst-1236258.html"
     }
    }
   },
@@ -447,11 +459,17 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Halfvolle melk",
-     "p": 0.89,
-     "g": 1500,
-     "u": "",
-     "est": "ah"
+     "n": "Verse halfvolle melk",
+     "p": 0.79,
+     "g": 2000,
+     "u": "https://www.aldi.nl/product/verse-halfvolle-melk-1225283.html"
+    },
+    "b": {
+     "n": "Biologisch houdbare halfvolle melk",
+     "p": 1.26,
+     "g": 1000,
+     "u": "https://www.aldi.nl/product/houdbare-halfvolle-melk-1228871.html",
+     "note": "houdbaar"
     }
    }
   },
@@ -497,11 +515,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Mager spekblokjes",
-     "p": 4.59,
-     "g": 250,
-     "u": "",
-     "est": "ah"
+     "n": "Spekreepjes",
+     "p": 3.83,
+     "g": 200,
+     "u": "https://www.aldi.nl/product/spekreepjes-1237137.html"
     }
    }
   },
@@ -554,11 +571,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Spaghetti vlugkokend",
-     "p": 0.99,
+     "n": "Spaghetti",
+     "p": 0.39,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/spaghetti-1211282.html"
     }
    }
   },
@@ -609,11 +625,16 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Rundergehakt",
-     "p": 3.19,
-     "g": 500,
-     "u": "",
-     "est": "ah"
+     "n": "Rundergehakt",
+     "p": 4.25,
+     "g": 1000,
+     "u": "https://www.aldi.nl/product/rundergehakt-1215076.html"
+    },
+    "b": {
+     "n": "Biologisch rundergehakt",
+     "p": 5.69,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/biologisch-rundergehakt-1217930.html"
     }
    }
   },
@@ -665,11 +686,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Tomatenblokjes",
-     "p": 0.59,
+     "n": "Tomatenblokjes",
+     "p": 0.39,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/tomatenblokjes-1229073.html"
     }
    }
   },
@@ -722,11 +742,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Knoflook",
-     "p": 1.29,
+     "n": "Knoflook",
+     "p": 0.99,
      "g": 100,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/knoflook-1218816.html",
+     "note": "2 bollen, gewicht geschat"
     }
    }
   },
@@ -778,11 +798,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Parmigiano reggiano",
-     "p": 3.29,
-     "g": 165,
-     "u": "",
-     "est": "ah"
+     "n": "Parmigiano Reggiano",
+     "p": 2.89,
+     "g": 125,
+     "u": "https://www.aldi.nl/product/parmigiano-reggiano-1200132.html"
     }
    }
   },
@@ -836,11 +855,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Langgraan rijst",
-     "p": 1.19,
+     "n": "Witte snelkook rijst",
+     "p": 0.59,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/witte-snelkook-rijst-1232970.html"
     }
    }
   },
@@ -885,11 +903,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Scharrel kipfilet 3 stuks",
-     "p": 7.99,
-     "g": 600,
-     "u": "",
-     "est": "ah"
+     "n": "Scharrelkipfilet",
+     "p": 9.19,
+     "g": 800,
+     "u": "https://www.aldi.nl/product/scharrelkipfilet-1215333.html"
     }
    }
   },
@@ -940,11 +957,18 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Scharreleieren",
-     "p": 3.19,
+     "n": "Scharreleieren",
+     "p": 3.29,
      "g": 720,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/scharreleieren-1203024.html",
+     "note": "12 stuks, gewicht geschat"
+    },
+    "b": {
+     "n": "Biologisch eieren",
+     "p": 2.31,
+     "g": 360,
+     "u": "https://www.aldi.nl/product/eieren-1211124.html",
+     "note": "6 stuks, gewicht geschat"
     }
    }
   },
@@ -977,11 +1001,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Nasi groente",
+     "n": "Nasi-bamigroenten",
      "p": 1.79,
      "g": 450,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/nasi-bamigroenten-1221345.html"
     }
    }
   },
@@ -1015,11 +1038,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Ketjap manis",
-     "p": 1.49,
+     "n": "Ketjap manis",
+     "p": 1.48,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/ketjap-manis-1218180.html"
     }
    }
   },
@@ -1064,11 +1086,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Macaroni",
-     "p": 0.55,
-     "g": 500,
-     "u": "",
-     "est": "ah"
+     "n": "Macaroni",
+     "p": 0.65,
+     "g": 1000,
+     "u": "https://www.aldi.nl/product/macaroni-1224484.html"
     }
    }
   },
@@ -1122,11 +1143,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Hamblokjes",
-     "p": 3.99,
-     "g": 250,
-     "u": "",
-     "est": "ah"
+     "n": "Hamblokjes",
+     "p": 2.29,
+     "g": 300,
+     "u": "https://www.aldi.nl/product/hamblokjes-1235826.html"
     }
    }
   },
@@ -1179,11 +1199,10 @@
    },
    "aldi": {
     "r": {
-     "n": "De Zaanse Hoeve Mild 45+ geraspt",
-     "p": 2.39,
+     "n": "Goudse kaas mild 48+ geraspt",
+     "p": 1.99,
      "g": 200,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/goudse-kaas-mild-48-geraspt-1214526.html"
     }
    }
   },
@@ -1229,11 +1248,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Tomatenpuree",
-     "p": 0.49,
-     "g": 140,
-     "u": "",
-     "est": "ah"
+     "n": "4-pack tomatenpuree",
+     "p": 1.19,
+     "g": 280,
+     "u": "https://www.aldi.nl/product/4-pack-tomatenpuree-1229068.html"
     }
    }
   },
@@ -1284,11 +1302,18 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Paprika rood",
-     "p": 0.79,
+     "n": "Rode paprika",
+     "p": 0.99,
      "g": 170,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/rode-paprika-1220540.html",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "Biologische paprika's",
+     "p": 2.49,
+     "g": 340,
+     "u": "https://www.aldi.nl/product/biologische-paprikas-1230690.html",
+     "note": "2 stuks, gewicht geschat"
     }
    }
   },
@@ -1320,12 +1345,11 @@
     }
    },
    "aldi": {
-    "r": {
-     "n": "Valle del sole Groene spliterwten",
-     "p": 2.49,
-     "g": 900,
-     "u": "",
-     "est": "ah"
+    "b": {
+     "n": "Biologische spliterwten",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/biologische-spliterwten-1238734.html"
     }
    }
   },
@@ -1376,11 +1400,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Prei",
+     "n": "Prei",
      "p": 0.55,
      "g": 250,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/prei-1210301.html",
+     "note": "gewicht geschat"
     }
    }
   },
@@ -1419,11 +1443,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Knolselderij",
+     "n": "Knolselderij",
      "p": 1.49,
      "g": 700,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/knolselderij-1220553.html",
+     "note": "gewicht geschat"
     }
    }
   },
@@ -1474,11 +1498,10 @@
    },
    "aldi": {
     "r": {
-     "n": "Valle del sole Romige kokosmelk",
-     "p": 3.69,
-     "g": 1000,
-     "u": "",
-     "est": "ah"
+     "n": "Kokosmelk",
+     "p": 1.29,
+     "g": 200,
+     "u": "https://www.aldi.nl/product/kokosmelk-1208957.html"
     }
    }
   },
@@ -1511,11 +1534,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Kerrie gemalen",
-     "p": 0.75,
-     "g": 49,
-     "u": "",
-     "est": "ah"
+     "n": "Kerrie",
+     "p": 0.59,
+     "g": 50,
+     "u": "https://www.aldi.nl/product/kerrie-1227271.html"
     }
    }
   },
@@ -1567,11 +1589,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Tarwebloem",
-     "p": 0.85,
+     "n": "Fijngemalen patentbloem",
+     "p": 0.8,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/fijngemalen-patentbloem-1211676.html"
     }
    }
   },
@@ -1604,11 +1625,10 @@
    },
    "aldi": {
     "r": {
-     "n": "Van Gilse Schenkstroop",
-     "p": 1.99,
-     "g": 600,
-     "u": "",
-     "est": "ah"
+     "n": "Schenkstroop",
+     "p": 1.58,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/schenkstroop-1232385.html"
     }
    }
   },
@@ -1654,11 +1674,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Kidneybonen",
-     "p": 0.49,
-     "g": 400,
-     "u": "",
-     "est": "ah"
+     "n": "Rode kidneybonen",
+     "p": 0.66,
+     "g": 410,
+     "u": "https://www.aldi.nl/product/rode-kidneybonen-1208996.html"
     }
    }
   },
@@ -1710,11 +1729,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Maiskorrels fris en knapperig",
-     "p": 1.19,
-     "g": 340,
-     "u": "",
-     "est": "ah"
+     "n": "3-pack maïskorrels",
+     "p": 2.05,
+     "g": 450,
+     "u": "https://www.aldi.nl/product/3-pack-maiskorrels-1209731.html"
     }
    }
   },
@@ -1766,11 +1784,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Zalmfilet",
-     "p": 4.59,
-     "g": 250,
-     "u": "",
-     "est": "ah"
+     "n": "Wilde zalmfilets",
+     "p": 5.29,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/wilde-zalmfilets-1204877.html",
+     "note": "wilde zalm"
     }
    }
   },
@@ -1815,11 +1833,16 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Broccoli",
-     "p": 1.05,
+     "n": "Broccoli",
+     "p": 1.15,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/broccoli-1219260.html"
+    },
+    "b": {
+     "n": "Biologische broccoli",
+     "p": 4.25,
+     "g": 750,
+     "u": "https://www.aldi.nl/product/biologische-broccoli-1202953.html"
     }
    }
   },
@@ -1864,11 +1887,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Biologisch Zuurkool naturel",
-     "p": 0.74,
+     "n": "Zuurkool naturel",
+     "p": 0.51,
      "g": 520,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/zuurkool-naturel-1203737.html"
     }
    }
   },
@@ -1901,11 +1923,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Andijvie gesneden",
+     "n": "Gesneden andijvie",
      "p": 1.79,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/gesneden-andijvie-1220980.html"
     }
    }
   },
@@ -1944,11 +1965,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Half-om-half gehakt",
-     "p": 5.29,
-     "g": 500,
-     "u": "",
-     "est": "ah"
+     "n": "Half om half gehakt ongekruid",
+     "p": 2.49,
+     "g": 300,
+     "u": "https://www.aldi.nl/product/half-om-half-gehakt-ongekruid-1238502.html"
     }
    }
   },
@@ -1999,11 +2019,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Sperziebonen",
-     "p": 1.49,
+     "n": "Sperziebonen",
+     "p": 1.99,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/sperziebonen-1219272.html"
     }
    }
   },
@@ -2049,11 +2068,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Slavink",
-     "p": 2.49,
-     "g": 200,
-     "u": "",
-     "est": "ah"
+     "n": "Slavinken",
+     "p": 3.65,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/slavinken-1219597.html"
     }
    }
   },
@@ -2093,11 +2111,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Mie nestjes",
-     "p": 1.19,
+     "n": "Mie nestjes",
+     "p": 1.18,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/mie-nestjes-1219686.html"
     }
    }
   },
@@ -2130,11 +2147,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Bami groente",
+     "n": "Nasi-bamigroenten",
      "p": 1.79,
      "g": 450,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/nasi-bamigroenten-1221345.html"
     }
    }
   },
@@ -2167,11 +2183,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Basis soepgroente",
-     "p": 1.25,
+     "n": "Soepgroenten basis",
+     "p": 1.15,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/soepgroenten-basis-1241135.html"
     }
    }
   },
@@ -2211,11 +2226,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Rundersoepballetjes",
-     "p": 3.75,
+     "n": "Soepballetjes",
+     "p": 3.39,
      "g": 250,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/soepballetjes-1215675.html"
     }
    }
   },
@@ -2255,11 +2269,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Bouillon groente",
-     "p": 0.59,
+     "n": "Bouillonblokjes groente",
+     "p": 0.54,
      "g": 120,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/bouillonblokjes-groente-1228225.html"
     }
    }
   },
@@ -2299,11 +2312,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Stokbrood bruin",
-     "p": 1.39,
+     "n": "Stokbrood",
+     "p": 0.99,
      "g": 300,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/stokbrood-1219398.html",
+     "note": "gewicht geschat"
     }
    }
   },
@@ -2342,11 +2355,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Creme fraiche 30% vet",
-     "p": 1.49,
+     "n": "Crème fraîche",
+     "p": 0.95,
      "g": 200,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/creme-fraiche-1219176.html"
     }
    }
   },
@@ -2379,11 +2391,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Kibbeling",
-     "p": 2.99,
-     "g": 350,
-     "u": "",
-     "est": "ah"
+     "n": "Voorgebakken kibbeling",
+     "p": 4.27,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/voorgebakken-kibbeling-1221308.html"
     }
    }
   },
@@ -2416,11 +2427,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Krokante friet",
-     "p": 1.69,
+     "n": "Oven en airfryer friet",
+     "p": 1.59,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/oven-en-airfryer-friet-1235758.html"
     }
    }
   },
@@ -2453,11 +2463,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH IJsbergsla",
-     "p": 1.05,
+     "n": "IJsbergsla",
+     "p": 1.09,
      "g": 200,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/ijsbergsla-1222286.html"
     }
    }
   },
@@ -2491,11 +2500,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Biologisch rode linzen",
-     "p": 1.99,
-     "g": 500,
-     "u": "",
-     "est": "ah"
+     "n": "Linzen",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/linzen-1200277.html",
+     "note": "soort niet vermeld"
     }
    }
   },
@@ -2540,11 +2549,16 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Bladspinazie grof gesneden",
-     "p": 1.15,
-     "g": 450,
-     "u": "",
-     "est": "ah"
+     "n": "Spinazie",
+     "p": 1.19,
+     "g": 800,
+     "u": "https://www.aldi.nl/product/spinazie-1225360.html"
+    },
+    "b": {
+     "n": "Biologische gesneden bladspinazie",
+     "p": 2.29,
+     "g": 750,
+     "u": "https://www.aldi.nl/product/biologische-gesneden-bladspinazie-1210063.html"
     }
    }
   },
@@ -2578,11 +2592,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Tortilla naturel wraps medium 8 stuks",
+     "n": "Tortilla wraps naturel",
      "p": 0.95,
-     "g": 320,
-     "u": "",
-     "est": "ah"
+     "g": 370,
+     "u": "https://www.aldi.nl/product/tortilla-wraps-naturel-1225942.html",
+     "note": "6 stuks"
     }
    }
   }

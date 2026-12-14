@@ -24,7 +24,10 @@ def categories():
     if CATEGORIES:
         return CATEGORIES
     html = get(BASE + "/producten.html")
-    links = sorted(set(re.findall(r'href="(/producten/[a-z0-9-]+/[a-z0-9-]+\.html)"', html)))
+    # Links appear as relative and absolute hrefs and inside the page's JSON;
+    # brand pages (aldi-merken) only repeat products from the categories.
+    links = sorted(set(re.findall(r'/producten/[a-z0-9-]+/[a-z0-9-]+\.html', html)))
+    links = [l for l in links if not l.startswith("/producten/aldi-merken/")]
     return links
 
 def hits(html):
