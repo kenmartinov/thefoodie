@@ -3,6 +3,7 @@
 # 1. download AH/Jumbo/Lidl prices  2. add Aldi  3. update data  4. build  5. publish via git
 set -e
 cd "$(dirname "$0")"
+git pull -q --rebase
 curl -sf -A "thefoodie-price-check/0.1 (personal, weekly)" -o supermarkets.json \
   https://raw.githubusercontent.com/supermarkt/checkjebon/main/data/supermarkets.json
 python3 aldi_prices.py supermarkets.json
