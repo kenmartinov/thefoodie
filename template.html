@@ -99,6 +99,9 @@ td.num,th.num{text-align:right;white-space:nowrap}
 .recipe ol{padding-left:0;list-style:none;counter-reset:s;display:grid;gap:14px;margin:14px 0}
 .recipe li{counter-increment:s;display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;font-size:17px}
 .recipe li::before{content:counter(s);font:800 24px/1 Rubik,sans-serif;color:var(--carrot-ink)}
+.cimg{width:calc(100% + 40px);margin:-20px -20px 4px;aspect-ratio:16/9;object-fit:cover;border-radius:16px 16px 0 0;display:block;background:var(--line)}
+figure{margin:16px 0 0}#dimg{width:100%;max-width:760px;aspect-ratio:16/9;object-fit:cover;border-radius:16px;display:block;background:var(--line)}
+figcaption{margin-top:6px}
 .how{background:var(--oat)}
 .mail{background:var(--carrot);color:#1b0d00}
 .mail .meta{color:#3d1d00}
@@ -159,7 +162,8 @@ footer p{margin:4px 0;opacity:.9}
 <div><b>2</b><h3>Per portie</h3><p>We rekenen met de grammen die echt in de pan gaan. Wat over is van een pak, gebruik je een volgende keer.</p></div>
 <div><b>3</b><h3>Jij kiest</h3><p>Schuif van goedkoopst naar zo biologisch mogelijk. We wisselen eerst de producten waar biologisch het minst extra kost.</p></div>
 </div>
-<p class="note">Bronnen: prijzen uit het open prijsbestand van <a href="https://github.com/supermarkt/checkjebon">checkjebon</a>, opgehaald op <span class="pdate"></span>. Lidl-prijzen komen via boodschaapje.nl en zijn minder zeker; soms is het gewicht van een pak geschat. Aanbiedingen kunnen meetellen. Calorieën zijn voorlopig een schatting per 100 gram; binnenkort gebaseerd op data van NEVO online versie 2025/9.0, RIVM, Bilthoven. thefoodie.nl is niet verbonden aan Albert Heijn of Jumbo.</p>
+<p class="note">Bronnen: prijzen uit het open prijsbestand van <a href="https://github.com/supermarkt/checkjebon">checkjebon</a>, opgehaald op <span class="pdate"></span>. Lidl-prijzen komen via boodschaapje.nl en zijn minder zeker; soms is het gewicht van een pak geschat. Aanbiedingen kunnen meetellen. Calorieën zijn voorlopig een schatting per 100 gram; binnenkort gebaseerd op data van NEVO online versie 2025/9.0, RIVM, Bilthoven. thefoodie.nl is niet verbonden aan Albert Heijn, Jumbo, Lidl of Aldi.</p>
+<p class="note meta" id="credits"></p>
 </div></section>
 </main>
 
@@ -167,6 +171,7 @@ footer p{margin:4px 0;opacity:.9}
 <a class="back" href="#gerechten">← Alle gerechten</a>
 <h1 id="dname"></h1>
 <p class="lead" id="dblurb"></p>
+<figure id="dfig" hidden><img id="dimg" alt="" width="800" height="450"><figcaption class="meta" id="dcred"></figcaption></figure>
 <div class="row" style="margin-top:16px">
 <div class="seg" role="group" aria-label="Winkel"><button id="s-ah" aria-pressed="true">Albert Heijn</button><button id="s-jumbo" aria-pressed="false">Jumbo</button><button id="s-lidl" aria-pressed="false">Lidl</button><button id="s-aldi" aria-pressed="false" hidden>Aldi</button></div>
 <span class="row" style="gap:8px;flex-wrap:nowrap"><label for="pers2" class="meta">Personen</label>
@@ -256,7 +261,7 @@ function home(){
     const p=P[x.id],lo=cheapest(x);
     const best=SK.map(k=>p[k]).sort((a,b)=>last(b.steps).share-last(a.steps).share||(last(a.steps).cost-a.steps[0].cost)-(last(b.steps).cost-b.steps[0].cost))[0];
     const ex=last(best.steps).cost-best.steps[0].cost,sh=last(best.steps).share;
-    return `<a class="card" href="#${x.id}"><h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
+    return `<a class="card" href="#${x.id}">${x.img?`<img class="cimg" src="${esc(x.img.file)}" alt="${esc(x.name)}" loading="lazy" width="800" height="450">`:''}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
 <div class="meta">${x.min?x.min+' min · ':''}${Math.round(p.ah.kcal)} kcal per portie · tot ${Math.round(sh*100)}% biologisch voor ${ex>=0?'+':'−'}${eur(Math.abs(ex))}</div>
 <div class="prices">${SK.map(k=>{const c=p[k].steps[0].cost;return `<div class="pr${c===lo?' cheap':''}"><small><span class="dot" style="background:var(--${k})"></span>${SHORT[k]}</small><b>${eur(c*n)}</b></div>`}).join('')}</div></a>`}).join('');
 }
@@ -312,9 +317,10 @@ document.getElementById('mform').addEventListener('submit',e=>{
   const v=document.getElementById('email').value.trim(),m=document.getElementById('mmsg');
   m.textContent=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)?'Bedankt! De nieuwsbrief start binnenkort. Je adres is nog niet opgeslagen.':'Vul een geldig e-mailadres in.';
 });
+{const c=D.dinners.filter(x=>x.img);if(c.length)document.getElementById('credits').innerHTML='Foto\'s via Wikimedia Commons: '+c.map(x=>`${esc(x.name)} door ${esc(x.img.author)} (<a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>)`).join(' · ')+'.';}
 function route(){
   const h=location.hash.slice(1),x=D.dinners.find(z=>z.id===h);
-  if(x){cur=x;orderUI();document.getElementById('copied').textContent='';document.body.classList.add('dish');document.getElementById('dname').textContent=x.name;document.getElementById('dblurb').textContent=x.blurb;document.getElementById('dmin').textContent=x.min?`Bereidingstijd: ongeveer ${x.min} minuten`:'';document.getElementById('dsteps').innerHTML=(x.steps||[]).map(t=>`<li>${esc(t)}</li>`).join('');document.getElementById('slide').value=0;dish();window.scrollTo(0,0)}
+  if(x){cur=x;orderUI();document.getElementById('copied').textContent='';document.body.classList.add('dish');document.getElementById('dname').textContent=x.name;document.getElementById('dblurb').textContent=x.blurb;{const f=document.getElementById('dfig');if(x.img){f.hidden=false;const im=document.getElementById('dimg');im.src=x.img.file;im.alt=x.name;document.getElementById('dcred').innerHTML=`Foto: ${esc(x.img.author)}, <a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>, via Wikimedia Commons`}else f.hidden=true}document.getElementById('dmin').textContent=x.min?`Bereidingstijd: ongeveer ${x.min} minuten`:'';document.getElementById('dsteps').innerHTML=(x.steps||[]).map(t=>`<li>${esc(t)}</li>`).join('');document.getElementById('slide').value=0;dish();window.scrollTo(0,0)}
   else{document.body.classList.remove('dish');home()}
 }
 const setP=v=>{st.pers=+v;document.getElementById('pers').value=v;document.getElementById('pers2').value=v;save();home();if(cur&&document.body.classList.contains('dish'))dish()};

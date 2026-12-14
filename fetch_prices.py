@@ -2,7 +2,7 @@
 Usage: python3 fetch_prices.py <checkjebon supermarkets.json> <data.json to write> [previous data.json]
 Looks up every chosen product by exact name. If a product is gone, keeps last week's price and marks it 'stale'."""
 import json,sys,datetime,re
-from foodie_data import ING,REC,BLURB,KEYS,STEPS
+from foodie_data import ING,REC,BLURB,KEYS,STEPS,IMG
 src={s['n']:s for s in json.load(open(sys.argv[1]))}
 prev={}
 if len(sys.argv)>3:
@@ -39,7 +39,7 @@ for iid,nm,kcal,picks in ING:
                     e[shop]["r"]={"n":src_item["n"],"p":src_item["p"],"g":src_item["g"],"u":"","est":other}
                     break
     ing[iid]=e
-dinners=[{"id":slug(n),"name":n,"blurb":BLURB.get(n,""),"lines":[[i,g] for i,g in lines],"min":STEPS.get(n,(0,[]))[0],"steps":STEPS.get(n,(0,[]))[1]} for n,lines in REC]
+dinners=[{"id":slug(n),"name":n,"blurb":BLURB.get(n,""),"lines":[[i,g] for i,g in lines],"min":STEPS.get(n,(0,[]))[0],"steps":STEPS.get(n,(0,[]))[1],"img":IMG.get(n)} for n,lines in REC]
 out={"date":datetime.date.today().isoformat(),"ing":ing,"dinners":dinners}
 json.dump(out,open(sys.argv[2],'w'),ensure_ascii=False,indent=1)
 print(f"wrote {sys.argv[2]}: {len(ing)} ingredients, {len(dinners)} dinners, {len(stale)} stale")
