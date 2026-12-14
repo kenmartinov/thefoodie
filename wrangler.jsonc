@@ -1,0 +1,6 @@
+{
+  // Cloudflare Workers static site: serves the files in ./site
+  "name": "thefoodie",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./site" }
+}
