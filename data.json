@@ -2640,7 +2640,13 @@
     "Kook aardappelen, peen en ui samen in 20 tot 25 minuten gaar. Giet af en bewaar een kopje kookvocht.",
     "Stamp alles grof met de rest van de boter en de melk. Breng op smaak met zout en peper.",
     "Trek het vlees in stukken en serveer het op de hutspot, met wat stoofvocht als jus."
-   ]
+   ],
+   "img": {
+    "file": "img/hutspot-met-klapstuk.jpg",
+    "author": "Takeaway",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2015_0330_Hutspot_karbonade.jpg"
+   }
   },
   {
    "id": "boerenkool-met-rookworst",
@@ -2679,7 +2685,13 @@
     "Bak de spekjes uit in een droge koekenpan tot ze krokant zijn.",
     "Giet de aardappelen en kool af. Stamp ze met de boter en warme melk tot een smeuïge stamppot.",
     "Roer de spekjes erdoor, breng op smaak met peper en zout en serveer met plakken rookworst."
-   ]
+   ],
+   "img": {
+    "file": "img/boerenkool-met-rookworst.jpg",
+    "author": "Amin",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Boerenkool_met_worst.jpg"
+   }
   },
   {
    "id": "spaghetti-bolognese",
@@ -2722,7 +2734,13 @@
     "Voeg de tomatenblokjes toe, breng op smaak met zout, peper en eventueel Italiaanse kruiden en laat 20 minuten zachtjes pruttelen.",
     "Kook intussen de spaghetti volgens de verpakking.",
     "Schep de saus over de spaghetti en rasp de Parmigiano erover."
-   ]
+   ],
+   "img": {
+    "file": "img/spaghetti-bolognese.jpg",
+    "author": "Superbass",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_Lokal_K.jpg"
+   }
   },
   {
    "id": "nasi-goreng",
@@ -2761,7 +2779,13 @@
     "Bak de kip goudbruin in een wok met een scheutje olie. Voeg de ui en de groente toe en roerbak 4 minuten.",
     "Voeg de koude rijst toe en roerbak op hoog vuur tot alles heet is. Schenk de ketjap erover.",
     "Bak de eieren als spiegelei en leg er één op elk bord."
-   ]
+   ],
+   "img": {
+    "file": "img/nasi-goreng.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Nasi_Goreng_(with_added_egg)_-_Roti_King_2026-02-21.jpg"
+   }
   },
   {
    "id": "macaroni-met-ham-en-kaas",
@@ -2800,7 +2824,13 @@
     "Bak ui en paprika 5 minuten in een hapjespan. Voeg de hamblokjes en de tomatenpuree toe en bak 2 minuten mee.",
     "Schep de afgegoten macaroni erdoor met een scheutje kookwater.",
     "Strooi de geraspte kaas erover, doe de deksel op de pan en laat de kaas smelten."
-   ]
+   ],
+   "img": {
+    "file": "img/macaroni-met-ham-en-kaas.jpg",
+    "author": "Irove",
+    "license": "Publiek domein",
+    "url": "https://commons.wikimedia.org/wiki/File:Baked-maccaroni.JPG"
+   }
   },
   {
    "id": "erwtensoep",
@@ -2848,7 +2878,13 @@
     "Laat nog 45 tot 60 minuten trekken, tot de soep dik is. Voeg zo nodig wat water toe.",
     "Verwarm de rookworst de laatste 10 minuten in de soep. Snijd hem in plakjes en breng op smaak met zout en peper.",
     "Erwtensoep wordt de volgende dag nog lekkerder, dus maak gerust een grote pan."
-   ]
+   ],
+   "img": {
+    "file": "img/erwtensoep.jpg",
+    "author": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Erwtensoep_roggebrood_katenspek.jpg"
+   }
   },
   {
    "id": "kip-kerrie-met-rijst",
@@ -2888,7 +2924,13 @@
     "Strooi de kerrie erover en bak 1 minuut mee, zodat de kruiden gaan geuren.",
     "Voeg de paprika en de kokosmelk toe en laat 10 minuten zachtjes koken. Breng op smaak met zout.",
     "Serveer de kip kerrie met de rijst."
-   ]
+   ],
+   "img": {
+    "file": "img/kip-kerrie-met-rijst.jpg",
+    "author": "Infrogmation of New Orleans",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Friday_dinner_-_Curry_chicken_with_bell_peppers_and_rice_-_01.jpg"
+   }
   },
   {
    "id": "pannenkoeken",
@@ -2924,7 +2966,13 @@
     "Smelt een klontje boter in een koekenpan, schenk een laagje beslag erin en draai de pan rond.",
     "Bak de pannenkoek tot de bovenkant droog is, keer hem om en bak de andere kant kort.",
     "Serveer met stroop. Ook lekker met spekjes, appel of kaas erin."
-   ]
+   ],
+   "img": {
+    "file": "img/pannenkoeken.jpg",
+    "author": "Takeaway",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:2015_01_Spekpannenkoek.jpg"
+   }
   },
   {
    "id": "chili-con-carne",
@@ -2971,7 +3019,13 @@
     "Bak het gehakt rul. Voeg ui, knoflook en paprika toe en bak 5 minuten mee.",
     "Voeg tomatenblokjes, uitgelekte kidneybonen en mais toe. Breng op smaak met chilipoeder, komijn, zout en peper.",
     "Laat 15 tot 20 minuten zachtjes pruttelen en serveer met de rijst."
-   ]
+   ],
+   "img": {
+    "file": "img/chili-con-carne.jpg",
+    "author": "Carstor",
+    "license": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg"
+   }
   },
   {
    "id": "zalm-met-broccoli-en-krieltjes",
@@ -3001,7 +3055,13 @@
     "Snijd de broccoli in roosjes en kook of stoom ze in 5 minuten beetgaar.",
     "Bestrooi de zalm met zout en peper. Bak hem met het vel naar beneden 4 minuten in een klontje boter, keer om en bak nog 2 minuten.",
     "Serveer zalm, broccoli en krieltjes samen, met een partje citroen als je dat hebt."
-   ]
+   ],
+   "img": {
+    "file": "img/zalm-met-broccoli-en-krieltjes.jpg",
+    "author": "Ella Olsson",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Salmon_%2B_Veggies_(44493005854).jpg"
+   }
   },
   {
    "id": "zuurkoolstamppot-met-spek",
@@ -3036,7 +3096,13 @@
     "Bak intussen de spekjes krokant in een droge koekenpan.",
     "Giet af en stamp met de boter en warme melk.",
     "Roer de spekjes erdoor en breng op smaak met peper."
-   ]
+   ],
+   "img": {
+    "file": "img/zuurkoolstamppot-met-spek.jpg",
+    "author": "Ellywa",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Zuurkool_op_bord.jpg"
+   }
   },
   {
    "id": "andijviestamppot-met-gehaktbal",
@@ -3076,7 +3142,13 @@
     "Giet de aardappelen af en stamp met de rest van de boter en warme melk.",
     "Roer de rauwe andijvie en de spekjes er pas op het laatst door, zodat de andijvie fris blijft.",
     "Serveer met de gehaktbal en de jus uit de pan."
-   ]
+   ],
+   "img": {
+    "file": "img/andijviestamppot-met-gehaktbal.jpg",
+    "author": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gehaktbal_met_andijviestamppot.jpg"
+   }
   },
   {
    "id": "aardappelen-sperziebonen-en-slavink",
@@ -3106,7 +3178,13 @@
     "Haal de punten van de sperziebonen en kook ze in 8 minuten beetgaar.",
     "Bak de slavinken in een klontje boter in 15 tot 20 minuten rondom bruin en gaar, op middelhoog vuur.",
     "Schenk een scheutje water in de pan voor de jus en serveer alles samen."
-   ]
+   ],
+   "img": {
+    "file": "img/aardappelen-sperziebonen-en-slavink.jpg",
+    "author": "Ward van Wanrooij",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Slavink_with_potatoes_and_sweet_pepper_sauce.jpg"
+   }
   },
   {
    "id": "bami-goreng",
@@ -3141,7 +3219,13 @@
     "Bak de kip goudbruin in een wok met een scheutje olie. Voeg ui en groente toe en roerbak 4 minuten.",
     "Voeg de mie toe en roerbak op hoog vuur tot alles heet is.",
     "Schenk de ketjap erover, schep goed om en serveer direct."
-   ]
+   ],
+   "img": {
+    "file": "img/bami-goreng.jpg",
+    "author": "Muhranoff",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mie_Goreng_(Solok,_Indonesia).jpg"
+   }
   },
   {
    "id": "wraps-met-kip",
@@ -3183,7 +3267,13 @@
     "Bak de kip goudbruin. Voeg ui en paprika toe en bak 5 minuten mee. Breng op smaak met paprikapoeder, zout en peper.",
     "Verwarm de wraps een paar seconden per kant in een droge koekenpan.",
     "Zet alles op tafel: wraps, kipmengsel, sla, crème fraîche en geraspte kaas. Iedereen vult en rolt zijn eigen wrap."
-   ]
+   ],
+   "img": {
+    "file": "img/wraps-met-kip.jpg",
+    "author": "HutheMeow",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chicken_wrap_2.jpg"
+   }
   },
   {
    "id": "ovenschotel-met-gehakt-en-aardappel",
@@ -3217,7 +3307,13 @@
     "Bak het gehakt rul met de gesnipperde ui. Voeg de tomatenblokjes toe en breng op smaak met zout, peper en kruiden.",
     "Leg in een ovenschaal een laag aardappel, dan het gehakt, dan de rest van de aardappel.",
     "Strooi de geraspte kaas erover en bak de schotel 25 minuten in de oven, tot de kaas goudbruin is."
-   ]
+   ],
+   "img": {
+    "file": "img/ovenschotel-met-gehakt-en-aardappel.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shepherds_pie_-_The_Kew_Greenhouse_Cafe_2025-05-14.jpg"
+   }
   },
   {
    "id": "groentesoep-met-balletjes",
@@ -3251,7 +3347,13 @@
     "Snipper de ui en voeg hem met de soepgroente toe. Laat 15 minuten zachtjes koken.",
     "Voeg de soepballetjes toe en laat ze nog 8 minuten meetrekken.",
     "Breng op smaak met peper en serveer met stokbrood."
-   ]
+   ],
+   "img": {
+    "file": "img/groentesoep-met-balletjes.jpg",
+    "author": "jeffreyw",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mmm..._meatball_soup_(6170168515).jpg"
+   }
   },
   {
    "id": "tomatensoep-met-brood",
@@ -3290,7 +3392,13 @@
     "Pureer de soep glad met een staafmixer.",
     "Roer de crème fraîche erdoor en breng op smaak met peper, zout en eventueel een snufje suiker.",
     "Serveer met stokbrood en boter."
-   ]
+   ],
+   "img": {
+    "file": "img/tomatensoep-met-brood.jpg",
+    "author": "Matti Blume",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tomato_soup,_Berlin_(2014-05-05).jpg"
+   }
   },
   {
    "id": "kibbeling-met-friet",
@@ -3316,7 +3424,13 @@
     "Bak de friet in 20 tot 25 minuten goudbruin en krokant. Keer halverwege.",
     "Bak de kibbeling de laatste 10 tot 12 minuten mee, of in een koekenpan met wat olie.",
     "Serveer met sla en een saus naar keuze, zoals ravigotte of knoflooksaus."
-   ]
+   ],
+   "img": {
+    "file": "img/kibbeling-met-friet.jpg",
+    "author": "Benreis",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kibbeling_Pommes_Remoulade.JPG"
+   }
   },
   {
    "id": "linzencurry",
@@ -3364,7 +3478,13 @@
     "Voeg de gespoelde rode linzen, de tomatenblokjes, de kokosmelk en 150 ml water per persoon toe. Laat 15 minuten zachtjes koken tot de linzen zacht zijn.",
     "Roer de spinazie erdoor tot die geslonken is en breng op smaak met zout.",
     "Serveer met de rijst."
-   ]
+   ],
+   "img": {
+    "file": "img/linzencurry.jpg",
+    "author": "Miansari66",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lal_Masoor_Dal_and_Palak.JPG"
+   }
   }
  ]
 }

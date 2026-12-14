@@ -246,4 +246,125 @@ for _iid,_nm,_k,_picks in ING:
 
 # Photos per dinner (free licences from Wikimedia Commons). Files live in site/img/.
 # name: {"file": "img/<slug>.jpg", "author": "...", "license": "CC BY-SA 4.0", "url": "<Commons file page>"}
-IMG={}
+IMG={
+"Hutspot met klapstuk": {
+"file": "img/hutspot-met-klapstuk.jpg",
+"author": "Takeaway",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:2015_0330_Hutspot_karbonade.jpg"
+},
+"Boerenkool met rookworst": {
+"file": "img/boerenkool-met-rookworst.jpg",
+"author": "Amin",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Boerenkool_met_worst.jpg"
+},
+"Spaghetti bolognese": {
+"file": "img/spaghetti-bolognese.jpg",
+"author": "Superbass",
+"license": "CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_Lokal_K.jpg"
+},
+"Nasi goreng": {
+"file": "img/nasi-goreng.jpg",
+"author": "Andy Li",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Nasi_Goreng_(with_added_egg)_-_Roti_King_2026-02-21.jpg"
+},
+"Macaroni met ham en kaas": {
+"file": "img/macaroni-met-ham-en-kaas.jpg",
+"author": "Irove",
+"license": "Publiek domein",
+"url": "https://commons.wikimedia.org/wiki/File:Baked-maccaroni.JPG"
+},
+"Erwtensoep": {
+"file": "img/erwtensoep.jpg",
+"author": "Takeaway",
+"license": "CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Erwtensoep_roggebrood_katenspek.jpg"
+},
+"Kip kerrie met rijst": {
+"file": "img/kip-kerrie-met-rijst.jpg",
+"author": "Infrogmation of New Orleans",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Friday_dinner_-_Curry_chicken_with_bell_peppers_and_rice_-_01.jpg"
+},
+"Pannenkoeken": {
+"file": "img/pannenkoeken.jpg",
+"author": "Takeaway",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:2015_01_Spekpannenkoek.jpg"
+},
+"Chili con carne": {
+"file": "img/chili-con-carne.jpg",
+"author": "Carstor",
+"license": "CC BY-SA 2.5",
+"url": "https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg"
+},
+"Zalm met broccoli en krieltjes": {
+"file": "img/zalm-met-broccoli-en-krieltjes.jpg",
+"author": "Ella Olsson",
+"license": "CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Salmon_%2B_Veggies_(44493005854).jpg"
+},
+"Zuurkoolstamppot met spek": {
+"file": "img/zuurkoolstamppot-met-spek.jpg",
+"author": "Ellywa",
+"license": "CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Zuurkool_op_bord.jpg"
+},
+"Andijviestamppot met gehaktbal": {
+"file": "img/andijviestamppot-met-gehaktbal.jpg",
+"author": "Takeaway",
+"license": "CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Gehaktbal_met_andijviestamppot.jpg"
+},
+"Aardappelen, sperziebonen en slavink": {
+"file": "img/aardappelen-sperziebonen-en-slavink.jpg",
+"author": "Ward van Wanrooij",
+"license": "CC BY-SA 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Slavink_with_potatoes_and_sweet_pepper_sauce.jpg"
+},
+"Bami goreng": {
+"file": "img/bami-goreng.jpg",
+"author": "Muhranoff",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Mie_Goreng_(Solok,_Indonesia).jpg"
+},
+"Wraps met kip": {
+"file": "img/wraps-met-kip.jpg",
+"author": "HutheMeow",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Chicken_wrap_2.jpg"
+},
+"Ovenschotel met gehakt en aardappel": {
+"file": "img/ovenschotel-met-gehakt-en-aardappel.jpg",
+"author": "Andy Li",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Shepherds_pie_-_The_Kew_Greenhouse_Cafe_2025-05-14.jpg"
+},
+"Groentesoep met balletjes": {
+"file": "img/groentesoep-met-balletjes.jpg",
+"author": "jeffreyw",
+"license": "CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Mmm..._meatball_soup_(6170168515).jpg"
+},
+"Tomatensoep met brood": {
+"file": "img/tomatensoep-met-brood.jpg",
+"author": "Matti Blume",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Tomato_soup,_Berlin_(2014-05-05).jpg"
+},
+"Kibbeling met friet": {
+"file": "img/kibbeling-met-friet.jpg",
+"author": "Benreis",
+"license": "CC BY 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Kibbeling_Pommes_Remoulade.JPG"
+},
+"Linzencurry": {
+"file": "img/linzencurry.jpg",
+"author": "Miansari66",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Lal_Masoor_Dal_and_Palak.JPG"
+}
+}
