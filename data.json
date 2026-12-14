@@ -45,6 +45,15 @@
      "g": 2000,
      "u": "https://boodschaapje.nl/product/8128961"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Iets kruimige aardappel",
+     "p": 3.99,
+     "g": 3000,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "krieltjes": {
@@ -78,6 +87,15 @@
      "p": 0.99,
      "g": 500,
      "u": "https://boodschaapje.nl/product/2685"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Krieltjes",
+     "p": 1.09,
+     "g": 500,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -125,6 +143,15 @@
      "g": 1000,
      "u": "https://boodschaapje.nl/product/84611"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Winterpeen",
+     "p": 0.35,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "uien": {
@@ -171,6 +198,15 @@
      "g": 500,
      "u": "https://boodschaapje.nl/product/84665"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Gele uien",
+     "p": 0.89,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "runderlappen": {
@@ -198,6 +234,15 @@
      "p": 11.07,
      "g": 700,
      "u": "https://boodschaapje.nl/product/6600963"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Sukadelap",
+     "p": 11.89,
+     "g": 700,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -245,6 +290,15 @@
      "g": 250,
      "u": "https://boodschaapje.nl/product/29689"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Roomboter ongezouten",
+     "p": 1.99,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "boerenkool": {
@@ -286,6 +340,15 @@
      "g": 500,
      "u": "https://boodschaapje.nl/product/6601688"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Boerenkool grootverpakking",
+     "p": 2.19,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "rookworst": {
@@ -325,6 +388,15 @@
      "p": 1.33,
      "g": 275,
      "u": "https://boodschaapje.nl/product/1159"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Rookworst Gelders",
+     "p": 1.35,
+     "g": 275,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -372,6 +444,15 @@
      "g": 1000,
      "u": "https://boodschaapje.nl/product/6602966"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Halfvolle melk",
+     "p": 0.89,
+     "g": 1500,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "spekjes": {
@@ -412,6 +493,15 @@
      "g": 125,
      "u": "https://boodschaapje.nl/product/6613961",
      "note": "ontbijtspek, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Mager spekblokjes",
+     "p": 4.59,
+     "g": 250,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -461,6 +551,15 @@
      "g": 500,
      "u": "https://boodschaapje.nl/product/127393"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Spaghetti vlugkokend",
+     "p": 0.99,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "rundergehakt": {
@@ -506,6 +605,15 @@
      "p": 3.95,
      "g": 300,
      "u": "https://boodschaapje.nl/product/6610865"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Rundergehakt",
+     "p": 3.19,
+     "g": 500,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -553,6 +661,15 @@
      "p": 0.58,
      "g": 400,
      "u": "https://boodschaapje.nl/product/133303"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Tomatenblokjes",
+     "p": 0.59,
+     "g": 400,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -602,6 +719,15 @@
      "g": 150,
      "u": "https://boodschaapje.nl/product/84614"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Knoflook",
+     "p": 1.29,
+     "g": 100,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "parmigiano": {
@@ -648,6 +774,15 @@
      "p": 2.99,
      "g": 125,
      "u": "https://boodschaapje.nl/product/127241"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Parmigiano reggiano",
+     "p": 3.29,
+     "g": 165,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -698,6 +833,15 @@
      "u": "https://boodschaapje.nl/product/8131443",
      "note": "gewicht geschat"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Langgraan rijst",
+     "p": 1.19,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "kipfilet": {
@@ -737,6 +881,15 @@
      "p": 8.99,
      "g": 1000,
      "u": "https://boodschaapje.nl/product/128018"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Scharrel kipfilet 3 stuks",
+     "p": 7.99,
+     "g": 600,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -784,6 +937,15 @@
      "g": 900,
      "u": "https://boodschaapje.nl/product/6609721"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Scharreleieren",
+     "p": 3.19,
+     "g": 720,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "wokgroente": {
@@ -811,6 +973,15 @@
      "p": 1.65,
      "g": 450,
      "u": "https://boodschaapje.nl/product/6611984"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Nasi groente",
+     "p": 1.79,
+     "g": 450,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -840,6 +1011,15 @@
      "g": 500,
      "u": "https://boodschaapje.nl/product/5715",
      "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Ketjap manis",
+     "p": 1.49,
+     "g": 500,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -880,6 +1060,15 @@
      "p": 0.45,
      "g": 500,
      "u": "https://boodschaapje.nl/product/647"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Macaroni",
+     "p": 0.55,
+     "g": 500,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -930,6 +1119,15 @@
      "u": "https://boodschaapje.nl/product/6613963",
      "note": "plakken, gewicht geschat"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Hamblokjes",
+     "p": 3.99,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "geraspte kaas": {
@@ -978,6 +1176,15 @@
      "g": 150,
      "u": "https://boodschaapje.nl/product/140420"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "De Zaanse Hoeve Mild 45+ geraspt",
+     "p": 2.39,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "tomatenpuree": {
@@ -1018,6 +1225,15 @@
      "g": 140,
      "u": "https://boodschaapje.nl/product/62847",
      "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Tomatenpuree",
+     "p": 0.49,
+     "g": 140,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1065,6 +1281,15 @@
      "g": 170,
      "u": "https://boodschaapje.nl/product/84588"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Paprika rood",
+     "p": 0.79,
+     "g": 170,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "spliterwten": {
@@ -1092,6 +1317,15 @@
      "p": 2.19,
      "g": 900,
      "u": "https://boodschaapje.nl/product/6607690"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Valle del sole Groene spliterwten",
+     "p": 2.49,
+     "g": 900,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1139,6 +1373,15 @@
      "g": 250,
      "u": "https://boodschaapje.nl/product/84400"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Prei",
+     "p": 0.55,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "knolselderij": {
@@ -1172,6 +1415,15 @@
      "p": 1.59,
      "g": 700,
      "u": "https://boodschaapje.nl/product/84618"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Knolselderij",
+     "p": 1.49,
+     "g": 700,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1219,6 +1471,15 @@
      "g": 425,
      "u": "https://boodschaapje.nl/product/159390"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "Valle del sole Romige kokosmelk",
+     "p": 3.69,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "kerrie": {
@@ -1246,6 +1507,15 @@
      "p": 0.53,
      "g": 45,
      "u": "https://boodschaapje.nl/product/1205"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Kerrie gemalen",
+     "p": 0.75,
+     "g": 49,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1294,6 +1564,15 @@
      "g": 1000,
      "u": "https://boodschaapje.nl/product/112220"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Tarwebloem",
+     "p": 0.85,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "stroop": {
@@ -1321,6 +1600,15 @@
      "p": 1.58,
      "g": 500,
      "u": "https://boodschaapje.nl/product/6602838"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Van Gilse Schenkstroop",
+     "p": 1.99,
+     "g": 600,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1362,6 +1650,15 @@
      "g": 400,
      "u": "https://boodschaapje.nl/product/8130803",
      "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Kidneybonen",
+     "p": 0.49,
+     "g": 400,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1410,6 +1707,15 @@
      "u": "https://boodschaapje.nl/product/119530",
      "note": "gewicht geschat"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Maiskorrels fris en knapperig",
+     "p": 1.19,
+     "g": 340,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "zalmfilet": {
@@ -1457,6 +1763,15 @@
      "u": "https://boodschaapje.nl/product/6608569",
      "note": "gewicht geschat"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Zalmfilet",
+     "p": 4.59,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "broccoli": {
@@ -1496,6 +1811,15 @@
      "p": 2.05,
      "g": 400,
      "u": "https://boodschaapje.nl/product/6604598"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Broccoli",
+     "p": 1.05,
+     "g": 500,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1537,6 +1861,15 @@
      "g": 520,
      "u": "https://boodschaapje.nl/product/8130351"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Biologisch Zuurkool naturel",
+     "p": 0.74,
+     "g": 520,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "andijvie": {
@@ -1564,6 +1897,15 @@
      "p": 1.65,
      "g": 400,
      "u": "https://boodschaapje.nl/product/2771"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Andijvie gesneden",
+     "p": 1.79,
+     "g": 400,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1598,6 +1940,15 @@
      "p": 4.59,
      "g": 500,
      "u": "https://boodschaapje.nl/product/2812"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Half-om-half gehakt",
+     "p": 5.29,
+     "g": 500,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1645,6 +1996,15 @@
      "g": 350,
      "u": "https://boodschaapje.nl/product/84387"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Sperziebonen",
+     "p": 1.49,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "slavink": {
@@ -1686,6 +2046,15 @@
      "g": 400,
      "u": "https://boodschaapje.nl/product/6602706"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Slavink",
+     "p": 2.49,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "mie": {
@@ -1721,6 +2090,15 @@
      "g": 500,
      "u": "https://boodschaapje.nl/product/5201588"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Mie nestjes",
+     "p": 1.19,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "bamigroente": {
@@ -1749,6 +2127,15 @@
      "g": 450,
      "u": "https://boodschaapje.nl/product/6611984"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Bami groente",
+     "p": 1.79,
+     "g": 450,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "soepgroente": {
@@ -1776,6 +2163,15 @@
      "p": 1.12,
      "g": 250,
      "u": "https://boodschaapje.nl/product/6604613"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Basis soepgroente",
+     "p": 1.25,
+     "g": 400,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1812,6 +2208,15 @@
      "u": "https://boodschaapje.nl/product/6286",
      "note": "gewicht geschat"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Rundersoepballetjes",
+     "p": 3.75,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "bouillon": {
@@ -1846,6 +2251,15 @@
      "p": 0.59,
      "g": 120,
      "u": "https://boodschaapje.nl/product/36474"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Bouillon groente",
+     "p": 0.59,
+     "g": 120,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1882,6 +2296,15 @@
      "g": 400,
      "u": "https://boodschaapje.nl/product/27986"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Stokbrood bruin",
+     "p": 1.39,
+     "g": 300,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "creme fraiche": {
@@ -1916,6 +2339,15 @@
      "g": 200,
      "u": "https://boodschaapje.nl/product/24628"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Creme fraiche 30% vet",
+     "p": 1.49,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "kibbeling": {
@@ -1943,6 +2375,15 @@
      "p": 2.69,
      "g": 300,
      "u": "https://boodschaapje.nl/product/156230"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Kibbeling",
+     "p": 2.99,
+     "g": 350,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -1972,6 +2413,15 @@
      "g": 1000,
      "u": "https://boodschaapje.nl/product/31523"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Krokante friet",
+     "p": 1.69,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "ijsbergsla": {
@@ -1999,6 +2449,15 @@
      "p": 0.99,
      "g": 346,
      "u": "https://boodschaapje.nl/product/82031"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH IJsbergsla",
+     "p": 1.05,
+     "g": 200,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -2028,6 +2487,15 @@
      "g": 500,
      "u": "https://boodschaapje.nl/product/6614328",
      "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Biologisch rode linzen",
+     "p": 1.99,
+     "g": 500,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -2069,6 +2537,15 @@
      "g": 450,
      "u": "https://boodschaapje.nl/product/6611601"
     }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Bladspinazie grof gesneden",
+     "p": 1.15,
+     "g": 450,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "wraps": {
@@ -2097,6 +2574,15 @@
      "p": 0.91,
      "g": 320,
      "u": "https://boodschaapje.nl/product/6608672"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Tortilla naturel wraps medium 8 stuks",
+     "p": 0.95,
+     "g": 320,
+     "u": "",
+     "est": "ah"
     }
    }
   }

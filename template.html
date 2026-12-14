@@ -12,7 +12,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0f1a14);--ink:light-dark(#14211a,#eef3ef);--soft:light-dark(#5b6b61,#a9b8ae);
 --kale:light-dark(#1d5a37,#153d27);--kale-ink:#ffffff;--oat:light-dark(#f4efe4,#18241d);--line:light-dark(#e3ddd0,#2a3a30);
---carrot:#ff7a1a;--carrot-ink:light-dark(#b44a00,#ffa35c);--ah:#00a0e2;--jumbo:#f2b705;--lidl:#e60a14}
+--carrot:#ff7a1a;--carrot-ink:light-dark(#b44a00,#ffa35c);--ah:#00a0e2;--jumbo:#f2b705;--lidl:#e60a14;--aldi:#2b4a9b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -53,7 +53,7 @@ button{cursor:pointer}
 .card{background:var(--oat);border-radius:16px;padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:10px;border:2px solid transparent}
 .card:hover,.card:focus-visible{border-color:var(--kale)}
 .card p{margin:0;color:var(--soft);font-size:15px}
-.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:auto}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:6px;margin-top:auto}
 .pr{background:var(--bg);border-radius:10px;padding:8px 10px}
 .pr b{display:block;font:800 clamp(17px,1.6vw,20px) Rubik,sans-serif;white-space:nowrap}
 .pr small,.meta{font-size:13px;color:var(--soft)}
@@ -129,7 +129,7 @@ footer p{margin:4px 0;opacity:.9}
 <section class="band hero"><div class="wrap">
 <div>
 <h1>Wat eten we deze week, en wat kost het?</h1>
-<p>Prijs per portie bij Albert Heijn, Jumbo en Lidl, met calorieën en hoeveel biologisch je ervoor kunt kopen. Prijzen van <span class="pdate"></span>.</p>
+<p>Prijs per portie bij <span id="shops">Albert Heijn, Jumbo en Lidl</span>, met calorieën en hoeveel biologisch je ervoor kunt kopen. Prijzen van <span class="pdate"></span>.</p>
 <div class="pp"><label for="pers">Aantal personen</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
 </div>
@@ -166,7 +166,7 @@ footer p{margin:4px 0;opacity:.9}
 <h1 id="dname"></h1>
 <p class="lead" id="dblurb"></p>
 <div class="row" style="margin-top:16px">
-<div class="seg" role="group" aria-label="Winkel"><button id="s-ah" aria-pressed="true">Albert Heijn</button><button id="s-jumbo" aria-pressed="false">Jumbo</button><button id="s-lidl" aria-pressed="false">Lidl</button></div>
+<div class="seg" role="group" aria-label="Winkel"><button id="s-ah" aria-pressed="true">Albert Heijn</button><button id="s-jumbo" aria-pressed="false">Jumbo</button><button id="s-lidl" aria-pressed="false">Lidl</button><button id="s-aldi" aria-pressed="false" hidden>Aldi</button></div>
 <span class="row" style="gap:8px;flex-wrap:nowrap"><label for="pers2" class="meta">Personen</label>
 <select id="pers2"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></span>
 </div>
@@ -206,7 +206,10 @@ footer p{margin:4px 0;opacity:.9}
 <script>
 {
 const D=JSON.parse(document.getElementById('data').textContent);
-const SH={ah:'Albert Heijn',jumbo:'Jumbo',lidl:'Lidl'};const SK=Object.keys(SH);const SHORT={ah:'AH',jumbo:'Jumbo',lidl:'Lidl'};
+const SH0={ah:'Albert Heijn',jumbo:'Jumbo',lidl:'Lidl',aldi:'Aldi'};const SHORT={ah:'AH',jumbo:'Jumbo',lidl:'Lidl',aldi:'Aldi'};
+/* a shop shows only when it has its own price for at least one ingredient */
+const SK=Object.keys(SH0).filter(k=>Object.values(D.ing).some(i=>i[k]&&((i[k].r&&!i[k].r.est)||i[k].b)));const SH=Object.fromEntries(SK.map(k=>[k,SH0[k]]));
+{const n=SK.map(k=>SH0[k]);document.getElementById('shops').textContent=n.length>1?n.slice(0,-1).join(', ')+' en '+n.at(-1):n[0];}
 const eur=v=>'€ '+v.toFixed(2).replace('.',',');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const [y,m,d]=D.date.split('-').map(Number);
@@ -316,6 +319,8 @@ const setP=v=>{st.pers=+v;document.getElementById('pers').value=v;document.getEl
 document.getElementById('pers').addEventListener('change',e=>setP(e.target.value));
 document.getElementById('pers2').addEventListener('change',e=>setP(e.target.value));
 document.getElementById('slide').addEventListener('input',dish);
+for(const s of SK)document.getElementById('s-'+s).hidden=false;
+if(!SK.includes(st.shop))st.shop=SK[0];
 for(const s of SK)document.getElementById('s-'+s).addEventListener('click',()=>{st.shop=s;save();dish()});
 window.addEventListener('hashchange',route);
 document.getElementById('pers').value=st.pers;document.getElementById('pers2').value=st.pers;
