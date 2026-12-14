@@ -53,7 +53,8 @@ button{cursor:pointer}
 .card{background:var(--oat);border-radius:16px;padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:10px;border:2px solid transparent}
 .card:hover,.card:focus-visible{border-color:var(--kale)}
 .card p{margin:0;color:var(--soft);font-size:15px}
-.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(70px,1fr));gap:6px;margin-top:auto}
+.prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:6px;margin-top:auto}
+@media(max-width:440px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .pr{background:var(--bg);border-radius:10px;padding:8px 10px}
 .pr b{display:block;font:800 clamp(17px,1.6vw,20px) Rubik,sans-serif;white-space:nowrap}
 .pr small,.meta{font-size:13px;color:var(--soft)}
