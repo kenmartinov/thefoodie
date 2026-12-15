@@ -266,7 +266,8 @@ footer p{margin:4px 0;opacity:.9}
 <h1>Meine Rezepte</h1>
 <p class="lead">Schreib dein eigenes Rezept. Wähle Zutaten aus unserer Liste, dann rechnen wir den Preis pro Portion in jedem Laden aus. Teile es per Link.</p>
 <div id="mbody"></div>
-<form id="rform" class="stack2" hidden novalidate>
+<form id="rform" class="stack2" hidden novalidate data-id="">
+<h2 id="rf-h"></h2>
 <label class="meta" for="rf-title">Name des Gerichts</label><input class="inp" id="rf-title" maxlength="120">
 <label class="meta" for="rf-blurb">Kurze Beschreibung</label><input class="inp" id="rf-blurb" maxlength="300">
 <label class="meta" for="rf-min">Zubereitungszeit in Minuten</label><input class="inp" id="rf-min" type="number" min="0" max="1440" inputmode="numeric" style="max-width:10em">
@@ -546,9 +547,10 @@ function lineRow(id='',qty='',unit=''){
   return d;
 }
 document.getElementById('rf-add').addEventListener('click',()=>document.getElementById('rf-lines').append(lineRow()));
-document.getElementById('rf-cancel').addEventListener('click',()=>{document.getElementById('rform').hidden=true;editing=null;renderMine()});
+document.getElementById('rf-cancel').addEventListener('click',()=>{const f=document.getElementById('rform');f.hidden=true;f.dataset.id='';editing=null;renderMine()});
 function openForm(r){
-  editing=r&&r.id||null;const f=document.getElementById('rform');f.hidden=false;document.getElementById('mbody').innerHTML='';
+  editing=r&&r.id||null;const f=document.getElementById('rform');f.dataset.id=editing||'';f.hidden=false;document.getElementById('mbody').innerHTML='';
+  document.getElementById('rf-h').textContent=r?T.edit+': '+r.title:T.new_recipe.replace(/^\+\s*/,'');
   document.getElementById('rf-title').value=r?r.title:'';document.getElementById('rf-blurb').value=r?r.blurb:'';
   document.getElementById('rf-min').value=r&&r.minutes!=null?r.minutes:'';document.getElementById('rf-extras').value=r?r.extras:'';
   document.getElementById('rf-steps').value=r?(r.steps||[]).join('\n'):'';document.getElementById('rf-vis').value=r?r.visibility:'private';
@@ -570,8 +572,10 @@ document.getElementById('rform').addEventListener('submit',async e=>{
   const row={title,blurb:document.getElementById('rf-blurb').value.trim().slice(0,300),minutes:mn===''?null:Math.max(0,Math.min(1440,Math.round(+mn))),lines,
     extras:document.getElementById('rf-extras').value.trim().slice(0,1000),steps:document.getElementById('rf-steps').value.split('\n').map(s=>s.trim().replace(/^\d+\s*[.)]\s*/,'')).filter(Boolean).slice(0,30),
     visibility:document.getElementById('rf-vis').value==='link'?'link':'private',lang:D.lang,updated_at:new Date().toISOString()};
-  const q=editing?SBc.from('recipes').update(row).eq('id',editing):SBc.from('recipes').insert(row);
-  const {error}=await q;if(error){m.textContent=T.save_err;return}
+  const eid=document.getElementById('rform').dataset.id||editing;
+  const q=eid?SBc.from('recipes').update(row).eq('id',eid).select('id'):SBc.from('recipes').insert(row);
+  const {data:sv,error}=await q;if(error||(eid&&!(sv&&sv.length))){m.textContent=T.save_err;return}
+  document.getElementById('rform').dataset.id='';
   editing=null;document.getElementById('rform').hidden=true;renderMine(T.saved);
 });
 async function renderMine(msg){
@@ -581,6 +585,7 @@ async function renderMine(msg){
   if(!SBu){b.innerHTML=`<p>${T.my_login}</p><button class="pri" id="m-login">${T.login_h}</button>`;document.getElementById('m-login').addEventListener('click',()=>document.getElementById('acct').click());return}
   b.innerHTML=`<p>${T.loading}</p>`;
   const {data,error}=await SBc.from('recipes').select('*').eq('owner',SBu.id).order('updated_at',{ascending:false});
+  if(!document.getElementById('rform').hidden)return;
   if(error){b.innerHTML=`<p>${T.save_err}</p>`;return}
   b.innerHTML=`${msg?`<p class="meta">${esc(msg)}</p>`:''}<button class="pri" id="m-new">${T.new_recipe}</button>${data.length?`<ul class="rlist">${data.map(r=>`<li data-id="${r.id}"><b>${esc(r.title)}</b><span class="meta">${r.visibility==='link'?T.vis_link:T.vis_private}</span><a href="#r=${r.id}">${T.view}</a><button class="ghost" data-a="edit">${T.edit}</button><button class="ghost" data-a="share">${T.share}</button><button class="danger" data-a="del">${T.del}</button></li>`).join('')}</ul>`:`<p class="meta">${T.empty_my}</p>`}<p class="meta" id="m-msg" aria-live="polite"></p>`;
   document.getElementById('m-new').addEventListener('click',()=>openForm(null));
