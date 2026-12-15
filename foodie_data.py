@@ -166,7 +166,7 @@ AFF={"picnic":"","ah":""}
 
 # Accounts (Supabase). URL and publishable key are public by design; NEVER put the secret key here.
 # Login stays hidden on the site until url, key, OWNER and CONTACT are all filled in.
-SUPA={"url":"","key":""}
+SUPA={"url":"https://ygapreloczkwntseaepu.supabase.co","key":"sb_publishable_zjtTn8zO6iWzOQsYrxTT_Q_Ry3FeBVF"}
 # Shown on the privacy page: who runs the site and how to reach them.
 OWNER=""
 CONTACT=""
