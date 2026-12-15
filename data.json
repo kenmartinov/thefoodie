@@ -2747,11 +2747,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Lasagne ei",
-     "p": 1.59,
-     "g": 250,
-     "u": "",
-     "est": "ah"
+     "n": "Lasagnebladen",
+     "p": 1.65,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/lasagnebladen-1204097.html"
     }
    }
   },
@@ -2805,11 +2804,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Rode kool met appel",
-     "p": 0.65,
-     "g": 660,
-     "u": "",
-     "est": "ah"
+     "n": "Rode kool met appel",
+     "p": 0.39,
+     "g": 720,
+     "u": "https://www.aldi.nl/product/rode-kool-met-appel-1221328.html"
     }
    }
   },
@@ -2849,11 +2847,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Witlof los",
-     "p": 1.3,
+     "n": "Witlof",
+     "p": 1.19,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/witlof-1219323.html"
     }
    }
   },
@@ -2893,11 +2890,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Doperwten",
-     "p": 0.85,
-     "g": 350,
-     "u": "",
-     "est": "ah"
+     "n": "Doperwten",
+     "p": 0.37,
+     "g": 370,
+     "u": "https://www.aldi.nl/product/doperwten-1220292.html",
+     "note": "pot"
     }
    }
   },
@@ -2943,11 +2940,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Scharrel kipdrumsticks",
-     "p": 3.99,
-     "g": 600,
-     "u": "",
-     "est": "ah"
+     "n": "Scharrelkipdrumsticks",
+     "p": 6.69,
+     "g": 1000,
+     "u": "https://www.aldi.nl/product/scharrelkipdrumsticks-1202038.html"
     }
    }
   },
@@ -2999,11 +2995,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Appelmoes",
-     "p": 0.65,
+     "n": "Appelmoes",
+     "p": 0.39,
      "g": 710,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/appelmoes-1238296.html"
     }
    }
   },
@@ -3037,11 +3032,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Risotto rijst",
-     "p": 2.59,
+     "n": "Risotto",
+     "p": 1.94,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/risotto-1215791.html",
+     "note": "Arborio"
     }
    }
   },
@@ -3093,11 +3088,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Witte champignons",
-     "p": 1.69,
+     "n": "Grove champignons",
+     "p": 1.55,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/grove-champignons-1210746.html"
     }
    }
   },
@@ -3134,11 +3128,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Satésaus kant & klaar.",
-     "p": 1.75,
+     "n": "Satésaus kant & klaar",
+     "p": 1.19,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/satesaus-kant-en-klaar-1225909.html"
     }
    }
   },
@@ -3180,11 +3173,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Penne",
-     "p": 0.85,
+     "n": "Penne",
+     "p": 0.69,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/penne-1211187.html"
     }
    }
   },
@@ -3233,11 +3225,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Couscous",
-     "p": 1.29,
-     "g": 400,
-     "u": "",
-     "est": "ah"
+     "n": "Couscous",
+     "p": 2.95,
+     "g": 1000,
+     "u": "https://www.aldi.nl/product/couscous-1231338.html"
     }
    }
   },
@@ -3295,11 +3286,18 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Courgette",
-     "p": 0.65,
+     "n": "Courgette",
+     "p": 0.72,
      "g": 300,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/courgette-1219382.html",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "Biologische courgette",
+     "p": 1.19,
+     "g": 300,
+     "u": "https://www.aldi.nl/product/biologische-courgette-1230686.html",
+     "note": "gewicht geschat"
     }
    }
   },
@@ -3350,11 +3348,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Bloemkool",
-     "p": 1.69,
+     "n": "Bloemkool",
+     "p": 1.85,
      "g": 600,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/bloemkool-1219445.html",
+     "note": "gewicht geschat"
     }
    }
   },
@@ -3391,11 +3389,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Vissticks",
-     "p": 1.45,
+     "n": "Krokante vissticks",
+     "p": 1.69,
      "g": 450,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/krokante-vissticks-1220160.html",
+     "note": "15 stuks, gewicht geschat"
     }
    }
   },
@@ -3444,11 +3442,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Groene pesto",
-     "p": 1.15,
+     "n": "Pesto alla genovese",
+     "p": 1.19,
      "g": 190,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/pesto-alla-genovese-1234733.html"
     }
    }
   },
@@ -3482,11 +3479,11 @@
    },
    "aldi": {
     "r": {
-     "n": "Hak Kapucijners",
-     "p": 3.15,
-     "g": 715,
-     "u": "",
-     "est": "ah"
+     "n": "Jonge kapucijners",
+     "p": 1.55,
+     "g": 720,
+     "u": "https://www.aldi.nl/product/jonge-kapucijners-1220112.html",
+     "note": "pot"
     }
    }
   }
@@ -4426,7 +4423,12 @@
     "Maak laagjes in een ovenschaal: gehaktsaus, lasagnebladen, witte saus. Herhaal tot alles op is en eindig met witte saus.",
     "Strooi de kaas erover en bak de lasagne 35 tot 40 minuten in de oven, tot de bladen zacht zijn en de kaas goudbruin is."
    ],
-   "img": null
+   "img": {
+    "file": "img/lasagne.jpg",
+    "author": "Michael Wittwer",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lasagne_2021.jpg"
+   }
   },
   {
    "id": "hachee-met-rode-kool",
@@ -4510,7 +4512,12 @@
     "Leg de puree in een ovenschaal, leg de witlof erop en strooi de ham erover. Giet de saus eroverheen en strooi de rest van de kaas erop.",
     "Bak 20 minuten in de oven tot de bovenkant goudbruin is."
    ],
-   "img": null
+   "img": {
+    "file": "img/witlofschotel-met-ham-en-kaas.jpg",
+    "author": "Vincent van Zeijst",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chicory_(witlof),_oven_dish_with_ham_and_cheese.jpg"
+   }
   },
   {
    "id": "gehaktballen-met-doperwten",
@@ -4572,7 +4579,12 @@
     "Bak de laatste 20 minuten de friet in de oven of de airfryer, volgens de verpakking.",
     "Serveer de pootjes met de friet en een flinke schep appelmoes."
    ],
-   "img": null
+   "img": {
+    "file": "img/kippenpootjes-met-appelmoes-en-friet.jpg",
+    "author": "Andrepoiy",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Benny%26Co_Chicken_Leg_with_Fries_Meal.jpg"
+   }
   },
   {
    "id": "shakshuka",
@@ -4612,7 +4624,12 @@
     "Maak kuiltjes in de saus en breek in elk kuiltje een ei. Zet de deksel op de pan en laat de eieren 6 tot 8 minuten garen, tot het wit gestold is.",
     "Serveer uit de pan met stokbrood om te dippen."
    ],
-   "img": null
+   "img": {
+    "file": "img/shakshuka.jpg",
+    "author": "Jarosław Ceborski",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Shakshuka_(Unsplash).jpg"
+   }
   },
   {
    "id": "boerenomelet",
@@ -4696,7 +4713,12 @@
     "Giet steeds een scheut bouillon bij de rijst en roer tot het vocht is opgenomen. Herhaal 18 tot 20 minuten, tot de rijst romig en net gaar is.",
     "Roer de champignons en de Parmezaanse kaas erdoor. Breng op smaak met zout en peper."
    ],
-   "img": null
+   "img": {
+    "file": "img/risotto-met-champignons.jpg",
+    "author": "PixelBrûlé",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Risotto_Champignons.jpg"
+   }
   },
   {
    "id": "pasta-carbonara",
@@ -4728,7 +4750,12 @@
     "Haal de pan van het vuur. Doe de spaghetti bij de spekjes, giet het eimengsel erover en schep snel om. Voeg een scheutje kookwater toe tot het romig is. Het ei mag niet gaan stollen.",
     "Serveer meteen met extra peper."
    ],
-   "img": null
+   "img": {
+    "file": "img/pasta-carbonara.jpg",
+    "author": "Javier Somoza",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg"
+   }
   },
   {
    "id": "prei-ovenschotel-met-ham",
@@ -4808,7 +4835,12 @@
     "Warm de satésaus op met een scheutje water.",
     "Serveer de kip met rijst, satésaus erover en de sla ernaast."
    ],
-   "img": null
+   "img": {
+    "file": "img/kipsat-met-rijst.jpg",
+    "author": "Paul Goyette",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chicken_satay.jpg"
+   }
   },
   {
    "id": "pasta-met-zalm-en-spinazie",
@@ -4915,7 +4947,12 @@
     "Snijd de paprika's in de lengte doormidden en haal de zaadjes eruit. Vul ze met het gehaktmengsel en strooi de kaas erover.",
     "Bak de paprika's 25 tot 30 minuten in de oven, tot ze zacht zijn en de kaas gesmolten is."
    ],
-   "img": null
+   "img": {
+    "file": "img/gevulde-paprika.jpg",
+    "author": "BiHVolim",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Stuffed_paprikas_(Hercegovacke_Punjene_paprike).JPG"
+   }
   },
   {
    "id": "couscous-met-kip-en-groente",
@@ -4955,7 +4992,12 @@
     "Giet kokend water over de couscous (evenveel als couscous, met een snufje zout), dek af en laat 5 minuten wellen. Maak los met een vork.",
     "Schep de kip en de groente door de couscous."
    ],
-   "img": null
+   "img": {
+    "file": "img/couscous-met-kip-en-groente.jpg",
+    "author": "Viktorija N. Ivanov",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%83%D1%81_%D0%9A%D1%83%D1%81_%D1%81%D0%BE_%D0%BF%D0%B8%D0%BB%D0%B5%D1%88%D0%BA%D0%BE.jpg"
+   }
   },
   {
    "id": "broccoli-ovenschotel-met-kip",
@@ -5034,7 +5076,12 @@
     "Kaassaus: smelt de rest van de boter, roer de bloem erdoor, giet de melk erbij en roer tot een gladde saus. Roer de kaas erdoor tot hij gesmolten is.",
     "Serveer de bloemkool met de kaassaus erover, met de aardappelen en de gehaktbal met jus."
    ],
-   "img": null
+   "img": {
+    "file": "img/bloemkool-met-kaassaus-en-gehaktbal.jpg",
+    "author": "Andrew Fogg",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cauliflower-cheese.jpg"
+   }
   },
   {
    "id": "vissticks-met-puree-en-spinazie",
@@ -5069,7 +5116,12 @@
     "Bak de vissticks in de oven, de airfryer of de koekenpan volgens de verpakking.",
     "Serveer met de puree en de spinazie, en eventueel een partje citroen."
    ],
-   "img": null
+   "img": {
+    "file": "img/vissticks-met-puree-en-spinazie.jpg",
+    "author": "Mateusz Giełczyński",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Fish_sticks_dinner.JPG"
+   }
   },
   {
    "id": "pasta-pesto-met-kip-en-courgette",
@@ -5100,7 +5152,12 @@
     "Bak de kip in een beetje olie met zout en peper in 6 minuten gaar. Bak de courgette 4 minuten mee.",
     "Schep de pasta en de pesto door de kip en de courgette en serveer meteen."
    ],
-   "img": null
+   "img": {
+    "file": "img/pasta-pesto-met-kip-en-courgette.jpg",
+    "author": "Shreya13jain",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Basil_pesto_pasta.jpg"
+   }
   },
   {
    "id": "kapucijners-met-spek-en-ui",

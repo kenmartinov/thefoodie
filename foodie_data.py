@@ -409,7 +409,7 @@ for _iid,_nm,_k,_picks in ING:
 
 # Aldi picks (prices read from aldi.nl by aldi_prices.py). Same format as LIDL:
 # ingredient id -> {"ar": regular, "ab": organic}, each (exact name, price, pack grams[, note])
-ALDI={'aardappelen': {'ar': ('Kruimige aardappelen', 1.09, 1000), 'ab': ('Biologische vastkokende aardappelen', 2.95, 2000, 'vastkokend')}, 'krieltjes': {'ar': ('Mini krieltjes', 1.29, 700)}, 'winterpeen': {'ar': ('Wortels', 1.29, 1000)}, 'uien': {'ar': ('Gele uien', 0.89, 1000), 'ab': ('Biologische uien', 0.79, 500)}, 'runderlappen': {'ar': ('Sukadelappen', 7.19, 500, 'aanbieding')}, 'boter': {'ar': ('Roomboter', 0.99, 250), 'ab': ('Biologische roomboter', 2.59, 250)}, 'boerenkool': {'ar': ('Boerenkool fijn', 1.99, 500)}, 'rookworst': {'ar': ('Gelderse rookworst', 1.33, 275)}, 'melk': {'ar': ('Verse halfvolle melk', 1.55, 2000), 'ab': ('Biologisch houdbare halfvolle melk', 1.26, 1000, 'houdbaar')}, 'spekjes': {'ar': ('Spekreepjes', 2.13, 200)}, 'spaghetti': {'ar': ('Spaghetti', 0.39, 500)}, 'rundergehakt': {'ar': ('Rundergehakt', 10.45, 1000), 'ab': ('Biologisch rundergehakt', 5.69, 400)}, 'tomatenblokjes': {'ar': ('Tomatenblokjes', 0.39, 400)}, 'knoflook': {'ar': ('Knoflook', 0.99, 100, '2 bollen, gewicht geschat')}, 'parmigiano': {'ar': ('Parmigiano Reggiano', 2.89, 125)}, 'rijst': {'ar': ('Witte snelkook rijst', 0.59, 1000)}, 'kipfilet': {'ar': ('Scharrelkipfilet', 9.19, 800)}, 'eieren': {'ar': ('Scharreleieren', 3.29, 720, '12 stuks, gewicht geschat'), 'ab': ('Biologisch eieren', 2.31, 360, '6 stuks, gewicht geschat')}, 'wokgroente': {'ar': ('Nasi-bamigroenten', 1.79, 450)}, 'ketjap': {'ar': ('Ketjap manis', 1.48, 500)}, 'macaroni': {'ar': ('Macaroni', 0.65, 1000)}, 'hamblokjes': {'ar': ('Hamblokjes', 2.29, 300)}, 'geraspte kaas': {'ar': ('Goudse kaas mild 48+ geraspt', 1.99, 200)}, 'tomatenpuree': {'ar': ('4-pack tomatenpuree', 1.19, 280)}, 'paprika': {'ar': ('Rode paprika', 0.99, 170, 'gewicht geschat'), 'ab': ("Biologische paprika's", 2.49, 340, '2 stuks, gewicht geschat')}, 'spliterwten': {'ab': ('Biologische spliterwten', 1.99, 500)}, 'prei': {'ar': ('Prei', 0.55, 250, 'gewicht geschat')}, 'knolselderij': {'ar': ('Knolselderij', 1.49, 700, 'gewicht geschat')}, 'kokosmelk': {'ar': ('Kokosmelk', 1.29, 200)}, 'kerrie': {'ar': ('Kerrie', 0.59, 50)}, 'bloem': {'ar': ('Fijngemalen patentbloem', 0.8, 1000)}, 'stroop': {'ar': ('Schenkstroop', 1.58, 500)}, 'kidneybonen': {'ar': ('Rode kidneybonen', 0.66, 410)}, 'mais': {'ar': ('3-pack maïskorrels', 2.05, 450)}, 'zalmfilet': {'ar': ('Wilde zalmfilets', 5.29, 500, 'wilde zalm')}, 'broccoli': {'ar': ('Broccoli', 1.15, 500), 'ab': ('Biologische broccoli', 4.25, 750)}, 'zuurkool': {'ar': ('Zuurkool naturel', 0.51, 520)}, 'andijvie': {'ar': ('Gesneden andijvie', 1.79, 400)}, 'hoh gehakt': {'ar': ('Half om half gehakt ongekruid', 2.49, 300)}, 'sperziebonen': {'ar': ('Sperziebonen', 1.99, 500)}, 'slavink': {'ar': ('Slavinken', 3.65, 400)}, 'mie': {'ar': ('Mie nestjes', 1.18, 500)}, 'bamigroente': {'ar': ('Nasi-bamigroenten', 1.79, 450)}, 'soepgroente': {'ar': ('Soepgroenten basis', 1.15, 400)}, 'soepballetjes': {'ar': ('Soepballetjes', 3.39, 250)}, 'bouillon': {'ar': ('Bouillonblokjes groente', 0.54, 120)}, 'stokbrood': {'ar': ('Stokbrood', 0.99, 300, 'gewicht geschat')}, 'creme fraiche': {'ar': ('Crème fraîche', 0.95, 200)}, 'kibbeling': {'ar': ('Voorgebakken kibbeling', 4.27, 500)}, 'friet': {'ar': ('Oven en airfryer friet', 1.59, 1000)}, 'ijsbergsla': {'ar': ('IJsbergsla', 1.19, 200)}, 'rode linzen': {'ar': ('Linzen', 0.99, 400, 'soort niet vermeld')}, 'spinazie': {'ar': ('Spinazie', 1.19, 800), 'ab': ('Biologische gesneden bladspinazie', 2.29, 750)}, 'wraps': {'ar': ('Tortilla wraps naturel', 0.95, 370, '6 stuks')}}
+ALDI={'aardappelen': {'ar': ('Kruimige aardappelen', 1.09, 1000), 'ab': ('Biologische vastkokende aardappelen', 2.95, 2000, 'vastkokend')}, 'krieltjes': {'ar': ('Mini krieltjes', 1.29, 700)}, 'winterpeen': {'ar': ('Wortels', 1.29, 1000)}, 'uien': {'ar': ('Gele uien', 0.89, 1000), 'ab': ('Biologische uien', 0.79, 500)}, 'runderlappen': {'ar': ('Sukadelappen', 7.19, 500, 'aanbieding')}, 'boter': {'ar': ('Roomboter', 0.99, 250), 'ab': ('Biologische roomboter', 2.59, 250)}, 'boerenkool': {'ar': ('Boerenkool fijn', 1.99, 500)}, 'rookworst': {'ar': ('Gelderse rookworst', 1.33, 275)}, 'melk': {'ar': ('Verse halfvolle melk', 1.55, 2000), 'ab': ('Biologisch houdbare halfvolle melk', 1.26, 1000, 'houdbaar')}, 'spekjes': {'ar': ('Spekreepjes', 2.13, 200)}, 'spaghetti': {'ar': ('Spaghetti', 0.39, 500)}, 'rundergehakt': {'ar': ('Rundergehakt', 10.45, 1000), 'ab': ('Biologisch rundergehakt', 5.69, 400)}, 'tomatenblokjes': {'ar': ('Tomatenblokjes', 0.39, 400)}, 'knoflook': {'ar': ('Knoflook', 0.99, 100, '2 bollen, gewicht geschat')}, 'parmigiano': {'ar': ('Parmigiano Reggiano', 2.89, 125)}, 'rijst': {'ar': ('Witte snelkook rijst', 0.59, 1000)}, 'kipfilet': {'ar': ('Scharrelkipfilet', 9.19, 800)}, 'eieren': {'ar': ('Scharreleieren', 3.29, 720, '12 stuks, gewicht geschat'), 'ab': ('Biologisch eieren', 2.31, 360, '6 stuks, gewicht geschat')}, 'wokgroente': {'ar': ('Nasi-bamigroenten', 1.79, 450)}, 'ketjap': {'ar': ('Ketjap manis', 1.48, 500)}, 'macaroni': {'ar': ('Macaroni', 0.65, 1000)}, 'hamblokjes': {'ar': ('Hamblokjes', 2.29, 300)}, 'geraspte kaas': {'ar': ('Goudse kaas mild 48+ geraspt', 1.99, 200)}, 'tomatenpuree': {'ar': ('4-pack tomatenpuree', 1.19, 280)}, 'paprika': {'ar': ('Rode paprika', 0.99, 170, 'gewicht geschat'), 'ab': ("Biologische paprika's", 2.49, 340, '2 stuks, gewicht geschat')}, 'spliterwten': {'ab': ('Biologische spliterwten', 1.99, 500)}, 'prei': {'ar': ('Prei', 0.55, 250, 'gewicht geschat')}, 'knolselderij': {'ar': ('Knolselderij', 1.49, 700, 'gewicht geschat')}, 'kokosmelk': {'ar': ('Kokosmelk', 1.29, 200)}, 'kerrie': {'ar': ('Kerrie', 0.59, 50)}, 'bloem': {'ar': ('Fijngemalen patentbloem', 0.8, 1000)}, 'stroop': {'ar': ('Schenkstroop', 1.58, 500)}, 'kidneybonen': {'ar': ('Rode kidneybonen', 0.66, 410)}, 'mais': {'ar': ('3-pack maïskorrels', 2.05, 450)}, 'zalmfilet': {'ar': ('Wilde zalmfilets', 5.29, 500, 'wilde zalm')}, 'broccoli': {'ar': ('Broccoli', 1.15, 500), 'ab': ('Biologische broccoli', 4.25, 750)}, 'zuurkool': {'ar': ('Zuurkool naturel', 0.51, 520)}, 'andijvie': {'ar': ('Gesneden andijvie', 1.79, 400)}, 'hoh gehakt': {'ar': ('Half om half gehakt ongekruid', 2.49, 300)}, 'sperziebonen': {'ar': ('Sperziebonen', 1.99, 500)}, 'slavink': {'ar': ('Slavinken', 3.65, 400)}, 'mie': {'ar': ('Mie nestjes', 1.18, 500)}, 'bamigroente': {'ar': ('Nasi-bamigroenten', 1.79, 450)}, 'soepgroente': {'ar': ('Soepgroenten basis', 1.15, 400)}, 'soepballetjes': {'ar': ('Soepballetjes', 3.39, 250)}, 'bouillon': {'ar': ('Bouillonblokjes groente', 0.54, 120)}, 'stokbrood': {'ar': ('Stokbrood', 0.99, 300, 'gewicht geschat')}, 'creme fraiche': {'ar': ('Crème fraîche', 0.95, 200)}, 'kibbeling': {'ar': ('Voorgebakken kibbeling', 4.27, 500)}, 'friet': {'ar': ('Oven en airfryer friet', 1.59, 1000)}, 'ijsbergsla': {'ar': ('IJsbergsla', 1.19, 200)}, 'rode linzen': {'ar': ('Linzen', 0.99, 400, 'soort niet vermeld')}, 'spinazie': {'ar': ('Spinazie', 1.19, 800), 'ab': ('Biologische gesneden bladspinazie', 2.29, 750)}, 'wraps': {'ar': ('Tortilla wraps naturel', 0.95, 370, '6 stuks')}, 'lasagne': {'ar': ('Lasagnebladen', 1.65, 500)}, 'rode kool': {'ar': ('Rode kool met appel', 0.39, 720)}, 'witlof': {'ar': ('Witlof', 1.19, 500)}, 'doperwten': {'ar': ('Doperwten', 0.37, 370, 'pot')}, 'drumsticks': {'ar': ('Scharrelkipdrumsticks', 6.69, 1000)}, 'appelmoes': {'ar': ('Appelmoes', 0.39, 710)}, 'risottorijst': {'ar': ('Risotto', 1.94, 500, 'Arborio')}, 'champignons': {'ar': ('Grove champignons', 1.55, 400)}, 'satesaus': {'ar': ('Satésaus kant & klaar', 1.19, 500)}, 'penne': {'ar': ('Penne', 0.69, 500)}, 'couscous': {'ar': ('Couscous', 2.95, 1000)}, 'courgette': {'ar': ('Courgette', 0.72, 300, 'gewicht geschat'), 'ab': ('Biologische courgette', 1.19, 300, 'gewicht geschat')}, 'bloemkool': {'ar': ('Bloemkool', 1.85, 600, 'gewicht geschat')}, 'vissticks': {'ar': ('Krokante vissticks', 1.69, 450, '15 stuks, gewicht geschat')}, 'pesto': {'ar': ('Pesto alla genovese', 1.19, 190)}, 'kapucijners': {'ar': ('Jonge kapucijners', 1.55, 720, 'pot')}}
 for _iid,_nm,_k,_picks in ING:
     _picks.update(ALDI.get(_iid,{}))
 
@@ -535,6 +535,78 @@ IMG={
 "author": "Miansari66",
 "license": "CC0",
 "url": "https://commons.wikimedia.org/wiki/File:Lal_Masoor_Dal_and_Palak.JPG"
+},
+"Lasagne": {
+"file": "img/lasagne.jpg",
+"author": "Michael Wittwer",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Lasagne_2021.jpg"
+},
+"Witlofschotel met ham en kaas": {
+"file": "img/witlofschotel-met-ham-en-kaas.jpg",
+"author": "Vincent van Zeijst",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Chicory_(witlof),_oven_dish_with_ham_and_cheese.jpg"
+},
+"Kippenpootjes met appelmoes en friet": {
+"file": "img/kippenpootjes-met-appelmoes-en-friet.jpg",
+"author": "Andrepoiy",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Benny%26Co_Chicken_Leg_with_Fries_Meal.jpg"
+},
+"Shakshuka": {
+"file": "img/shakshuka.jpg",
+"author": "Jarosław Ceborski",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Shakshuka_(Unsplash).jpg"
+},
+"Risotto met champignons": {
+"file": "img/risotto-met-champignons.jpg",
+"author": "PixelBrûlé",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Risotto_Champignons.jpg"
+},
+"Pasta carbonara": {
+"file": "img/pasta-carbonara.jpg",
+"author": "Javier Somoza",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg"
+},
+"Kipsaté met rijst": {
+"file": "img/kipsat-met-rijst.jpg",
+"author": "Paul Goyette",
+"license": "CC BY-SA 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Chicken_satay.jpg"
+},
+"Gevulde paprika": {
+"file": "img/gevulde-paprika.jpg",
+"author": "BiHVolim",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Stuffed_paprikas_(Hercegovacke_Punjene_paprike).JPG"
+},
+"Couscous met kip en groente": {
+"file": "img/couscous-met-kip-en-groente.jpg",
+"author": "Viktorija N. Ivanov",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%83%D1%81_%D0%9A%D1%83%D1%81_%D1%81%D0%BE_%D0%BF%D0%B8%D0%BB%D0%B5%D1%88%D0%BA%D0%BE.jpg"
+},
+"Bloemkool met kaassaus en gehaktbal": {
+"file": "img/bloemkool-met-kaassaus-en-gehaktbal.jpg",
+"author": "Andrew Fogg",
+"license": "CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Cauliflower-cheese.jpg"
+},
+"Vissticks met puree en spinazie": {
+"file": "img/vissticks-met-puree-en-spinazie.jpg",
+"author": "Mateusz Giełczyński",
+"license": "CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Fish_sticks_dinner.JPG"
+},
+"Pasta pesto met kip en courgette": {
+"file": "img/pasta-pesto-met-kip-en-courgette.jpg",
+"author": "Shreya13jain",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Basil_pesto_pasta.jpg"
 }
 }
 
