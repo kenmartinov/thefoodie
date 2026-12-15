@@ -262,6 +262,7 @@ UI.update({
 "w_need":_t("nodig {need}, verpakking {pack}","benötigt {need}, Packung {pack}","need {need}, pack {pack}","besoin {need}, paquet {pack}"),
 "w_left":_t("over: {amount}","übrig: {amount}","left over: {amount}","reste : {amount}"),
 "w_tip":_t("Je houdt ongeveer {amount} {name} over. {dish} gebruikt het op.","Dir bleiben etwa {amount} {name} übrig. {dish} braucht es auf.","You'll have about {amount} of {name} left. {dish} uses it up.","Il vous restera environ {amount} de {name}. {dish} l'utilise."),
+"w_cheaper":_t("goedkoper dan vorige week","günstiger als letzte Woche","cheaper than last week","moins cher que la semaine dernière"),
 "w_add":_t("Zet op mijn week","Zur Woche hinzufügen","Add to my week","Ajouter à ma semaine"),
 "w_stock_h":_t("Voorraadkast","Vorratsschrank","Store cupboard","Placard"),
 "w_stock_p":_t("Heb je meestal al in huis, dus niet meegeteld.","Hast du meist schon zu Hause, daher nicht mitgezählt.","Most kitchens already have these, so they aren't counted.","On les a souvent déjà, donc non comptés."),

@@ -573,19 +573,22 @@ function basket(ids){
   for(const e of m.values()){e.packs=Math.max(1,Math.ceil(e.g/e.pr.g-0.05));e.cost=e.packs*e.pr.p;e.left=Math.max(0,e.packs*e.pr.g-e.g);e.leftV=e.left/e.pr.g*e.pr.p;if(e.stock&&st.wstock)stock+=e.cost;else{tot+=e.cost;left+=e.leftV}}
   return {items:[...m.values()],tot,left,stock};
 }
-const wscore=x=>wc(x).cost*st.pers-vegG(x)/250*st.pers;
+/* dinners that got cheaper since last week get a bonus: twice the drop per portion */
+const DROP=Object.fromEntries(((D.drop||{}).list||[]).map(d=>[d.id,Math.max(0,(d.was||0)-(d.now||0))]));
+const dropB=x=>2*(DROP[x.id]||0)*st.pers;
+const wscore=x=>wc(x).cost*st.pers-vegG(x)/250*st.pers-dropB(x);
 /* make me a week: 5 dinners, varied protein, each next pick the one that adds least to the checkout (so open packs get used up) */
 function autoWeek(){
   const c=D.dinners.filter(ok).sort((a,b)=>wscore(a)-wscore(b)).slice(0,30);
   const w=[],cnt={};
   for(const pass of [2,9]){while(w.length<5){const now=basket(w).tot;let best=null,bs=1e9;
-    for(const x of c){const p=protOf(x)||'none';if(w.includes(x.id)||(cnt[p]||0)>=pass)continue;const s=basket([...w,x.id]).tot-now-vegG(x)/250*st.pers;if(s<bs){bs=s;best=x}}
+    for(const x of c){const p=protOf(x)||'none';if(w.includes(x.id)||(cnt[p]||0)>=pass)continue;const s=basket([...w,x.id]).tot-now-vegG(x)/250*st.pers-dropB(x);if(s<bs){bs=s;best=x}}
     if(!best)break;w.push(best.id);const p=protOf(best)||'none';cnt[p]=(cnt[p]||0)+1}}
   st.week=w;save();week();
 }
 function swap(i){
   const cur=byId(st.week[i]),rest=st.week.filter((_,j)=>j!==i),now=basket(rest).tot;
-  const c=D.dinners.filter(ok).filter(x=>!st.week.includes(x.id)).map(x=>[x,basket([...rest,x.id]).tot-now-vegG(x)/250*st.pers]).sort((a,b)=>a[1]-b[1]).map(a=>a[0]);
+  const c=D.dinners.filter(ok).filter(x=>!st.week.includes(x.id)).map(x=>[x,basket([...rest,x.id]).tot-now-vegG(x)/250*st.pers-dropB(x)]).sort((a,b)=>a[1]-b[1]).map(a=>a[0]);
   const same=c.filter(x=>protOf(x)!==protOf(cur));const pool=(same.length?same:c).slice(0,6);const nx=pool[(st.swapN=(st.swapN||0)+1)%(pool.length||1)];
   if(nx){st.week[i]=nx.id;save();week()}
 }
@@ -603,7 +606,7 @@ const gtxt=g=>g>=1000?(Math.round(g/100)/10).toLocaleString(T.locale)+' kg':Math
 function week(){
   const n=st.pers,ws=st.week.map(byId).filter(Boolean),days=T.days.split('|');
   const sel=document.getElementById('wshop');sel.innerHTML=`<option value="mix">${T.week_mix}</option>`+SK.map(k=>`<option value="${k}"${st.wshop===k?' selected':''}>${SH[k]}</option>`).join('');
-  document.getElementById('wgrid').innerHTML=ws.length?ws.map((x,i)=>{const v=vegG(x),c=wc(x);return `<div class="wcard">${img(x,'')}<div class="b"><span class="d">${days[i%7]}</span><a class="n" href="#${x.id}">${esc(x.name)}</a><div class="vg"><span>${v} g ${T.veg_word.toLowerCase()}</span><span>≈ ${kcalOf(x)} kcal</span></div><div class="vbar"><i class="${v<200?'lo':''}" style="width:${Math.min(100,v/2.5)}%"></i></div><div class="row"><span><b>${eur(c.cost*n)}</b> <span class="meta">${tr('for_n',{n})} · ${SHORT[c.shop]}${c.share>0.004?' · '+Math.round(c.share*100)+'% '+T.bio:''}</span></span><span class="row" style="gap:6px"><button class="small" data-w="swap" data-i="${i}">${T.week_swap}</button><button class="small" data-w="rm" data-i="${i}" aria-label="${tr('week_rm',{name:esc(x.name)})}">✕</button></span></div></div></div>`}).join(''):`<p class="meta">${T.week_empty}</p>`;
+  document.getElementById('wgrid').innerHTML=ws.length?ws.map((x,i)=>{const v=vegG(x),c=wc(x);return `<div class="wcard">${img(x,'')}<div class="b"><span class="d">${days[i%7]}</span><a class="n" href="#${x.id}">${esc(x.name)}</a><div class="vg"><span>${v} g ${T.veg_word.toLowerCase()}</span><span>≈ ${kcalOf(x)} kcal</span></div><div class="vbar"><i class="${v<200?'lo':''}" style="width:${Math.min(100,v/2.5)}%"></i></div><div class="row"><span><b>${eur(c.cost*n)}</b> <span class="meta">${tr('for_n',{n})} · ${SHORT[c.shop]}${c.share>0.004?' · '+Math.round(c.share*100)+'% '+T.bio:''}</span>${DROP[x.id]?` <span class="pill g">${T.w_cheaper}</span>`:''}</span><span class="row" style="gap:6px"><button class="small" data-w="swap" data-i="${i}">${T.week_swap}</button><button class="small" data-w="rm" data-i="${i}" aria-label="${tr('week_rm',{name:esc(x.name)})}">✕</button></span></div></div></div>`}).join(''):`<p class="meta">${T.week_empty}</p>`;
   const t=document.getElementById('wtots'),bk=document.getElementById('wbask'),tp=document.getElementById('wtips');
   t.hidden=bk.hidden=!ws.length;if(!ws.length){tp.innerHTML='';return}
   const B=basket(st.week),vg=Math.round(ws.reduce((a,x)=>a+vegG(x),0)/ws.length),kc=Math.round(ws.reduce((a,x)=>a+kcalOf(x),0)/ws.length/10)*10;
