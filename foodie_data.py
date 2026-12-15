@@ -170,7 +170,7 @@ AFF={"picnic":"","ah":""}
 SUPA={"url":"https://ygapreloczkwntseaepu.supabase.co","key":"sb_publishable_zjtTn8zO6iWzOQsYrxTT_Q_Ry3FeBVF"}
 # Shown on the privacy page: who runs the site and how to reach them.
 OWNER=""
-CONTACT=""
+CONTACT="privacy@thefoodie.nl"
 
 # Cooking steps, written for thefoodie.nl, matched to the ingredient lists above.
 # name: (minutes, [steps])
