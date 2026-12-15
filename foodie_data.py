@@ -164,6 +164,13 @@ KEYS={"ah":("ahr","ahb"),"jumbo":("jr","jb"),"lidl":("lr","lb"),"aldi":("ar","ab
 # Affiliate links. Leave empty until the sign-up is approved; the buttons then show "binnenkort".
 AFF={"picnic":"","ah":""}
 
+# Accounts (Supabase). URL and publishable key are public by design; NEVER put the secret key here.
+# Login stays hidden on the site until url, key, OWNER and CONTACT are all filled in.
+SUPA={"url":"","key":""}
+# Shown on the privacy page: who runs the site and how to reach them.
+OWNER=""
+CONTACT=""
+
 # Cooking steps, written for thefoodie.nl, matched to the ingredient lists above.
 # name: (minutes, [steps])
 STEPS={

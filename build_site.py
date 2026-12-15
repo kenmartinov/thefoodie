@@ -2,7 +2,7 @@
 Usage: python3 build_site.py data.json template.html site/index.html
 Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/ index.html next to it."""
 import sys,json,os,copy,html
-from foodie_data import AFF,SHOPS
+from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT
 from i18n_ui import UI,LANGS,LABEL,date_txt
 import i18n_de,i18n_en,i18n_fr
 TR={"de":i18n_de,"en":i18n_en,"fr":i18n_fr}
@@ -15,6 +15,7 @@ own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get(
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
     d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u
+    if SUPA.get('url') and SUPA.get('key') and OWNER and CONTACT: d['supa']=SUPA
     for iid,i in d['ing'].items():
         i['name']=TR[lang].ING[iid] if lang!='nl' else i['name'].split(' (')[0]
     for x in d['dinners']:
@@ -32,6 +33,11 @@ for lang in LANGS:
     fill['all_lead']=html.escape(u['all_lead']).replace('{prices}',prices[0].lower()+prices[1:] if lang in('nl','en','fr') else prices)
     fill['sources']=html.escape(u['sources']).replace('{link}','<a href="https://github.com/supermarkt/checkjebon">checkjebon</a>').replace('{date}',date)
     fill['lang']=lang
+    fill['root']='' if lang=='nl' else '../'
+    pb=u['privacy_body']
+    if OWNER and CONTACT: pb=pb.replace('{owner}',html.escape(OWNER)).replace('{contact}',html.escape(CONTACT))
+    else: pb=pb[pb.index('</p>')+4:]
+    fill['privacy_body']=pb
     fill['lang_options']=''.join(f'<option value="{l}"{" selected" if l==lang else ""}>{LABEL[l]}</option>' for l in LANGS)
     fill['hreflang']='\n'.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{"" if l=="nl" else l+"/"}">' for l in LANGS)+f'\n<link rel="alternate" hreflang="x-default" href="{SITE}">'
     page=tpl

@@ -21,3 +21,10 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 
 - Prices: [checkjebon](https://github.com/supermarkt/checkjebon) (MIT), Lidl via boodschaapje.nl, Aldi from aldi.nl category pages (allowed by robots.txt, read weekly with pauses and an honest User-Agent).
 - Calories: approximate for now; to be replaced with NEVO online version 2025/9.0, RIVM, Bilthoven.
+
+## Accounts (Supabase)
+
+- `supabase/setup.sql`: paste once into Supabase (SQL Editor → New query → Run). Creates `profiles` (favourites, persons, shop) and `recipes` (own recipes, private or shared by link). Row level security: everyone can only change their own rows; shared recipes can be read by anyone with the link. Includes `delete_my_account()`.
+- Login shows on the site only when `SUPA` (Project URL + publishable key), `OWNER` and `CONTACT` in `foodie_data.py` are all filled in. Never put the secret key in this repo.
+- Allergen choices are kept on the device only, on purpose.
+- Fonts (Inter, Rubik; SIL Open Font License) are served from `site/fonts/`, so no visitor data goes to Google.
