@@ -1,16 +1,45 @@
-"""Build the site: python3 build_site.py data.json template.html site/index.html"""
-import sys,json
-d=json.load(open(sys.argv[1]))
+"""Build the site in four languages.
+Usage: python3 build_site.py data.json template.html site/index.html
+Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/ index.html next to it."""
+import sys,json,os,copy,html
 from foodie_data import AFF,SHOPS
-d['aff']=AFF
-# date and shop list are written into the page itself, so they show even without scripts
-MONTHS=['januari','februari','maart','april','mei','juni','juli','augustus','september','oktober','november','december']
-y,m,dd=map(int,d['date'].split('-'))
-date=f"{dd} {MONTHS[m-1]} {y}"
-own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get('est')) or i[k].get('b')) for i in d['ing'].values())]
-names=[SHOPS[k] for k in own]
-shops=names[0] if len(names)==1 else ', '.join(names[:-1])+' en '+names[-1]
-s=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
-html=open(sys.argv[2]).read().replace('__DATA__',s).replace('__DATE__',date).replace('__SHOPS__',shops)
-open(sys.argv[3],'w').write(html)
-print('built',sys.argv[3],date,shops)
+from i18n_ui import UI,LANGS,LABEL,date_txt
+import i18n_de,i18n_en,i18n_fr
+TR={"de":i18n_de,"en":i18n_en,"fr":i18n_fr}
+SITE="https://thefoodie.nl/"
+base=json.load(open(sys.argv[1]))
+tpl=open(sys.argv[2]).read()
+out_nl=sys.argv[3]; root=os.path.dirname(out_nl)
+# shops that have their own prices (same rule as the page)
+own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get('est')) or i[k].get('b')) for i in base['ing'].values())]
+for lang in LANGS:
+    u={k:v[lang] for k,v in UI.items()}
+    d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u
+    for iid,i in d['ing'].items():
+        i['name']=TR[lang].ING[iid] if lang!='nl' else i['name'].split(' (')[0]
+    for x in d['dinners']:
+        if lang!='nl':
+            n,b,s=TR[lang].DISH[x['name']]
+            x['name'],x['blurb'],x['steps']=n,b,s
+            if x.get('img'): x['img']['file']='../'+x['img']['file']
+    names=[SHOPS[k] for k in own]
+    shops=names[0] if len(names)==1 else ', '.join(names[:-1])+u['and']+names[-1]
+    date=date_txt(lang,d['date'])
+    prices=u['prices_of'].replace('{date}',date)
+    fill={k:html.escape(v,quote=True) for k,v in u.items()}
+    fill['hero_p']=html.escape(u['hero_p']).replace('{shops}',shops)
+    fill['prices_of']=html.escape(prices)
+    fill['all_lead']=html.escape(u['all_lead']).replace('{prices}',prices[0].lower()+prices[1:] if lang in('nl','en','fr') else prices)
+    fill['sources']=html.escape(u['sources']).replace('{link}','<a href="https://github.com/supermarkt/checkjebon">checkjebon</a>').replace('{date}',date)
+    fill['lang']=lang
+    fill['lang_options']=''.join(f'<option value="{l}"{" selected" if l==lang else ""}>{LABEL[l]}</option>' for l in LANGS)
+    fill['hreflang']='\n'.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{"" if l=="nl" else l+"/"}">' for l in LANGS)+f'\n<link rel="alternate" hreflang="x-default" href="{SITE}">'
+    page=tpl
+    for k,v in fill.items(): page=page.replace('{{'+k+'}}',v)
+    assert '{{' not in page.split('<script id="data"')[0], [l for l in page.splitlines() if '{{' in l][:3]
+    s=json.dumps(d,ensure_ascii=False,separators=(',',':')).replace('</','<\\/')
+    page=page.replace('__DATA__',s)
+    out=out_nl if lang=='nl' else os.path.join(root,lang,'index.html')
+    os.makedirs(os.path.dirname(out),exist_ok=True)
+    open(out,'w').write(page)
+    print('built',out,date,shops)

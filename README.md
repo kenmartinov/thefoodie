@@ -9,7 +9,7 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
   1. downloads AH, Jumbo and Lidl prices (checkjebon open price file),
   2. reads Aldi prices from aldi.nl (`aldi_prices.py`),
   3. updates `data.json` (`fetch_prices.py`),
-  4. builds `site/index.html` (`build_site.py` + `template.html`),
+  4. builds the site in Dutch, German, English and French: `site/index.html`, `site/de/`, `site/en/`, `site/fr/` (`build_site.py` + `template.html`; page texts in `i18n_ui.py`, dinner translations in `i18n_de.py`, `i18n_en.py`, `i18n_fr.py`),
   5. commits and pushes, so Cloudflare publishes the new week.
 
 ## Where to change things

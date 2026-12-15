@@ -9,6 +9,6 @@ curl -sf -A "thefoodie-price-check/0.1 (personal, weekly)" -o supermarkets.json 
 python3 aldi_prices.py supermarkets.json
 python3 fetch_prices.py supermarkets.json data.json data.json
 python3 build_site.py data.json template.html site/index.html
-git add data.json site/index.html
+git add data.json site/index.html site/de/index.html site/en/index.html site/fr/index.html
 git commit -m "Weekly prices $(date +%F)" || exit 0
 git push
