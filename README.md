@@ -27,4 +27,6 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 - `supabase/setup.sql`: paste once into Supabase (SQL Editor → New query → Run). Creates `profiles` (favourites, persons, shop) and `recipes` (own recipes, private or shared by link). Row level security: everyone can only change their own rows; shared recipes can be read by anyone with the link. Includes `delete_my_account()`.
 - Login shows on the site only when `SUPA` (Project URL + publishable key), `OWNER` and `CONTACT` in `foodie_data.py` are all filled in. Never put the secret key in this repo.
 - Allergen choices are kept on the device only, on purpose.
-- Fonts (Inter, Rubik; SIL Open Font License) are served from `site/fonts/`, so no visitor data goes to Google.
+- Fonts (Fraunces for headings, Atkinson Hyperlegible for text; SIL Open Font License) are served from `site/fonts/`, so no visitor data goes to Google.
+- Photos in `site/img/` are restyled versions (round plate on a cream tile, warm colour) of the Wikimedia Commons photos credited in `IMG`; the site marks them "bewerkt".
+- `VEG`, `FISH`, `MEAT`, `PLANT` in `foodie_data.py` list which ingredient ids count as vegetables and protein types, for the veg grams and the balance check.
