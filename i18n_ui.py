@@ -120,6 +120,8 @@ UI={
 "alg_soja":{"nl":"soja","de":"Soja","en":"soy","fr":"soja"},
 "alg_selderij":{"nl":"selderij","de":"Sellerie","en":"celery","fr":"céleri"},
 "alg_mosterd":{"nl":"mosterd","de":"Senf","en":"mustard","fr":"moutarde"},
+"alg_schaaldieren":{"nl":"schaaldieren","de":"Krebstiere","en":"shellfish","fr":"crustacés"},
+"alg_sesam":{"nl":"sesam","de":"Sesam","en":"sesame","fr":"sésame"},
 "bio":{"nl":"bio","de":"bio","en":"organic","fr":"bio"},
 }
 MONTHS={"nl":["januari","februari","maart","april","mei","juni","juli","augustus","september","oktober","november","december"],
@@ -198,6 +200,7 @@ UI.update({
 "u_tl":{"nl":"theelepel|theelepels","de":"TL|TL","en":"tsp|tsp","fr":"c. à café|c. à café"},
 "u_blik":{"nl":"blik|blikken","de":"Dose|Dosen","en":"tin|tins","fr":"boîte|boîtes"},
 "u_pot":{"nl":"pot|potten","de":"Glas|Gläser","en":"jar|jars","fr":"bocal|bocaux"},
+"u_bos":{"nl":"bosje|bosjes","de":"Bund|Bund","en":"bunch|bunches","fr":"botte|bottes"},
 "f_pers":{"nl":"Voor hoeveel personen?","de":"Für wie viele Personen?","en":"For how many people?","fr":"Pour combien de personnes ?"},
 "f_ing":{"nl":"Ingrediënten voor het hele recept","de":"Zutaten für das ganze Rezept","en":"Ingredients for the whole recipe","fr":"Ingrédients pour toute la recette"},
 "f_qty":{"nl":"Hoeveel","de":"Menge","en":"Amount","fr":"Quantité"},

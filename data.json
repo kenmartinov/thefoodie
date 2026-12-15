@@ -3486,6 +3486,5007 @@
      "note": "pot"
     }
    }
+  },
+  "tomaten": {
+   "name": "Tomaten",
+   "kcal": 18,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Tomaten",
+     "p": 1.55,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi4088/ah-tomaten"
+    },
+    "b": {
+     "n": "AH Biologisch Trostomaten",
+     "p": 2.75,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi389076/ah-biologisch-trostomaten"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Tomaten 500g",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-tomaten-500g-780798BAK"
+    },
+    "b": {
+     "n": "Jumbo Biologische Trostomaten 500 g",
+     "p": 3.29,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-trostomaten-500-g-159526PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Tomaten net 1kg",
+     "p": 0.99,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/82488"
+    },
+    "b": {
+     "n": "Biologische trostomaten",
+     "p": 2.69,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/84570"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Tomaten",
+     "p": 1.55,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "cherrytomaten": {
+   "name": "Cherrytomaten",
+   "kcal": 20,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Cherrytomaten",
+     "p": 1.05,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi4137/ah-cherrytomaten"
+    },
+    "b": {
+     "n": "AH Biologisch Cherrytomaten",
+     "p": 2.69,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi67739/ah-biologisch-cherrytomaten"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Biologisch Snoeptomaten 400 g",
+     "p": 3.99,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-snoeptomaten-400-g-771447SC"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Cherrytomaten",
+     "p": 0.92,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/82400"
+    },
+    "b": {
+     "n": "Bio snoeptomaten",
+     "p": 1.85,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/84560"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Cherrytomaten",
+     "p": 1.05,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "komkommer": {
+   "name": "Komkommer",
+   "kcal": 12,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Komkommer",
+     "p": 0.85,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi54074/ah-komkommer",
+     "note": "1 stuk, ca. 400 g"
+    },
+    "b": {
+     "n": "AH Biologisch Komkommer",
+     "p": 1.45,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi101130/ah-biologisch-komkommer",
+     "note": "1 stuk, ca. 400 g"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Komkommer",
+     "p": 0.79,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-komkommer-302238STK",
+     "note": "1 stuk, ca. 400 g"
+    },
+    "b": {
+     "n": "Jumbo Biologische Komkommer",
+     "p": 1.55,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-komkommer-159429STK",
+     "note": "1 stuk, ca. 400 g"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Komkommer",
+     "p": 0.75,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/82231",
+     "note": "1 stuk, gewicht geschat"
+    },
+    "b": {
+     "n": "Biologische komkommer",
+     "p": 1.39,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/84535",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Komkommer",
+     "p": 0.85,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "rucola": {
+   "name": "Rucola",
+   "kcal": 25,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Rucola",
+     "p": 1.09,
+     "g": 85,
+     "u": "https://www.ah.nl/producten/product/wi111767/ah-rucola"
+    },
+    "b": {
+     "n": "AH Biologisch Rucola",
+     "p": 1.39,
+     "g": 40,
+     "u": "https://www.ah.nl/producten/product/wi476742/ah-biologisch-rucola"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Rucola 150 g",
+     "p": 1.79,
+     "g": 150,
+     "u": "https://www.jumbo.com/producten/jumbo-rucola-150-g-465536ZK"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Rucola 40 g",
+     "p": 1.39,
+     "g": 40,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-rucola-40-g-528125ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Rucola sla",
+     "p": 0.98,
+     "g": 85,
+     "u": "https://boodschaapje.nl/product/6606103"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Rucola",
+     "p": 1.09,
+     "g": 85,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "verse spinazie": {
+   "name": "Verse spinazie",
+   "kcal": 23,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Babyspinazie",
+     "p": 1.29,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi224710/ah-babyspinazie"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "AH Babyspinazie",
+     "p": 1.29,
+     "g": 100,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Baby spinazie",
+     "p": 0.69,
+     "g": 100,
+     "u": "https://boodschaapje.nl/product/82196"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Babyspinazie",
+     "p": 1.29,
+     "g": 100,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "rode ui": {
+   "name": "Rode uien",
+   "kcal": 40,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Rode uien",
+     "p": 1.09,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi490280/ah-rode-uien"
+    },
+    "b": {
+     "n": "AH Biologisch Rode uien",
+     "p": 1.19,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi525845/ah-biologisch-rode-uien"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Rode Uien van Goede Aarde 500 g",
+     "p": 1.09,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-rode-uien-van-goede-aarde-500-g-213005NET"
+    },
+    "b": {
+     "n": "Jumbo Biologische Rode Uien 500 g",
+     "p": 1.09,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-rode-uien-500-g-772446NET"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Rode uien",
+     "p": 0.89,
+     "g": 750,
+     "u": "https://boodschaapje.nl/product/83351"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Rode uien",
+     "p": 1.09,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "sjalotten": {
+   "name": "Sjalotten",
+   "kcal": 72,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Sjalotten",
+     "p": 1.39,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi525846/ah-sjalotten"
+    },
+    "b": {
+     "n": "AH Biologisch Sjalotten",
+     "p": 1.29,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi162461/ah-biologisch-sjalotten"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Sjalot Echalongue 400 g",
+     "p": 1.99,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-sjalot-echalongue-400-g-218814NET"
+    },
+    "b": {
+     "n": "Jumbo Biologische Sjalotten 250 g",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-sjalotten-250-g-770066NET"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Sjalotten",
+     "p": 1.09,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/82833"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Sjalotten",
+     "p": 1.39,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "aubergine": {
+   "name": "Aubergine",
+   "kcal": 25,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Aubergine",
+     "p": 0.59,
+     "g": 350,
+     "u": "https://www.ah.nl/producten/product/wi4180/ah-aubergine",
+     "note": "1 stuk, ca. 350 g"
+    },
+    "b": {
+     "n": "AH Biologisch Aubergine",
+     "p": 1.35,
+     "g": 350,
+     "u": "https://www.ah.nl/producten/product/wi239244/ah-biologisch-aubergine",
+     "note": "1 stuk, ca. 350 g"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Biologisch Aubergine 1 Stuk",
+     "p": 1.69,
+     "g": 350,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-aubergine-1-stuk-191012STK",
+     "note": "1 stuk, ca. 350 g"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "AH Aubergine",
+     "p": 0.59,
+     "g": 350,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Aubergine",
+     "p": 0.59,
+     "g": 350,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "pompoen": {
+   "name": "Pompoen",
+   "kcal": 26,
+   "al": [],
+   "ah": {
+    "b": {
+     "n": "AH Biologisch Flespompoen",
+     "p": 2.78,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi426004/ah-biologisch-flespompoen",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Biologische Pompoen",
+     "p": 2.49,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-pompoen-208854STK",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "lidl": {
+    "b": {
+     "n": "Bio flespompoen",
+     "p": 1.99,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/84629",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Biologisch Flespompoen",
+     "p": 2.78,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "zoete aardappel": {
+   "name": "Zoete aardappelen",
+   "kcal": 86,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Oranje zoete aardappel",
+     "p": 3.29,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi164358/ah-oranje-zoete-aardappel"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Biologisch Zoete Aardappel 750 g",
+     "p": 2.89,
+     "g": 750,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-zoete-aardappel-750-g-392550ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "AH Oranje zoete aardappel",
+     "p": 3.29,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Oranje zoete aardappel",
+     "p": 3.29,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "bleekselderij": {
+   "name": "Bleekselderij",
+   "kcal": 16,
+   "al": [
+    "selderij"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Bleekselderij",
+     "p": 1.25,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi4178/ah-bleekselderij",
+     "note": "1 stuk, ca. 400 g"
+    },
+    "b": {
+     "n": "AH Biologisch Bleekselderij",
+     "p": 1.79,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi186043/ah-biologisch-bleekselderij",
+     "note": "1 stuk, ca. 400 g"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Biologische Bleekselderij 1 Stuk",
+     "p": 1.99,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-bleekselderij-1-stuk-448471STK",
+     "note": "1 stuk, ca. 400 g"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Bleekselderij",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/82846"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Bleekselderij",
+     "p": 1.25,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "venkel": {
+   "name": "Venkel",
+   "kcal": 31,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Venkel",
+     "p": 0.89,
+     "g": 300,
+     "u": "https://www.ah.nl/producten/product/wi226181/ah-venkel",
+     "note": "1 stuk, ca. 300 g"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Venkel",
+     "p": 1.29,
+     "g": 300,
+     "u": "https://www.jumbo.com/producten/jumbo-venkel-756856STK",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Venkel",
+     "p": 0.99,
+     "g": 300,
+     "u": "https://boodschaapje.nl/product/82689",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Venkel",
+     "p": 0.89,
+     "g": 300,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "spruitjes": {
+   "name": "Spruitjes",
+   "kcal": 43,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Spruitjes",
+     "p": 1.05,
+     "g": 450,
+     "u": "https://www.ah.nl/producten/product/wi213895/ah-spruitjes"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Spruiten 450 g",
+     "p": 1.25,
+     "g": 450,
+     "u": "https://www.jumbo.com/producten/jumbo-spruiten-450-g-610281ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Spruiten",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/82931"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Spruitjes",
+     "p": 1.05,
+     "g": 450,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "rode bieten": {
+   "name": "Rode bieten (gekookt)",
+   "kcal": 43,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Rode bieten",
+     "p": 1.79,
+     "g": 340,
+     "u": "https://www.ah.nl/producten/product/wi124474/ah-rode-bieten"
+    },
+    "b": {
+     "n": "AH Biologisch Rode bieten gekookt",
+     "p": 1.45,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi218641/ah-biologisch-rode-bieten-gekookt"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Gekookte Bietjes Biologisch 500 g",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-gekookte-bietjes-biologisch-500-g-194938ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Rode bieten",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/82825"
+    },
+    "b": {
+     "n": "Biologische rode bieten",
+     "p": 1.25,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/84630"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Rode bieten",
+     "p": 1.79,
+     "g": 340,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "peultjes": {
+   "name": "Peultjes / sugarsnaps",
+   "kcal": 42,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Sugar snaps",
+     "p": 2.75,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi504991/ah-sugar-snaps"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Sugarsnaps 250 g",
+     "p": 2.99,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-sugarsnaps-250-g-562206STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "AH Sugar snaps",
+     "p": 2.75,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Sugar snaps",
+     "p": 2.75,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "tauge": {
+   "name": "Taugé",
+   "kcal": 30,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Taugé",
+     "p": 1.09,
+     "g": 125,
+     "u": "https://www.ah.nl/producten/product/wi41138/ah-tauge"
+    },
+    "b": {
+     "n": "AH Biologisch Taugé",
+     "p": 1.19,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi235200/ah-biologisch-tauge"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Taugé 125 g",
+     "p": 1.09,
+     "g": 125,
+     "u": "https://www.jumbo.com/producten/jumbo-tauge-125-g-212623STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Taugé",
+     "p": 0.99,
+     "g": 125,
+     "u": "https://boodschaapje.nl/product/6604610"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Taugé",
+     "p": 1.09,
+     "g": 125,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "paksoi": {
+   "name": "Paksoi",
+   "kcal": 13,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Paksoi",
+     "p": 1.29,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi41219/ah-paksoi",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Paksoi 1 Stuk",
+     "p": 1.59,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/jumbo-paksoi-1-stuk-221230STK",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Paksoi",
+     "p": 1.25,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/82973",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Paksoi",
+     "p": 1.29,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "spitskool": {
+   "name": "Spitskool",
+   "kcal": 25,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Spitskool",
+     "p": 1.65,
+     "g": 800,
+     "u": "https://www.ah.nl/producten/product/wi239451/ah-spitskool",
+     "note": "1 stuk, ca. 800 g"
+    },
+    "b": {
+     "n": "AH Biologisch Spitskool",
+     "p": 2.19,
+     "g": 800,
+     "u": "https://www.ah.nl/producten/product/wi409912/ah-biologisch-spitskool",
+     "note": "1 stuk, ca. 800 g"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Spitskool 2-3 Personen",
+     "p": 1.99,
+     "g": 800,
+     "u": "https://www.jumbo.com/producten/jumbo-spitskool-2-3-personen-302262STK",
+     "note": "1 stuk, gewicht geschat"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Spitskool",
+     "p": 2.19,
+     "g": 800,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-spitskool-429692STK",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Spitskool",
+     "p": 1.69,
+     "g": 800,
+     "u": "https://boodschaapje.nl/product/82951",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Spitskool",
+     "p": 1.65,
+     "g": 800,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "avocado": {
+   "name": "Avocado",
+   "kcal": 160,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Avocado",
+     "p": 1.35,
+     "g": 170,
+     "u": "https://www.ah.nl/producten/product/wi169797/ah-avocado",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Avocado",
+     "p": 1.39,
+     "g": 170,
+     "u": "https://www.jumbo.com/producten/jumbo-avocado-422940STK",
+     "note": "1 stuk, gewicht geschat"
+    },
+    "b": {
+     "n": "Jumbo Biologische Avocado 650 g",
+     "p": 3.19,
+     "g": 650,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-avocado-650-g-683380NET"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Avocado's in net",
+     "p": 2.79,
+     "g": 700,
+     "u": "https://boodschaapje.nl/product/80619"
+    },
+    "b": {
+     "n": "Bio avocado",
+     "p": 2.29,
+     "g": 340,
+     "u": "https://boodschaapje.nl/product/81672",
+     "note": "2 stuks, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Avocado",
+     "p": 1.35,
+     "g": 170,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "lente-ui": {
+   "name": "Lente-uitjes",
+   "kcal": 32,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Bosui",
+     "p": 0.85,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi169813/ah-bosui",
+     "note": "1 bosje, gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Bosui",
+     "p": 0.99,
+     "g": 100,
+     "u": "https://www.jumbo.com/producten/jumbo-bosui-302248STK",
+     "note": "1 bosje, gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Lente ui",
+     "p": 0.89,
+     "g": 100,
+     "u": "https://boodschaapje.nl/product/82236",
+     "note": "1 bosje, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Bosui",
+     "p": 0.85,
+     "g": 100,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "gember": {
+   "name": "Verse gember",
+   "kcal": 80,
+   "al": [],
+   "ah": {
+    "b": {
+     "n": "AH Biologisch Gember",
+     "p": 2.19,
+     "g": 150,
+     "u": "https://www.ah.nl/producten/product/wi104818/ah-biologisch-gember"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Biologische Verse Gember",
+     "p": 2.19,
+     "g": 150,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-verse-gember-485371BAK",
+     "note": "gewicht geschat"
+    }
+   },
+   "lidl": {
+    "b": {
+     "n": "Bio gember",
+     "p": 1.99,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/84623"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Biologisch Gember",
+     "p": 2.19,
+     "g": 150,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "rode peper": {
+   "name": "Rode pepers",
+   "kcal": 40,
+   "al": [],
+   "ah": {
+    "b": {
+     "n": "AH Biologisch Rode peper",
+     "p": 0.49,
+     "g": 15,
+     "u": "https://www.ah.nl/producten/product/wi594651/ah-biologisch-rode-peper",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Rode Peper Mild 2 Stuks",
+     "p": 1.09,
+     "g": 30,
+     "u": "https://www.jumbo.com/producten/jumbo-rode-peper-mild-2-stuks-184214SC",
+     "note": "gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Rode peper",
+     "p": 0.99,
+     "g": 50,
+     "u": "https://boodschaapje.nl/product/82662",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Biologisch Rode peper",
+     "p": 0.49,
+     "g": 15,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "citroen": {
+   "name": "Citroenen",
+   "kcal": 30,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Citroen",
+     "p": 0.69,
+     "g": 120,
+     "u": "https://www.ah.nl/producten/product/wi230708/ah-citroen",
+     "note": "1 stuk, ca. 120 g"
+    },
+    "b": {
+     "n": "AH Biologisch Citroenen",
+     "p": 1.99,
+     "g": 300,
+     "u": "https://www.ah.nl/producten/product/wi577892/ah-biologisch-citroenen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Citroenen 500 g",
+     "p": 1.65,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-citroenen-500-g-764387STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Citroenen",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/80170"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Citroen",
+     "p": 0.69,
+     "g": 120,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "limoen": {
+   "name": "Limoenen",
+   "kcal": 30,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Limoen",
+     "p": 0.69,
+     "g": 70,
+     "u": "https://www.ah.nl/producten/product/wi231211/ah-limoen",
+     "note": "1 stuk, ca. 70 g"
+    },
+    "b": {
+     "n": "AH Biologisch Limoenen",
+     "p": 2.09,
+     "g": 210,
+     "u": "https://www.ah.nl/producten/product/wi443462/ah-biologisch-limoenen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Limoenen 3 Stuks",
+     "p": 0.99,
+     "g": 210,
+     "u": "https://www.jumbo.com/producten/jumbo-limoenen-3-stuks-160515STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Limoen",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/80067",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Limoen",
+     "p": 0.69,
+     "g": 70,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "verse kruiden": {
+   "name": "Verse kruiden (peterselie/koriander)",
+   "kcal": 36,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Platte peterselie",
+     "p": 1.19,
+     "g": 15,
+     "u": "https://www.ah.nl/producten/product/wi238971/ah-platte-peterselie"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Platte Peterselie 20 g",
+     "p": 1.35,
+     "g": 20,
+     "u": "https://www.jumbo.com/producten/jumbo-platte-peterselie-20-g-779305ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Peterselie plat",
+     "p": 0.99,
+     "g": 25,
+     "u": "https://boodschaapje.nl/product/83567",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Platte peterselie",
+     "p": 1.19,
+     "g": 15,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "appels": {
+   "name": "Appels",
+   "kcal": 52,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Elstar zak",
+     "p": 2.89,
+     "g": 1500,
+     "u": "https://www.ah.nl/producten/product/wi123209/ah-elstar-zak"
+    },
+    "b": {
+     "n": "AH Biologisch Elstar schaal",
+     "p": 2.99,
+     "g": 720,
+     "u": "https://www.ah.nl/producten/product/wi123723/ah-biologisch-elstar-schaal"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Jonagold Appels 1,5 kg",
+     "p": 1.99,
+     "g": 1500,
+     "u": "https://www.jumbo.com/producten/jumbo-jonagold-appels-1,5-kg-772466ZK"
+    },
+    "b": {
+     "n": "Jumbo Biologische Appels 1 kg",
+     "p": 4.79,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-appels-1-kg-190969ZK"
+    }
+   },
+   "lidl": {
+    "b": {
+     "n": "Bio appels",
+     "p": 3.99,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/81571"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Elstar zak",
+     "p": 2.89,
+     "g": 1500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "diepvries groente": {
+   "name": "Diepvries erwtjes & worteltjes",
+   "kcal": 50,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Doperwten en wortelen",
+     "p": 0.55,
+     "g": 680,
+     "u": "https://www.ah.nl/producten/product/wi39103/ah-doperwten-en-wortelen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Erwten & Wortelen 450 g",
+     "p": 0.99,
+     "g": 450,
+     "u": "https://www.jumbo.com/producten/jumbo-erwten-wortelen-450-g-685900ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Doperwten en wortelen",
+     "p": 0.33,
+     "g": 720,
+     "u": "https://boodschaapje.nl/product/31436"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Doperwten en wortelen",
+     "p": 0.55,
+     "g": 680,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "fusilli": {
+   "name": "Fusilli",
+   "kcal": 355,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Fusilli",
+     "p": 1.19,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi62026/ah-fusilli"
+    },
+    "b": {
+     "n": "AH Biologisch Fusilli",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi543591/ah-biologisch-fusilli"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Fusilli 500 g",
+     "p": 1.14,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-fusilli-500-g-717144ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Fusilli HWG",
+     "p": 1.09,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/38953"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Fusilli",
+     "p": 1.19,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "tagliatelle": {
+   "name": "Tagliatelle",
+   "kcal": 360,
+   "al": [
+    "gluten",
+    "ei"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Tagliatelle all' uovo",
+     "p": 3.69,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi142442/ah-tagliatelle-all-uovo"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo's Tagliatelle 500 g",
+     "p": 3.89,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-s-tagliatelle-500-g-208695ZK"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Naturel Tagliatelle 500 g",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-naturel-tagliatelle-500-g-207367ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Tagliatelle",
+     "p": 1.89,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/163322"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Tagliatelle all' uovo",
+     "p": 3.69,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "volkoren pasta": {
+   "name": "Volkoren pasta",
+   "kcal": 340,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "b": {
+     "n": "AH Biologisch Volkoren penne",
+     "p": 0.89,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi58168/ah-biologisch-volkoren-penne"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo's Biologisch Volkoren Penne Rigate 500 g",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-s-biologisch-volkoren-penne-rigate-500-g-730405ZK"
+    }
+   },
+   "lidl": {
+    "b": {
+     "n": "Bio volkoren spaghetti",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/6509239",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Biologisch Volkoren penne",
+     "p": 0.89,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "zilvervliesrijst": {
+   "name": "Zilvervliesrijst",
+   "kcal": 350,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Zilvervliesrijst",
+     "p": 1.09,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi36488/ah-zilvervliesrijst"
+    },
+    "b": {
+     "n": "AH Biologisch Zilvervliesrijst",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi526019/ah-biologisch-zilvervliesrijst"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Lassie Zilvervliesrijst 400 g",
+     "p": 1.29,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/lassie-zilvervliesrijst-400-g-460947DS"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Zilvervliesrijst 400 g",
+     "p": 1.05,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-zilvervliesrijst-400-g-265620PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "AH Zilvervliesrijst",
+     "p": 1.09,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Zilvervliesrijst",
+     "p": 1.09,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "basmatirijst": {
+   "name": "Basmatirijst",
+   "kcal": 350,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Basmatirijst",
+     "p": 1.49,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi80148/ah-basmatirijst"
+    },
+    "b": {
+     "n": "AH Biologisch Basmati rijst",
+     "p": 1.59,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi435950/ah-biologisch-basmati-rijst"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Basmati Rijst Voordeelverpakking 1 kg",
+     "p": 1.69,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-basmati-rijst-voordeelverpakking-1-kg-186364ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Basmati rijst",
+     "p": 2.49,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/12591"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Basmatirijst",
+     "p": 1.49,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "bulgur": {
+   "name": "Bulgur",
+   "kcal": 340,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "Duru Bulgur grof",
+     "p": 2.89,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi202222/duru-bulgur-grof"
+    },
+    "b": {
+     "n": "AH Biologisch Volkoren bulgur",
+     "p": 1.59,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi525390/ah-biologisch-volkoren-bulgur"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Bulgur 300 g",
+     "p": 1.35,
+     "g": 300,
+     "u": "https://www.jumbo.com/producten/jumbo-bulgur-300-g-391711ZK"
+    },
+    "b": {
+     "n": "Lassie Bio Bulgur 275 g",
+     "p": 1.85,
+     "g": 275,
+     "u": "https://www.jumbo.com/producten/lassie-bio-bulgur-275-g-84806PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Duru Bulgur grof",
+     "p": 2.89,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Duru Bulgur grof",
+     "p": 2.89,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "quinoa": {
+   "name": "Quinoa",
+   "kcal": 360,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Quinoa",
+     "p": 2.79,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi590097/ah-quinoa"
+    },
+    "b": {
+     "n": "AH Biologisch Drie kleuren quinoa",
+     "p": 2.99,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi525426/ah-biologisch-drie-kleuren-quinoa"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Biologisch Quinoa 275 g",
+     "p": 2.06,
+     "g": 275,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-quinoa-275-g-288065STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Quinoa",
+     "p": 2.49,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/127163"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Quinoa",
+     "p": 2.79,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "havermout": {
+   "name": "Havermout",
+   "kcal": 370,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Volkoren havermout fijne vlokken",
+     "p": 0.75,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi48405/ah-volkoren-havermout-fijne-vlokken"
+    },
+    "b": {
+     "n": "AH Biologisch Havermout fijne vlokken",
+     "p": 1.19,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi500173/ah-biologisch-havermout-fijne-vlokken"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Havermout Fijne Vlokken Volkoren 500 g",
+     "p": 0.75,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-havermout-fijne-vlokken-volkoren-500-g-676476TAS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Havermout grove vlokken",
+     "p": 0.74,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/51958"
+    },
+    "b": {
+     "n": "Biologisch havermout",
+     "p": 1.08,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/134634"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Volkoren havermout fijne vlokken",
+     "p": 0.75,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "rijstnoedels": {
+   "name": "Rijstnoedels",
+   "kcal": 360,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Mihoen",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi553413/ah-mihoen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Mihoen 250 g",
+     "p": 1.69,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-mihoen-250-g-195428STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Rijstnoedels",
+     "p": 1.19,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/149146"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Mihoen",
+     "p": 1.49,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "gnocchi": {
+   "name": "Gnocchi",
+   "kcal": 150,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Gnocchi",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi210482/ah-gnocchi"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Grand'Italia Gnocchi di Patate 500 g",
+     "p": 2.39,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/grand-italia-gnocchi-di-patate-500-g-81985ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Gnocchi",
+     "p": 1.69,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/7702833"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Gnocchi",
+     "p": 1.49,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "tortellini": {
+   "name": "Tortellini (gevuld)",
+   "kcal": 270,
+   "al": [
+    "gluten",
+    "ei",
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Verse ravioli 5 formaggio",
+     "p": 2.39,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi142435/ah-verse-ravioli-5-formaggio"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Tortellini Kaas 250 g",
+     "p": 1.69,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-tortellini-kaas-250-g-183622ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Tortellini",
+     "p": 1.65,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/199289"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Verse ravioli 5 formaggio",
+     "p": 2.39,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "bladerdeeg": {
+   "name": "Bladerdeeg",
+   "kcal": 390,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Bladerdeeg",
+     "p": 1.19,
+     "g": 450,
+     "u": "https://www.ah.nl/producten/product/wi1241/ah-bladerdeeg",
+     "note": "10 plakjes"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Bladerdeeg 10 Plakjes",
+     "p": 1.18,
+     "g": 450,
+     "u": "https://www.jumbo.com/producten/jumbo-bladerdeeg-10-plakjes-713902PAK",
+     "note": "10 plakjes"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Margarine bladerdeeg",
+     "p": 1.17,
+     "g": 450,
+     "u": "https://boodschaapje.nl/product/6604548",
+     "note": "10 plakjes"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Bladerdeeg",
+     "p": 1.19,
+     "g": 450,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "paneermeel": {
+   "name": "Paneermeel",
+   "kcal": 370,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Paneermeel naturel broodkruim",
+     "p": 0.75,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi196776/ah-paneermeel-naturel-broodkruim"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Paneermeel Beschuit Naturel 150 g",
+     "p": 0.69,
+     "g": 150,
+     "u": "https://www.jumbo.com/producten/jumbo-paneermeel-beschuit-naturel-150-g-181750DS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Paneermeel",
+     "p": 0.74,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/39783"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Paneermeel naturel broodkruim",
+     "p": 0.75,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "maizena": {
+   "name": "Maizena (maïszetmeel)",
+   "kcal": 350,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "Duryea Maizena",
+     "p": 0.79,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi233263/duryea-maizena"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Duryea Bindmiddel Maizena 250 g",
+     "p": 0.85,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/duryea-bindmiddel-maizena-250-g-146037PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Duryea Maizena",
+     "p": 0.79,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Duryea Maizena",
+     "p": 0.79,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "suiker": {
+   "name": "Suiker",
+   "kcal": 400,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Kristalsuiker",
+     "p": 0.95,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi511002/ah-kristalsuiker"
+    },
+    "b": {
+     "n": "AH Biologisch Kristalsuiker",
+     "p": 1.99,
+     "g": 750,
+     "u": "https://www.ah.nl/producten/product/wi101206/ah-biologisch-kristalsuiker"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Van Gilse Natuurlijke Kristalsuiker 1 kg",
+     "p": 0.79,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/van-gilse-natuurlijke-kristalsuiker-1-kg-510797ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "AH Kristalsuiker",
+     "p": 0.95,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Kristalsuiker",
+     "p": 0.95,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "pita": {
+   "name": "Pitabroodjes",
+   "kcal": 250,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Witte pita's",
+     "p": 0.85,
+     "g": 350,
+     "u": "https://www.ah.nl/producten/product/wi221857/ah-witte-pita-s",
+     "note": "5 stuks"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo - Pita Broodjes - 10 Stuks",
+     "p": 0.75,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-pita-broodjes-10-stuks-306323ZK",
+     "note": "10 stuks, gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Pitabroodjes",
+     "p": 0.83,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/6602949"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Witte pita's",
+     "p": 0.85,
+     "g": 350,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "naan": {
+   "name": "Naan",
+   "kcal": 290,
+   "al": [
+    "gluten",
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Naan naturel",
+     "p": 1.75,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi553585/ah-naan-naturel",
+     "note": "2 stuks"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Naan Naturel 2 Stuks 260 g",
+     "p": 1.76,
+     "g": 260,
+     "u": "https://www.jumbo.com/producten/jumbo-naan-naturel-2-stuks-260-g-703792PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Naanbrood",
+     "p": 1.76,
+     "g": 260,
+     "u": "https://boodschaapje.nl/product/5200375"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Naan naturel",
+     "p": 1.75,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "hamburgerbroodjes": {
+   "name": "Hamburgerbroodjes",
+   "kcal": 270,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Hamburger broodjes",
+     "p": 1.99,
+     "g": 360,
+     "u": "https://www.ah.nl/producten/product/wi564552/ah-hamburger-broodjes",
+     "note": "6 stuks, gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo - Hamburger Broodjes - 4 Stuks",
+     "p": 0.9,
+     "g": 240,
+     "u": "https://www.jumbo.com/producten/jumbo-hamburger-broodjes-4-stuks-705337ZK",
+     "note": "4 stuks, gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Hamburgerbroodjes",
+     "p": 1.39,
+     "g": 300,
+     "u": "https://boodschaapje.nl/product/5713649"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Hamburger broodjes",
+     "p": 1.99,
+     "g": 360,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "tortillachips": {
+   "name": "Tortillachips (nacho's)",
+   "kcal": 500,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Tortilla chips naturel",
+     "p": 0.79,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi449006/ah-tortilla-chips-naturel"
+    },
+    "b": {
+     "n": "AH Biologisch Tortilla chips naturel",
+     "p": 0.99,
+     "g": 150,
+     "u": "https://www.ah.nl/producten/product/wi579874/ah-biologisch-tortilla-chips-naturel"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Tortilla Chips Naturel 300 g",
+     "p": 1.09,
+     "g": 300,
+     "u": "https://www.jumbo.com/producten/jumbo-tortilla-chips-naturel-300-g-705176ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Tortilla chips",
+     "p": 1.04,
+     "g": 300,
+     "u": "https://boodschaapje.nl/product/29058"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Tortilla chips naturel",
+     "p": 0.79,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "taco schelpen": {
+   "name": "Tacoschelpen",
+   "kcal": 470,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Taco schelpen",
+     "p": 2.45,
+     "g": 158,
+     "u": "https://www.ah.nl/producten/product/wi140638/ah-taco-schelpen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo's Taco Schelpen 12 Stuks",
+     "p": 1.99,
+     "g": 135,
+     "u": "https://www.jumbo.com/producten/jumbo-s-taco-schelpen-12-stuks-535712DS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Taco schelpen",
+     "p": 1.99,
+     "g": 150,
+     "u": "https://boodschaapje.nl/product/22932"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Taco schelpen",
+     "p": 2.45,
+     "g": 158,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kookroom": {
+   "name": "Kookroom",
+   "kcal": 180,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Kookroom",
+     "p": 0.99,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi509631/ah-kookroom"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Kookroom 20% Vet 250 ml",
+     "p": 0.99,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-kookroom-20-vet-250-ml-775731PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kookroom",
+     "p": 0.97,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/69686"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Kookroom",
+     "p": 0.99,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "slagroom": {
+   "name": "Slagroom",
+   "kcal": 340,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Slagroom",
+     "p": 1.35,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi509633/ah-slagroom",
+     "note": "250 ml"
+    },
+    "b": {
+     "n": "AH Biologisch Verse slagroom",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi191621/ah-biologisch-verse-slagroom"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Verse Ongeklopte Slagroom 250 ML",
+     "p": 1.35,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-verse-ongeklopte-slagroom-250-ml-331532CUP"
+    },
+    "b": {
+     "n": "Jumbo Verse Ongeklopte Slagroom Biologisch 250 ML",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-verse-ongeklopte-slagroom-biologisch-250-ml-468538CUP"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Slagroom 30% XXL",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/208612"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Slagroom",
+     "p": 1.35,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "griekse yoghurt": {
+   "name": "Griekse yoghurt",
+   "kcal": 120,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Yoghurt Griekse stijl 5% vet",
+     "p": 1.59,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi177509/ah-yoghurt-griekse-stijl-5-vet"
+    },
+    "b": {
+     "n": "AH Biologisch Yoghurt Griekse stijl 2%",
+     "p": 2.89,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi585999/ah-biologisch-yoghurt-griekse-stijl-2"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Yoghurt Griekse Stijl 0,1% Vet 1 kg",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-yoghurt-griekse-stijl-0,1-vet-1-kg-612036EM"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Yoghurt Griekse stijl",
+     "p": 1.49,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/6535"
+    },
+    "b": {
+     "n": "Bio Griekse yoghurt",
+     "p": 1.99,
+     "g": 600,
+     "u": "https://boodschaapje.nl/product/140570"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Yoghurt Griekse stijl 5% vet",
+     "p": 1.59,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kwark": {
+   "name": "Kwark (mager)",
+   "kcal": 60,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Magere kwark",
+     "p": 1.49,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi63453/ah-magere-kwark"
+    },
+    "b": {
+     "n": "AH Biologisch Magere kwark",
+     "p": 1.65,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi114817/ah-biologisch-magere-kwark"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Öing Magere Kwark 500 g",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/oing-magere-kwark-500-g-226296CUP"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Magere Kwark 500 g",
+     "p": 1.65,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-magere-kwark-500-g-395980BKR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Magere kwark 1kg",
+     "p": 1.55,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/5614702"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Magere kwark",
+     "p": 1.49,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "roomkaas": {
+   "name": "Roomkaas",
+   "kcal": 250,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "Philadelphia original",
+     "p": 2.19,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi384175/philadelphia-original"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "MonChou Zacht & Luchtig 200 g",
+     "p": 2.99,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/monchou-zacht-luchtig-200-g-535834CUP"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Roomkaas",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/22807"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Philadelphia original",
+     "p": 2.19,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "mozzarella": {
+   "name": "Mozzarella",
+   "kcal": 250,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Mozzarella",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi506235/ah-mozzarella"
+    },
+    "b": {
+     "n": "AH Biologisch Italiaanse mozzarella",
+     "p": 2.59,
+     "g": 317,
+     "u": "https://www.ah.nl/producten/product/wi238911/ah-biologisch-italiaanse-mozzarella",
+     "note": "bevat vocht"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Galbani Mozzarella 125 g",
+     "p": 1.75,
+     "g": 125,
+     "u": "https://www.jumbo.com/producten/galbani-mozzarella-125-g-392413ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Galbani mozzarella",
+     "p": 1.65,
+     "g": 125,
+     "u": "https://boodschaapje.nl/product/196500"
+    },
+    "b": {
+     "n": "Bio mozzarella",
+     "p": 1.49,
+     "g": 125,
+     "u": "https://boodschaapje.nl/product/5111830",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Mozzarella",
+     "p": 0.99,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "feta": {
+   "name": "Feta",
+   "kcal": 265,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Griekse feta",
+     "p": 2.35,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi462469/ah-griekse-feta"
+    },
+    "b": {
+     "n": "AH Biologisch Griekse feta",
+     "p": 2.79,
+     "g": 150,
+     "u": "https://www.ah.nl/producten/product/wi497552/ah-biologisch-griekse-feta"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Feta Kaas 43+ Plak 200 g",
+     "p": 1.79,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/jumbo-feta-kaas-43-plak-200-g-396197PAK"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Feta Plak 150 g",
+     "p": 2.59,
+     "g": 150,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-feta-plak-150-g-647089KP"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Feta kaas",
+     "p": 1.59,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/48087"
+    },
+    "b": {
+     "n": "Bio feta",
+     "p": 3.4,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/165948"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Griekse feta",
+     "p": 2.35,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "halloumi": {
+   "name": "Halloumi",
+   "kcal": 320,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Grillkaas voor grillen of bakken",
+     "p": 2.49,
+     "g": 225,
+     "u": "https://www.ah.nl/producten/product/wi575816/ah-grillkaas-voor-grillen-of-bakken"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "AH Grillkaas voor grillen of bakken",
+     "p": 2.49,
+     "g": 225,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Halloumi",
+     "p": 2.39,
+     "g": 225,
+     "u": "https://boodschaapje.nl/product/6300407"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Grillkaas voor grillen of bakken",
+     "p": 2.49,
+     "g": 225,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "goudse kaas": {
+   "name": "Goudse kaas (plakken/stuk)",
+   "kcal": 360,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "De Zaanse Hoeve Jong belegen 48+ stuk",
+     "p": 4.26,
+     "g": 440,
+     "u": "https://www.ah.nl/producten/product/wi447743/de-zaanse-hoeve-jong-belegen-48-stuk"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Jong Belegen Kaas 48+ Voordeelverpakking 930 g",
+     "p": 11.49,
+     "g": 930,
+     "u": "https://www.jumbo.com/producten/jumbo-jong-belegen-kaas-48-voordeelverpakking-930-g-259363BAK"
+    }
+   },
+   "lidl": {
+    "b": {
+     "n": "Biologische jong belegen kaasplakken",
+     "p": 2.99,
+     "g": 175,
+     "u": "https://boodschaapje.nl/product/6605988"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "De Zaanse Hoeve Jong belegen 48+ stuk",
+     "p": 4.26,
+     "g": 440,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "yoghurt": {
+   "name": "Yoghurt (halfvol)",
+   "kcal": 50,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "De Zaanse Hoeve Halfvolle yoghurt",
+     "p": 1.19,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi438675/de-zaanse-hoeve-halfvolle-yoghurt"
+    },
+    "b": {
+     "n": "AH Biologisch Halfvolle yoghurt",
+     "p": 1.69,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi429772/ah-biologisch-halfvolle-yoghurt"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Halfvolle Yoghurt 1 L",
+     "p": 0.85,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/halfvolle-yoghurt-1-l-619619PAK"
+    },
+    "b": {
+     "n": "Jumbo Biologische Halfvolle Yoghurt 1 L",
+     "p": 1.65,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-halfvolle-yoghurt-1-l-420600PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Halfvolle yoghurt",
+     "p": 0.83,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/4775"
+    },
+    "b": {
+     "n": "Biologische magere yoghurt",
+     "p": 1.39,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/6602964",
+     "note": "mager"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "De Zaanse Hoeve Halfvolle yoghurt",
+     "p": 1.19,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kippendijen": {
+   "name": "Kippendijfilet",
+   "kcal": 165,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Scharrel kipdijfilet",
+     "p": 6.24,
+     "g": 480,
+     "u": "https://www.ah.nl/producten/product/wi197231/ah-scharrel-kipdijfilet"
+    },
+    "b": {
+     "n": "AH Biologisch Kipdijfilet",
+     "p": 9.29,
+     "g": 390,
+     "u": "https://www.ah.nl/producten/product/wi168028/ah-biologisch-kipdijfilet"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Kipdijfilet ca. 380g",
+     "p": 4.71,
+     "g": 380,
+     "u": "https://www.jumbo.com/producten/jumbo-kipdijfilet-ca-380g-790753KGR"
+    },
+    "b": {
+     "n": "Jumbo Biologische Kipdijfilet ca. 235 g",
+     "p": 5.71,
+     "g": 235,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-kipdijfilet-ca-235-g-711030KGR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kipdijfilet BL",
+     "p": 4.89,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/6611305"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Scharrel kipdijfilet",
+     "p": 6.24,
+     "g": 480,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kipshoarma": {
+   "name": "Kipshoarma",
+   "kcal": 170,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "Cucina Kipshoarma",
+     "p": 5.99,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi569380/cucina-kipshoarma"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Scharrelkip Kipshoarma 300 g",
+     "p": 4.35,
+     "g": 300,
+     "u": "https://www.jumbo.com/producten/jumbo-scharrelkip-kipshoarma-300-g-515018BAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kip gyros",
+     "p": 4.49,
+     "g": 330,
+     "u": "https://boodschaapje.nl/product/6209054",
+     "note": "gyros"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Cucina Kipshoarma",
+     "p": 5.99,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kipgehakt": {
+   "name": "Kipgehakt",
+   "kcal": 150,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Scharrel kipgehakt",
+     "p": 3.75,
+     "g": 300,
+     "u": "https://www.ah.nl/producten/product/wi436917/ah-scharrel-kipgehakt"
+    },
+    "b": {
+     "n": "AH Biologisch Kipgehakt",
+     "p": 5.99,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi517083/ah-biologisch-kipgehakt"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Kipgehakt 500 g",
+     "p": 6.49,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-kipgehakt-500-g-624545BAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "AH Scharrel kipgehakt",
+     "p": 3.75,
+     "g": 300,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Scharrel kipgehakt",
+     "p": 3.75,
+     "g": 300,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "speklappen": {
+   "name": "Speklappen",
+   "kcal": 300,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Speklap",
+     "p": 3.19,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi3986/ah-speklap"
+    },
+    "b": {
+     "n": "AH Biologisch Speklap",
+     "p": 4.78,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi238929/ah-biologisch-speklap"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Speklappen Zonder Zwoerd 2 Stuks",
+     "p": 2.61,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-speklappen-zonder-zwoerd-2-stuks-735298KGR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Speklap kleinverp.",
+     "p": 1.99,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/6615159"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Speklap",
+     "p": 3.19,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "varkenshaas": {
+   "name": "Varkenshaas",
+   "kcal": 120,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Varkenshaas culinair naturel",
+     "p": 4.2,
+     "g": 325,
+     "u": "https://www.ah.nl/producten/product/wi524858/ah-varkenshaas-culinair-naturel"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Varkenshaas ca. 310 g",
+     "p": 4.65,
+     "g": 310,
+     "u": "https://www.jumbo.com/producten/jumbo-varkenshaas-ca-310-g-626031KGR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Mini varkenshaas",
+     "p": 2.99,
+     "g": 150,
+     "u": "https://boodschaapje.nl/product/6612634"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Varkenshaas culinair naturel",
+     "p": 4.2,
+     "g": 325,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "karbonade": {
+   "name": "Karbonades",
+   "kcal": 230,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Schouderkarbonade",
+     "p": 3.74,
+     "g": 427,
+     "u": "https://www.ah.nl/producten/product/wi4041/ah-schouderkarbonade"
+    },
+    "b": {
+     "n": "AH Biologisch Schouderkarbonade",
+     "p": 7.07,
+     "g": 360,
+     "u": "https://www.ah.nl/producten/product/wi238928/ah-biologisch-schouderkarbonade"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Varken Schouderkarbonade 2 Stuks",
+     "p": 3.78,
+     "g": 360,
+     "u": "https://www.jumbo.com/producten/jumbo-varken-schouderkarbonade-2-stuks-586366KGR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Schouderkarbonade",
+     "p": 4.49,
+     "g": 450,
+     "u": "https://boodschaapje.nl/product/6602845"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Schouderkarbonade",
+     "p": 3.74,
+     "g": 427,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "braadworst": {
+   "name": "Braadworst",
+   "kcal": 280,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Braadworst 4 stuks",
+     "p": 3.49,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi169421/ah-braadworst-4-stuks"
+    },
+    "b": {
+     "n": "AH Biologisch Varkensbraadworst",
+     "p": 3.89,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi436760/ah-biologisch-varkensbraadworst"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Braadworst Varken 390 g",
+     "p": 2.65,
+     "g": 390,
+     "u": "https://www.jumbo.com/producten/jumbo-braadworst-varken-390-g-412061BAK"
+    },
+    "b": {
+     "n": "Jumbo Varkenssaucijs Biologisch 2 Stuks",
+     "p": 3.99,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/jumbo-varkenssaucijs-biologisch-2-stuks-228049BAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Thüringse braadworst",
+     "p": 3.49,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/10501"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Braadworst 4 stuks",
+     "p": 3.49,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "hamplakjes": {
+   "name": "Ham (plakjes)",
+   "kcal": 120,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Achterham",
+     "p": 1.99,
+     "g": 150,
+     "u": "https://www.ah.nl/producten/product/wi543345/ah-achterham"
+    },
+    "b": {
+     "n": "AH Biologisch Achterham",
+     "p": 3.39,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi598810/ah-biologisch-achterham"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Achterham 140 g",
+     "p": 2.79,
+     "g": 140,
+     "u": "https://www.jumbo.com/producten/jumbo-achterham-140-g-653711STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Achterham",
+     "p": 1.79,
+     "g": 150,
+     "u": "https://boodschaapje.nl/product/6604471"
+    },
+    "b": {
+     "n": "Bio achterham",
+     "p": 2.49,
+     "g": 100,
+     "u": "https://boodschaapje.nl/product/6613963",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Achterham",
+     "p": 1.99,
+     "g": 150,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "chorizo": {
+   "name": "Chorizo",
+   "kcal": 450,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Chorizo",
+     "p": 1.69,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi497881/ah-chorizo"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Pittige Chorizo Droge Worst 250 g",
+     "p": 2.99,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-pittige-chorizo-droge-worst-250-g-481818ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Chorizo plakjes",
+     "p": 1.49,
+     "g": 150,
+     "u": "https://boodschaapje.nl/product/5908609"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Chorizo",
+     "p": 1.69,
+     "g": 100,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "hamburgers": {
+   "name": "Hamburgers (rund)",
+   "kcal": 230,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Runder hamburger 4 stuks",
+     "p": 5.49,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi103377/ah-runder-hamburger-4-stuks"
+    },
+    "b": {
+     "n": "AH Biologisch Ultimate beefburger",
+     "p": 3.49,
+     "g": 150,
+     "u": "https://www.ah.nl/producten/product/wi551138/ah-biologisch-ultimate-beefburger"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Angus Burger Premium Rundvlees 2 Stuks",
+     "p": 4.39,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/jumbo-angus-burger-premium-rundvlees-2-stuks-680651TRA"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Rundvlees hamburgers",
+     "p": 4.65,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/1558"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Runder hamburger 4 stuks",
+     "p": 5.49,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "biefstuk": {
+   "name": "Biefstuk",
+   "kcal": 130,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Kogelbiefstuk",
+     "p": 7.51,
+     "g": 260,
+     "u": "https://www.ah.nl/producten/product/wi123836/ah-kogelbiefstuk"
+    },
+    "b": {
+     "n": "AH Biologisch Biefstuk",
+     "p": 9.99,
+     "g": 260,
+     "u": "https://www.ah.nl/producten/product/wi119767/ah-biologisch-biefstuk"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Rund Biefstuk 1 Stuk ca. 150 g",
+     "p": 5.06,
+     "g": 150,
+     "u": "https://www.jumbo.com/producten/jumbo-rund-biefstuk-1-stuk-ca-150-g-709276KGR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kogelbiefstuk",
+     "p": 8.39,
+     "g": 350,
+     "u": "https://boodschaapje.nl/product/6609303"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Kogelbiefstuk",
+     "p": 7.51,
+     "g": 260,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kalkoenfilet": {
+   "name": "Kalkoenfilet",
+   "kcal": 110,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Kalkoenfilet",
+     "p": 2.99,
+     "g": 150,
+     "u": "https://www.ah.nl/producten/product/wi543384/ah-kalkoenfilet"
+    },
+    "b": {
+     "n": "AH Biologisch Kalkoenfilet",
+     "p": 3.39,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi572428/ah-biologisch-kalkoenfilet"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Kalkoenfilet ca. 250 g",
+     "p": 5.49,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-kalkoenfilet-ca-250-g-596852KGR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kalkoenfilet",
+     "p": 2.86,
+     "g": 125,
+     "u": "https://boodschaapje.nl/product/6609535"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Kalkoenfilet",
+     "p": 2.99,
+     "g": 150,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kabeljauw": {
+   "name": "Kabeljauwfilet",
+   "kcal": 80,
+   "al": [
+    "vis"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Kabeljauw",
+     "p": 5.79,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi792/ah-kabeljauw"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Kabeljauwfilet Naturel 2 Stuks ca. 260 g",
+     "p": 9.35,
+     "g": 260,
+     "u": "https://www.jumbo.com/producten/jumbo-kabeljauwfilet-naturel-2-stuks-ca-260-g-681341KGR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kabeljauwfilet XXL",
+     "p": 9.99,
+     "g": 520,
+     "u": "https://boodschaapje.nl/product/6608186"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Kabeljauw",
+     "p": 5.79,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "witvis": {
+   "name": "Witvis (koolvis/pangasius)",
+   "kcal": 85,
+   "al": [
+    "vis"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Koolvisfilet",
+     "p": 2.69,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi39826/ah-koolvisfilet"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Pangasiusfilet 270 g",
+     "p": 1.79,
+     "g": 270,
+     "u": "https://www.jumbo.com/producten/jumbo-pangasiusfilet-270-g-173837ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Blue planet pangasiusfilet",
+     "p": 2.69,
+     "g": 540,
+     "u": "https://boodschaapje.nl/product/6604410"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Koolvisfilet",
+     "p": 2.69,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "tonijn blik": {
+   "name": "Tonijn (blik)",
+   "kcal": 120,
+   "al": [
+    "vis"
+   ],
+   "ah": {
+    "r": {
+     "n": "Jumbo Tonijnstukken in Water 160 g",
+     "p": 2.09,
+     "g": 112,
+     "u": "",
+     "est": "jumbo"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Tonijnstukken in Water 160 g",
+     "p": 2.09,
+     "g": 112,
+     "u": "https://www.jumbo.com/producten/jumbo-tonijnstukken-in-water-160-g-373238BLK",
+     "note": "160 g, uitgelekt ca. 112 g"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Tonijn naturel MSC",
+     "p": 1.79,
+     "g": 105,
+     "u": "https://boodschaapje.nl/product/152887",
+     "note": "150 g, uitgelekt gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Jumbo Tonijnstukken in Water 160 g",
+     "p": 2.09,
+     "g": 112,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "garnalen": {
+   "name": "Garnalen (gepeld)",
+   "kcal": 90,
+   "al": [
+    "schaaldieren"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Garnalen",
+     "p": 5.49,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi523283/ah-garnalen"
+    },
+    "b": {
+     "n": "AH Biologisch Garnalen rauw en gepeld",
+     "p": 6.49,
+     "g": 225,
+     "u": "https://www.ah.nl/producten/product/wi377317/ah-biologisch-garnalen-rauw-en-gepeld"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Garnalen 225 g",
+     "p": 5.19,
+     "g": 225,
+     "u": "https://www.jumbo.com/producten/jumbo-garnalen-225-g-695593ZK"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Garnalen 90 g",
+     "p": 3.19,
+     "g": 90,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-garnalen-90-g-791261BAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Garnalen ASC",
+     "p": 4.99,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/5706546",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Garnalen",
+     "p": 5.49,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "gerookte zalm": {
+   "name": "Gerookte zalm",
+   "kcal": 180,
+   "al": [
+    "vis"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Gerookte zalm",
+     "p": 7.99,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi470617/ah-gerookte-zalm"
+    },
+    "b": {
+     "n": "AH Biologisch Gerookte zalm",
+     "p": 5.09,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi211064/ah-biologisch-gerookte-zalm"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Gerookte Zalm 200 g",
+     "p": 5.95,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/jumbo-gerookte-zalm-200-g-717752STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Gerookte zalm GGN",
+     "p": 5.95,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/12343"
+    },
+    "b": {
+     "n": "Biologische gerookte zalm",
+     "p": 4.79,
+     "g": 100,
+     "u": "https://boodschaapje.nl/product/88225"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Gerookte zalm",
+     "p": 7.99,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "bacon": {
+   "name": "Bacon / ontbijtspek",
+   "kcal": 400,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Gerookt ontbijtspek",
+     "p": 2.29,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi221031/ah-gerookt-ontbijtspek"
+    },
+    "b": {
+     "n": "AH Biologisch Ontbijtspek",
+     "p": 2.99,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi220401/ah-biologisch-ontbijtspek"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Bacon Gerookt 150 g",
+     "p": 1.99,
+     "g": 150,
+     "u": "https://www.jumbo.com/producten/bacon-gerookt-150-g-611510TRA"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Ontbijtspek ca. 100 g",
+     "p": 2.85,
+     "g": 100,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-ontbijtspek-ca-100-g-641018KGR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Ontbijtspek",
+     "p": 2.55,
+     "g": 150,
+     "u": "https://boodschaapje.nl/product/1071"
+    },
+    "b": {
+     "n": "Bio ontbijtspek",
+     "p": 2.49,
+     "g": 125,
+     "u": "https://boodschaapje.nl/product/6613961",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Gerookt ontbijtspek",
+     "p": 2.29,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "tofu": {
+   "name": "Tofu",
+   "kcal": 120,
+   "al": [
+    "soja"
+   ],
+   "ah": {
+    "r": {
+     "n": "Vivera Stevige tofu a la minute",
+     "p": 3.19,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi587278/vivera-stevige-tofu-a-la-minute"
+    },
+    "b": {
+     "n": "AH Terra Biologische tofu",
+     "p": 1.35,
+     "g": 325,
+     "u": "https://www.ah.nl/producten/product/wi564897/ah-terra-biologische-tofu"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Vivera Stevige Tofu 280 g",
+     "p": 2.19,
+     "g": 280,
+     "u": "https://www.jumbo.com/producten/vivera-stevige-tofu-280-g-763544TRA"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Tofu",
+     "p": 1.3,
+     "g": 360,
+     "u": "https://boodschaapje.nl/product/7509034"
+    },
+    "b": {
+     "n": "Bio PL tofu",
+     "p": 1.89,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/170998"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Vivera Stevige tofu a la minute",
+     "p": 3.19,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "tempeh": {
+   "name": "Tempeh",
+   "kcal": 190,
+   "al": [
+    "soja"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Terra Tempeh",
+     "p": 1.59,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi564894/ah-terra-tempeh"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "AH Terra Tempeh",
+     "p": 1.59,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Tempeh-blokjes",
+     "p": 1.85,
+     "g": 180,
+     "u": "https://boodschaapje.nl/product/6609684"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Tempeh",
+     "p": 1.59,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kikkererwten": {
+   "name": "Kikkererwten",
+   "kcal": 120,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Terra Kikkererwten",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi167873/ah-terra-kikkererwten",
+     "note": "uitgelekt gewicht geschat"
+    },
+    "b": {
+     "n": "AH Terra Biologisch kikkererwten",
+     "p": 1.39,
+     "g": 350,
+     "u": "https://www.ah.nl/producten/product/wi168813/ah-terra-biologisch-kikkererwten"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Boon Kikkererwt 380 g",
+     "p": 1.19,
+     "g": 380,
+     "u": "https://www.jumbo.com/producten/boon-kikkererwt-380-g-560667PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kikkererwten",
+     "p": 0.62,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/92959"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Kikkererwten",
+     "p": 0.99,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "zwarte bonen": {
+   "name": "Zwarte bonen",
+   "kcal": 110,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Terra Zwarte bonen",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi188265/ah-terra-zwarte-bonen"
+    },
+    "b": {
+     "n": "AH Terra Biologisch zwarte bonen",
+     "p": 2.79,
+     "g": 360,
+     "u": "https://www.ah.nl/producten/product/wi585661/ah-terra-biologisch-zwarte-bonen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "HAK Zwarte Bonen 380g",
+     "p": 1.49,
+     "g": 380,
+     "u": "https://www.jumbo.com/producten/hak-zwarte-bonen-380g-648351PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Zwarte bonen",
+     "p": 0.62,
+     "g": 240,
+     "u": "https://boodschaapje.nl/product/178285"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Zwarte bonen",
+     "p": 0.99,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "witte bonen": {
+   "name": "Witte bonen",
+   "kcal": 100,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Terra Witte bonen",
+     "p": 1.59,
+     "g": 800,
+     "u": "https://www.ah.nl/producten/product/wi159536/ah-terra-witte-bonen"
+    },
+    "b": {
+     "n": "AH Terra Biologisch witte bonen",
+     "p": 1.59,
+     "g": 360,
+     "u": "https://www.ah.nl/producten/product/wi365958/ah-terra-biologisch-witte-bonen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Hollandse Bruine Bonen 680 g",
+     "p": 0.95,
+     "g": 680,
+     "u": "https://www.jumbo.com/producten/jumbo-hollandse-bruine-bonen-680-g-226944POT",
+     "note": "bruine bonen"
+    },
+    "b": {
+     "n": "Jumbo Biologische Witte Bonen 205 g",
+     "p": 0.89,
+     "g": 205,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-witte-bonen-205-g-692592PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Bruine bonen",
+     "p": 0.91,
+     "g": 465,
+     "u": "https://boodschaapje.nl/product/177427",
+     "note": "bruine bonen"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Witte bonen",
+     "p": 1.59,
+     "g": 800,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "bonen in tomatensaus": {
+   "name": "Bonen in tomatensaus",
+   "kcal": 90,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Terra Witte bonen in tomatensaus",
+     "p": 0.85,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi796/ah-terra-witte-bonen-in-tomatensaus"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Witte Bonen in Tomatensaus 340 g",
+     "p": 0.65,
+     "g": 340,
+     "u": "https://www.jumbo.com/producten/jumbo-witte-bonen-in-tomatensaus-340-g-227462POT"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Witte Bonen in Tomatensaus 360 g",
+     "p": 1.19,
+     "g": 360,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-witte-bonen-in-tomatensaus-360-g-202181POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Baked beans",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/173040"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Witte bonen in tomatensaus",
+     "p": 0.85,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "vegagehakt": {
+   "name": "Vegetarisch gehakt",
+   "kcal": 190,
+   "al": [
+    "soja"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Terra Plantaardig rulgehakt",
+     "p": 1.59,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi564796/ah-terra-plantaardig-rulgehakt"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Vivera Plantaardig Kruim Gehakt 375 g",
+     "p": 4.99,
+     "g": 375,
+     "u": "https://www.jumbo.com/producten/vivera-plantaardig-kruim-gehakt-375-g-759977TRA"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Plantaardig rulgehakt",
+     "p": 1.48,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/6601197"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Plantaardig rulgehakt",
+     "p": 1.59,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "groene linzen": {
+   "name": "Linzen (bruin/groen, pot)",
+   "kcal": 90,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Terra Linzen",
+     "p": 1.09,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi167872/ah-terra-linzen"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Biologische Bruine Linzen 205 g",
+     "p": 0.99,
+     "g": 205,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-bruine-linzen-205-g-692553PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Linzen",
+     "p": 0.89,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/178921"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Linzen",
+     "p": 1.09,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "olijfolie": {
+   "name": "Olijfolie",
+   "kcal": 884,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Olijfolie extra vierge",
+     "p": 2.84,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi63361/ah-olijfolie-extra-vierge"
+    },
+    "b": {
+     "n": "AH Biologisch Olijfolie extra vierge",
+     "p": 6.39,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi60604/ah-biologisch-olijfolie-extra-vierge"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Olijfolie Mild 1 L",
+     "p": 7.99,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-olijfolie-mild-1-l-418264FLS"
+    },
+    "b": {
+     "n": "Jumbo Biologische Olijfolie Extra Vierge 1L",
+     "p": 10.59,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-olijfolie-extra-vierge-1l-665580FLS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Olijfolie extra vierge",
+     "p": 4.49,
+     "g": 750,
+     "u": "https://boodschaapje.nl/product/1234"
+    },
+    "b": {
+     "n": "Biologische olijfolie extra",
+     "p": 5.99,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/118801"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Olijfolie extra vierge",
+     "p": 2.84,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "zonnebloemolie": {
+   "name": "Zonnebloemolie / bakolie",
+   "kcal": 884,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Zonnebloemolie",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi906/ah-zonnebloemolie"
+    },
+    "b": {
+     "n": "AH Biologisch Zonnebloemolie",
+     "p": 2.35,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi67845/ah-biologisch-zonnebloemolie"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Zonnebloemolie 1 L",
+     "p": 1.3,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-zonnebloemolie-1-l-331242FLS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Zonnebloemolie",
+     "p": 1.15,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/1231"
+    },
+    "b": {
+     "n": "Bio zonnebloemolie",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/144279"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Zonnebloemolie",
+     "p": 1.79,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "sojasaus": {
+   "name": "Sojasaus",
+   "kcal": 60,
+   "al": [
+    "soja",
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Sojasaus",
+     "p": 1.89,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi496227/ah-sojasaus"
+    },
+    "b": {
+     "n": "Fairtrade Original Biologische sojasaus",
+     "p": 3.19,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi376581/fairtrade-original-biologische-sojasaus"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Sojasaus 150 ml",
+     "p": 1.49,
+     "g": 150,
+     "u": "https://www.jumbo.com/producten/jumbo-sojasaus-150-ml-348749FLS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Sojasaus",
+     "p": 1.87,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/6611626"
+    },
+    "b": {
+     "n": "FTO Bio sojasaus",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/6612727"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Sojasaus",
+     "p": 1.89,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "sambal": {
+   "name": "Sambal",
+   "kcal": 80,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Sambal oelek",
+     "p": 0.85,
+     "g": 280,
+     "u": "https://www.ah.nl/producten/product/wi388294/ah-sambal-oelek"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Sambal Oelek 280 g",
+     "p": 1.09,
+     "g": 280,
+     "u": "https://www.jumbo.com/producten/jumbo-sambal-oelek-280-g-776260FLS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Sambal Oelek",
+     "p": 1.99,
+     "g": 560,
+     "u": "https://boodschaapje.nl/product/6607295"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Sambal oelek",
+     "p": 0.85,
+     "g": 280,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "mosterd": {
+   "name": "Mosterd",
+   "kcal": 150,
+   "al": [
+    "mosterd"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Mosterd mild",
+     "p": 0.85,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi436523/ah-mosterd-mild"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Milde Mosterd 255 g",
+     "p": 0.75,
+     "g": 255,
+     "u": "https://www.jumbo.com/producten/jumbo-milde-mosterd-255-g-600611POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Mosterd",
+     "p": 0.71,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/39136"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Mosterd mild",
+     "p": 0.85,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "mayonaise": {
+   "name": "Mayonaise",
+   "kcal": 680,
+   "al": [
+    "ei",
+    "mosterd"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Mayonaise zacht en romig",
+     "p": 1.29,
+     "g": 360,
+     "u": "https://www.ah.nl/producten/product/wi903/ah-mayonaise-zacht-en-romig"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Mayonaise Romig 350 ML",
+     "p": 0.39,
+     "g": 350,
+     "u": "https://www.jumbo.com/producten/jumbo-mayonaise-romig-350-ml-535581POT"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Mayonaise Zacht en Romig 250 ml",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-mayonaise-zacht-en-romig-250-ml-166827POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Mayonaise",
+     "p": 0.64,
+     "g": 650,
+     "u": "https://boodschaapje.nl/product/6610880"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Mayonaise zacht en romig",
+     "p": 1.29,
+     "g": 360,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "ketchup": {
+   "name": "Tomatenketchup",
+   "kcal": 110,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Tomatenketchup",
+     "p": 0.55,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi122778/ah-tomatenketchup"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Tomatenketchup 500ML",
+     "p": 0.46,
+     "g": 560,
+     "u": "https://www.jumbo.com/producten/jumbo-tomatenketchup-500ml-222818FLS"
+    },
+    "b": {
+     "n": "Heinz Tomato Ketchup Biologisch 500 ml",
+     "p": 4.29,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/heinz-tomato-ketchup-biologisch-500-ml-480487FLS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Tomatenketchup",
+     "p": 0.46,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/155908"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Tomatenketchup",
+     "p": 0.55,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "honing": {
+   "name": "Honing",
+   "kcal": 320,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Honing",
+     "p": 1.75,
+     "g": 350,
+     "u": "https://www.ah.nl/producten/product/wi479788/ah-honing"
+    },
+    "b": {
+     "n": "AH Biologisch Bloemenhoning vloeibaar",
+     "p": 2.75,
+     "g": 350,
+     "u": "https://www.ah.nl/producten/product/wi410389/ah-biologisch-bloemenhoning-vloeibaar"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Biologisch Honing Vloeibaar 350 g",
+     "p": 2.75,
+     "g": 350,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-honing-vloeibaar-350-g-782742FLS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Bloemenhoning vloeib",
+     "p": 1.63,
+     "g": 350,
+     "u": "https://boodschaapje.nl/product/7400734"
+    },
+    "b": {
+     "n": "Bio bloemenhoning",
+     "p": 2.42,
+     "g": 340,
+     "u": "https://boodschaapje.nl/product/163247"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Honing",
+     "p": 1.75,
+     "g": 350,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "passata": {
+   "name": "Passata (gezeefde tomaten)",
+   "kcal": 30,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Tomaten passata gezeefd",
+     "p": 0.79,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi481844/ah-tomaten-passata-gezeefd"
+    },
+    "b": {
+     "n": "AH Biologisch Tomaten passata gezeefd",
+     "p": 1.99,
+     "g": 690,
+     "u": "https://www.ah.nl/producten/product/wi101207/ah-biologisch-tomaten-passata-gezeefd"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Tomaten Gezeefd Passata 500 g",
+     "p": 0.58,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-tomaten-gezeefd-passata-500-g-723887PAK"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Tomaten Passata 680 g",
+     "p": 1.99,
+     "g": 680,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-tomaten-passata-680-g-216785POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Gezeefde tomaten",
+     "p": 0.54,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/517"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Tomaten passata gezeefd",
+     "p": 0.79,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "pastasaus": {
+   "name": "Pastasaus (pot)",
+   "kcal": 60,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Pastasaus klassiek",
+     "p": 1.09,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi416669/ah-pastasaus-klassiek"
+    },
+    "b": {
+     "n": "AH Biologisch Pastasaus tradizionale",
+     "p": 2.89,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi416651/ah-biologisch-pastasaus-tradizionale"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Pastasaus Traditioneel 510 g",
+     "p": 0.79,
+     "g": 510,
+     "u": "https://www.jumbo.com/producten/jumbo-pastasaus-traditioneel-510-g-646183POT"
+    },
+    "b": {
+     "n": "Jumbo's Biologische Tradizionale Pastasaus 350 g",
+     "p": 2.79,
+     "g": 350,
+     "u": "https://www.jumbo.com/producten/jumbo-s-biologische-tradizionale-pastasaus-350-g-681414POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Pastasaus Napoli",
+     "p": 0.66,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/1211"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Pastasaus klassiek",
+     "p": 1.09,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "currypasta": {
+   "name": "Currypasta (rood/groen)",
+   "kcal": 150,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "Koh Thai Rode currypasta",
+     "p": 3.49,
+     "g": 225,
+     "u": "https://www.ah.nl/producten/product/wi188932/koh-thai-rode-currypasta"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Koh Thai Rode Curry Pasta 225g",
+     "p": 3.49,
+     "g": 225,
+     "u": "https://www.jumbo.com/producten/koh-thai-rode-curry-pasta-225g-69747POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Curry pasta",
+     "p": 0.99,
+     "g": 70,
+     "u": "https://boodschaapje.nl/product/157421",
+     "note": "soort niet vermeld"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Koh Thai Rode currypasta",
+     "p": 3.49,
+     "g": 225,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "pindakaas": {
+   "name": "Pindakaas",
+   "kcal": 600,
+   "al": [
+    "pinda"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Smeuïge pindakaas",
+     "p": 3.69,
+     "g": 600,
+     "u": "https://www.ah.nl/producten/product/wi123432/ah-smeuige-pindakaas"
+    },
+    "b": {
+     "n": "AH Terra Plantaardig biologisch 100% pindakaas",
+     "p": 2.89,
+     "g": 350,
+     "u": "https://www.ah.nl/producten/product/wi564839/ah-terra-plantaardig-biologisch-100-pindakaas"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Pindakaas Naturel 600 g",
+     "p": 1.35,
+     "g": 600,
+     "u": "https://www.jumbo.com/producten/jumbo-pindakaas-naturel-600-g-618591POT"
+    },
+    "b": {
+     "n": "Jumbo's 100% Biologische Pindakaas Naturel 350 g",
+     "p": 2.89,
+     "g": 350,
+     "u": "https://www.jumbo.com/producten/jumbo-s-100-biologische-pindakaas-naturel-350-g-668567POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Pindakaas",
+     "p": 1.23,
+     "g": 600,
+     "u": "https://boodschaapje.nl/product/175622"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Smeuïge pindakaas",
+     "p": 3.69,
+     "g": 600,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "pijnboompitten": {
+   "name": "Pijnboompitten",
+   "kcal": 670,
+   "al": [
+    "noten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Pijnboompitten",
+     "p": 5.29,
+     "g": 80,
+     "u": "https://www.ah.nl/producten/product/wi166614/ah-pijnboompitten"
+    },
+    "b": {
+     "n": "AH Biologisch Pijnboompitten",
+     "p": 5.49,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi470173/ah-biologisch-pijnboompitten"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Pijnboompitten Ongeroosterd 100 g",
+     "p": 4.99,
+     "g": 100,
+     "u": "https://www.jumbo.com/producten/jumbo-pijnboompitten-ongeroosterd-100-g-773415CUP"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Pijnboompitten 100 g",
+     "p": 5.49,
+     "g": 100,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-pijnboompitten-100-g-745033ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Pijnboompitten",
+     "p": 1.99,
+     "g": 50,
+     "u": "https://boodschaapje.nl/product/137056"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Pijnboompitten",
+     "p": 5.29,
+     "g": 80,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "cashewnoten": {
+   "name": "Cashewnoten",
+   "kcal": 580,
+   "al": [
+    "noten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Cashewnoten ongezouten",
+     "p": 3.19,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi582886/ah-cashewnoten-ongezouten"
+    },
+    "b": {
+     "n": "AH Biologisch Cashewnoten ongebrand",
+     "p": 6.99,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi469386/ah-biologisch-cashewnoten-ongebrand"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Cashewnoten Ongezouten 200 g",
+     "p": 3.19,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/jumbo-cashewnoten-ongezouten-200-g-596214ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Cashewnoten",
+     "p": 2.19,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/12971"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Cashewnoten ongezouten",
+     "p": 3.19,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "walnoten": {
+   "name": "Walnoten",
+   "kcal": 650,
+   "al": [
+    "noten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Terra Walnoten ongebrand",
+     "p": 2.99,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi397907/ah-terra-walnoten-ongebrand"
+    },
+    "b": {
+     "n": "AH Biologisch Walnoten ongebrand",
+     "p": 3.99,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi547009/ah-biologisch-walnoten-ongebrand"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Ongebrande Walnoten 200 g",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-200-g-561767TAS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Walnoten XXL",
+     "p": 3.99,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/122316"
+    },
+    "b": {
+     "n": "Bio walnoten",
+     "p": 2.69,
+     "g": 150,
+     "u": "https://boodschaapje.nl/product/180625"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Walnoten ongebrand",
+     "p": 2.99,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kippenbouillon": {
+   "name": "Kippenbouillon (blokjes)",
+   "kcal": 250,
+   "al": [
+    "selderij"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Bouillon kip",
+     "p": 0.59,
+     "g": 120,
+     "u": "https://www.ah.nl/producten/product/wi492035/ah-bouillon-kip",
+     "note": "12 blokjes"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Knorr Bouillon Kip 8 Stuks",
+     "p": 1.29,
+     "g": 80,
+     "u": "https://www.jumbo.com/producten/knorr-bouillon-kip-8-stuks-593109DS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kippenbouillonblok",
+     "p": 0.54,
+     "g": 120,
+     "u": "https://boodschaapje.nl/product/194023",
+     "note": "12 blokjes, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Bouillon kip",
+     "p": 0.59,
+     "g": 120,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "runderbouillon": {
+   "name": "Runderbouillon (blokjes)",
+   "kcal": 250,
+   "al": [
+    "selderij"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Bouillon rund",
+     "p": 0.59,
+     "g": 120,
+     "u": "https://www.ah.nl/producten/product/wi492037/ah-bouillon-rund",
+     "note": "12 blokjes"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Knorr Bouillonblokje Bouillon Rundvlees 8 stuks",
+     "p": 1.29,
+     "g": 80,
+     "u": "https://www.jumbo.com/producten/knorr-bouillonblokje-bouillon-rundvlees-8-stuks-363980DS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Runderbouillonblokjes",
+     "p": 0.59,
+     "g": 120,
+     "u": "https://boodschaapje.nl/product/36468"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Bouillon rund",
+     "p": 0.59,
+     "g": 120,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "paprikapoeder": {
+   "name": "Paprikapoeder",
+   "kcal": 280,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Paprika mild gemalen",
+     "p": 0.79,
+     "g": 48,
+     "u": "https://www.ah.nl/producten/product/wi197977/ah-paprika-mild-gemalen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Verstegen Paprikapoeder Mild 38 g",
+     "p": 2.99,
+     "g": 38,
+     "u": "https://www.jumbo.com/producten/verstegen-paprikapoeder-mild-38-g-237959STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Paprikapoeder",
+     "p": 0.76,
+     "g": 50,
+     "u": "https://boodschaapje.nl/product/1202"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Paprika mild gemalen",
+     "p": 0.79,
+     "g": 48,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "komijn": {
+   "name": "Komijn (gemalen)",
+   "kcal": 375,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Komijn gemalen",
+     "p": 1.29,
+     "g": 45,
+     "u": "https://www.ah.nl/producten/product/wi570443/ah-komijn-gemalen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Komijnzaad Gemalen 35 g",
+     "p": 2.09,
+     "g": 35,
+     "u": "https://www.jumbo.com/producten/jumbo-komijnzaad-gemalen-35-g-718301BUS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Komijn gemalen",
+     "p": 0.69,
+     "g": 45,
+     "u": "https://boodschaapje.nl/product/88308"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Komijn gemalen",
+     "p": 1.29,
+     "g": 45,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "italiaanse kruiden": {
+   "name": "Italiaanse kruiden",
+   "kcal": 280,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Italiaanse kruidenmix",
+     "p": 1.69,
+     "g": 20,
+     "u": "https://www.ah.nl/producten/product/wi238967/ah-italiaanse-kruidenmix"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Italiaanse Kruidenmix 20 g",
+     "p": 1.89,
+     "g": 20,
+     "u": "https://www.jumbo.com/producten/jumbo-italiaanse-kruidenmix-20-g-686272ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Italiaanse kruidenmix",
+     "p": 0.66,
+     "g": 18,
+     "u": "https://boodschaapje.nl/product/171954"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Italiaanse kruidenmix",
+     "p": 1.69,
+     "g": 20,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kaneel": {
+   "name": "Kaneel",
+   "kcal": 250,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Kaneel gemalen",
+     "p": 0.85,
+     "g": 45,
+     "u": "https://www.ah.nl/producten/product/wi197971/ah-kaneel-gemalen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Kaneel 29 g",
+     "p": 1.99,
+     "g": 29,
+     "u": "https://www.jumbo.com/producten/jumbo-kaneel-29-g-719324BUS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kaneel gemalen",
+     "p": 0.59,
+     "g": 40,
+     "u": "https://boodschaapje.nl/product/166383"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Kaneel gemalen",
+     "p": 0.85,
+     "g": 45,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "tacokruiden": {
+   "name": "Taco-/fajitakruiden",
+   "kcal": 300,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Fajita seasoning mix",
+     "p": 0.59,
+     "g": 30,
+     "u": "https://www.ah.nl/producten/product/wi140613/ah-fajita-seasoning-mix"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "AH Fajita seasoning mix",
+     "p": 0.59,
+     "g": 30,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Mexicaanse kruidenmix",
+     "p": 0.5,
+     "g": 25,
+     "u": "https://boodschaapje.nl/product/21175"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Fajita seasoning mix",
+     "p": 0.59,
+     "g": 30,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "olijven": {
+   "name": "Olijven",
+   "kcal": 145,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Zwarte olijven zonder pit",
+     "p": 0.95,
+     "g": 235,
+     "u": "https://www.ah.nl/producten/product/wi106240/ah-zwarte-olijven-zonder-pit",
+     "note": "uitgelekt gewicht geschat"
+    },
+    "b": {
+     "n": "AH Biologisch Groene olijven zonder pit",
+     "p": 1.59,
+     "g": 240,
+     "u": "https://www.ah.nl/producten/product/wi199923/ah-biologisch-groene-olijven-zonder-pit"
+    }
+   },
+   "jumbo": {
+    "b": {
+     "n": "Jumbo Biologische Groene Olijven Zonder Pit 300 g",
+     "p": 1.69,
+     "g": 300,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-groene-olijven-zonder-pit-300-g-770340POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Olijven zonder pit",
+     "p": 1.49,
+     "g": 370,
+     "u": "https://boodschaapje.nl/product/6590"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Zwarte olijven zonder pit",
+     "p": 0.95,
+     "g": 235,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "augurken": {
+   "name": "Augurken",
+   "kcal": 20,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Augurken zoetzuur",
+     "p": 1.19,
+     "g": 670,
+     "u": "https://www.ah.nl/producten/product/wi910/ah-augurken-zoetzuur",
+     "note": "pot, met vocht"
+    },
+    "b": {
+     "n": "AH Biologisch Augurken zoetzuur",
+     "p": 2.19,
+     "g": 330,
+     "u": "https://www.ah.nl/producten/product/wi170729/ah-biologisch-augurken-zoetzuur"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Zoetzuur Fijne Augurk 670 g",
+     "p": 1.09,
+     "g": 670,
+     "u": "https://www.jumbo.com/producten/jumbo-zoetzuur-fijne-augurk-670-g-213664STK",
+     "note": "pot, met vocht"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Augurken",
+     "p": 0.88,
+     "g": 360,
+     "u": "https://boodschaapje.nl/product/1366"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Augurken zoetzuur",
+     "p": 1.19,
+     "g": 670,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "azijn": {
+   "name": "Azijn (wit/wijn)",
+   "kcal": 20,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Natuurazijn wit",
+     "p": 0.65,
+     "g": 1250,
+     "u": "https://www.ah.nl/producten/product/wi462643/ah-natuurazijn-wit"
+    },
+    "b": {
+     "n": "AH Biologisch Natuurazijn",
+     "p": 0.99,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi101200/ah-biologisch-natuurazijn"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Witte Natuurazijn 1,5L",
+     "p": 0.99,
+     "g": 1500,
+     "u": "https://www.jumbo.com/producten/jumbo-witte-natuurazijn-1,5l-418771FLS"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Natuurazijn Wit 1 L",
+     "p": 1.19,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-natuurazijn-wit-1-l-164567FLS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Azijn",
+     "p": 0.77,
+     "g": 1500,
+     "u": "https://boodschaapje.nl/product/1213"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Natuurazijn wit",
+     "p": 0.65,
+     "g": 1250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "tomatensoep": {
+   "name": "Tomatensoep (kant-en-klaar)",
+   "kcal": 40,
+   "al": [
+    "selderij"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Rijkgevulde tomatensoep",
+     "p": 1.79,
+     "g": 800,
+     "u": "https://www.ah.nl/producten/product/wi920/ah-rijkgevulde-tomatensoep"
+    },
+    "b": {
+     "n": "AH Biologisch Tomatensoep",
+     "p": 2.65,
+     "g": 570,
+     "u": "https://www.ah.nl/producten/product/wi171111/ah-biologisch-tomatensoep"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Rijkgevulde Tomatensoep 570ML",
+     "p": 2.49,
+     "g": 570,
+     "u": "https://www.jumbo.com/producten/jumbo-rijkgevulde-tomatensoep-570ml-679752ZK"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Romige Tomatensoep 570ML",
+     "p": 2.89,
+     "g": 570,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-romige-tomatensoep-570ml-677291ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Tomatensoep in blik",
+     "p": 1.47,
+     "g": 800,
+     "u": "https://boodschaapje.nl/product/2120"
+    },
+    "b": {
+     "n": "Biologische tomatensoep in zak",
+     "p": 2.45,
+     "g": 570,
+     "u": "https://boodschaapje.nl/product/6605652"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Rijkgevulde tomatensoep",
+     "p": 1.79,
+     "g": 800,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "sesamzaad": {
+   "name": "Sesamzaad",
+   "kcal": 570,
+   "al": [
+    "sesam"
+   ],
+   "ah": {
+    "r": {
+     "n": "Smaakt Sesamzaad gepeld",
+     "p": 3.55,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi406390/smaakt-sesamzaad-gepeld"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Verstegen Sesamzaad 44 g",
+     "p": 2.79,
+     "g": 44,
+     "u": "https://www.jumbo.com/producten/verstegen-sesamzaad-44-g-143034POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Smaakt Sesamzaad gepeld",
+     "p": 3.55,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Smaakt Sesamzaad gepeld",
+     "p": 3.55,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
   }
  },
  "dinners": [

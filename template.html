@@ -313,12 +313,12 @@ const U=D.units||{};
 const ulab=(u,n)=>{const [s,p]=(T['u_'+u]||u+'|'+u).split('|');return n>1?p:s};
 const frac=n=>{const w=Math.floor(n),r=n-w,f=r<0.125?'':r<0.375?'¼':r<0.625?'½':r<0.875?'¾':'';const ww=r>=0.875?w+1:w;return (ww||!f?String(ww):'')+f};
 /* about how many pieces/cloves/tins for a number of grams, or '' */
-function natural(id,g){const u=U[id]||{};for(const k of ['st','teen','blik','pot']){if(!u[k])continue;const n=g/u[k];if(n>=0.2&&n<=60){const q=Math.round(n*4)/4||0.25;return '≈ '+frac(q)+' '+ulab(k,q)}}return ''}
+function natural(id,g){const u=U[id]||{};for(const k of ['st','teen','blik','pot','bos']){if(!u[k])continue;const n=g/u[k];if(n>=0.2&&n<=60){const q=Math.round(n*4)/4||0.25;return '≈ '+frac(q)+' '+ulab(k,q)}}return ''}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 let st={pers:2,shop:'ah',fav:[],no:[],onlyfav:false};
 try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no}catch(e){}
-const ALG=['gluten','melk','ei','vis','pinda','noten','soja','selderij','mosterd'];
+const ALG=['gluten','melk','ei','vis','schaaldieren','pinda','noten','sesam','soja','selderij','mosterd'];
 const algOf=x=>[...new Set(x.lines.flatMap(([id])=>D.ing[id].al||[]))];
 const ok=x=>!st.no.some(a=>algOf(x).includes(a));
 const isFav=x=>st.fav.includes(x.id);
