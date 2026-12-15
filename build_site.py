@@ -15,7 +15,7 @@ own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get(
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
     d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u
-    if SUPA.get('url') and SUPA.get('key') and OWNER and CONTACT: d['supa']=SUPA
+    if SUPA.get('url') and SUPA.get('key') and CONTACT: d['supa']=SUPA
     for iid,i in d['ing'].items():
         i['name']=TR[lang].ING[iid] if lang!='nl' else i['name'].split(' (')[0]
     for x in d['dinners']:
@@ -35,8 +35,10 @@ for lang in LANGS:
     fill['lang']=lang
     fill['root']='' if lang=='nl' else '../'
     pb=u['privacy_body']
+    rest=pb[pb.index('</p>')+4:]
     if OWNER and CONTACT: pb=pb.replace('{owner}',html.escape(OWNER)).replace('{contact}',html.escape(CONTACT))
-    else: pb=pb[pb.index('</p>')+4:]
+    elif CONTACT: pb=u['privacy_anon'].replace('{contact}',html.escape(CONTACT))+rest
+    else: pb=rest
     fill['privacy_body']=pb
     fill['lang_options']=''.join(f'<option value="{l}"{" selected" if l==lang else ""}>{LABEL[l]}</option>' for l in LANGS)
     fill['hreflang']='\n'.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{"" if l=="nl" else l+"/"}">' for l in LANGS)+f'\n<link rel="alternate" hreflang="x-default" href="{SITE}">'
