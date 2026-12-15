@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>thefoodie.nl</title>
-<meta name="claude:search" content="thefoodie.nl, a Dutch dinner cost site. Pick an everyday Dutch dinner and see the price per portion at Albert Heijn, Jumbo and Lidl, the calories, and a slider from cheapest to most organic (biologisch). Green and orange food-site design with this week's cheapest dinners on top.">
+<meta name="claude:search" content="thefoodie.nl, a Dutch dinner cost site. Pick an everyday Dutch dinner and see the price per portion at Albert Heijn, Jumbo, Lidl and Aldi, and a slider from cheapest to most organic (biologisch). Green and orange food-site design with this week's cheapest dinners on top.">
 <meta name="description" content="Wat kost je avondeten deze week bij Albert Heijn, Jumbo en Lidl? Prijs per portie, calorieën en hoeveel biologisch je kunt kopen.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
@@ -104,6 +104,15 @@ figure{margin:16px 0 0}#dimg{height:auto;width:100%;max-width:760px;aspect-ratio
 figcaption{margin-top:6px}
 .how{background:var(--oat)}
 .mail{background:var(--carrot);color:#1b0d00}
+.signup{background:var(--carrot);color:#1b0d00;border-radius:18px;padding:clamp(16px,2.4vw,24px);margin:22px 0 18px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.signup h2{font-size:clamp(22px,3vw,28px);margin:0 0 6px}
+.signup p{font-size:16px!important;margin:0 0 12px!important;opacity:1!important}
+.signup .meta{color:#3d1d00}
+.signup .pri{background:#14211a;font-size:17px;min-height:48px;padding:0 20px}
+.signup input[type=email]{min-height:48px}
+.pdl{display:inline-block;margin-top:4px;font-size:13px;opacity:.85}
+.unc{color:var(--soft)}
+.approx{font-weight:600;color:var(--soft);margin-right:2px}
 .mail .meta{color:#3d1d00}
 .mailw{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:end}
 .mail p{margin:6px 0 0;font-size:17px}
@@ -134,25 +143,30 @@ footer p{margin:4px 0;opacity:.9}
 <section class="band hero"><div class="wrap">
 <div>
 <h1>Wat eten we deze week, en wat kost het?</h1>
-<p>Prijs per portie bij <span id="shops">Albert Heijn, Jumbo en Lidl</span>, met calorieën en hoeveel biologisch je ervoor kunt kopen. Prijzen van <span class="pdate"></span>.</p>
+<p>Prijs per portie bij <span id="shops">__SHOPS__</span>, en wat het kost om biologisch te kopen. <b>Prijzen van <span class="pdate">__DATE__</span>.</b></p>
+<div class="signup" id="mail"><h2>Elke zaterdag de goedkoopste week in je mail</h2>
+<p>Vijf avondmaaltijden voor jouw budget, met boodschappenlijst en wat biologisch deze week extra kost. Gratis, altijd af te melden.</p>
+<form class="mform" novalidate><label for="email" class="meta">E-mailadres</label>
+<div class="row"><input id="email" type="email" autocomplete="email" placeholder="naam@voorbeeld.nl"><button class="pri" type="submit">Aanmelden</button></div>
+<p class="meta mmsg" aria-live="polite"></p></form></div>
 <div class="pp"><label for="pers">Aantal personen</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
 </div>
-<div class="top" aria-live="polite"><h3>Deze week het goedkoopst, voor <span class="np"></span></h3><div id="top3"></div></div>
+<div class="top" aria-live="polite"><h3>Deze week het goedkoopst, voor <span class="np"></span><br><span class="pdl">Prijzen van <span class="pdate">__DATE__</span></span></h3><div id="top3"></div></div>
 </div></section>
 
 <section class="band" id="gerechten"><div class="wrap">
 <h2>Alle gerechten</h2>
-<p class="lead">Goedkoopste prijs per portie, en wat het kost om het zo biologisch mogelijk te kopen. Tik op een gerecht voor de schuif en de boodschappenlijst.</p>
+<p class="lead">Goedkoopste prijs per portie (prijzen van <span class="pdate">__DATE__</span>), en wat het kost om het zo biologisch mogelijk te kopen. Een ≈ betekent: deze prijs is minder zeker. Tik op een gerecht voor de schuif en de boodschappenlijst.</p>
 <div class="grid" id="cards"></div>
 </div></section>
 
-<section class="band mail" id="mail"><div class="wrap mailw">
+<section class="band mail" id="mail2"><div class="wrap mailw">
 <div><h2>Elke zaterdag de goedkoopste week in je mail</h2>
 <p>Vijf avondmaaltijden voor jouw budget, met boodschappenlijst. Gratis, en je kunt je altijd afmelden.</p></div>
-<form id="mform" novalidate><label for="email" class="meta">E-mailadres</label>
-<div class="row"><input id="email" type="email" autocomplete="email" placeholder="naam@voorbeeld.nl"><button class="pri" type="submit">Aanmelden</button></div>
-<p class="meta" id="mmsg" aria-live="polite"></p></form>
+<form class="mform" novalidate><label for="email2" class="meta">E-mailadres</label>
+<div class="row"><input id="email2" type="email" autocomplete="email" placeholder="naam@voorbeeld.nl"><button class="pri" type="submit">Aanmelden</button></div>
+<p class="meta mmsg" aria-live="polite"></p></form>
 </div></section>
 
 <section class="band how" id="hoe"><div class="wrap">
@@ -162,7 +176,7 @@ footer p{margin:4px 0;opacity:.9}
 <div><b>2</b><h3>Per portie</h3><p>We rekenen met de grammen die echt in de pan gaan. Wat over is van een pak, gebruik je een volgende keer.</p></div>
 <div><b>3</b><h3>Jij kiest</h3><p>Schuif van goedkoopst naar zo biologisch mogelijk. We wisselen eerst de producten waar biologisch het minst extra kost.</p></div>
 </div>
-<p class="note">Bronnen: prijzen uit het open prijsbestand van <a href="https://github.com/supermarkt/checkjebon">checkjebon</a>, opgehaald op <span class="pdate"></span>. Lidl-prijzen komen via boodschaapje.nl en zijn minder zeker; soms is het gewicht van een pak geschat. Aanbiedingen kunnen meetellen. Calorieën zijn voorlopig een schatting per 100 gram; binnenkort gebaseerd op data van NEVO online versie 2025/9.0, RIVM, Bilthoven. thefoodie.nl is niet verbonden aan Albert Heijn, Jumbo, Lidl of Aldi.</p>
+<p class="note">Bronnen: prijzen uit het open prijsbestand van <a href="https://github.com/supermarkt/checkjebon">checkjebon</a>, en van aldi.nl, opgehaald op <span class="pdate">__DATE__</span>. Lidl-prijzen komen via boodschaapje.nl en zijn minder zeker; soms is het gewicht van een pak geschat. Daarom staat er ≈ bij Lidl-prijzen en bij elke prijs met een geschat gewicht, een prijs van vorige week of een prijs van een andere winkel. Aanbiedingen kunnen meetellen. Calorieën tonen we zodra we de officiële NEVO-cijfers van het RIVM hebben verwerkt. thefoodie.nl is niet verbonden aan Albert Heijn, Jumbo, Lidl of Aldi.</p>
 <p class="note meta" id="credits"></p>
 </div></section>
 </main>
@@ -180,18 +194,18 @@ footer p{margin:4px 0;opacity:.9}
 <div class="dhead" style="margin-top:20px">
 <div>
 <div class="scroll"><table id="ingt"><thead><tr><th>Ingrediënt en product</th><th class="num">Gram</th><th class="num">Kosten</th></tr></thead><tbody></tbody></table></div>
-<p class="meta">Kosten = het deel van het pak dat je gebruikt. Producten openen in de webwinkel.</p>
+<p class="meta">Kosten = het deel van het pak dat je gebruikt. Producten openen in de webwinkel. ≈ = minder zekere prijs (geschat gewicht, prijs van vorige week, van een andere winkel, of Lidl via een tweede bron).</p>
 <section class="recipe"><h2>Zo maak je het</h2><p class="meta" id="dmin"></p><ol id="dsteps"></ol>
 <p class="meta">Zout, peper, olie en kruiden heb je meestal al in huis en tellen niet mee in de prijs.</p></section>
 </div>
 <div class="panel" aria-live="polite">
-<div class="meta">Prijs per portie</div>
+<div class="meta">Prijs per portie · prijzen van <span class="pdate">__DATE__</span></div>
 <div class="big" id="dprice"></div>
 <div id="dtot" class="meta"></div>
 <label for="slide" class="meta" style="display:block;margin-top:18px">Van goedkoopst naar zo biologisch mogelijk</label>
 <input type="range" id="slide" min="0" max="1" step="1" value="0">
 <div class="ends"><span>Goedkoopst</span><span>Meest biologisch</span></div>
-<div class="stat"><div><span class="meta">Biologisch</span><b id="dbio"></b></div><div><span class="meta">Extra</span><b id="dextra"></b></div><div><span class="meta">kcal p.p.</span><b id="dkcal"></b></div></div>
+<div class="stat"><div><span class="meta">Biologisch</span><b id="dbio"></b></div><div><span class="meta">Extra</span><b id="dextra"></b></div><div><span class="meta">Prijs</span><b id="dsure"></b></div></div>
 <div class="cmp" id="dcmp"></div>
 <p class="note" id="dnote"></p>
 <div class="order">
@@ -206,7 +220,7 @@ footer p{margin:4px 0;opacity:.9}
 
 <footer class="band"><div class="wrap">
 <p><b>thefoodie.nl</b>. Echte supermarktprijzen per portie, elke week opnieuw.</p>
-<p>Prijzen van <span class="pdate"></span>. Controleer de prijs in de winkel voor je bestelt.</p>
+<p>Prijzen van <span class="pdate">__DATE__</span>. Controleer de prijs in de winkel voor je bestelt.</p>
 </div></footer>
 
 <script id="data" type="application/json">__DATA__</script>
@@ -216,7 +230,6 @@ const D=JSON.parse(document.getElementById('data').textContent);
 const SH0={ah:'Albert Heijn',jumbo:'Jumbo',lidl:'Lidl',aldi:'Aldi'};const SHORT={ah:'AH',jumbo:'Jumbo',lidl:'Lidl',aldi:'Aldi'};
 /* a shop shows only when it has its own price for at least one ingredient */
 const SK=Object.keys(SH0).filter(k=>Object.values(D.ing).some(i=>i[k]&&((i[k].r&&!i[k].r.est)||i[k].b)));const SH=Object.fromEntries(SK.map(k=>[k,SH0[k]]));
-{const n=SK.map(k=>SH0[k]);document.getElementById('shops').textContent=n.length>1?n.slice(0,-1).join(', ')+' en '+n.at(-1):n[0];}
 const eur=v=>'€ '+v.toFixed(2).replace('.',',');
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const [y,m,d]=D.date.split('-').map(Number);
@@ -245,6 +258,10 @@ function plan(dish,shop){
   return {L,steps,kcal:L.reduce((a,l)=>a+l.kcal,0)};
 }
 const P={};for(const x of D.dinners){P[x.id]={};for(const k of SK)P[x.id][k]=plan(x,k)}
+/* uncertain price: guessed pack weight, last week's price, borrowed from another shop, or Lidl (second-hand source) */
+const shaky=(pr,shop)=>!!pr&&(shop==='lidl'||!!pr.est||!!pr.stale||/geschat/.test(pr.note||''));
+const unsure=(x,shop,on)=>P[x.id][shop].L.some(l=>shaky((on&&on.has(l.id))||l.base?l.bio:l.reg,shop));
+const ap=(u,v)=>u?`<span class="approx" title="Minder zekere prijs">≈</span>${v}`:v;
 const base=x=>SK.map(k=>[k,P[x.id][k].steps[0].cost]).sort((a,b)=>a[1]-b[1]);
 const cheapest=x=>base(x)[0][1];
 const last=a=>a[a.length-1];
@@ -256,14 +273,14 @@ function home(){
   const max=cheapest(sorted[2]);
   document.getElementById('top3').innerHTML=sorted.slice(0,3).map((x,i)=>{
     const [w,c]=base(x)[0];
-    return `<a class="trow" href="#${x.id}"><span class="n">${i+1}</span><span class="t">${esc(x.name)}</span><span class="p">${eur(c*n)}</span><span class="bar" style="width:${Math.max(8,c/max*100)}%"></span><span class="s">Goedkoopst bij ${SH[w]} · ${eur(c)} per portie</span></a>`}).join('');
+    return `<a class="trow" href="#${x.id}"><span class="n">${i+1}</span><span class="t">${esc(x.name)}</span><span class="p">${unsure(x,w)?'≈ ':''}${eur(c*n)}</span><span class="bar" style="width:${Math.max(8,c/max*100)}%"></span><span class="s">Goedkoopst bij ${SH[w]} · ${eur(c)} per portie</span></a>`}).join('');
   document.getElementById('cards').innerHTML=sorted.map(x=>{
     const p=P[x.id],lo=cheapest(x);
     const best=SK.map(k=>p[k]).sort((a,b)=>last(b.steps).share-last(a.steps).share||(last(a.steps).cost-a.steps[0].cost)-(last(b.steps).cost-b.steps[0].cost))[0];
     const ex=last(best.steps).cost-best.steps[0].cost,sh=last(best.steps).share;
     return `<a class="card" href="#${x.id}">${x.img?`<img class="cimg" src="${esc(x.img.file)}" alt="${esc(x.name)}" loading="lazy" width="800" height="450">`:''}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
-<div class="meta">${x.min?x.min+' min · ':''}${Math.round(p.ah.kcal)} kcal per portie · tot ${Math.round(sh*100)}% biologisch voor ${ex>=0?'+':'−'}${eur(Math.abs(ex))}</div>
-<div class="prices">${SK.map(k=>{const c=p[k].steps[0].cost;return `<div class="pr${c===lo?' cheap':''}"><small><span class="dot" style="background:var(--${k})"></span>${SHORT[k]}</small><b>${eur(c*n)}</b></div>`}).join('')}</div></a>`}).join('');
+<div class="meta">${x.min?x.min+' min · ':''}tot ${Math.round(sh*100)}% biologisch voor ${ex>=0?'+':'−'}${eur(Math.abs(ex))}</div>
+<div class="prices">${SK.map(k=>{const c=p[k].steps[0].cost;return `<div class="pr${c===lo?' cheap':''}"><small><span class="dot" style="background:var(--${k})"></span>${SHORT[k]}</small><b>${ap(unsure(x,k),eur(c*n))}</b></div>`}).join('')}</div></a>`}).join('');
 }
 
 let cur=null;
@@ -272,12 +289,13 @@ function dish(){
   for(const k of SK)document.getElementById('s-'+k).setAttribute('aria-pressed',st.shop===k);
   sl.max=p.steps.length-1;if(+sl.value>+sl.max)sl.value=sl.max;
   const k=+sl.value,s=p.steps[k],b=p.steps[0];
-  document.getElementById('dprice').textContent=eur(s.cost);
+  const un=unsure(x,st.shop,s.on);
+  document.getElementById('dprice').innerHTML=ap(un,eur(s.cost));
+  document.getElementById('dsure').textContent=un?'≈ geschat':'zeker';
   document.getElementById('dtot').textContent=`${eur(s.cost*n)} voor ${n===1?'1 persoon':n+' personen'} bij ${SH[st.shop]}`;
   document.getElementById('dbio').textContent=Math.round(s.share*100)+'%';
   const ex=s.cost-b.cost;
   document.getElementById('dextra').textContent=(ex<-0.004?'−':'+')+eur(Math.abs(ex)).replace('\u00a0','');
-  document.getElementById('dkcal').textContent=Math.round(p.kcal);
   /* compare all shops at the same organic share */
   const at=(q)=>{const t=s.share;let best=q.steps.find(z=>z.share>=t-1e-9);return best?best.cost:null};
   const rows=SK.map(k=>[k,k===st.shop?s.cost:at(P[x.id][k])]);
@@ -295,7 +313,8 @@ function dish(){
   document.querySelector('#ingt tbody').innerHTML=p.L.map(l=>{
     const useB=s.on.has(l.id)||l.base,pr=useB?l.bio:l.reg,c=useB?l.bc:l.rc;
     const nm=pr.u?`<a href="${esc(pr.u)}" rel="noopener">${esc(pr.n)}</a>`:esc(pr.n);
-    return `<tr><td><b>${esc(l.name)}</b>${useB?' <span class="bio">bio</span>':''}<br><span class="prod">${nm}${pr.note?` (${esc(pr.note)})`:''}${pr.stale?' (prijs vorige week)':''}${pr.est?` (schatting: niet in de ${SH[st.shop]}-prijslijst, prijs van ${SH[pr.est]})`:''}</span></td><td class="num">${Math.round(l.g*n)}</td><td class="num">${eur(c*n)}</td></tr>`}).join('');
+    const u=shaky(pr,st.shop);
+    return `<tr${u?' class="unc"':''}><td><b>${esc(l.name)}</b>${useB?' <span class="bio">bio</span>':''}<br><span class="prod">${nm}${pr.note?` (${esc(pr.note)})`:''}${pr.stale?' (prijs vorige week)':''}${pr.est?` (schatting: niet in de ${SH[st.shop]}-prijslijst, prijs van ${SH[pr.est]})`:''}</span></td><td class="num">${Math.round(l.g*n)}</td><td class="num">${ap(u,eur(c*n))}</td></tr>`}).join('');
 }
 const AFF=D.aff||{};
 function orderUI(){
@@ -312,9 +331,9 @@ document.getElementById('copy').addEventListener('click',async()=>{
   try{await navigator.clipboard.writeText(listText());m.textContent='Gekopieerd. Plak het in je notities of boodschappen-app.'}
   catch(e){m.textContent='Kopiëren lukt hier niet. Selecteer de tabel hierboven en kopieer die.'}
 });
-document.getElementById('mform').addEventListener('submit',e=>{
+for(const f of document.querySelectorAll('.mform'))f.addEventListener('submit',e=>{
   e.preventDefault();
-  const v=document.getElementById('email').value.trim(),m=document.getElementById('mmsg');
+  const v=f.querySelector('input').value.trim(),m=f.querySelector('.mmsg');
   m.textContent=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)?'Bedankt! De nieuwsbrief start binnenkort. Je adres is nog niet opgeslagen.':'Vul een geldig e-mailadres in.';
 });
 {const c=D.dinners.filter(x=>x.img);if(c.length)document.getElementById('credits').innerHTML='Foto\'s via Wikimedia Commons: '+c.map(x=>`${esc(x.name)} door ${esc(x.img.author)} (<a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>)`).join(' · ')+'.';}
