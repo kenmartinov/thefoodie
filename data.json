@@ -1,9 +1,10 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "ing": {
   "aardappelen": {
    "name": "Aardappelen (kruimig)",
    "kcal": 80,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Iets kruimige aardappel",
@@ -65,6 +66,7 @@
   "krieltjes": {
    "name": "Krieltjes",
    "kcal": 80,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Krieltjes",
@@ -107,6 +109,7 @@
   "winterpeen": {
    "name": "Winterpeen / wortelen",
    "kcal": 38,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Winterpeen",
@@ -161,6 +164,7 @@
   "uien": {
    "name": "Gele uien",
    "kcal": 36,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Gele uien",
@@ -221,6 +225,7 @@
   "runderlappen": {
    "name": "Sukadelappen / braadlappen (for klapstuk)",
    "kcal": 150,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Sukadelap",
@@ -258,6 +263,9 @@
   "boter": {
    "name": "Roomboter",
    "kcal": 740,
+   "al": [
+    "melk"
+   ],
    "ah": {
     "r": {
      "n": "AH Roomboter ongezouten",
@@ -318,6 +326,7 @@
   "boerenkool": {
    "name": "Boerenkool",
    "kcal": 42,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Boerenkool grootverpakking",
@@ -367,6 +376,9 @@
   "rookworst": {
    "name": "Rookworst",
    "kcal": 290,
+   "al": [
+    "mosterd"
+   ],
    "ah": {
     "r": {
      "n": "AH Rookworst Gelders",
@@ -415,6 +427,9 @@
   "melk": {
    "name": "Halfvolle melk",
    "kcal": 46,
+   "al": [
+    "melk"
+   ],
    "ah": {
     "r": {
      "n": "AH Halfvolle melk",
@@ -476,6 +491,7 @@
   "spekjes": {
    "name": "Spekblokjes / spekreepjes",
    "kcal": 300,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Mager spekblokjes",
@@ -525,6 +541,9 @@
   "spaghetti": {
    "name": "Spaghetti",
    "kcal": 355,
+   "al": [
+    "gluten"
+   ],
    "ah": {
     "r": {
      "n": "AH Spaghetti vlugkokend",
@@ -581,6 +600,7 @@
   "rundergehakt": {
    "name": "Rundergehakt",
    "kcal": 230,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Rundergehakt",
@@ -641,6 +661,7 @@
   "tomatenblokjes": {
    "name": "Tomatenblokjes (blik)",
    "kcal": 22,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Tomatenblokjes",
@@ -696,6 +717,7 @@
   "knoflook": {
    "name": "Knoflook",
    "kcal": 130,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Knoflook",
@@ -753,6 +775,9 @@
   "parmigiano": {
    "name": "Parmigiano Reggiano",
    "kcal": 400,
+   "al": [
+    "melk"
+   ],
    "ah": {
     "r": {
      "n": "AH Parmigiano reggiano",
@@ -808,6 +833,7 @@
   "rijst": {
    "name": "Witte rijst",
    "kcal": 350,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Langgraan rijst",
@@ -865,6 +891,7 @@
   "kipfilet": {
    "name": "Kipfilet",
    "kcal": 105,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Scharrel kipfilet 3 stuks",
@@ -913,6 +940,9 @@
   "eieren": {
    "name": "Eieren (1 egg = 60 g)",
    "kcal": 135,
+   "al": [
+    "ei"
+   ],
    "ah": {
     "r": {
      "n": "AH Scharreleieren",
@@ -975,6 +1005,7 @@
   "wokgroente": {
    "name": "Nasi- / wokgroente",
    "kcal": 30,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Nasi groente",
@@ -1011,6 +1042,10 @@
   "ketjap": {
    "name": "Ketjap manis",
    "kcal": 270,
+   "al": [
+    "soja",
+    "gluten"
+   ],
    "ah": {
     "r": {
      "n": "AH Ketjap manis",
@@ -1048,6 +1083,9 @@
   "macaroni": {
    "name": "Macaroni",
    "kcal": 355,
+   "al": [
+    "gluten"
+   ],
    "ah": {
     "r": {
      "n": "AH Macaroni",
@@ -1096,6 +1134,7 @@
   "hamblokjes": {
    "name": "Hamblokjes",
    "kcal": 115,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Hamblokjes",
@@ -1153,6 +1192,9 @@
   "geraspte kaas": {
    "name": "Geraspte kaas (Goudse)",
    "kcal": 365,
+   "al": [
+    "melk"
+   ],
    "ah": {
     "r": {
      "n": "De Zaanse Hoeve Mild 45+ geraspt",
@@ -1209,6 +1251,7 @@
   "tomatenpuree": {
    "name": "Tomatenpuree",
    "kcal": 85,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Tomatenpuree",
@@ -1258,6 +1301,7 @@
   "paprika": {
    "name": "Rode paprika (1 = 170 g, guess)",
    "kcal": 30,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Paprika rood",
@@ -1320,6 +1364,7 @@
   "spliterwten": {
    "name": "Spliterwten (groen)",
    "kcal": 340,
+   "al": [],
    "ah": {
     "r": {
      "n": "Valle del sole Groene spliterwten",
@@ -1356,6 +1401,7 @@
   "prei": {
    "name": "Prei (1 = 250 g, guess)",
    "kcal": 30,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Prei",
@@ -1411,6 +1457,9 @@
   "knolselderij": {
    "name": "Knolselderij (1 = 700 g, guess)",
    "kcal": 25,
+   "al": [
+    "selderij"
+   ],
    "ah": {
     "r": {
      "n": "AH Knolselderij",
@@ -1454,6 +1503,7 @@
   "kokosmelk": {
    "name": "Kokosmelk",
    "kcal": 190,
+   "al": [],
    "ah": {
     "r": {
      "n": "Valle del sole Romige kokosmelk",
@@ -1508,6 +1558,10 @@
   "kerrie": {
    "name": "Kerriepoeder",
    "kcal": 330,
+   "al": [
+    "mosterd",
+    "selderij"
+   ],
    "ah": {
     "r": {
      "n": "AH Kerrie gemalen",
@@ -1544,6 +1598,9 @@
   "bloem": {
    "name": "Tarwebloem",
    "kcal": 345,
+   "al": [
+    "gluten"
+   ],
    "ah": {
     "r": {
      "n": "AH Tarwebloem",
@@ -1599,6 +1656,7 @@
   "stroop": {
    "name": "Schenkstroop",
    "kcal": 300,
+   "al": [],
    "ah": {
     "r": {
      "n": "Van Gilse Schenkstroop",
@@ -1635,6 +1693,7 @@
   "kidneybonen": {
    "name": "Kidneybonen (blik)",
    "kcal": 100,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Terra Kidneybonen",
@@ -1684,6 +1743,7 @@
   "mais": {
    "name": "Maiskorrels",
    "kcal": 80,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Maiskorrels fris en knapperig",
@@ -1739,6 +1799,9 @@
   "zalmfilet": {
    "name": "Zalmfilet",
    "kcal": 205,
+   "al": [
+    "vis"
+   ],
    "ah": {
     "r": {
      "n": "AH Zalmfilet",
@@ -1795,6 +1858,7 @@
   "broccoli": {
    "name": "Broccoli (1 = 500 g)",
    "kcal": 35,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Broccoli",
@@ -1849,6 +1913,7 @@
   "zuurkool": {
    "name": "Zuurkool",
    "kcal": 20,
+   "al": [],
    "ah": {
     "b": {
      "n": "AH Biologisch Zuurkool naturel",
@@ -1897,6 +1962,7 @@
   "andijvie": {
    "name": "Andijvie (gesneden)",
    "kcal": 17,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Andijvie gesneden",
@@ -1933,6 +1999,7 @@
   "hoh gehakt": {
    "name": "Half-om-half gehakt",
    "kcal": 250,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Half-om-half gehakt",
@@ -1975,6 +2042,7 @@
   "sperziebonen": {
    "name": "Sperziebonen",
    "kcal": 30,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Sperziebonen",
@@ -2029,6 +2097,9 @@
   "slavink": {
    "name": "Slavink",
    "kcal": 280,
+   "al": [
+    "gluten"
+   ],
    "ah": {
     "r": {
      "n": "AH Slavink",
@@ -2078,6 +2149,10 @@
   "mie": {
    "name": "Mie nestjes",
    "kcal": 370,
+   "al": [
+    "gluten",
+    "ei"
+   ],
    "ah": {
     "r": {
      "n": "AH Mie nestjes",
@@ -2121,6 +2196,7 @@
   "bamigroente": {
    "name": "Bamigroente",
    "kcal": 30,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Bami groente",
@@ -2157,6 +2233,9 @@
   "soepgroente": {
    "name": "Soepgroente",
    "kcal": 30,
+   "al": [
+    "selderij"
+   ],
    "ah": {
     "r": {
      "n": "AH Basis soepgroente",
@@ -2193,6 +2272,9 @@
   "soepballetjes": {
    "name": "Soepballetjes",
    "kcal": 220,
+   "al": [
+    "gluten"
+   ],
    "ah": {
     "r": {
      "n": "AH Rundersoepballetjes",
@@ -2236,6 +2318,9 @@
   "bouillon": {
    "name": "Groentebouillon (blokjes)",
    "kcal": 200,
+   "al": [
+    "selderij"
+   ],
    "ah": {
     "r": {
      "n": "AH Bouillon groente",
@@ -2279,6 +2364,9 @@
   "stokbrood": {
    "name": "Stokbrood",
    "kcal": 260,
+   "al": [
+    "gluten"
+   ],
    "ah": {
     "r": {
      "n": "AH Stokbrood bruin",
@@ -2323,6 +2411,9 @@
   "creme fraiche": {
    "name": "Crème fraîche",
    "kcal": 300,
+   "al": [
+    "melk"
+   ],
    "ah": {
     "r": {
      "n": "AH Creme fraiche 30% vet",
@@ -2365,6 +2456,10 @@
   "kibbeling": {
    "name": "Kibbeling",
    "kcal": 230,
+   "al": [
+    "vis",
+    "gluten"
+   ],
    "ah": {
     "r": {
      "n": "AH Kibbeling",
@@ -2401,6 +2496,7 @@
   "friet": {
    "name": "Ovenfriet",
    "kcal": 150,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Krokante friet",
@@ -2437,6 +2533,7 @@
   "ijsbergsla": {
    "name": "IJsbergsla",
    "kcal": 14,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH IJsbergsla",
@@ -2473,6 +2570,7 @@
   "rode linzen": {
    "name": "Rode linzen",
    "kcal": 340,
+   "al": [],
    "ah": {
     "b": {
      "n": "AH Terra Biologisch rode linzen",
@@ -2511,6 +2609,7 @@
   "spinazie": {
    "name": "Bladspinazie (diepvries)",
    "kcal": 23,
+   "al": [],
    "ah": {
     "r": {
      "n": "AH Bladspinazie grof gesneden",
@@ -2565,6 +2664,9 @@
   "wraps": {
    "name": "Tortilla wraps",
    "kcal": 300,
+   "al": [
+    "gluten"
+   ],
    "ah": {
     "r": {
      "n": "AH Tortilla naturel wraps medium 8 stuks",
@@ -2597,6 +2699,794 @@
      "g": 370,
      "u": "https://www.aldi.nl/product/tortilla-wraps-naturel-1225942.html",
      "note": "6 stuks"
+    }
+   }
+  },
+  "lasagne": {
+   "name": "Lasagnebladen",
+   "kcal": 350,
+   "al": [
+    "gluten",
+    "ei"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Lasagne ei",
+     "p": 1.59,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi173145/ah-lasagne-ei"
+    },
+    "b": {
+     "n": "AH Biologisch Lasagne volkoren",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi543646/ah-biologisch-lasagne-volkoren"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo's Verse Eierpasta Lasagnebladen 250 g",
+     "p": 2.49,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-s-verse-eierpasta-lasagnebladen-250-g-223009ZK"
+    },
+    "b": {
+     "n": "Jumbo's Volkoren Lasagnebladen Biologisch 500 g",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-s-volkoren-lasagnebladen-biologisch-500-g-732279DS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Lasagnebladen 500g",
+     "p": 1.59,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/6014771"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Lasagne ei",
+     "p": 1.59,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "rode kool": {
+   "name": "Rode kool met appel (pot)",
+   "kcal": 60,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Rode kool met appel",
+     "p": 0.65,
+     "g": 660,
+     "u": "https://www.ah.nl/producten/product/wi58367/ah-rode-kool-met-appel"
+    },
+    "b": {
+     "n": "AH Biologisch Rode kool met appeltjes",
+     "p": 1.27,
+     "g": 520,
+     "u": "https://www.ah.nl/producten/product/wi165411/ah-biologisch-rode-kool-met-appeltjes"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Rode Kool met Appel 680 g",
+     "p": 0.27,
+     "g": 680,
+     "u": "https://www.jumbo.com/producten/jumbo-rode-kool-met-appel-680-g-732326POT"
+    },
+    "b": {
+     "n": "Jumbo Biologische Rode Kool met Appel 340 g",
+     "p": 0.89,
+     "g": 340,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-rode-kool-met-appel-340-g-201276POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Rode kool met appel",
+     "p": 0.23,
+     "g": 680,
+     "u": "https://boodschaapje.nl/product/94478",
+     "note": "pot 720 ml, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio rode kool met ap",
+     "p": 1.49,
+     "g": 350,
+     "u": "https://boodschaapje.nl/product/6613500",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Rode kool met appel",
+     "p": 0.65,
+     "g": 660,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "witlof": {
+   "name": "Witlof",
+   "kcal": 17,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Witlof los",
+     "p": 1.3,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi217120/ah-witlof-los"
+    },
+    "b": {
+     "n": "AH Biologisch Witlof",
+     "p": 2.99,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi186750/ah-biologisch-witlof"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Witlof - 2-3 Personen - 500g",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-witlof-2-3-personen-500g-169209STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Witlof",
+     "p": 1.15,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/82015"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Witlof los",
+     "p": 1.3,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "doperwten": {
+   "name": "Doperwten (pot)",
+   "kcal": 70,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Doperwten",
+     "p": 0.85,
+     "g": 350,
+     "u": "https://www.ah.nl/producten/product/wi838/ah-doperwten"
+    },
+    "b": {
+     "n": "AH Biologisch Doperwten",
+     "p": 1.59,
+     "g": 350,
+     "u": "https://www.ah.nl/producten/product/wi66113/ah-biologisch-doperwten"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Doperwten 680 g",
+     "p": 0.79,
+     "g": 680,
+     "u": "https://www.jumbo.com/producten/jumbo-doperwten-680-g-302282POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Doperwten",
+     "p": 0.37,
+     "g": 230,
+     "u": "https://boodschaapje.nl/product/53599"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Doperwten",
+     "p": 0.85,
+     "g": 350,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "drumsticks": {
+   "name": "Kipdrumsticks",
+   "kcal": 190,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Scharrel kipdrumsticks",
+     "p": 3.99,
+     "g": 600,
+     "u": "https://www.ah.nl/producten/product/wi531877/ah-scharrel-kipdrumsticks"
+    },
+    "b": {
+     "n": "AH Biologisch Kipdrumsticks",
+     "p": 4.69,
+     "g": 550,
+     "u": "https://www.ah.nl/producten/product/wi168027/ah-biologisch-kipdrumsticks"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Kip Drumsticks ca. 1 Kg",
+     "p": 6.67,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-kip-drumsticks-ca-1-kg-596715KGR"
+    },
+    "b": {
+     "n": "Jumbo Biologische Kipdrumsticks ca. 450 g",
+     "p": 4,
+     "g": 450,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-kipdrumsticks-ca-450-g-778645KGR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kipdrumsticks",
+     "p": 6.69,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/184478"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Scharrel kipdrumsticks",
+     "p": 3.99,
+     "g": 600,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "appelmoes": {
+   "name": "Appelmoes",
+   "kcal": 75,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Appelmoes",
+     "p": 0.65,
+     "g": 710,
+     "u": "https://www.ah.nl/producten/product/wi492393/ah-appelmoes"
+    },
+    "b": {
+     "n": "AH Biologisch Appelmoes 0% suiker toegevoegd",
+     "p": 1.29,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi583721/ah-biologisch-appelmoes-0-suiker-toegevoegd"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Appelmoes 710 g",
+     "p": 0.35,
+     "g": 710,
+     "u": "https://www.jumbo.com/producten/jumbo-appelmoes-710-g-561926POT"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Appelmoes 4 Cups 4 x 100 g",
+     "p": 1.29,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-appelmoes-4-cups-4-x-100-g-624006STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Appelmoes",
+     "p": 0.23,
+     "g": 720,
+     "u": "https://boodschaapje.nl/product/143542"
+    },
+    "b": {
+     "n": "Bio appelmoes",
+     "p": 0.79,
+     "g": 355,
+     "u": "https://boodschaapje.nl/product/119340"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Appelmoes",
+     "p": 0.65,
+     "g": 710,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "risottorijst": {
+   "name": "Risottorijst",
+   "kcal": 350,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Risotto rijst",
+     "p": 2.59,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi124193/ah-risotto-rijst"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Risotto rijst Arborio 500 g",
+     "p": 1.95,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-risotto-rijst-arborio-500-g-205684ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Risotto rijst arbori",
+     "p": 1.86,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/132771"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Risotto rijst",
+     "p": 2.59,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "champignons": {
+   "name": "Champignons",
+   "kcal": 22,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Witte champignons",
+     "p": 1.69,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi67842/ah-witte-champignons"
+    },
+    "b": {
+     "n": "AH Biologisch Kastanjechampignons",
+     "p": 2.19,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi101132/ah-biologisch-kastanjechampignons"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Kastanjechampignons 250 g",
+     "p": 1.95,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-kastanjechampignons-250-g-710748SC"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Kastanjechampignons 250 g",
+     "p": 2.19,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-kastanjechampignons-250-g-646925STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Champignons",
+     "p": 1.05,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/83015"
+    },
+    "b": {
+     "n": "Biologische kastanje champignons",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/84597"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Witte champignons",
+     "p": 1.69,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "satesaus": {
+   "name": "Satésaus (kant-en-klaar)",
+   "kcal": 200,
+   "al": [
+    "pinda",
+    "soja"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Satésaus kant & klaar.",
+     "p": 1.75,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi130071/ah-satesaus-kant-en-klaar"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Milde Satésaus 500 g",
+     "p": 1.18,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-milde-satesaus-500-g-433340BAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Satésaus kant-en-klaar",
+     "p": 1.85,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/5573"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Satésaus kant & klaar.",
+     "p": 1.75,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "penne": {
+   "name": "Penne",
+   "kcal": 355,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Penne",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi62027/ah-penne"
+    },
+    "b": {
+     "n": "AH Biologisch Penne",
+     "p": 0.89,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi543590/ah-biologisch-penne"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Penne Durum Tarwe 500 g",
+     "p": 0.63,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-penne-durum-tarwe-500-g-714721ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Penne Rigate",
+     "p": 0.59,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/19089"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Penne",
+     "p": 0.85,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "couscous": {
+   "name": "Couscous",
+   "kcal": 360,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Couscous",
+     "p": 1.29,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi525361/ah-couscous"
+    },
+    "b": {
+     "n": "AH Biologisch Couscous",
+     "p": 1.39,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi525275/ah-biologisch-couscous"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Durum Couscous 400 g",
+     "p": 1.49,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-durum-couscous-400-g-621933DS"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Couscous 400 g",
+     "p": 1.49,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-couscous-400-g-621930DS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "AH Couscous",
+     "p": 1.29,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Couscous",
+     "p": 1.29,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "courgette": {
+   "name": "Courgette (1 = 300 g)",
+   "kcal": 17,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Courgette",
+     "p": 0.65,
+     "g": 300,
+     "u": "https://www.ah.nl/producten/product/wi4164/ah-courgette",
+     "note": "1 stuk, ca. 300 g"
+    },
+    "b": {
+     "n": "AH Biologisch Courgette",
+     "p": 1.19,
+     "g": 300,
+     "u": "https://www.ah.nl/producten/product/wi185202/ah-biologisch-courgette",
+     "note": "1 stuk, ca. 300 g"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Courgette",
+     "p": 0.75,
+     "g": 300,
+     "u": "https://www.jumbo.com/producten/jumbo-courgette-302245STK",
+     "note": "1 stuk, ca. 300 g"
+    },
+    "b": {
+     "n": "Jumbo Biologische Courgette 1 Stuk",
+     "p": 1.29,
+     "g": 300,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-courgette-1-stuk-707618STK",
+     "note": "1 stuk, ca. 300 g"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Courgette",
+     "p": 0.72,
+     "g": 300,
+     "u": "https://boodschaapje.nl/product/82346",
+     "note": "1 stuk, gewicht geschat"
+    },
+    "b": {
+     "n": "Biologische courgette",
+     "p": 0.99,
+     "g": 300,
+     "u": "https://boodschaapje.nl/product/84544",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Courgette",
+     "p": 0.65,
+     "g": 300,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "bloemkool": {
+   "name": "Bloemkool (1 = 600 g roosjes)",
+   "kcal": 25,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Bloemkool",
+     "p": 1.69,
+     "g": 600,
+     "u": "https://www.ah.nl/producten/product/wi4183/ah-bloemkool",
+     "note": "1 stuk, ca. 600 g roosjes"
+    },
+    "b": {
+     "n": "AH Biologisch Bloemkool",
+     "p": 2.29,
+     "g": 600,
+     "u": "https://www.ah.nl/producten/product/wi186629/ah-biologisch-bloemkool",
+     "note": "1 stuk, ca. 600 g roosjes"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Bloemkool",
+     "p": 1.79,
+     "g": 600,
+     "u": "https://www.jumbo.com/producten/jumbo-bloemkool-302249STK",
+     "note": "1 stuk, ca. 600 g roosjes"
+    },
+    "b": {
+     "n": "Jumbo Biologische Bloemkool 1 Stuk",
+     "p": 2.99,
+     "g": 600,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-bloemkool-1-stuk-190963STK",
+     "note": "1 stuk, ca. 600 g roosjes"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Bloemkool",
+     "p": 1.79,
+     "g": 600,
+     "u": "https://boodschaapje.nl/product/82876",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Bloemkool",
+     "p": 1.69,
+     "g": 600,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "vissticks": {
+   "name": "Vissticks",
+   "kcal": 210,
+   "al": [
+    "vis",
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Vissticks",
+     "p": 1.45,
+     "g": 450,
+     "u": "https://www.ah.nl/producten/product/wi467462/ah-vissticks"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Vissticks Krokant 15 Stuks",
+     "p": 1.75,
+     "g": 450,
+     "u": "https://www.jumbo.com/producten/jumbo-vissticks-krokant-15-stuks-173204DS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Vissticks",
+     "p": 1.65,
+     "g": 450,
+     "u": "https://boodschaapje.nl/product/396"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Vissticks",
+     "p": 1.45,
+     "g": 450,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "pesto": {
+   "name": "Groene pesto",
+   "kcal": 450,
+   "al": [
+    "melk",
+    "noten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Groene pesto",
+     "p": 1.15,
+     "g": 190,
+     "u": "https://www.ah.nl/producten/product/wi170655/ah-groene-pesto"
+    },
+    "b": {
+     "n": "AH Biologisch Groene pesto",
+     "p": 2.49,
+     "g": 135,
+     "u": "https://www.ah.nl/producten/product/wi199921/ah-biologisch-groene-pesto"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Pesto alla Genovese 190 g",
+     "p": 1.13,
+     "g": 190,
+     "u": "https://www.jumbo.com/producten/jumbo-pesto-alla-genovese-190-g-747995POT"
+    },
+    "b": {
+     "n": "Jumbo Biologische Groene Pesto Basilicum 140 g",
+     "p": 1.99,
+     "g": 140,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-groene-pesto-basilicum-140-g-764967POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Pesto alla Genovese",
+     "p": 1.12,
+     "g": 190,
+     "u": "https://boodschaapje.nl/product/79804"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Groene pesto",
+     "p": 1.15,
+     "g": 190,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kapucijners": {
+   "name": "Kapucijners (pot)",
+   "kcal": 100,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "Hak Kapucijners",
+     "p": 3.15,
+     "g": 715,
+     "u": "https://www.ah.nl/producten/product/wi202198/hak-kapucijners"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Hak Kapucijners 715 g",
+     "p": 3.15,
+     "g": 715,
+     "u": "https://www.jumbo.com/producten/hak-kapucijners-715-g-79504POT"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kapucijners",
+     "p": 1.55,
+     "g": 420,
+     "u": "https://boodschaapje.nl/product/195043"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Hak Kapucijners",
+     "p": 3.15,
+     "g": 715,
+     "u": "",
+     "est": "ah"
     }
    }
   }
@@ -3485,6 +4375,763 @@
     "license": "CC0",
     "url": "https://commons.wikimedia.org/wiki/File:Lal_Masoor_Dal_and_Palak.JPG"
    }
+  },
+  {
+   "id": "lasagne",
+   "name": "Lasagne",
+   "blurb": "Laagjes pasta, gehaktsaus en witte saus, met kaas uit de oven.",
+   "lines": [
+    [
+     "lasagne",
+     60
+    ],
+    [
+     "rundergehakt",
+     100
+    ],
+    [
+     "tomatenblokjes",
+     150
+    ],
+    [
+     "uien",
+     50
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "melk",
+     150
+    ],
+    [
+     "bloem",
+     15
+    ],
+    [
+     "boter",
+     15
+    ],
+    [
+     "geraspte kaas",
+     30
+    ]
+   ],
+   "min": 70,
+   "steps": [
+    "Verwarm de oven voor op 200 °C. Snipper de ui en de knoflook.",
+    "Bak het gehakt rul in een hapjespan. Bak ui en knoflook kort mee, voeg de tomatenblokjes toe en laat 10 minuten pruttelen. Breng op smaak met zout, peper en Italiaanse kruiden.",
+    "Witte saus: smelt de boter, roer de bloem erdoor en bak 1 minuut. Giet beetje bij beetje de melk erbij en blijf roeren tot een dikke saus. Breng op smaak met zout, peper en nootmuskaat.",
+    "Maak laagjes in een ovenschaal: gehaktsaus, lasagnebladen, witte saus. Herhaal tot alles op is en eindig met witte saus.",
+    "Strooi de kaas erover en bak de lasagne 35 tot 40 minuten in de oven, tot de bladen zacht zijn en de kaas goudbruin is."
+   ],
+   "img": null
+  },
+  {
+   "id": "hachee-met-rode-kool",
+   "name": "Hachee met rode kool",
+   "blurb": "Lang gestoofd rundvlees met veel ui. Echte winterkost.",
+   "lines": [
+    [
+     "runderlappen",
+     150
+    ],
+    [
+     "uien",
+     150
+    ],
+    [
+     "bloem",
+     10
+    ],
+    [
+     "boter",
+     15
+    ],
+    [
+     "aardappelen",
+     250
+    ],
+    [
+     "rode kool",
+     150
+    ]
+   ],
+   "min": 150,
+   "steps": [
+    "Snijd het vlees in grote blokken en bestrooi met zout, peper en de bloem.",
+    "Bak het vlees rondom bruin in de boter in een braadpan. Haal eruit.",
+    "Snijd de uien in halve ringen en bak ze in dezelfde pan in 10 minuten zacht en bruin.",
+    "Doe het vlees terug, zet het net onder water en voeg eventueel een laurierblad, een kruidnagel en een scheutje azijn toe. Laat met de deksel op de pan 2 tot 2,5 uur zachtjes stoven.",
+    "Kook de laatste 25 minuten de aardappelen gaar en warm de rode kool op. Serveer de hachee met de aardappelen en de rode kool."
+   ],
+   "img": null
+  },
+  {
+   "id": "witlofschotel-met-ham-en-kaas",
+   "name": "Witlofschotel met ham en kaas",
+   "blurb": "Witlof, ham en kaassaus over de aardappelen, uit de oven.",
+   "lines": [
+    [
+     "witlof",
+     200
+    ],
+    [
+     "hamblokjes",
+     50
+    ],
+    [
+     "geraspte kaas",
+     40
+    ],
+    [
+     "aardappelen",
+     250
+    ],
+    [
+     "melk",
+     100
+    ],
+    [
+     "bloem",
+     10
+    ],
+    [
+     "boter",
+     15
+    ]
+   ],
+   "min": 60,
+   "steps": [
+    "Verwarm de oven voor op 200 °C. Schil de aardappelen en kook ze in 20 minuten gaar. Stamp ze tot puree met een scheutje van de melk.",
+    "Snijd de onderkant van de witlof af en haal het bittere kegeltje eruit. Kook de stronken 8 minuten en laat ze goed uitlekken.",
+    "Kaassaus: smelt de boter, roer de bloem erdoor, giet de rest van de melk erbij en roer tot een gladde saus. Roer de helft van de kaas erdoor.",
+    "Leg de puree in een ovenschaal, leg de witlof erop en strooi de ham erover. Giet de saus eroverheen en strooi de rest van de kaas erop.",
+    "Bak 20 minuten in de oven tot de bovenkant goudbruin is."
+   ],
+   "img": null
+  },
+  {
+   "id": "gehaktballen-met-doperwten",
+   "name": "Gehaktballen met doperwten",
+   "blurb": "Gehaktbal, aardappelen en doperwten. Kinderen eten het altijd.",
+   "lines": [
+    [
+     "hoh gehakt",
+     125
+    ],
+    [
+     "eieren",
+     15
+    ],
+    [
+     "aardappelen",
+     250
+    ],
+    [
+     "doperwten",
+     150
+    ],
+    [
+     "boter",
+     15
+    ]
+   ],
+   "min": 45,
+   "steps": [
+    "Meng het gehakt met het ei, een snufje zout, peper en nootmuskaat. Draai er stevige ballen van.",
+    "Bak de ballen rondom bruin in de boter. Giet er een flinke scheut water bij en laat ze met de deksel op de pan 20 minuten zachtjes garen. Zo heb je meteen jus.",
+    "Schil de aardappelen en kook ze in 20 minuten gaar.",
+    "Warm de doperwten op in een pannetje. Serveer alles samen, met de jus over de aardappelen."
+   ],
+   "img": null
+  },
+  {
+   "id": "kippenpootjes-met-appelmoes-en-friet",
+   "name": "Kippenpootjes met appelmoes en friet",
+   "blurb": "Krokante pootjes uit de oven, met friet en appelmoes.",
+   "lines": [
+    [
+     "drumsticks",
+     250
+    ],
+    [
+     "friet",
+     200
+    ],
+    [
+     "appelmoes",
+     100
+    ]
+   ],
+   "min": 50,
+   "steps": [
+    "Verwarm de oven voor op 200 °C. Bestrooi de kippenpootjes met zout, peper en paprikapoeder en wrijf ze in met een beetje olie.",
+    "Leg ze op een bakplaat en bak ze 40 tot 45 minuten, tot het vel krokant is en het vlees bij het bot niet meer roze is.",
+    "Bak de laatste 20 minuten de friet in de oven of de airfryer, volgens de verpakking.",
+    "Serveer de pootjes met de friet en een flinke schep appelmoes."
+   ],
+   "img": null
+  },
+  {
+   "id": "shakshuka",
+   "name": "Shakshuka",
+   "blurb": "Eieren gepocheerd in tomaat en paprika, met brood om te dippen.",
+   "lines": [
+    [
+     "eieren",
+     120
+    ],
+    [
+     "tomatenblokjes",
+     200
+    ],
+    [
+     "paprika",
+     85
+    ],
+    [
+     "uien",
+     50
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "stokbrood",
+     75
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Snipper de ui, snijd de paprika in reepjes en hak de knoflook fijn.",
+    "Bak ui en paprika 8 minuten zacht in een beetje olie in een koekenpan. Bak de knoflook en een theelepel komijn of paprikapoeder kort mee.",
+    "Voeg de tomatenblokjes toe, breng op smaak met zout en peper en laat 10 minuten inkoken tot een dikke saus.",
+    "Maak kuiltjes in de saus en breek in elk kuiltje een ei. Zet de deksel op de pan en laat de eieren 6 tot 8 minuten garen, tot het wit gestold is.",
+    "Serveer uit de pan met stokbrood om te dippen."
+   ],
+   "img": null
+  },
+  {
+   "id": "boerenomelet",
+   "name": "Boerenomelet",
+   "blurb": "Grote omelet met aardappel, spek en groente. Klaar in een half uur.",
+   "lines": [
+    [
+     "eieren",
+     120
+    ],
+    [
+     "aardappelen",
+     150
+    ],
+    [
+     "spekjes",
+     30
+    ],
+    [
+     "uien",
+     40
+    ],
+    [
+     "paprika",
+     50
+    ],
+    [
+     "prei",
+     50
+    ],
+    [
+     "boter",
+     10
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Kook de aardappelen in de schil in 15 minuten bijna gaar. Laat ze afkoelen en snijd ze in plakjes.",
+    "Bak de spekjes uit in een grote koekenpan. Bak de ui, paprika en prei in ringetjes 5 minuten mee.",
+    "Doe de boter en de aardappelplakjes erbij en bak alles goudbruin.",
+    "Klop de eieren los met zout en peper en giet ze over de groente. Laat met de deksel op de pan op laag vuur 8 tot 10 minuten stollen.",
+    "Snijd de omelet in punten en serveer meteen."
+   ],
+   "img": null
+  },
+  {
+   "id": "risotto-met-champignons",
+   "name": "Risotto met champignons",
+   "blurb": "Romige rijst met champignons en Parmezaanse kaas.",
+   "lines": [
+    [
+     "risottorijst",
+     80
+    ],
+    [
+     "champignons",
+     150
+    ],
+    [
+     "uien",
+     40
+    ],
+    [
+     "bouillon",
+     5
+    ],
+    [
+     "parmigiano",
+     15
+    ],
+    [
+     "boter",
+     15
+    ]
+   ],
+   "min": 35,
+   "steps": [
+    "Los de bouillon op in ongeveer 300 ml heet water per persoon. Snipper de ui en snijd de champignons in plakjes.",
+    "Bak de champignons in de helft van de boter goudbruin. Haal ze uit de pan.",
+    "Fruit de ui in de rest van de boter, voeg de rijst toe en bak 1 minuut tot de korrels glazig zijn.",
+    "Giet steeds een scheut bouillon bij de rijst en roer tot het vocht is opgenomen. Herhaal 18 tot 20 minuten, tot de rijst romig en net gaar is.",
+    "Roer de champignons en de Parmezaanse kaas erdoor. Breng op smaak met zout en peper."
+   ],
+   "img": null
+  },
+  {
+   "id": "pasta-carbonara",
+   "name": "Pasta carbonara",
+   "blurb": "Spek, ei en kaas door de spaghetti. Snel en goedkoop.",
+   "lines": [
+    [
+     "spaghetti",
+     100
+    ],
+    [
+     "spekjes",
+     60
+    ],
+    [
+     "eieren",
+     60
+    ],
+    [
+     "parmigiano",
+     20
+    ]
+   ],
+   "min": 20,
+   "steps": [
+    "Kook de spaghetti in ruim water met zout. Bewaar voor het afgieten een kopje kookwater.",
+    "Bak ondertussen de spekjes knapperig in een droge koekenpan.",
+    "Klop de eieren los met de geraspte kaas en flink wat zwarte peper.",
+    "Haal de pan van het vuur. Doe de spaghetti bij de spekjes, giet het eimengsel erover en schep snel om. Voeg een scheutje kookwater toe tot het romig is. Het ei mag niet gaan stollen.",
+    "Serveer meteen met extra peper."
+   ],
+   "img": null
+  },
+  {
+   "id": "prei-ovenschotel-met-ham",
+   "name": "Prei-ovenschotel met ham",
+   "blurb": "Prei en ham in kaassaus over de aardappelen.",
+   "lines": [
+    [
+     "aardappelen",
+     250
+    ],
+    [
+     "prei",
+     150
+    ],
+    [
+     "hamblokjes",
+     50
+    ],
+    [
+     "geraspte kaas",
+     30
+    ],
+    [
+     "melk",
+     100
+    ],
+    [
+     "bloem",
+     10
+    ],
+    [
+     "boter",
+     10
+    ]
+   ],
+   "min": 50,
+   "steps": [
+    "Verwarm de oven voor op 200 °C. Schil de aardappelen, kook ze gaar en stamp ze met een scheutje van de melk.",
+    "Snijd de prei in ringen en bak 5 minuten in de helft van de boter.",
+    "Kaassaus: smelt de rest van de boter, roer de bloem erdoor, giet de melk erbij en roer tot een gladde saus. Breng op smaak met zout, peper en nootmuskaat.",
+    "Leg de puree in een ovenschaal, met daarop de prei en de ham. Giet de saus erover en strooi de kaas erop.",
+    "Bak 20 minuten in de oven tot de bovenkant goudbruin is."
+   ],
+   "img": null
+  },
+  {
+   "id": "kipsat-met-rijst",
+   "name": "Kipsaté met rijst",
+   "blurb": "Kip met satésaus en rijst, met frisse sla erbij.",
+   "lines": [
+    [
+     "kipfilet",
+     125
+    ],
+    [
+     "satesaus",
+     60
+    ],
+    [
+     "rijst",
+     75
+    ],
+    [
+     "ketjap",
+     10
+    ],
+    [
+     "ijsbergsla",
+     40
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Snijd de kipfilet in blokjes en meng ze met de ketjap. Laat 10 minuten staan. Rijg ze eventueel aan spiesjes.",
+    "Kook de rijst volgens de verpakking.",
+    "Bak de kip in een beetje olie in 8 tot 10 minuten rondom bruin en gaar.",
+    "Warm de satésaus op met een scheutje water.",
+    "Serveer de kip met rijst, satésaus erover en de sla ernaast."
+   ],
+   "img": null
+  },
+  {
+   "id": "pasta-met-zalm-en-spinazie",
+   "name": "Pasta met zalm en spinazie",
+   "blurb": "Romige pasta met zalm en spinazie in 25 minuten.",
+   "lines": [
+    [
+     "penne",
+     100
+    ],
+    [
+     "zalmfilet",
+     100
+    ],
+    [
+     "spinazie",
+     100
+    ],
+    [
+     "creme fraiche",
+     50
+    ],
+    [
+     "knoflook",
+     3
+    ]
+   ],
+   "min": 25,
+   "steps": [
+    "Kook de penne volgens de verpakking.",
+    "Bak de zalm 3 minuten per kant in een beetje olie. Haal uit de pan en trek in stukjes.",
+    "Bak de fijngehakte knoflook kort. Voeg de spinazie toe en laat slinken of ontdooien. Laat het vocht verdampen.",
+    "Roer de crème fraîche erdoor en breng op smaak met zout, peper en eventueel wat citroen.",
+    "Schep de pasta en de zalm door de saus en serveer meteen."
+   ],
+   "img": null
+  },
+  {
+   "id": "kip-met-sperziebonen-en-krieltjes",
+   "name": "Kip met sperziebonen en krieltjes",
+   "blurb": "Gewoon goed: kip, boontjes en gebakken krieltjes.",
+   "lines": [
+    [
+     "kipfilet",
+     125
+    ],
+    [
+     "sperziebonen",
+     200
+    ],
+    [
+     "krieltjes",
+     200
+    ],
+    [
+     "boter",
+     15
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Was de krieltjes en bak ze in de helft van de boter in een koekenpan met deksel in 20 tot 25 minuten goudbruin en gaar. Schud de pan af en toe.",
+    "Haal de puntjes van de sperziebonen en kook ze in 8 minuten beetgaar.",
+    "Bestrooi de kip met zout, peper en paprikapoeder en bak in de rest van de boter 5 tot 6 minuten per kant gaar.",
+    "Snijd de kip in plakken en serveer met de boontjes en de krieltjes."
+   ],
+   "img": null
+  },
+  {
+   "id": "gevulde-paprika",
+   "name": "Gevulde paprika",
+   "blurb": "Paprika gevuld met gehakt en rijst, kaas erover.",
+   "lines": [
+    [
+     "paprika",
+     170
+    ],
+    [
+     "hoh gehakt",
+     100
+    ],
+    [
+     "rijst",
+     40
+    ],
+    [
+     "tomatenpuree",
+     15
+    ],
+    [
+     "uien",
+     40
+    ],
+    [
+     "geraspte kaas",
+     25
+    ]
+   ],
+   "min": 50,
+   "steps": [
+    "Verwarm de oven voor op 200 °C. Kook de rijst volgens de verpakking.",
+    "Bak de gesnipperde ui en het gehakt rul. Roer de tomatenpuree erdoor en bak 2 minuten mee. Breng op smaak met zout, peper en paprikapoeder.",
+    "Meng het gehakt met de rijst.",
+    "Snijd de paprika's in de lengte doormidden en haal de zaadjes eruit. Vul ze met het gehaktmengsel en strooi de kaas erover.",
+    "Bak de paprika's 25 tot 30 minuten in de oven, tot ze zacht zijn en de kaas gesmolten is."
+   ],
+   "img": null
+  },
+  {
+   "id": "couscous-met-kip-en-groente",
+   "name": "Couscous met kip en groente",
+   "blurb": "Snelle couscous met kip, courgette en paprika.",
+   "lines": [
+    [
+     "couscous",
+     75
+    ],
+    [
+     "kipfilet",
+     100
+    ],
+    [
+     "courgette",
+     150
+    ],
+    [
+     "paprika",
+     85
+    ],
+    [
+     "uien",
+     40
+    ],
+    [
+     "knoflook",
+     3
+    ]
+   ],
+   "min": 25,
+   "steps": [
+    "Snijd de kip in reepjes en de courgette, paprika en ui in blokjes. Hak de knoflook fijn.",
+    "Bak de kip met een beetje olie, zout, peper en een theelepel komijn of ras el hanout in 6 minuten gaar. Haal uit de pan.",
+    "Bak de groente 6 tot 8 minuten in dezelfde pan. Bak de knoflook kort mee.",
+    "Giet kokend water over de couscous (evenveel als couscous, met een snufje zout), dek af en laat 5 minuten wellen. Maak los met een vork.",
+    "Schep de kip en de groente door de couscous."
+   ],
+   "img": null
+  },
+  {
+   "id": "broccoli-ovenschotel-met-kip",
+   "name": "Broccoli-ovenschotel met kip",
+   "blurb": "Broccoli, kip en krieltjes met crème fraîche en kaas.",
+   "lines": [
+    [
+     "broccoli",
+     200
+    ],
+    [
+     "kipfilet",
+     100
+    ],
+    [
+     "krieltjes",
+     200
+    ],
+    [
+     "creme fraiche",
+     50
+    ],
+    [
+     "geraspte kaas",
+     30
+    ]
+   ],
+   "min": 40,
+   "steps": [
+    "Verwarm de oven voor op 200 °C. Kook de krieltjes 10 minuten en de broccoliroosjes 4 minuten. Laat uitlekken.",
+    "Snijd de kip in blokjes en bak 5 minuten in een beetje olie met zout en peper.",
+    "Doe krieltjes, broccoli en kip in een ovenschaal. Meng de crème fraîche met zout, peper en nootmuskaat en schep het erdoor.",
+    "Strooi de kaas erover en bak 20 minuten in de oven tot hij goudbruin is."
+   ],
+   "img": null
+  },
+  {
+   "id": "bloemkool-met-kaassaus-en-gehaktbal",
+   "name": "Bloemkool met kaassaus en gehaktbal",
+   "blurb": "Bloemkool met kaassaus, aardappelen en een gehaktbal.",
+   "lines": [
+    [
+     "bloemkool",
+     250
+    ],
+    [
+     "aardappelen",
+     250
+    ],
+    [
+     "hoh gehakt",
+     100
+    ],
+    [
+     "melk",
+     100
+    ],
+    [
+     "bloem",
+     10
+    ],
+    [
+     "boter",
+     20
+    ],
+    [
+     "geraspte kaas",
+     30
+    ]
+   ],
+   "min": 45,
+   "steps": [
+    "Draai van het gehakt, zout en peper een bal per persoon. Bak ze rondom bruin in de helft van de boter, giet er water bij en laat 20 minuten garen.",
+    "Schil de aardappelen en kook ze in 20 minuten gaar.",
+    "Snijd de bloemkool in roosjes en kook ze in 8 minuten beetgaar.",
+    "Kaassaus: smelt de rest van de boter, roer de bloem erdoor, giet de melk erbij en roer tot een gladde saus. Roer de kaas erdoor tot hij gesmolten is.",
+    "Serveer de bloemkool met de kaassaus erover, met de aardappelen en de gehaktbal met jus."
+   ],
+   "img": null
+  },
+  {
+   "id": "vissticks-met-puree-en-spinazie",
+   "name": "Vissticks met puree en spinazie",
+   "blurb": "Vissticks met puree en spinazie. Snel en vertrouwd.",
+   "lines": [
+    [
+     "vissticks",
+     120
+    ],
+    [
+     "aardappelen",
+     250
+    ],
+    [
+     "spinazie",
+     150
+    ],
+    [
+     "melk",
+     50
+    ],
+    [
+     "boter",
+     10
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Schil de aardappelen en kook ze in 20 minuten gaar. Stamp ze tot puree met de melk, de boter en een snufje nootmuskaat.",
+    "Laat de spinazie ontdooien en warm hem op in een pan. Laat het vocht verdampen en breng op smaak met zout en peper.",
+    "Bak de vissticks in de oven, de airfryer of de koekenpan volgens de verpakking.",
+    "Serveer met de puree en de spinazie, en eventueel een partje citroen."
+   ],
+   "img": null
+  },
+  {
+   "id": "pasta-pesto-met-kip-en-courgette",
+   "name": "Pasta pesto met kip en courgette",
+   "blurb": "Pasta met groene pesto, kip en courgette in 20 minuten.",
+   "lines": [
+    [
+     "penne",
+     100
+    ],
+    [
+     "pesto",
+     40
+    ],
+    [
+     "kipfilet",
+     100
+    ],
+    [
+     "courgette",
+     100
+    ]
+   ],
+   "min": 20,
+   "steps": [
+    "Kook de penne volgens de verpakking.",
+    "Snijd de kip in reepjes en de courgette in halve plakjes.",
+    "Bak de kip in een beetje olie met zout en peper in 6 minuten gaar. Bak de courgette 4 minuten mee.",
+    "Schep de pasta en de pesto door de kip en de courgette en serveer meteen."
+   ],
+   "img": null
+  },
+  {
+   "id": "kapucijners-met-spek-en-ui",
+   "name": "Kapucijners met spek en ui",
+   "blurb": "Kapucijners met gebakken spek en ui, met aardappelen.",
+   "lines": [
+    [
+     "kapucijners",
+     180
+    ],
+    [
+     "spekjes",
+     50
+    ],
+    [
+     "uien",
+     75
+    ],
+    [
+     "aardappelen",
+     200
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Schil de aardappelen en kook ze in 20 minuten gaar.",
+    "Bak de spekjes uit in een koekenpan. Snijd de ui in ringen en bak 8 minuten mee tot hij bruin en zacht is.",
+    "Laat de kapucijners uitlekken en warm ze op in een pannetje.",
+    "Serveer de kapucijners met de spek en ui erover en de aardappelen ernaast. Lekker met een augurk of wat piccalilly."
+   ],
+   "img": null
   }
  ]
 }

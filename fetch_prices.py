@@ -2,7 +2,7 @@
 Usage: python3 fetch_prices.py <checkjebon supermarkets.json> <data.json to write> [previous data.json]
 Looks up every chosen product by exact name. If a product is gone, keeps last week's price and marks it 'stale'."""
 import json,sys,datetime,re
-from foodie_data import ING,REC,BLURB,KEYS,STEPS,IMG
+from foodie_data import ING,REC,BLURB,KEYS,STEPS,IMG,ALLERGENS
 src={s['n']:s for s in json.load(open(sys.argv[1]))}
 prev={}
 if len(sys.argv)>3:
@@ -17,7 +17,7 @@ def find(shop,name,price):
 def slug(t): return re.sub(r'[^a-z0-9]+','-',t.lower()).strip('-')
 ing={};stale=[]
 for iid,nm,kcal,picks in ING:
-    e={"name":nm,"kcal":kcal}
+    e={"name":nm,"kcal":kcal,"al":ALLERGENS.get(iid,[])}
     for shop,(kr,kb) in KEYS.items():
         e[shop]={}
         for kind,key in (("r",kr),("b",kb)):

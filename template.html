@@ -52,6 +52,18 @@ button{cursor:pointer}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px;margin-top:20px}
 .card{background:var(--oat);border-radius:16px;padding:20px;text-decoration:none;display:flex;flex-direction:column;gap:10px;border:2px solid transparent}
 .card:hover,.card:focus-visible{border-color:var(--kale)}
+.cw{position:relative;display:flex}.cw .card{flex:1}
+.heart{position:absolute;top:10px;right:10px;width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;background:rgba(255,255,255,.92);color:#c2185b;font-size:22px;line-height:1;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.heart[aria-pressed=true]{background:#c2185b;color:#fff}
+.ph{display:flex;align-items:center;justify-content:center;color:var(--soft);font-size:14px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:16px}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;background:var(--oat);color:var(--ink);border:1px solid var(--line);font-size:15px}
+.chip[aria-pressed=true]{background:var(--kale);color:#fff;border-color:var(--kale)}
+.chip.fav[aria-pressed=true]{background:#c2185b;border-color:#c2185b}
+.fl{font-weight:600;margin-right:2px}
+.dfav{min-height:44px;padding:0 16px;border-radius:999px;background:var(--oat);color:#c2185b;border:1px solid var(--line);font-weight:600}
+.dfav[aria-pressed=true]{background:#c2185b;color:#fff;border-color:#c2185b}
+.alg{margin-top:8px}
 .card p{margin:0;color:var(--soft);font-size:15px}
 .prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:6px;margin-top:auto}
 @media(max-width:440px){.prices{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -158,6 +170,9 @@ footer p{margin:4px 0;opacity:.9}
 <section class="band" id="gerechten"><div class="wrap">
 <h2>Alle gerechten</h2>
 <p class="lead">Goedkoopste prijs per portie (prijzen van <span class="pdate">__DATE__</span>), en wat het kost om het zo biologisch mogelijk te kopen. Een ≈ betekent: deze prijs is minder zeker. Tik op een gerecht voor de schuif en de boodschappenlijst.</p>
+<div class="filters" role="group" aria-label="Filter"><span class="fl">Zonder:</span><span id="algs" class="filters" style="margin:0"></span></div>
+<div class="filters"><button class="chip fav" id="onlyfav" aria-pressed="false">♥ Alleen mijn favorieten</button><span class="meta" id="count" aria-live="polite"></span></div>
+<p class="meta">Allergenen op basis van de gebruikelijke ingrediënten. Merken verschillen, dus lees altijd het etiket. Favorieten worden alleen op dit apparaat bewaard.</p>
 <div class="grid" id="cards"></div>
 </div></section>
 
@@ -185,6 +200,7 @@ footer p{margin:4px 0;opacity:.9}
 <a class="back" href="#gerechten">← Alle gerechten</a>
 <h1 id="dname"></h1>
 <p class="lead" id="dblurb"></p>
+<div class="row" style="gap:12px;margin-top:10px"><button class="dfav" id="dfav" aria-pressed="false">♡ Bewaar als favoriet</button><span class="meta" id="dalg"></span></div>
 <figure id="dfig" hidden><img id="dimg" alt="" width="800" height="450"><figcaption class="meta" id="dcred"></figcaption></figure>
 <div class="row" style="margin-top:16px">
 <div class="seg" role="group" aria-label="Winkel"><button id="s-ah" aria-pressed="true">Albert Heijn</button><button id="s-jumbo" aria-pressed="false">Jumbo</button><button id="s-lidl" aria-pressed="false">Lidl</button><button id="s-aldi" aria-pressed="false" hidden>Aldi</button></div>
@@ -235,9 +251,14 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const [y,m,d]=D.date.split('-').map(Number);
 const dateTxt=new Date(y,m-1,d).toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'});
 document.querySelectorAll('.pdate').forEach(e=>e.textContent=dateTxt);
-let st={pers:2,shop:'ah'};
-try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.shop)st.shop=s.shop}catch(e){}
-const save=()=>{try{localStorage.setItem('foodie',JSON.stringify(st))}catch(e){}};
+let st={pers:2,shop:'ah',fav:[],no:[],onlyfav:false};
+try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no}catch(e){}
+const ALG=['gluten','melk','ei','vis','pinda','noten','soja','selderij','mosterd'];
+const algOf=x=>[...new Set(x.lines.flatMap(([id])=>D.ing[id].al||[]))];
+const ok=x=>!st.no.some(a=>algOf(x).includes(a));
+const isFav=x=>st.fav.includes(x.id);
+const toggleFav=x=>{st.fav=isFav(x)?st.fav.filter(i=>i!==x.id):[...st.fav,x.id];save()};
+const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({pers:st.pers,shop:st.shop,fav:st.fav,no:st.no}))}catch(e){}};
 
 /* cost model: per line, regular and organic cost for one portion at one shop */
 function lines(dish,shop){
@@ -269,18 +290,22 @@ const last=a=>a[a.length-1];
 function home(){
   const n=st.pers;
   document.querySelectorAll('.np').forEach(e=>e.textContent=n===1?'1 persoon':n+' personen');
-  const sorted=[...D.dinners].sort((a,b)=>cheapest(a)-cheapest(b));
-  const max=cheapest(sorted[2]);
-  document.getElementById('top3').innerHTML=sorted.slice(0,3).map((x,i)=>{
+  const all=[...D.dinners].filter(ok).sort((a,b)=>cheapest(a)-cheapest(b));
+  const sorted=st.onlyfav?all.filter(isFav):all;
+  const max=all.length?cheapest(all[Math.min(2,all.length-1)]):1;
+  document.getElementById('algs').innerHTML=ALG.map(a=>`<button class="chip" data-a="${a}" aria-pressed="${st.no.includes(a)}">${a}</button>`).join('');
+  document.getElementById('onlyfav').setAttribute('aria-pressed',st.onlyfav);
+  document.getElementById('count').textContent=`${sorted.length} van ${D.dinners.length} gerechten`;
+  document.getElementById('top3').innerHTML=all.slice(0,3).map((x,i)=>{
     const [w,c]=base(x)[0];
     return `<a class="trow" href="#${x.id}"><span class="n">${i+1}</span><span class="t">${esc(x.name)}</span><span class="p">${unsure(x,w)?'≈ ':''}${eur(c*n)}</span><span class="bar" style="width:${Math.max(8,c/max*100)}%"></span><span class="s">Goedkoopst bij ${SH[w]} · ${eur(c)} per portie</span></a>`}).join('');
   document.getElementById('cards').innerHTML=sorted.map(x=>{
     const p=P[x.id],lo=cheapest(x);
     const best=SK.map(k=>p[k]).sort((a,b)=>last(b.steps).share-last(a.steps).share||(last(a.steps).cost-a.steps[0].cost)-(last(b.steps).cost-b.steps[0].cost))[0];
     const ex=last(best.steps).cost-best.steps[0].cost,sh=last(best.steps).share;
-    return `<a class="card" href="#${x.id}">${x.img?`<img class="cimg" src="${esc(x.img.file)}" alt="${esc(x.name)}" loading="lazy" width="800" height="450">`:''}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
+    return `<div class="cw"><a class="card" href="#${x.id}">${x.img?`<img class="cimg" src="${esc(x.img.file)}" alt="${esc(x.name)}" loading="lazy" width="800" height="450">`:'<div class="cimg ph">Foto volgt</div>'}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
 <div class="meta">${x.min?x.min+' min · ':''}tot ${Math.round(sh*100)}% biologisch voor ${ex>=0?'+':'−'}${eur(Math.abs(ex))}</div>
-<div class="prices">${SK.map(k=>{const c=p[k].steps[0].cost;return `<div class="pr${c===lo?' cheap':''}"><small><span class="dot" style="background:var(--${k})"></span>${SHORT[k]}</small><b>${ap(unsure(x,k),eur(c*n))}</b></div>`}).join('')}</div></a>`}).join('');
+<div class="prices">${SK.map(k=>{const c=p[k].steps[0].cost;return `<div class="pr${c===lo?' cheap':''}"><small><span class="dot" style="background:var(--${k})"></span>${SHORT[k]}</small><b>${ap(unsure(x,k),eur(c*n))}</b></div>`}).join('')}</div></a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${isFav(x)?'Verwijder uit':'Bewaar als'} favoriet: ${esc(x.name)}">${isFav(x)?'♥':'♡'}</button></div>`}).join('')||`<p class="meta">${st.onlyfav&&!st.fav.length?'Je hebt nog geen favorieten. Tik op het hartje bij een gerecht om het te bewaren.':'Geen gerechten met deze keuze.'}</p>`;
 }
 
 let cur=null;
@@ -339,9 +364,14 @@ for(const f of document.querySelectorAll('.mform'))f.addEventListener('submit',e
 {const c=D.dinners.filter(x=>x.img);if(c.length)document.getElementById('credits').innerHTML='Foto\'s via Wikimedia Commons: '+c.map(x=>`${esc(x.name)} door ${esc(x.img.author)} (<a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>)`).join(' · ')+'.';}
 function route(){
   const h=location.hash.slice(1),x=D.dinners.find(z=>z.id===h);
-  if(x){cur=x;orderUI();document.getElementById('copied').textContent='';document.body.classList.add('dish');document.getElementById('dname').textContent=x.name;document.getElementById('dblurb').textContent=x.blurb;{const f=document.getElementById('dfig');if(x.img){f.hidden=false;const im=document.getElementById('dimg');im.src=x.img.file;im.alt=x.name;document.getElementById('dcred').innerHTML=`Foto: ${esc(x.img.author)}, <a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>, via Wikimedia Commons`}else f.hidden=true}document.getElementById('dmin').textContent=x.min?`Bereidingstijd: ongeveer ${x.min} minuten`:'';document.getElementById('dsteps').innerHTML=(x.steps||[]).map(t=>`<li>${esc(t)}</li>`).join('');document.getElementById('slide').value=0;dish();window.scrollTo(0,0)}
+  if(x){cur=x;orderUI();document.getElementById('copied').textContent='';document.body.classList.add('dish');document.getElementById('dname').textContent=x.name;favUI();{const a=algOf(x);document.getElementById('dalg').textContent=a.length?'Bevat meestal: '+a.join(', ')+'. Lees altijd het etiket.':'Geen van de bekende allergenen in de gewone ingrediënten. Lees altijd het etiket.'}document.getElementById('dblurb').textContent=x.blurb;{const f=document.getElementById('dfig');if(x.img){f.hidden=false;const im=document.getElementById('dimg');im.src=x.img.file;im.alt=x.name;document.getElementById('dcred').innerHTML=`Foto: ${esc(x.img.author)}, <a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>, via Wikimedia Commons`}else f.hidden=true}document.getElementById('dmin').textContent=x.min?`Bereidingstijd: ongeveer ${x.min} minuten`:'';document.getElementById('dsteps').innerHTML=(x.steps||[]).map(t=>`<li>${esc(t)}</li>`).join('');document.getElementById('slide').value=0;dish();window.scrollTo(0,0)}
   else{document.body.classList.remove('dish');home()}
 }
+function favUI(){const b=document.getElementById('dfav'),f=isFav(cur);b.setAttribute('aria-pressed',f);b.textContent=f?'♥ Favoriet':'♡ Bewaar als favoriet'}
+document.getElementById('dfav').addEventListener('click',()=>{toggleFav(cur);favUI()});
+document.getElementById('cards').addEventListener('click',e=>{const b=e.target.closest('.heart');if(!b)return;e.preventDefault();toggleFav(D.dinners.find(z=>z.id===b.dataset.f));home()});
+document.getElementById('algs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const a=b.dataset.a;st.no=st.no.includes(a)?st.no.filter(z=>z!==a):[...st.no,a];save();home()});
+document.getElementById('onlyfav').addEventListener('click',()=>{st.onlyfav=!st.onlyfav;home()});
 const setP=v=>{st.pers=+v;document.getElementById('pers').value=v;document.getElementById('pers2').value=v;save();home();if(cur&&document.body.classList.contains('dish'))dish()};
 document.getElementById('pers').addEventListener('change',e=>setP(e.target.value));
 document.getElementById('pers2').addEventListener('change',e=>setP(e.target.value));

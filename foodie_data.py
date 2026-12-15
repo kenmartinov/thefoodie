@@ -56,6 +56,22 @@ ING=[
 ("rode linzen","Rode linzen",340,{"ahb":("AH Terra Biologisch rode linzen",1.99,500),"jr":("Jumbo Gedroogde Rode Linzen 500 g",1.59,500)}),
 ("spinazie","Bladspinazie (diepvries)",23,{"ahr":("AH Bladspinazie grof gesneden",1.15,450),"ahb":("AH Biologisch Bladspinazie deelblokjes",1.39,450),"jr":("Jumbo Bladspinazie 450 g",1.25,450)}),
 ("wraps","Tortilla wraps",300,{"ahr":("AH Tortilla naturel wraps medium 8 stuks",0.95,320)}),
+("lasagne","Lasagnebladen",350,{"ahr":("AH Lasagne ei",1.59,250),"ahb":("AH Biologisch Lasagne volkoren",1.49,250),"jr":("Jumbo's Verse Eierpasta Lasagnebladen 250 g",2.49,250),"jb":("Jumbo's Volkoren Lasagnebladen Biologisch 500 g",2.49,500),"lr":("Lasagnebladen 500g",1.59,500)}),
+("rode kool","Rode kool met appel (pot)",60,{"ahr":("AH Rode kool met appel",0.65,660),"ahb":("AH Biologisch Rode kool met appeltjes",1.27,520),"jr":("Jumbo Rode Kool met Appel 680 g",0.27,680),"jb":("Jumbo Biologische Rode Kool met Appel 340 g",0.89,340),"lr":("Rode kool met appel",0.23,680,"pot 720 ml, gewicht geschat"),"lb":("Bio rode kool met ap",1.49,350,"gewicht geschat")}),
+("witlof","Witlof",17,{"ahr":("AH Witlof los",1.30,500),"ahb":("AH Biologisch Witlof",2.99,500),"jr":("Jumbo Witlof - 2-3 Personen - 500g",1.49,500),"lr":("Witlof",1.15,500)}),
+("doperwten","Doperwten (pot)",70,{"ahr":("AH Doperwten",0.85,350),"ahb":("AH Biologisch Doperwten",1.59,350),"jr":("Jumbo Doperwten 680 g",0.79,680),"lr":("Doperwten",0.37,230)}),
+("drumsticks","Kipdrumsticks",190,{"ahr":("AH Scharrel kipdrumsticks",3.99,600),"ahb":("AH Biologisch Kipdrumsticks",4.69,550),"jr":("Jumbo Kip Drumsticks ca. 1 Kg",6.67,1000),"jb":("Jumbo Biologische Kipdrumsticks ca. 450 g",4.00,450),"lr":("Kipdrumsticks",6.69,1000)}),
+("appelmoes","Appelmoes",75,{"ahr":("AH Appelmoes",0.65,710),"ahb":("AH Biologisch Appelmoes 0% suiker toegevoegd",1.29,400),"jr":("Jumbo Appelmoes 710 g",0.35,710),"jb":("Jumbo Biologisch Appelmoes 4 Cups 4 x 100 g",1.29,400),"lr":("Appelmoes",0.23,720),"lb":("Bio appelmoes",0.79,355)}),
+("risottorijst","Risottorijst",350,{"ahr":("AH Risotto rijst",2.59,500),"jr":("Jumbo Risotto rijst Arborio 500 g",1.95,500),"lr":("Risotto rijst arbori",1.86,500)}),
+("champignons","Champignons",22,{"ahr":("AH Witte champignons",1.69,400),"ahb":("AH Biologisch Kastanjechampignons",2.19,250),"jr":("Jumbo Kastanjechampignons 250 g",1.95,250),"jb":("Jumbo Biologisch Kastanjechampignons 250 g",2.19,250),"lr":("Champignons",1.05,250),"lb":("Biologische kastanje champignons",1.99,250)}),
+("satesaus","Satésaus (kant-en-klaar)",200,{"ahr":("AH Satésaus kant & klaar.",1.75,500),"jr":("Jumbo Milde Satésaus 500 g",1.18,500),"lr":("Satésaus kant-en-klaar",1.85,500)}),
+("penne","Penne",355,{"ahr":("AH Penne",0.85,500),"ahb":("AH Biologisch Penne",0.89,500),"jr":("Jumbo Penne Durum Tarwe 500 g",0.63,500),"lr":("Penne Rigate",0.59,500)}),
+("couscous","Couscous",360,{"ahr":("AH Couscous",1.29,400),"ahb":("AH Biologisch Couscous",1.39,400),"jr":("Jumbo Durum Couscous 400 g",1.49,400),"jb":("Jumbo Biologisch Couscous 400 g",1.49,400)}),
+("courgette","Courgette (1 = 300 g)",17,{"ahr":("AH Courgette",0.65,300,"1 stuk, ca. 300 g"),"ahb":("AH Biologisch Courgette",1.19,300,"1 stuk, ca. 300 g"),"jr":("Jumbo Courgette",0.75,300,"1 stuk, ca. 300 g"),"jb":("Jumbo Biologische Courgette 1 Stuk",1.29,300,"1 stuk, ca. 300 g"),"lr":("Courgette",0.72,300,"1 stuk, gewicht geschat"),"lb":("Biologische courgette",0.99,300,"1 stuk, gewicht geschat")}),
+("bloemkool","Bloemkool (1 = 600 g roosjes)",25,{"ahr":("AH Bloemkool",1.69,600,"1 stuk, ca. 600 g roosjes"),"ahb":("AH Biologisch Bloemkool",2.29,600,"1 stuk, ca. 600 g roosjes"),"jr":("Jumbo Bloemkool",1.79,600,"1 stuk, ca. 600 g roosjes"),"jb":("Jumbo Biologische Bloemkool 1 Stuk",2.99,600,"1 stuk, ca. 600 g roosjes"),"lr":("Bloemkool",1.79,600,"1 stuk, gewicht geschat")}),
+("vissticks","Vissticks",210,{"ahr":("AH Vissticks",1.45,450),"jr":("Jumbo Vissticks Krokant 15 Stuks",1.75,450),"lr":("Vissticks",1.65,450)}),
+("pesto","Groene pesto",450,{"ahr":("AH Groene pesto",1.15,190),"ahb":("AH Biologisch Groene pesto",2.49,135),"jr":("Jumbo Pesto alla Genovese 190 g",1.13,190),"jb":("Jumbo Biologische Groene Pesto Basilicum 140 g",1.99,140),"lr":("Pesto alla Genovese",1.12,190)}),
+("kapucijners","Kapucijners (pot)",100,{"ahr":("Hak Kapucijners",3.15,715),"jr":("Hak Kapucijners 715 g",3.15,715),"lr":("Kapucijners",1.55,420)}),
 ]
 REC=[
 ("Hutspot met klapstuk",[("aardappelen",250),("winterpeen",150),("uien",75),("runderlappen",125),("boter",10),("melk",30)]),
@@ -78,6 +94,26 @@ REC=[
 ("Tomatensoep met brood",[("tomatenblokjes",300),("uien",50),("bouillon",5),("creme fraiche",25),("stokbrood",100),("boter",10)]),
 ("Kibbeling met friet",[("kibbeling",150),("friet",200),("ijsbergsla",50)]),
 ("Linzencurry",[("rode linzen",75),("kokosmelk",100),("tomatenblokjes",100),("uien",50),("spinazie",100),("rijst",75),("kerrie",3),("knoflook",3)]),
+("Lasagne",[("lasagne",60),("rundergehakt",100),("tomatenblokjes",150),("uien",50),("knoflook",3),("melk",150),("bloem",15),("boter",15),("geraspte kaas",30)]),
+("Hachee met rode kool",[("runderlappen",150),("uien",150),("bloem",10),("boter",15),("aardappelen",250),("rode kool",150)]),
+("Witlofschotel met ham en kaas",[("witlof",200),("hamblokjes",50),("geraspte kaas",40),("aardappelen",250),("melk",100),("bloem",10),("boter",15)]),
+("Gehaktballen met doperwten",[("hoh gehakt",125),("eieren",15),("aardappelen",250),("doperwten",150),("boter",15)]),
+("Kippenpootjes met appelmoes en friet",[("drumsticks",250),("friet",200),("appelmoes",100)]),
+("Shakshuka",[("eieren",120),("tomatenblokjes",200),("paprika",85),("uien",50),("knoflook",3),("stokbrood",75)]),
+("Boerenomelet",[("eieren",120),("aardappelen",150),("spekjes",30),("uien",40),("paprika",50),("prei",50),("boter",10)]),
+("Risotto met champignons",[("risottorijst",80),("champignons",150),("uien",40),("bouillon",5),("parmigiano",15),("boter",15)]),
+("Pasta carbonara",[("spaghetti",100),("spekjes",60),("eieren",60),("parmigiano",20)]),
+("Prei-ovenschotel met ham",[("aardappelen",250),("prei",150),("hamblokjes",50),("geraspte kaas",30),("melk",100),("bloem",10),("boter",10)]),
+("Kipsaté met rijst",[("kipfilet",125),("satesaus",60),("rijst",75),("ketjap",10),("ijsbergsla",40)]),
+("Pasta met zalm en spinazie",[("penne",100),("zalmfilet",100),("spinazie",100),("creme fraiche",50),("knoflook",3)]),
+("Kip met sperziebonen en krieltjes",[("kipfilet",125),("sperziebonen",200),("krieltjes",200),("boter",15)]),
+("Gevulde paprika",[("paprika",170),("hoh gehakt",100),("rijst",40),("tomatenpuree",15),("uien",40),("geraspte kaas",25)]),
+("Couscous met kip en groente",[("couscous",75),("kipfilet",100),("courgette",150),("paprika",85),("uien",40),("knoflook",3)]),
+("Broccoli-ovenschotel met kip",[("broccoli",200),("kipfilet",100),("krieltjes",200),("creme fraiche",50),("geraspte kaas",30)]),
+("Bloemkool met kaassaus en gehaktbal",[("bloemkool",250),("aardappelen",250),("hoh gehakt",100),("melk",100),("bloem",10),("boter",20),("geraspte kaas",30)]),
+("Vissticks met puree en spinazie",[("vissticks",120),("aardappelen",250),("spinazie",150),("melk",50),("boter",10)]),
+("Pasta pesto met kip en courgette",[("penne",100),("pesto",40),("kipfilet",100),("courgette",100)]),
+("Kapucijners met spek en ui",[("kapucijners",180),("spekjes",50),("uien",75),("aardappelen",200)]),
 ]
 
 BLURB={
@@ -101,6 +137,26 @@ BLURB={
 "Pannenkoeken":"Goedkoopste avondeten van Nederland, met stroop.",
 "Chili con carne":"Gehakt, bonen en mais, met rijst.",
 "Zalm met broccoli en krieltjes":"Vis op tafel, met groente en gebakken krieltjes.",
+"Lasagne":"Laagjes pasta, gehaktsaus en witte saus, met kaas uit de oven.",
+"Hachee met rode kool":"Lang gestoofd rundvlees met veel ui. Echte winterkost.",
+"Witlofschotel met ham en kaas":"Witlof, ham en kaassaus over de aardappelen, uit de oven.",
+"Gehaktballen met doperwten":"Gehaktbal, aardappelen en doperwten. Kinderen eten het altijd.",
+"Kippenpootjes met appelmoes en friet":"Krokante pootjes uit de oven, met friet en appelmoes.",
+"Shakshuka":"Eieren gepocheerd in tomaat en paprika, met brood om te dippen.",
+"Boerenomelet":"Grote omelet met aardappel, spek en groente. Klaar in een half uur.",
+"Risotto met champignons":"Romige rijst met champignons en Parmezaanse kaas.",
+"Pasta carbonara":"Spek, ei en kaas door de spaghetti. Snel en goedkoop.",
+"Prei-ovenschotel met ham":"Prei en ham in kaassaus over de aardappelen.",
+"Kipsaté met rijst":"Kip met satésaus en rijst, met frisse sla erbij.",
+"Pasta met zalm en spinazie":"Romige pasta met zalm en spinazie in 25 minuten.",
+"Kip met sperziebonen en krieltjes":"Gewoon goed: kip, boontjes en gebakken krieltjes.",
+"Gevulde paprika":"Paprika gevuld met gehakt en rijst, kaas erover.",
+"Couscous met kip en groente":"Snelle couscous met kip, courgette en paprika.",
+"Broccoli-ovenschotel met kip":"Broccoli, kip en krieltjes met crème fraîche en kaas.",
+"Bloemkool met kaassaus en gehaktbal":"Bloemkool met kaassaus, aardappelen en een gehaktbal.",
+"Vissticks met puree en spinazie":"Vissticks met puree en spinazie. Snel en vertrouwd.",
+"Pasta pesto met kip en courgette":"Pasta met groene pesto, kip en courgette in 20 minuten.",
+"Kapucijners met spek en ui":"Kapucijners met gebakken spek en ui, met aardappelen.",
 }
 SHOPS={"ah":"Albert Heijn","jumbo":"Jumbo","lidl":"Lidl","aldi":"Aldi"}
 KEYS={"ah":("ahr","ahb"),"jumbo":("jr","jb"),"lidl":("lr","lb"),"aldi":("ar","ab")}
@@ -231,6 +287,119 @@ STEPS={
 "Voeg de gespoelde rode linzen, de tomatenblokjes, de kokosmelk en 150 ml water per persoon toe. Laat 15 minuten zachtjes koken tot de linzen zacht zijn.",
 "Roer de spinazie erdoor tot die geslonken is en breng op smaak met zout.",
 "Serveer met de rijst."]),
+"Lasagne":(70,[
+"Verwarm de oven voor op 200 °C. Snipper de ui en de knoflook.",
+"Bak het gehakt rul in een hapjespan. Bak ui en knoflook kort mee, voeg de tomatenblokjes toe en laat 10 minuten pruttelen. Breng op smaak met zout, peper en Italiaanse kruiden.",
+"Witte saus: smelt de boter, roer de bloem erdoor en bak 1 minuut. Giet beetje bij beetje de melk erbij en blijf roeren tot een dikke saus. Breng op smaak met zout, peper en nootmuskaat.",
+"Maak laagjes in een ovenschaal: gehaktsaus, lasagnebladen, witte saus. Herhaal tot alles op is en eindig met witte saus.",
+"Strooi de kaas erover en bak de lasagne 35 tot 40 minuten in de oven, tot de bladen zacht zijn en de kaas goudbruin is."]),
+"Hachee met rode kool":(150,[
+"Snijd het vlees in grote blokken en bestrooi met zout, peper en de bloem.",
+"Bak het vlees rondom bruin in de boter in een braadpan. Haal eruit.",
+"Snijd de uien in halve ringen en bak ze in dezelfde pan in 10 minuten zacht en bruin.",
+"Doe het vlees terug, zet het net onder water en voeg eventueel een laurierblad, een kruidnagel en een scheutje azijn toe. Laat met de deksel op de pan 2 tot 2,5 uur zachtjes stoven.",
+"Kook de laatste 25 minuten de aardappelen gaar en warm de rode kool op. Serveer de hachee met de aardappelen en de rode kool."]),
+"Witlofschotel met ham en kaas":(60,[
+"Verwarm de oven voor op 200 °C. Schil de aardappelen en kook ze in 20 minuten gaar. Stamp ze tot puree met een scheutje van de melk.",
+"Snijd de onderkant van de witlof af en haal het bittere kegeltje eruit. Kook de stronken 8 minuten en laat ze goed uitlekken.",
+"Kaassaus: smelt de boter, roer de bloem erdoor, giet de rest van de melk erbij en roer tot een gladde saus. Roer de helft van de kaas erdoor.",
+"Leg de puree in een ovenschaal, leg de witlof erop en strooi de ham erover. Giet de saus eroverheen en strooi de rest van de kaas erop.",
+"Bak 20 minuten in de oven tot de bovenkant goudbruin is."]),
+"Gehaktballen met doperwten":(45,[
+"Meng het gehakt met het ei, een snufje zout, peper en nootmuskaat. Draai er stevige ballen van.",
+"Bak de ballen rondom bruin in de boter. Giet er een flinke scheut water bij en laat ze met de deksel op de pan 20 minuten zachtjes garen. Zo heb je meteen jus.",
+"Schil de aardappelen en kook ze in 20 minuten gaar.",
+"Warm de doperwten op in een pannetje. Serveer alles samen, met de jus over de aardappelen."]),
+"Kippenpootjes met appelmoes en friet":(50,[
+"Verwarm de oven voor op 200 °C. Bestrooi de kippenpootjes met zout, peper en paprikapoeder en wrijf ze in met een beetje olie.",
+"Leg ze op een bakplaat en bak ze 40 tot 45 minuten, tot het vel krokant is en het vlees bij het bot niet meer roze is.",
+"Bak de laatste 20 minuten de friet in de oven of de airfryer, volgens de verpakking.",
+"Serveer de pootjes met de friet en een flinke schep appelmoes."]),
+"Shakshuka":(30,[
+"Snipper de ui, snijd de paprika in reepjes en hak de knoflook fijn.",
+"Bak ui en paprika 8 minuten zacht in een beetje olie in een koekenpan. Bak de knoflook en een theelepel komijn of paprikapoeder kort mee.",
+"Voeg de tomatenblokjes toe, breng op smaak met zout en peper en laat 10 minuten inkoken tot een dikke saus.",
+"Maak kuiltjes in de saus en breek in elk kuiltje een ei. Zet de deksel op de pan en laat de eieren 6 tot 8 minuten garen, tot het wit gestold is.",
+"Serveer uit de pan met stokbrood om te dippen."]),
+"Boerenomelet":(30,[
+"Kook de aardappelen in de schil in 15 minuten bijna gaar. Laat ze afkoelen en snijd ze in plakjes.",
+"Bak de spekjes uit in een grote koekenpan. Bak de ui, paprika en prei in ringetjes 5 minuten mee.",
+"Doe de boter en de aardappelplakjes erbij en bak alles goudbruin.",
+"Klop de eieren los met zout en peper en giet ze over de groente. Laat met de deksel op de pan op laag vuur 8 tot 10 minuten stollen.",
+"Snijd de omelet in punten en serveer meteen."]),
+"Risotto met champignons":(35,[
+"Los de bouillon op in ongeveer 300 ml heet water per persoon. Snipper de ui en snijd de champignons in plakjes.",
+"Bak de champignons in de helft van de boter goudbruin. Haal ze uit de pan.",
+"Fruit de ui in de rest van de boter, voeg de rijst toe en bak 1 minuut tot de korrels glazig zijn.",
+"Giet steeds een scheut bouillon bij de rijst en roer tot het vocht is opgenomen. Herhaal 18 tot 20 minuten, tot de rijst romig en net gaar is.",
+"Roer de champignons en de Parmezaanse kaas erdoor. Breng op smaak met zout en peper."]),
+"Pasta carbonara":(20,[
+"Kook de spaghetti in ruim water met zout. Bewaar voor het afgieten een kopje kookwater.",
+"Bak ondertussen de spekjes knapperig in een droge koekenpan.",
+"Klop de eieren los met de geraspte kaas en flink wat zwarte peper.",
+"Haal de pan van het vuur. Doe de spaghetti bij de spekjes, giet het eimengsel erover en schep snel om. Voeg een scheutje kookwater toe tot het romig is. Het ei mag niet gaan stollen.",
+"Serveer meteen met extra peper."]),
+"Prei-ovenschotel met ham":(50,[
+"Verwarm de oven voor op 200 °C. Schil de aardappelen, kook ze gaar en stamp ze met een scheutje van de melk.",
+"Snijd de prei in ringen en bak 5 minuten in de helft van de boter.",
+"Kaassaus: smelt de rest van de boter, roer de bloem erdoor, giet de melk erbij en roer tot een gladde saus. Breng op smaak met zout, peper en nootmuskaat.",
+"Leg de puree in een ovenschaal, met daarop de prei en de ham. Giet de saus erover en strooi de kaas erop.",
+"Bak 20 minuten in de oven tot de bovenkant goudbruin is."]),
+"Kipsaté met rijst":(30,[
+"Snijd de kipfilet in blokjes en meng ze met de ketjap. Laat 10 minuten staan. Rijg ze eventueel aan spiesjes.",
+"Kook de rijst volgens de verpakking.",
+"Bak de kip in een beetje olie in 8 tot 10 minuten rondom bruin en gaar.",
+"Warm de satésaus op met een scheutje water.",
+"Serveer de kip met rijst, satésaus erover en de sla ernaast."]),
+"Pasta met zalm en spinazie":(25,[
+"Kook de penne volgens de verpakking.",
+"Bak de zalm 3 minuten per kant in een beetje olie. Haal uit de pan en trek in stukjes.",
+"Bak de fijngehakte knoflook kort. Voeg de spinazie toe en laat slinken of ontdooien. Laat het vocht verdampen.",
+"Roer de crème fraîche erdoor en breng op smaak met zout, peper en eventueel wat citroen.",
+"Schep de pasta en de zalm door de saus en serveer meteen."]),
+"Kip met sperziebonen en krieltjes":(30,[
+"Was de krieltjes en bak ze in de helft van de boter in een koekenpan met deksel in 20 tot 25 minuten goudbruin en gaar. Schud de pan af en toe.",
+"Haal de puntjes van de sperziebonen en kook ze in 8 minuten beetgaar.",
+"Bestrooi de kip met zout, peper en paprikapoeder en bak in de rest van de boter 5 tot 6 minuten per kant gaar.",
+"Snijd de kip in plakken en serveer met de boontjes en de krieltjes."]),
+"Gevulde paprika":(50,[
+"Verwarm de oven voor op 200 °C. Kook de rijst volgens de verpakking.",
+"Bak de gesnipperde ui en het gehakt rul. Roer de tomatenpuree erdoor en bak 2 minuten mee. Breng op smaak met zout, peper en paprikapoeder.",
+"Meng het gehakt met de rijst.",
+"Snijd de paprika's in de lengte doormidden en haal de zaadjes eruit. Vul ze met het gehaktmengsel en strooi de kaas erover.",
+"Bak de paprika's 25 tot 30 minuten in de oven, tot ze zacht zijn en de kaas gesmolten is."]),
+"Couscous met kip en groente":(25,[
+"Snijd de kip in reepjes en de courgette, paprika en ui in blokjes. Hak de knoflook fijn.",
+"Bak de kip met een beetje olie, zout, peper en een theelepel komijn of ras el hanout in 6 minuten gaar. Haal uit de pan.",
+"Bak de groente 6 tot 8 minuten in dezelfde pan. Bak de knoflook kort mee.",
+"Giet kokend water over de couscous (evenveel als couscous, met een snufje zout), dek af en laat 5 minuten wellen. Maak los met een vork.",
+"Schep de kip en de groente door de couscous."]),
+"Broccoli-ovenschotel met kip":(40,[
+"Verwarm de oven voor op 200 °C. Kook de krieltjes 10 minuten en de broccoliroosjes 4 minuten. Laat uitlekken.",
+"Snijd de kip in blokjes en bak 5 minuten in een beetje olie met zout en peper.",
+"Doe krieltjes, broccoli en kip in een ovenschaal. Meng de crème fraîche met zout, peper en nootmuskaat en schep het erdoor.",
+"Strooi de kaas erover en bak 20 minuten in de oven tot hij goudbruin is."]),
+"Bloemkool met kaassaus en gehaktbal":(45,[
+"Draai van het gehakt, zout en peper een bal per persoon. Bak ze rondom bruin in de helft van de boter, giet er water bij en laat 20 minuten garen.",
+"Schil de aardappelen en kook ze in 20 minuten gaar.",
+"Snijd de bloemkool in roosjes en kook ze in 8 minuten beetgaar.",
+"Kaassaus: smelt de rest van de boter, roer de bloem erdoor, giet de melk erbij en roer tot een gladde saus. Roer de kaas erdoor tot hij gesmolten is.",
+"Serveer de bloemkool met de kaassaus erover, met de aardappelen en de gehaktbal met jus."]),
+"Vissticks met puree en spinazie":(30,[
+"Schil de aardappelen en kook ze in 20 minuten gaar. Stamp ze tot puree met de melk, de boter en een snufje nootmuskaat.",
+"Laat de spinazie ontdooien en warm hem op in een pan. Laat het vocht verdampen en breng op smaak met zout en peper.",
+"Bak de vissticks in de oven, de airfryer of de koekenpan volgens de verpakking.",
+"Serveer met de puree en de spinazie, en eventueel een partje citroen."]),
+"Pasta pesto met kip en courgette":(20,[
+"Kook de penne volgens de verpakking.",
+"Snijd de kip in reepjes en de courgette in halve plakjes.",
+"Bak de kip in een beetje olie met zout en peper in 6 minuten gaar. Bak de courgette 4 minuten mee.",
+"Schep de pasta en de pesto door de kip en de courgette en serveer meteen."]),
+"Kapucijners met spek en ui":(30,[
+"Schil de aardappelen en kook ze in 20 minuten gaar.",
+"Bak de spekjes uit in een koekenpan. Snijd de ui in ringen en bak 8 minuten mee tot hij bruin en zacht is.",
+"Laat de kapucijners uitlekken en warm ze op in een pannetje.",
+"Serveer de kapucijners met de spek en ui erover en de aardappelen ernaast. Lekker met een augurk of wat piccalilly."]),
 }
 
 # Lidl picks (prices via boodschaapje.nl in the checkjebon file). Merged into ING picks below.
@@ -367,4 +536,16 @@ IMG={
 "license": "CC0",
 "url": "https://commons.wikimedia.org/wiki/File:Lal_Masoor_Dal_and_Palak.JPG"
 }
+}
+
+# Allergens per ingredient (EU list, Dutch names), based on the usual recipe of the product.
+# Brands differ, so the site always says: check the label. When unsure, we list the allergen.
+ALLERGENS={
+"boter":["melk"],"melk":["melk"],"parmigiano":["melk"],"geraspte kaas":["melk"],"creme fraiche":["melk"],
+"eieren":["ei"],"spaghetti":["gluten"],"macaroni":["gluten"],"penne":["gluten"],"couscous":["gluten"],
+"lasagne":["gluten","ei"],"mie":["gluten","ei"],"bloem":["gluten"],"stokbrood":["gluten"],"wraps":["gluten"],
+"soepballetjes":["gluten"],"slavink":["gluten"],"ketjap":["soja","gluten"],"satesaus":["pinda","soja"],
+"pesto":["melk","noten"],"zalmfilet":["vis"],"kibbeling":["vis","gluten"],"vissticks":["vis","gluten"],
+"knolselderij":["selderij"],"soepgroente":["selderij"],"bouillon":["selderij"],"kerrie":["mosterd","selderij"],
+"rookworst":["mosterd"],
 }
