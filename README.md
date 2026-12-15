@@ -30,3 +30,4 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 - Fonts (Fraunces for headings, Atkinson Hyperlegible for text; SIL Open Font License) are served from `site/fonts/`, so no visitor data goes to Google.
 - Photos in `site/img/` are restyled versions (round plate on a cream tile, warm colour) of the Wikimedia Commons photos credited in `IMG`; the site marks them "bewerkt".
 - `VEG`, `FISH`, `MEAT`, `PLANT` in `foodie_data.py` list which ingredient ids count as vegetables and protein types, for the veg grams and the balance check.
+- `price_drop.py` finds last week's `data.json` in git history (price date at least 6 days older) and lists dinners whose organic price per portion dropped by 3% and at least €0,05, for the "Goedkoper dan vorige week" section. Needs the git history, so build from a git clone.
