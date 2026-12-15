@@ -434,7 +434,7 @@ function showDish(x){
   {const f=document.getElementById('dfig');if(x.img){f.hidden=false;const im=document.getElementById('dimg');im.src=x.img.file;im.alt=x.name;document.getElementById('dcred').innerHTML=`${T.photo}: ${esc(x.img.author)}, <a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>, via Wikimedia Commons`}else f.hidden=true}
   document.getElementById('dmin').textContent=x.min?tr('dmin',{min:x.min}):'';
   {const ex=(x.extras||'').split('\n').map(s=>s.trim()).filter(Boolean);document.getElementById('dext').hidden=!ex.length;document.getElementById('dextl').innerHTML=ex.map(s=>`<li>${esc(s)}</li>`).join('')}
-  document.getElementById('dsteps').innerHTML=(x.steps||[]).map(s=>`<li>${esc(s)}</li>`).join('');
+  document.getElementById('dsteps').innerHTML=(x.steps||[]).map(s=>`<li>${esc(x.user?s.replace(/^\d+\s*[.)]\s*/,''):s)}</li>`).join('');
   document.getElementById('slide').value=0;dish();window.scrollTo(0,0);
 }
 const UUID=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
@@ -551,7 +551,7 @@ document.getElementById('rform').addEventListener('submit',async e=>{
   if(!title||!lines.length){m.textContent=T.f_err;return}
   const mn=document.getElementById('rf-min').value;
   const row={title,blurb:document.getElementById('rf-blurb').value.trim().slice(0,300),minutes:mn===''?null:Math.max(0,Math.min(1440,Math.round(+mn))),lines,
-    extras:document.getElementById('rf-extras').value.trim().slice(0,1000),steps:document.getElementById('rf-steps').value.split('\n').map(s=>s.trim()).filter(Boolean).slice(0,30),
+    extras:document.getElementById('rf-extras').value.trim().slice(0,1000),steps:document.getElementById('rf-steps').value.split('\n').map(s=>s.trim().replace(/^\d+\s*[.)]\s*/,'')).filter(Boolean).slice(0,30),
     visibility:document.getElementById('rf-vis').value==='link'?'link':'private',lang:D.lang,updated_at:new Date().toISOString()};
   const q=editing?SBc.from('recipes').update(row).eq('id',editing):SBc.from('recipes').insert(row);
   const {error}=await q;if(error){m.textContent=T.save_err;return}
