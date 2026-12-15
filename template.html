@@ -276,6 +276,10 @@ h2{font-size:clamp(26px,2.6vw,36px)}
 .dcard .dpr s{color:var(--soft);font-size:14px;margin-left:8px}
 .dcard .ph span{font-size:18px}
 .dcard .meta{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gap{font-size:14px;font-weight:700;color:var(--kale);background:var(--leaf-bg);border-radius:10px;padding:5px 9px;margin-top:6px}
+.gap.win{background:var(--leaf);color:#fff}
+.gap.wider{background:var(--peach);color:#5A2A12}
+.gap small{font-weight:400;font-size:13px;display:block}
 .dcard .pct{position:absolute;top:10px;left:10px;background:var(--carrot);color:#fff;border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700}
 @media(max-width:600px){.numrow{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.numrow b{font-size:24px}.numrow span{font-size:13px}.droprow{grid-auto-columns:62%}.numrow li:last-child{grid-column:1/-1}}
 </style>
@@ -534,10 +538,17 @@ function nums(){
   const items=[[D.dinners.length,T.nums_dinners],[SK.length,T.nums_shops],[prod.size,T.nums_products],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),T.nums_date]];
   document.getElementById('nums').innerHTML=items.map(([n,l])=>`<li><b>${typeof n==='number'?n.toLocaleString(T.locale):esc(n)}</b><span>${esc(l)}</span></li>`).join('');
 }
+function gapLine(d){
+  if(d.gap_now==null)return '';
+  const g=d.gap_now,w=d.gap_was,cls=g<=0?'win':g<w-0.005?'closer':g>w+0.005?'wider':'same';
+  const txt=g<=0?tr('gap_win',{x:eur(-g)}):tr('gap_extra',{x:eur(g)});
+  const trend=g<=0||cls==='same'?'':cls==='closer'?tr('gap_closer',{x:eur(w)}):tr('gap_wider',{x:eur(w)});
+  return `<span class="gap ${cls}">${txt}${trend?` <small>${trend}</small>`:''}</span>`;
+}
 function drops(){
   const r=D.drop||{list:[]},n=st.pers,list=(r.list||[]).map(d=>[d,byId(d.id)]).filter(([d,x])=>x);
   document.getElementById('droplead').textContent=!r.prev?tr('drop_wait',{date:r.next_txt}):list.length?tr('drop_p',{date:r.prev_txt}):tr('drop_none',{date:r.next_txt});
-  document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${Math.round((1-d.now/d.was)*100)}%</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]} · ${tr('reg_from',{price:eur(cheapest(x))})}</span></div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${st.week.includes(x.id)}">${st.week.includes(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
+  document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${Math.round((1-d.now/d.was)*100)}%</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span>${gapLine(d)}</div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${st.week.includes(x.id)}">${st.week.includes(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
 }
 function ticker(){
   const a=[...D.dinners].filter(x=>bioBest(x).share>=0.9).sort((a,b)=>bioBest(a).cost-bioBest(b).cost).slice(0,10);

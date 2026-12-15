@@ -34,6 +34,19 @@ def _full_bio(data,dish,shop):
         if s.get('b'): bio+=g
     return cost,(bio/tot if tot else 0)
 
+def _cheap_reg(data,dish,shops):
+    """lowest regular cost per portion over all shops (organic only where no regular exists)"""
+    best=None
+    for k in shops:
+        cost=0
+        for iid,g in dish['lines']:
+            s=(data['ing'].get(iid) or {}).get(k)
+            p=s and (s.get('r') or s.get('b'))
+            if not p or not p.get('g'): cost=None;break
+            cost+=p['p']/p['g']*g
+        if cost is not None and (best is None or cost<best): best=cost
+    return best
+
 def best_shop(data,dish,shops):
     opts=[(k,_full_bio(data,dish,k)) for k in shops]
     opts=[(k,v) for k,v in opts if v]
@@ -53,8 +66,10 @@ def drops(cur,shops,min_pct=3,min_eur=0.05):
         now=_full_bio(cur,x,k); was=_full_bio(prev,x,k)
         if not now or not was: continue
         diff=was[0]-now[0]
-        if diff>=min_eur and diff/was[0]*100>=min_pct:
-            out['list'].append({'id':x['id'],'was':round(was[0],2),'now':round(now[0],2),'shop':k})
+        rn=_cheap_reg(cur,x,shops); rw=_cheap_reg(prev,x,shops)
+        if diff>=min_eur and diff/was[0]*100>=min_pct and rn and rw:
+            out['list'].append({'id':x['id'],'was':round(was[0],2),'now':round(now[0],2),'shop':k,
+                'gap_was':round(was[0]-rw,2),'gap_now':round(now[0]-rn,2)})
     out['list'].sort(key=lambda r:(r['now']-r['was'])/r['was'])
     out['list']=out['list'][:8]
     return out
