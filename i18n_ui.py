@@ -303,5 +303,7 @@ UI.update({
 "drop_p":_t("Biologische prijs per persoon, vergeleken met de prijzen van {date}.","Bio-Preis pro Person, verglichen mit den Preisen vom {date}.","Organic price per person, compared with the prices of {date}.","Prix bio par personne, comparé aux prix du {date}."),
 "drop_wait":_t("Elke zaterdag halen we nieuwe prijzen op. Vanaf {date} zie je hier welke gerechten goedkoper zijn geworden.","Jeden Samstag holen wir neue Preise. Ab dem {date} siehst du hier, welche Gerichte günstiger geworden sind.","We fetch new prices every Saturday. From {date} you'll see here which dinners got cheaper.","Chaque samedi, nous récupérons de nouveaux prix. À partir du {date}, vous verrez ici quels plats sont devenus moins chers."),
 "drop_none":_t("Deze week is geen gerecht goedkoper geworden. Volgende update: {date}.","Diese Woche ist kein Gericht günstiger geworden. Nächstes Update: {date}.","No dinner got cheaper this week. Next update: {date}.","Aucun plat n'est moins cher cette semaine. Prochaine mise à jour : {date}."),
+"drop_add":_t("+ Mijn week","+ Meine Woche","+ My week","+ Ma semaine"),
+"drop_in":_t("✓ In mijn week","✓ In meiner Woche","✓ In my week","✓ Dans ma semaine"),
 "drop_was":_t("was","vorher","was","avant"),
 })

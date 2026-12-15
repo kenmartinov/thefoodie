@@ -264,7 +264,10 @@ h2{font-size:clamp(26px,2.6vw,36px)}
 .drop{padding-bottom:8px}
 .droprow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:16px;overflow-x:auto;padding:18px 2px 14px;scroll-snap-type:x mandatory}
 .droprow:empty{display:none}
-.dcard{position:relative;scroll-snap-align:start;background:var(--card);border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:var(--shadow);display:flex;flex-direction:column;border:2px solid transparent}
+.dw{display:flex;flex-direction:column;gap:8px;scroll-snap-align:start}
+.dw .dcard{flex:1}
+.dadd[aria-pressed=true]{background:var(--leaf-bg);color:var(--leaf)}
+.dcard{position:relative;background:var(--card);border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:var(--shadow);display:flex;flex-direction:column;border:2px solid transparent}
 .dcard:hover,.dcard:focus-visible{border-color:var(--leaf)}
 .dcard img,.dcard .ph{width:100%;height:auto;flex:none;aspect-ratio:4/3;object-fit:contain;background:#E9DEC9;display:flex}
 .dcard .b{padding:10px 14px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
@@ -272,6 +275,7 @@ h2{font-size:clamp(26px,2.6vw,36px)}
 .dcard .dpr b{font:700 22px Fraunces,Georgia,serif;color:var(--leaf)}
 .dcard .dpr s{color:var(--soft);font-size:14px;margin-left:8px}
 .dcard .ph span{font-size:18px}
+.dcard .meta{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .dcard .pct{position:absolute;top:10px;left:10px;background:var(--carrot);color:#fff;border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700}
 @media(max-width:600px){.numrow{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.numrow b{font-size:24px}.numrow span{font-size:13px}.droprow{grid-auto-columns:62%}.numrow li:last-child{grid-column:1/-1}}
 </style>
@@ -533,7 +537,7 @@ function nums(){
 function drops(){
   const r=D.drop||{list:[]},n=st.pers,list=(r.list||[]).map(d=>[d,byId(d.id)]).filter(([d,x])=>x);
   document.getElementById('droplead').textContent=!r.prev?tr('drop_wait',{date:r.next_txt}):list.length?tr('drop_p',{date:r.prev_txt}):tr('drop_none',{date:r.next_txt});
-  document.getElementById('drops').innerHTML=list.map(([d,x])=>`<a class="dcard" href="#${x.id}"><span class="pct">−${Math.round((1-d.now/d.was)*100)}%</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span></div></a>`).join('');
+  document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${Math.round((1-d.now/d.was)*100)}%</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]} · ${tr('reg_from',{price:eur(cheapest(x))})}</span></div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${st.week.includes(x.id)}">${st.week.includes(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
 }
 function ticker(){
   const a=[...D.dinners].filter(x=>bioBest(x).share>=0.9).sort((a,b)=>bioBest(a).cost-bioBest(b).cost).slice(0,10);
@@ -716,6 +720,7 @@ document.getElementById('onlyfav').addEventListener('click',()=>{st.onlyfav=!st.
 document.getElementById('q').addEventListener('input',e=>{query=e.target.value;tipI=0;home()});
 document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);tipI=0;home()});
 document.querySelector('.seg2').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sortBy=b.dataset.s;home()});
+document.getElementById('drops').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const id=b.dataset.add;if(st.week.includes(id))st.week=st.week.filter(i=>i!==id);else{if(st.week.length>=7)st.week.shift();st.week.push(id)}save();drops();week()});
 document.getElementById('tipno').addEventListener('click',()=>{tipI++;document.getElementById('tipmsg').textContent='';tip()});
 document.getElementById('tipyes').addEventListener('click',()=>{const id=document.getElementById('tipcard').dataset.id,x=id&&byId(id);if(!x)return;if(!st.week.includes(id)){if(st.week.length>=7)st.week.shift();st.week.push(id);save()}document.getElementById('tipmsg').textContent=tr('tip_added',{name:x.name});tipI++;tip();week()});
 document.getElementById('wauto').addEventListener('click',autoWeek);
