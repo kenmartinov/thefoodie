@@ -98,6 +98,11 @@ button{cursor:pointer}
 .tots{background:var(--card);border-radius:22px;padding:22px 26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:20px;align-items:center;margin-top:18px}
 .tots b{display:block;font:700 36px Fraunces,Georgia,serif;white-space:nowrap}
 .tots b.g{color:var(--leaf)}
+.wsel{width:auto;max-width:14em}
+.wtips{display:grid;gap:10px;margin-top:14px}.wtip{background:var(--card);border-radius:16px;padding:12px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.wbask{background:var(--card);border-radius:22px;padding:16px 22px;margin-top:14px}.wbask summary{font-weight:700;cursor:pointer;font-size:18px}
+.wshop{margin-top:14px}.wshop h4{margin:0 0 6px;font-size:17px;display:flex;justify-content:space-between}.wrow{display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:4px 10px;padding:7px 0;border-top:1px solid var(--line);align-items:baseline}.wrow small{grid-column:2/4;color:var(--muted,#666)}
+.wtog{display:flex;gap:8px;align-items:center;margin-top:12px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
 .box{background:var(--card);border-radius:28px;padding:clamp(24px,3vw,40px);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
 .box.dark{background:var(--kale);color:#fff}.box.dark .eyebrow{color:#A8D5B0}
@@ -257,9 +262,11 @@ footer p{margin:4px 0;opacity:.9}
 
 <section class="band week" id="week"><div class="wrap">
 <div class="headrow"><div><p class="eyebrow">{{week_eyebrow}}</p><h2>{{week_h}}</h2><p class="lead" style="margin:0">{{week_p}}</p></div>
-<div class="row"><button class="btn" id="wauto" type="button">{{week_auto}}</button><button class="btn o" id="wclear" type="button">{{week_clear}}</button></div></div>
+<div class="row"><label class="meta" for="wshop">{{week_shop}}</label><select class="inp wsel" id="wshop"></select><button class="btn" id="wauto" type="button">{{week_auto}}</button><button class="btn o" id="wclear" type="button">{{week_clear}}</button></div></div>
 <div class="wgrid" id="wgrid"></div>
 <div class="tots" id="wtots"></div>
+<div id="wtips" class="wtips"></div>
+<details class="wbask" id="wbask"><summary>{{w_list_h}}</summary><div id="wlist"></div></details>
 <p class="meta" id="wmsg" aria-live="polite"></p>
 </div></section>
 
@@ -396,15 +403,15 @@ const frac=n=>{const w=Math.floor(n),r=n-w,f=r<0.125?'':r<0.375?'¼':r<0.625?'½
 function natural(id,g){const u=U[id]||{};for(const k of ['st','teen','blik','pot','bos']){if(!u[k])continue;const n=g/u[k];if(n>=0.2&&n<=60){const q=Math.round(n*4)/4||0.25;return '≈ '+frac(q)+' '+ulab(k,q)}}return ''}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-let st={pers:2,shop:'ah',fav:[],no:[],onlyfav:false,week:[]};
-try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))st.week=s.week.slice(0,7)}catch(e){}
+let st={pers:2,shop:'ah',fav:[],no:[],onlyfav:false,week:[],wshop:'mix',wstock:true};
+try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))st.week=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.wstock===false)st.wstock=false}catch(e){}
 const ALG=['gluten','melk','ei','vis','schaaldieren','pinda','noten','sesam','soja','selderij','mosterd'];
 const algOf=x=>[...new Set(x.lines.flatMap(([id])=>D.ing[id].al||[]))];
 const ok=x=>!st.no.some(a=>algOf(x).includes(a));
 const isFav=x=>st.fav.includes(x.id);
 const toggleFav=x=>{st.fav=isFav(x)?st.fav.filter(i=>i!==x.id):[...st.fav,x.id];save()};
 let SBc=null,SBu=null,pushT=0;
-const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,week:st.week}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
+const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,week:st.week,wshop:st.wshop,wstock:st.wstock}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
 
 /* cost model: per line, regular and organic cost for one portion at one shop */
 function lines(dish,shop){
@@ -474,28 +481,67 @@ function extras(){
 }
 /* my week */
 const byId=id=>D.dinners.find(z=>z.id===id);
+/* which shop and which organic swaps a dinner uses in my week: best organic mix over all shops, or one shop (as organic as that shop allows) */
+function wc(x){if(!SK.includes(st.wshop))return bioBest(x);const s=last(P[x.id][st.wshop].steps);return {shop:st.wshop,cost:s.cost,share:s.share,on:s.on}}
+/* staples most kitchens already have; shown apart and not counted unless the user asks */
+const STOCK=new Set(['olijfolie','zonnebloemolie','bloem','suiker','kerrie','paprikapoeder','komijn','italiaanse kruiden','kaneel','tacokruiden','ketjap','sojasaus','sambal','mosterd','mayonaise','ketchup','azijn','bouillon','kippenbouillon','runderbouillon','maizena','paneermeel','honing','stroop','sesamzaad']);
+/* basket: whole packs to buy for a list of dinners, per shop; leftovers = what is left of the last pack */
+function basket(ids){
+  const n=st.pers,m=new Map();
+  for(const x of ids.map(byId).filter(Boolean)){const c=wc(x);for(const l of P[x.id][c.shop].L){const useB=c.on.has(l.id)||l.base,pr=useB?l.bio:l.reg;if(!pr||!pr.g)continue;const k=l.id+'|'+c.shop+'|'+useB;const e=m.get(k)||{id:l.id,name:l.name,g:0,shop:c.shop,pr,bio:useB,stock:STOCK.has(l.id),uses:[]};e.g+=l.g*n;if(!e.uses.includes(x.id))e.uses.push(x.id);m.set(k,e)}}
+  let tot=0,left=0,stock=0;
+  for(const e of m.values()){e.packs=Math.max(1,Math.ceil(e.g/e.pr.g-0.05));e.cost=e.packs*e.pr.p;e.left=Math.max(0,e.packs*e.pr.g-e.g);e.leftV=e.left/e.pr.g*e.pr.p;if(e.stock&&st.wstock)stock+=e.cost;else{tot+=e.cost;left+=e.leftV}}
+  return {items:[...m.values()],tot,left,stock};
+}
+const wscore=x=>wc(x).cost*st.pers-vegG(x)/250*st.pers;
+/* make me a week: 5 dinners, varied protein, each next pick the one that adds least to the checkout (so open packs get used up) */
 function autoWeek(){
-  const c=D.dinners.filter(ok).sort((a,b)=>(bioBest(a).cost-vegG(a)/250)-(bioBest(b).cost-vegG(b)/250));
+  const c=D.dinners.filter(ok).sort((a,b)=>wscore(a)-wscore(b)).slice(0,30);
   const w=[],cnt={};
-  for(const pass of [2,9])for(const x of c){if(w.length>=5)break;const p=protOf(x)||'none';if(w.includes(x.id)||(cnt[p]||0)>=pass)continue;w.push(x.id);cnt[p]=(cnt[p]||0)+1}
+  for(const pass of [2,9]){while(w.length<5){const now=basket(w).tot;let best=null,bs=1e9;
+    for(const x of c){const p=protOf(x)||'none';if(w.includes(x.id)||(cnt[p]||0)>=pass)continue;const s=basket([...w,x.id]).tot-now-vegG(x)/250*st.pers;if(s<bs){bs=s;best=x}}
+    if(!best)break;w.push(best.id);const p=protOf(best)||'none';cnt[p]=(cnt[p]||0)+1}}
   st.week=w;save();week();
 }
 function swap(i){
-  const cur=byId(st.week[i]),c=D.dinners.filter(ok).filter(x=>!st.week.includes(x.id)).sort((a,b)=>(bioBest(a).cost-vegG(a)/250)-(bioBest(b).cost-vegG(b)/250));
-  const same=c.filter(x=>protOf(x)!==protOf(cur));const nx=(same.length?same:c)[(st.swapN=(st.swapN||0)+1)%Math.min(6,(same.length?same:c).length||1)];
+  const cur=byId(st.week[i]),rest=st.week.filter((_,j)=>j!==i),now=basket(rest).tot;
+  const c=D.dinners.filter(ok).filter(x=>!st.week.includes(x.id)).map(x=>[x,basket([...rest,x.id]).tot-now-vegG(x)/250*st.pers]).sort((a,b)=>a[1]-b[1]).map(a=>a[0]);
+  const same=c.filter(x=>protOf(x)!==protOf(cur));const pool=(same.length?same:c).slice(0,6);const nx=pool[(st.swapN=(st.swapN||0)+1)%(pool.length||1)];
   if(nx){st.week[i]=nx.id;save();week()}
 }
+/* leftover tips: a dinner not in the week that uses what is left of an opened pack */
+const NOTIP=new Set(['boter','knoflook','melk','uien','tomatenpuree']);
+function wtips(B){
+  if(st.week.length>=7)return [];
+  const out=[],seen=new Set();
+  for(const e of B.items.filter(e=>!e.stock&&!NOTIP.has(e.id)&&e.left>=e.pr.g*0.25&&e.leftV>=0.4).sort((a,b)=>b.leftV-a.leftV)){
+    const x=D.dinners.filter(ok).filter(x=>!st.week.includes(x.id)&&!seen.has(x.id)&&x.lines.some(([id])=>id===e.id)).sort((a,b)=>wscore(a)-wscore(b))[0];
+    if(!x)continue;seen.add(x.id);out.push({e,x});if(out.length>=3)break}
+  return out;
+}
+const gtxt=g=>g>=1000?(Math.round(g/100)/10).toLocaleString(T.locale)+' kg':Math.round(g)+' g';
 function week(){
   const n=st.pers,ws=st.week.map(byId).filter(Boolean),days=T.days.split('|');
-  document.getElementById('wgrid').innerHTML=ws.length?ws.map((x,i)=>{const v=vegG(x);return `<div class="wcard">${img(x,'')}<div class="b"><span class="d">${days[i%7]}</span><a class="n" href="#${x.id}">${esc(x.name)}</a><div class="vg"><span>${v} g ${T.veg_word.toLowerCase()}</span><span>≈ ${kcalOf(x)} kcal</span></div><div class="vbar"><i class="${v<200?'lo':''}" style="width:${Math.min(100,v/2.5)}%"></i></div><div class="row"><span><b>${eur(bioBest(x).cost*n)}</b> <span class="meta">${tr('for_n',{n})}</span></span><span class="row" style="gap:6px"><button class="small" data-w="swap" data-i="${i}">${T.week_swap}</button><button class="small" data-w="rm" data-i="${i}" aria-label="${tr('week_rm',{name:esc(x.name)})}">✕</button></span></div></div></div>`}).join(''):`<p class="meta">${T.week_empty}</p>`;
-  const t=document.getElementById('wtots');t.hidden=!ws.length;if(!ws.length)return;
-  const tot=ws.reduce((a,x)=>a+bioBest(x).cost*n,0),vg=Math.round(ws.reduce((a,x)=>a+vegG(x),0)/ws.length),kc=Math.round(ws.reduce((a,x)=>a+kcalOf(x),0)/ws.length/10)*10;
-  t.innerHTML=`<div><span class="meta">${tr('w_total',{persons:per(n)})}</span><b>${eur(tot)}</b></div><div><span class="meta">${T.w_veg}</span><b class="g">${vg} g</b></div><div><span class="meta">${T.w_kcal}</span><b>≈ ${kc} kcal</b></div><div class="stack2" style="margin:0"><button class="btn" id="wcopy" type="button">${T.w_list}</button>${AFF.picnic?`<a class="btn o" href="${esc(AFF.picnic)}" rel="sponsored noopener">${T.order_picnic}</a>`:`<button class="btn o" disabled>${T.order_picnic} · ${T.soon}</button>`}</div>`;
+  const sel=document.getElementById('wshop');sel.innerHTML=`<option value="mix">${T.week_mix}</option>`+SK.map(k=>`<option value="${k}"${st.wshop===k?' selected':''}>${SH[k]}</option>`).join('');
+  document.getElementById('wgrid').innerHTML=ws.length?ws.map((x,i)=>{const v=vegG(x),c=wc(x);return `<div class="wcard">${img(x,'')}<div class="b"><span class="d">${days[i%7]}</span><a class="n" href="#${x.id}">${esc(x.name)}</a><div class="vg"><span>${v} g ${T.veg_word.toLowerCase()}</span><span>≈ ${kcalOf(x)} kcal</span></div><div class="vbar"><i class="${v<200?'lo':''}" style="width:${Math.min(100,v/2.5)}%"></i></div><div class="row"><span><b>${eur(c.cost*n)}</b> <span class="meta">${tr('for_n',{n})} · ${SHORT[c.shop]}${c.share>0.004?' · '+Math.round(c.share*100)+'% '+T.bio:''}</span></span><span class="row" style="gap:6px"><button class="small" data-w="swap" data-i="${i}">${T.week_swap}</button><button class="small" data-w="rm" data-i="${i}" aria-label="${tr('week_rm',{name:esc(x.name)})}">✕</button></span></div></div></div>`}).join(''):`<p class="meta">${T.week_empty}</p>`;
+  const t=document.getElementById('wtots'),bk=document.getElementById('wbask'),tp=document.getElementById('wtips');
+  t.hidden=bk.hidden=!ws.length;if(!ws.length){tp.innerHTML='';return}
+  const B=basket(st.week),vg=Math.round(ws.reduce((a,x)=>a+vegG(x),0)/ws.length),kc=Math.round(ws.reduce((a,x)=>a+kcalOf(x),0)/ws.length/10)*10;
+  const plate=ws.reduce((a,x)=>a+wc(x).cost*n,0);
+  t.innerHTML=`<div><span class="meta">${T.w_checkout}</span><b>${eur(B.tot)}</b><span class="meta">${tr('w_checkout_p',{persons:per(n),plate:eur(plate)})}</span></div><div><span class="meta">${T.w_veg}</span><b class="g">${vg} g</b></div><div><span class="meta">${T.w_kcal}</span><b>≈ ${kc} kcal</b></div><div class="stack2" style="margin:0"><button class="btn" id="wcopy" type="button">${T.w_list}</button>${AFF.picnic?`<a class="btn o" href="${esc(AFF.picnic)}" rel="sponsored noopener">${T.order_picnic}</a>`:`<button class="btn o" disabled>${T.order_picnic} · ${T.soon}</button>`}</div>`;
+  tp.innerHTML=wtips(B).map(({e,x})=>`<div class="wtip"><span>${tr('w_tip',{amount:gtxt(e.left),name:esc(e.name.toLowerCase()),dish:`<a href="#${x.id}">${esc(x.name)}</a>`})}</span><button class="small" data-w="add" data-id="${x.id}">${T.w_add}</button></div>`).join('');
+  const shops=[...new Set(B.items.map(e=>e.shop))];
+  const row=e=>`<div class="wrow"><b>${e.packs}×</b><span>${esc(e.pr.n)}${e.bio?' <span class="pill g">'+T.bio+'</span>':''}</span><b>${ap(shaky(e.pr,e.shop),eur(e.cost))}</b><small>${esc(e.name)} · ${tr('w_need',{need:gtxt(e.g),pack:gtxt(e.pr.g)})}${e.left>=e.pr.g*0.25?' · '+tr('w_left',{amount:gtxt(e.left)}):''}</small></div>`;
+  const items=B.items.filter(e=>!e.stock),st0=B.items.filter(e=>e.stock);
+  document.getElementById('wlist').innerHTML=shops.map(s=>{const a=items.filter(e=>e.shop===s).sort((a,b)=>a.name.localeCompare(b.name,T.locale));return a.length?`<div class="wshop"><h4><span>${SH[s]}</span><span>${eur(a.reduce((v,e)=>v+e.cost,0))}</span></h4>${a.map(row).join('')}</div>`:''}).join('')
+    +(st0.length?`<div class="wshop"><h4><span>${T.w_stock_h}</span><span>${st.wstock?'':eur(B.stock)}</span></h4><p class="meta" style="margin:0 0 4px">${T.w_stock_p}</p>${st0.map(row).join('')}</div>`:'')
+    +`<label class="wtog"><input type="checkbox" id="wstock"${st.wstock?'':' checked'}> ${T.w_stock_count}</label><p class="meta">${T.w_list_note}</p>`;
 }
 function weekList(){
-  const n=st.pers,m=new Map();
-  for(const x of st.week.map(byId).filter(Boolean)){const b=bioBest(x),L=P[x.id][b.shop].L;for(const l of L){const useB=b.on.has(l.id)||l.base,pr=useB?l.bio:l.reg,k=l.id+'|'+b.shop;const e=m.get(k)||{name:l.name,g:0,shop:SH[b.shop],p:pr.n,bio:useB};e.g+=l.g*n;m.set(k,e)}}
-  return tr('w_list_head',{persons:per(n)})+'\n'+[...m.values()].sort((a,b)=>a.shop.localeCompare(b.shop)||a.name.localeCompare(b.name)).map(e=>`- ${e.name}: ${Math.round(e.g)} g · ${e.shop}: ${e.p}${e.bio?' ('+T.bio+')':''}`).join('\n')+'\nthefoodie.nl';
+  const B=basket(st.week),out=[tr('w_list_head',{persons:per(st.pers)})];
+  for(const s of [...new Set(B.items.map(e=>e.shop))]){const a=B.items.filter(e=>e.shop===s&&(!e.stock||!st.wstock));if(!a.length)continue;out.push('',SH[s]+':');for(const e of a.sort((a,b)=>a.name.localeCompare(b.name,T.locale)))out.push(`- ${e.packs}× ${e.pr.n} (${gtxt(e.pr.g)})${e.bio?' · '+T.bio:''} · ${eur(e.cost)}`)}
+  const s0=B.items.filter(e=>e.stock&&st.wstock);if(s0.length)out.push('',T.w_stock_h+': '+s0.map(e=>e.name).join(', '));
+  out.push('',T.w_checkout+': '+eur(B.tot),'thefoodie.nl');return out.join('\n');
 }
 function home(){
   const sorted0=pick(),sorted=st.onlyfav?sorted0.filter(isFav):sorted0;
@@ -608,8 +654,10 @@ document.querySelector('.seg2').addEventListener('click',e=>{const b=e.target.cl
 document.getElementById('tipno').addEventListener('click',()=>{tipI++;document.getElementById('tipmsg').textContent='';tip()});
 document.getElementById('tipyes').addEventListener('click',()=>{const id=document.getElementById('tipcard').dataset.id,x=id&&byId(id);if(!x)return;if(!st.week.includes(id)){if(st.week.length>=7)st.week.shift();st.week.push(id);save()}document.getElementById('tipmsg').textContent=tr('tip_added',{name:x.name});tipI++;tip();week()});
 document.getElementById('wauto').addEventListener('click',autoWeek);
+document.getElementById('wshop').addEventListener('change',e=>{st.wshop=e.target.value;save();week()});
+document.getElementById('week').addEventListener('change',e=>{if(e.target.id==='wstock'){st.wstock=!e.target.checked;save();week()}});
 document.getElementById('wclear').addEventListener('click',()=>{st.week=[];save();week()});
-document.getElementById('week').addEventListener('click',async e=>{const b=e.target.closest('[data-w]');if(b){const i=+b.dataset.i;if(b.dataset.w==='rm'){st.week.splice(i,1);save();week()}else swap(i);return}
+document.getElementById('week').addEventListener('click',async e=>{const b=e.target.closest('[data-w]');if(b){const i=+b.dataset.i;if(b.dataset.w==='add'){if(st.week.length<7&&!st.week.includes(b.dataset.id)){st.week.push(b.dataset.id);save();week()}return}if(b.dataset.w==='rm'){st.week.splice(i,1);save();week()}else swap(i);return}
   if(e.target.id==='wcopy'){const m=document.getElementById('wmsg');try{await navigator.clipboard.writeText(weekList());m.textContent=T.copied}catch(_){m.textContent=T.copy_fail}}});
 
 const setP=v=>{st.pers=+v;document.getElementById('pers').value=v;document.getElementById('pers2').value=v;save();home();if(cur&&document.body.classList.contains('dish'))dish()};
