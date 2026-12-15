@@ -72,7 +72,9 @@ dialog h2{margin-bottom:8px}
 .stack2 input.inp{flex:none;border:1px solid var(--line)}
 .inp{font:inherit;font-size:16px;min-height:44px;border-radius:10px;border:1px solid var(--line);padding:8px 12px;background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box}
 textarea.inp{min-height:120px;resize:vertical}
-.irow{display:grid;grid-template-columns:minmax(0,1fr) 6em auto;gap:8px;align-items:center}
+.irow{display:grid;grid-template-columns:minmax(0,1fr) 5em 7.5em auto;gap:8px;align-items:center}
+@media(max-width:480px){.irow{grid-template-columns:5em minmax(0,1fr) auto;padding-bottom:10px;border-bottom:1px solid var(--line)}.irow select.inp:first-child{grid-column:1/4}}
+.nat{display:block;font-size:13px;color:var(--soft);white-space:nowrap}
 .ghost{background:var(--oat);color:var(--ink)}
 .danger{background:transparent;color:#b3261e;border:1px solid #b3261e}
 .rlist{list-style:none;padding:0;margin:16px 0;display:flex;flex-direction:column;gap:10px}
@@ -264,6 +266,7 @@ footer p{margin:4px 0;opacity:.9}
 <label class="meta" for="rf-title">{{f_title}}</label><input class="inp" id="rf-title" maxlength="120">
 <label class="meta" for="rf-blurb">{{f_blurb}}</label><input class="inp" id="rf-blurb" maxlength="300">
 <label class="meta" for="rf-min">{{f_min}}</label><input class="inp" id="rf-min" type="number" min="0" max="1440" inputmode="numeric" style="max-width:10em">
+<label class="meta" for="rf-pers">{{f_pers}}</label><select class="inp" id="rf-pers" style="max-width:10em"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option><option>12</option></select>
 <span class="meta">{{f_ing}}</span><div id="rf-lines" class="stack2" style="margin:0"></div><button type="button" class="ghost" id="rf-add" style="align-self:flex-start">{{f_add}}</button>
 <label class="meta" for="rf-extras">{{f_extras}}</label><textarea class="inp" id="rf-extras" maxlength="1000" style="min-height:70px"></textarea>
 <label class="meta" for="rf-steps">{{f_steps}}</label><textarea class="inp" id="rf-steps"></textarea>
@@ -305,6 +308,11 @@ const SK=Object.keys(SH0).filter(k=>Object.values(D.ing).some(i=>i[k]&&((i[k].r&
 const T=D.t,tr=(k,o={})=>T[k].replace(/\{(\w+)\}/g,(m,x)=>x in o?o[x]:m);
 const NF=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});const eur=v=>NF.format(v);
 const per=n=>n===1?T.person1:tr('personsN',{n});
+const U=D.units||{};
+const ulab=(u,n)=>{const [s,p]=(T['u_'+u]||u+'|'+u).split('|');return n>1?p:s};
+const frac=n=>{const w=Math.floor(n),r=n-w,f=r<0.125?'':r<0.375?'¼':r<0.625?'½':r<0.875?'¾':'';const ww=r>=0.875?w+1:w;return (ww||!f?String(ww):'')+f};
+/* about how many pieces/cloves/tins for a number of grams, or '' */
+function natural(id,g){const u=U[id]||{};for(const k of ['st','teen','blik','pot']){if(!u[k])continue;const n=g/u[k];if(n>=0.2&&n<=60){const q=Math.round(n*4)/4||0.25;return '≈ '+frac(q)+' '+ulab(k,q)}}return ''}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 let st={pers:2,shop:'ah',fav:[],no:[],onlyfav:false};
@@ -396,7 +404,7 @@ function dish(){
     const useB=s.on.has(l.id)||l.base,pr=useB?l.bio:l.reg,c=useB?l.bc:l.rc;
     const nm=pr.u?`<a href="${esc(pr.u)}" rel="noopener">${esc(pr.n)}</a>`:esc(pr.n);
     const u=shaky(pr,st.shop);
-    return `<tr${u?' class="unc"':''}><td><b>${esc(l.name)}</b>${useB?` <span class="bio">${T.bio}</span>`:''}<br><span class="prod">${nm}${pr.note?` (${esc(pr.note)})`:''}${pr.stale?T.stale:''}${pr.est?tr('est',{shop:SH[st.shop],other:SH[pr.est]}):''}</span></td><td class="num">${Math.round(l.g*n)}</td><td class="num">${ap(u,eur(c*n))}</td></tr>`}).join('');
+    return `<tr${u?' class="unc"':''}><td><b>${esc(l.name)}</b>${useB?` <span class="bio">${T.bio}</span>`:''}<br><span class="prod">${nm}${pr.note?` (${esc(pr.note)})`:''}${pr.stale?T.stale:''}${pr.est?tr('est',{shop:SH[st.shop],other:SH[pr.est]}):''}</span></td><td class="num">${Math.round(l.g*n)} g${natural(l.id,l.g*n)?`<span class="nat">${natural(l.id,l.g*n)}</span>`:''}</td><td class="num">${ap(u,eur(c*n))}</td></tr>`}).join('');
 }
 const AFF=D.aff||{};
 function orderUI(){
@@ -406,7 +414,7 @@ function orderUI(){
 }
 function listText(){
   const p=P[cur.id][st.shop],s=p.steps[+document.getElementById('slide').value],n=st.pers;
-  return tr('list_head',{name:cur.name,n,shop:SH[st.shop]})+'\n'+p.L.map(l=>{const b=s.on.has(l.id)||l.base,pr=b?l.bio:l.reg;return `- ${l.name}: ${Math.round(l.g*n)} g (${pr.n})`}).join('\n')+`\nthefoodie.nl`;
+  return tr('list_head',{name:cur.name,n,shop:SH[st.shop]})+'\n'+p.L.map(l=>{const b=s.on.has(l.id)||l.base,pr=b?l.bio:l.reg;const na=natural(l.id,l.g*n);return `- ${l.name}: ${Math.round(l.g*n)} g${na?' ('+na.replace('≈ ','')+')':''} · ${pr.n}`}).join('\n')+`\nthefoodie.nl`;
 }
 document.getElementById('copy').addEventListener('click',async()=>{
   const m=document.getElementById('copied');
@@ -523,9 +531,13 @@ document.getElementById('dlg-del').addEventListener('click',async()=>{
 /* ---------- my recipes ---------- */
 const ingSorted=Object.entries(D.ing).sort((a,b)=>a[1].name.localeCompare(b[1].name,T.locale));
 let editing=null;
-function lineRow(id='',g=''){
+function unitOpts(id,sel){const u=U[id]||{};return ['g',...Object.keys(u)].map(k=>`<option value="${k}"${k===sel?' selected':''}>${esc(ulab(k,2))}</option>`).join('')}
+function lineRow(id='',qty='',unit=''){
   const d=document.createElement('div');d.className='irow';
-  d.innerHTML=`<select class="inp" aria-label="${esc(T.f_pick)}"><option value="">${esc(T.f_pick)}</option>${ingSorted.map(([k,v])=>`<option value="${esc(k)}"${k===id?' selected':''}>${esc(v.name)}</option>`).join('')}</select><input class="inp" type="number" min="1" max="5000" inputmode="numeric" placeholder="g" aria-label="${esc(T.th_g)}" value="${g}"><button type="button" class="ghost" aria-label="${esc(T.remove)}">✕</button>`;
+  const def=id&&!unit?(Object.keys(U[id]||{})[0]||'g'):(unit||'g');
+  d.innerHTML=`<select class="inp" aria-label="${esc(T.f_pick)}"><option value="">${esc(T.f_pick)}</option>${ingSorted.map(([k,v])=>`<option value="${esc(k)}"${k===id?' selected':''}>${esc(v.name)}</option>`).join('')}</select><input class="inp" type="number" min="0" max="5000" step="any" inputmode="decimal" aria-label="${esc(T.f_qty)}" value="${qty}"><select class="inp" aria-label="${esc(T.f_unit)}">${unitOpts(id,def)}</select><button type="button" class="ghost" aria-label="${esc(T.remove)}">✕</button>`;
+  const [is,,us]=d.querySelectorAll('select,input');
+  is.addEventListener('change',()=>{us.innerHTML=unitOpts(is.value,Object.keys(U[is.value]||{})[0]||'g')});
   d.querySelector('button').addEventListener('click',()=>d.remove());
   return d;
 }
@@ -537,13 +549,18 @@ function openForm(r){
   document.getElementById('rf-min').value=r&&r.minutes!=null?r.minutes:'';document.getElementById('rf-extras').value=r?r.extras:'';
   document.getElementById('rf-steps').value=r?(r.steps||[]).join('\n'):'';document.getElementById('rf-vis').value=r?r.visibility:'private';
   const L=document.getElementById('rf-lines');L.innerHTML='';
-  for(const [id,g] of (r&&r.lines&&r.lines.length?r.lines:[['',''],['',''],['','']]))L.append(lineRow(id,g));
+  const ls=r&&r.lines&&r.lines.length?r.lines:null,pp=ls&&ls[0][4]?ls[0][4]:(ls?1:2);
+  document.getElementById('rf-pers').value=String(pp);
+  if(!document.getElementById('rf-pers').value)document.getElementById('rf-pers').value='2';
+  for(const l of (ls||[['',''],['',''],['','']]))L.append(l[3]?lineRow(l[0],l[2],l[3]):lineRow(l[0],l[1]===''?'':Math.round(l[1]*pp),'g'));
   document.getElementById('rf-msg').textContent='';document.getElementById('rf-title').focus();
 }
 document.getElementById('rform').addEventListener('submit',async e=>{
   e.preventDefault();const m=document.getElementById('rf-msg');
   const title=document.getElementById('rf-title').value.trim();
-  const lines=[...document.querySelectorAll('#rf-lines .irow')].map(d=>[d.querySelector('select').value,Math.round(+d.querySelector('input').value)]).filter(([i,g])=>D.ing[i]&&g>0&&g<=5000).slice(0,40);
+  const pers=Math.max(1,+document.getElementById('rf-pers').value||1);
+  const lines=[...document.querySelectorAll('#rf-lines .irow')].map(d=>{const [is,qi,us]=d.querySelectorAll('select,input');const id=is.value,q=+String(qi.value).replace(',','.'),u=us.value;
+    const per1=u==='g'?1:((U[id]||{})[u]||0);const g=Math.round(q*per1/pers*10)/10;return [id,g,q,u,pers]}).filter(([i,g])=>D.ing[i]&&g>0&&g<=5000).slice(0,40);
   if(!title||!lines.length){m.textContent=T.f_err;return}
   const mn=document.getElementById('rf-min').value;
   const row={title,blurb:document.getElementById('rf-blurb').value.trim().slice(0,300),minutes:mn===''?null:Math.max(0,Math.min(1440,Math.round(+mn))),lines,

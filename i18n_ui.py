@@ -189,3 +189,19 @@ UI.update({
 })
 
 UI["privacy_anon"]={"nl":"<p>thefoodie.nl is een klein, onafhankelijk project. Contact: {contact}.</p>","de":"<p>thefoodie.nl ist ein kleines, unabhängiges Projekt. Kontakt: {contact}.</p>","en":"<p>thefoodie.nl is a small, independent project. Contact: {contact}.</p>","fr":"<p>thefoodie.nl est un petit projet indépendant. Contact : {contact}.</p>"}
+UI.update({
+"u_g":{"nl":"g|g","de":"g|g","en":"g|g","fr":"g|g"},
+"u_ml":{"nl":"ml|ml","de":"ml|ml","en":"ml|ml","fr":"ml|ml"},
+"u_st":{"nl":"stuk|stuks","de":"Stück|Stück","en":"piece|pieces","fr":"pièce|pièces"},
+"u_teen":{"nl":"teentje|teentjes","de":"Zehe|Zehen","en":"clove|cloves","fr":"gousse|gousses"},
+"u_el":{"nl":"eetlepel|eetlepels","de":"EL|EL","en":"tbsp|tbsp","fr":"c. à soupe|c. à soupe"},
+"u_tl":{"nl":"theelepel|theelepels","de":"TL|TL","en":"tsp|tsp","fr":"c. à café|c. à café"},
+"u_blik":{"nl":"blik|blikken","de":"Dose|Dosen","en":"tin|tins","fr":"boîte|boîtes"},
+"u_pot":{"nl":"pot|potten","de":"Glas|Gläser","en":"jar|jars","fr":"bocal|bocaux"},
+"f_pers":{"nl":"Voor hoeveel personen?","de":"Für wie viele Personen?","en":"For how many people?","fr":"Pour combien de personnes ?"},
+"f_ing":{"nl":"Ingrediënten voor het hele recept","de":"Zutaten für das ganze Rezept","en":"Ingredients for the whole recipe","fr":"Ingrédients pour toute la recette"},
+"f_qty":{"nl":"Hoeveel","de":"Menge","en":"Amount","fr":"Quantité"},
+"f_unit":{"nl":"Eenheid","de":"Einheit","en":"Unit","fr":"Unité"},
+"f_err":{"nl":"Geef je recept een naam en minstens één ingrediënt met een hoeveelheid.","de":"Gib deinem Rezept einen Namen und mindestens eine Zutat mit Menge.","en":"Give your recipe a name and at least one ingredient with an amount.","fr":"Donnez un nom à votre recette et au moins un ingrédient avec une quantité."},
+"th_g":{"nl":"Hoeveel","de":"Menge","en":"Amount","fr":"Quantité"},
+})

@@ -629,3 +629,20 @@ ALLERGENS={
 "knolselderij":["selderij"],"soepgroente":["selderij"],"bouillon":["selderij"],"kerrie":["mosterd","selderij"],
 "rookworst":["mosterd"],
 }
+
+# Kitchen units per ingredient: unit -> grams. Used by the recipe form (people type "2 eggs", not "120 g")
+# and to show "about 2 pieces" next to the grams on every dinner. Grams ("g") are always allowed too.
+# Units: st = piece, teen = clove, el = tablespoon, tl = teaspoon, blik = tin, pot = jar, ml = millilitre.
+UNITS={
+"aardappelen":{"st":125},"winterpeen":{"st":100},"uien":{"st":125},"boter":{"el":15,"tl":5},
+"rookworst":{"st":275},"melk":{"ml":1.03},"tomatenblokjes":{"blik":400},"knoflook":{"teen":5},
+"parmigiano":{"el":7},"kipfilet":{"st":150},"eieren":{"st":60},"ketjap":{"el":18,"tl":6},
+"tomatenpuree":{"el":16},"paprika":{"st":170},"prei":{"st":250},"knolselderij":{"st":700},
+"kokosmelk":{"blik":400,"ml":1},"kerrie":{"tl":3,"el":8},"bloem":{"el":10},"stroop":{"el":20},
+"kidneybonen":{"blik":400},"mais":{"blik":300},"zalmfilet":{"st":125},"broccoli":{"st":500},
+"slavink":{"st":100},"mie":{"st":62},"bouillon":{"st":10},"stokbrood":{"st":300},
+"creme fraiche":{"el":15},"wraps":{"st":40},"rode kool":{"pot":680},"witlof":{"st":125},
+"doperwten":{"pot":350},"drumsticks":{"st":110},"appelmoes":{"el":20},"champignons":{"st":15},
+"satesaus":{"el":20},"courgette":{"st":300},"bloemkool":{"st":600},"vissticks":{"st":28},
+"pesto":{"el":15},"kapucijners":{"pot":700},"geraspte kaas":{"el":8},"soepballetjes":{"st":8},
+}
