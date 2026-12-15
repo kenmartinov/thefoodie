@@ -3535,11 +3535,16 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Tomaten",
-     "p": 1.55,
+     "n": "Ronde tomaten",
+     "p": 1.69,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/ronde-tomaten-1219299.html"
+    },
+    "b": {
+     "n": "Biologische trostomaten",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/biologische-trostomaten-1230687.html"
     }
    }
   },
@@ -3585,11 +3590,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Cherrytomaten",
-     "p": 1.05,
+     "n": "Cherrytomaten",
+     "p": 0.95,
      "g": 250,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/cherrytomaten-1220657.html"
     }
    }
   },
@@ -3647,11 +3651,18 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Komkommer",
-     "p": 0.85,
+     "n": "Komkommer",
+     "p": 0.79,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/komkommer-1219603.html",
+     "note": "1 stuk, ca. 400 g"
+    },
+    "b": {
+     "n": "Biologische komkommer",
+     "p": 1.49,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/biologische-komkommer-1230688.html",
+     "note": "1 stuk, ca. 400 g"
     }
    }
   },
@@ -3697,11 +3708,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Rucola",
-     "p": 1.09,
+     "n": "Rucola",
+     "p": 0.98,
      "g": 85,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/rucola-1211003.html"
     }
    }
   },
@@ -3736,11 +3746,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Babyspinazie",
-     "p": 1.29,
+     "n": "Babyspinazie",
+     "p": 0.99,
      "g": 100,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/babyspinazie-1230301.html"
     }
    }
   },
@@ -3786,11 +3795,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Rode uien",
-     "p": 1.09,
-     "g": 1000,
-     "u": "",
-     "est": "ah"
+     "n": "Rode uien",
+     "p": 0.89,
+     "g": 750,
+     "u": "https://www.aldi.nl/product/rode-uien-1207878.html"
     }
    }
   },
@@ -3884,11 +3892,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Aubergine",
-     "p": 0.59,
+     "n": "Aubergine",
+     "p": 0.79,
      "g": 350,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/aubergine-1219536.html",
+     "note": "1 stuk, gewicht geschat"
     }
    }
   },
@@ -3925,11 +3933,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Biologisch Flespompoen",
-     "p": 2.78,
+     "n": "Flespompoen",
+     "p": 1.99,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/flespompoen-1220213.html",
+     "note": "1 stuk, gewicht geschat"
     }
    }
   },
@@ -3964,11 +3972,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Oranje zoete aardappel",
-     "p": 3.29,
-     "g": 1000,
-     "u": "",
-     "est": "ah"
+     "n": "Zoete aardappelen",
+     "p": 2.29,
+     "g": 750,
+     "u": "https://www.aldi.nl/product/zoete-aardappelen-1208246.html"
     }
    }
   },
@@ -4013,11 +4020,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Bleekselderij",
-     "p": 1.25,
+     "n": "Bleekselderij",
+     "p": 1.29,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/bleekselderij-1222276.html",
+     "note": "1 stuk, gewicht geschat"
     }
    }
   },
@@ -4092,11 +4099,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Spruitjes",
-     "p": 1.05,
-     "g": 450,
-     "u": "",
-     "est": "ah"
+     "n": "Spruiten",
+     "p": 1.19,
+     "g": 350,
+     "u": "https://www.aldi.nl/product/spruiten-1219371.html"
     }
    }
   },
@@ -4141,12 +4147,11 @@
     }
    },
    "aldi": {
-    "r": {
-     "n": "AH Rode bieten",
-     "p": 1.79,
-     "g": 340,
-     "u": "",
-     "est": "ah"
+    "b": {
+     "n": "Biologische rode bieten",
+     "p": 1.25,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/biologische-rode-bieten-1222205.html"
     }
    }
   },
@@ -4225,11 +4230,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Taugé",
-     "p": 1.09,
+     "n": "Taugé",
+     "p": 0.99,
      "g": 125,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/tauge-1220000.html"
     }
    }
   },
@@ -4321,11 +4325,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Spitskool",
-     "p": 1.65,
+     "n": "Spitskool",
+     "p": 1.69,
      "g": 800,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/spitskool-1222243.html",
+     "note": "1 stuk, gewicht geschat"
     }
    }
   },
@@ -4374,11 +4378,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Avocado",
-     "p": 1.35,
-     "g": 170,
-     "u": "",
-     "est": "ah"
+     "n": "Avocado's",
+     "p": 2.79,
+     "g": 700,
+     "u": "https://www.aldi.nl/product/avocados-1201825.html"
     }
    }
   },
@@ -4415,11 +4418,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Bosui",
-     "p": 0.85,
-     "g": 100,
-     "u": "",
-     "est": "ah"
+     "n": "Bosui",
+     "p": 0.89,
+     "g": 120,
+     "u": "https://www.aldi.nl/product/bosui-1220494.html"
     }
    }
   },
@@ -4495,11 +4497,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Biologisch Rode peper",
-     "p": 0.49,
-     "g": 15,
-     "u": "",
-     "est": "ah"
+     "n": "2-pack pepers",
+     "p": 0.89,
+     "g": 30,
+     "u": "https://www.aldi.nl/product/2-pack-pepers-1221128.html",
+     "note": "2 stuks, gewicht geschat"
     }
    }
   },
@@ -4540,11 +4542,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Citroen",
-     "p": 0.69,
-     "g": 120,
-     "u": "",
-     "est": "ah"
+     "n": "Citroenen",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/citroenen-1219783.html"
     }
    }
   },
@@ -4586,11 +4587,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Limoen",
-     "p": 0.69,
-     "g": 70,
-     "u": "",
-     "est": "ah"
+     "n": "Limoenen",
+     "p": 0.99,
+     "g": 250,
+     "u": "https://www.aldi.nl/product/limoenen-1200690.html"
     }
    }
   },
@@ -4625,11 +4625,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Platte peterselie",
-     "p": 1.19,
-     "g": 15,
-     "u": "",
-     "est": "ah"
+     "n": "Verse kruiden",
+     "p": 0.79,
+     "g": 30,
+     "u": "https://www.aldi.nl/product/verse-kruiden-1213048.html",
+     "note": "20-40 g, soort wisselt"
     }
    }
   },
@@ -4675,11 +4675,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Elstar zak",
-     "p": 2.89,
+     "n": "Hollandse Jonagold appels",
+     "p": 1.89,
      "g": 1500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/hollandse-jonagold-appels-1220096.html"
     }
    }
   },
@@ -4713,11 +4712,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Doperwten en wortelen",
-     "p": 0.55,
-     "g": 680,
-     "u": "",
-     "est": "ah"
+     "n": "Doperwten en wortelen",
+     "p": 0.58,
+     "g": 720,
+     "u": "https://www.aldi.nl/product/doperwten-en-wortelen-1221054.html",
+     "note": "pot"
     }
    }
   },
@@ -4759,11 +4758,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Fusilli",
-     "p": 1.19,
+     "n": "Fusilli",
+     "p": 1.09,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/fusilli-1200653.html"
     }
    }
   },
@@ -4806,11 +4804,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Tagliatelle all' uovo",
-     "p": 3.69,
-     "g": 500,
-     "u": "",
-     "est": "ah"
+     "n": "Tagliatelle of gnocchi",
+     "p": 1.79,
+     "g": 600,
+     "u": "https://www.aldi.nl/product/tagliatelle-of-gnocchi-1240624.html",
+     "note": "tagliatelle of gnocchi"
     }
    }
   },
@@ -4847,11 +4845,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Biologisch Volkoren penne",
-     "p": 0.89,
+     "n": "Penne volkoren",
+     "p": 0.79,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/penne-volkoren-1232004.html"
     }
    }
   },
@@ -4898,11 +4895,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Zilvervliesrijst",
-     "p": 1.09,
+     "n": "Zilvervliesrijst",
+     "p": 0.94,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/zilvervliesrijst-1232972.html"
     }
    }
   },
@@ -4942,11 +4938,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Basmatirijst",
-     "p": 1.49,
+     "n": "Basmatirijst",
+     "p": 1.59,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/basmatirijst-1219749.html"
     }
    }
   },
@@ -5091,11 +5086,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Volkoren havermout fijne vlokken",
+     "n": "Fijne volkoren havermout",
      "p": 0.75,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/fijne-volkoren-havermout-1204076.html"
     }
    }
   },
@@ -5169,11 +5163,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Gnocchi",
-     "p": 1.49,
-     "g": 500,
-     "u": "",
-     "est": "ah"
+     "n": "Tagliatelle of gnocchi",
+     "p": 1.79,
+     "g": 600,
+     "u": "https://www.aldi.nl/product/tagliatelle-of-gnocchi-1240624.html",
+     "note": "tagliatelle of gnocchi"
     }
    }
   },
@@ -5211,11 +5205,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Verse ravioli 5 formaggio",
-     "p": 2.39,
-     "g": 250,
-     "u": "",
-     "est": "ah"
+     "n": "Verse gevulde tortelloni",
+     "p": 2.6,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/verse-gevulde-tortelloni-1237053.html"
     }
    }
   },
@@ -5254,11 +5247,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Bladerdeeg",
-     "p": 1.19,
+     "n": "Margarinebladerdeeg",
+     "p": 1.17,
      "g": 450,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/margarinebladerdeeg-1225344.html"
     }
    }
   },
@@ -5294,11 +5286,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Paneermeel naturel broodkruim",
-     "p": 0.75,
+     "n": "Paneermeel",
+     "p": 0.74,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/paneermeel-1211129.html"
     }
    }
   },
@@ -5333,11 +5324,10 @@
    },
    "aldi": {
     "r": {
-     "n": "Duryea Maizena",
-     "p": 0.79,
-     "g": 250,
-     "u": "",
-     "est": "ah"
+     "n": "Maïszetmeel",
+     "p": 1.39,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/maiszetmeel-1201742.html"
     }
    }
   },
@@ -5378,11 +5368,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Kristalsuiker",
-     "p": 0.95,
+     "n": "Kristalsuiker",
+     "p": 0.59,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/kristalsuiker-1232458.html"
     }
    }
   },
@@ -5420,11 +5409,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Witte pita's",
-     "p": 0.85,
-     "g": 350,
-     "u": "",
-     "est": "ah"
+     "n": "Pitabroodjes",
+     "p": 0.75,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/pitabroodjes-1230258.html",
+     "note": "10 stuks"
     }
    }
   },
@@ -5462,11 +5451,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Naan naturel",
-     "p": 1.75,
-     "g": 250,
-     "u": "",
-     "est": "ah"
+     "n": "Naanbrood",
+     "p": 1.76,
+     "g": 260,
+     "u": "https://www.aldi.nl/product/naanbrood-1218022.html",
+     "note": "2 stuks"
     }
    }
   },
@@ -5504,11 +5493,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Hamburger broodjes",
-     "p": 1.99,
-     "g": 360,
-     "u": "",
-     "est": "ah"
+     "n": "Hamburgerbroodjes",
+     "p": 1.39,
+     "g": 300,
+     "u": "https://www.aldi.nl/product/hamburgerbroodjes-1232347.html",
+     "note": "4-6 stuks, gewicht geschat"
     }
    }
   },
@@ -5548,11 +5537,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Tortilla chips naturel",
-     "p": 0.79,
-     "g": 200,
-     "u": "",
-     "est": "ah"
+     "n": "Tortillachips",
+     "p": 1.09,
+     "g": 300,
+     "u": "https://www.aldi.nl/product/tortillachips-1234722.html"
     }
    }
   },
@@ -5626,11 +5614,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Kookroom",
-     "p": 0.99,
+     "n": "Kookroom",
+     "p": 0.98,
      "g": 250,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/kookroom-1219189.html"
     }
    }
   },
@@ -5679,11 +5666,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Slagroom",
-     "p": 1.35,
+     "n": "Verse slagroom",
+     "p": 1.34,
      "g": 250,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/verse-slagroom-1211163.html"
     }
    }
   },
@@ -5731,11 +5717,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Yoghurt Griekse stijl 5% vet",
-     "p": 1.59,
-     "g": 500,
-     "u": "",
-     "est": "ah"
+     "n": "Griekse stijl yoghurt 10% vet",
+     "p": 1.55,
+     "g": 1000,
+     "u": "https://www.aldi.nl/product/griekse-stijl-yoghurt-10percent-vet-1225758.html"
     }
    }
   },
@@ -5783,11 +5768,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Magere kwark",
-     "p": 1.49,
-     "g": 1000,
-     "u": "",
-     "est": "ah"
+     "n": "Magere kwark",
+     "p": 1.59,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/magere-kwark-1212158.html"
     }
    }
   },
@@ -5823,11 +5807,10 @@
    },
    "aldi": {
     "r": {
-     "n": "Philadelphia original",
-     "p": 2.19,
-     "g": 200,
-     "u": "",
-     "est": "ah"
+     "n": "Roomkaas",
+     "p": 1.79,
+     "g": 300,
+     "u": "https://www.aldi.nl/product/roomkaas-1239167.html"
     }
    }
   },
@@ -5877,11 +5860,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Mozzarella",
-     "p": 0.99,
-     "g": 200,
-     "u": "",
-     "est": "ah"
+     "n": "Mozzarella",
+     "p": 0.89,
+     "g": 125,
+     "u": "https://www.aldi.nl/product/mozzarella-1221380.html"
     }
    }
   },
@@ -5935,11 +5917,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Griekse feta",
-     "p": 2.35,
+     "n": "Feta",
+     "p": 1.65,
      "g": 200,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/feta-1203449.html"
     }
    }
   },
@@ -6016,11 +5997,10 @@
    },
    "aldi": {
     "r": {
-     "n": "De Zaanse Hoeve Jong belegen 48+ stuk",
-     "p": 4.26,
-     "g": 440,
-     "u": "",
-     "est": "ah"
+     "n": "Gouda jong belegen 48+ stuk",
+     "p": 4.29,
+     "g": 450,
+     "u": "https://www.aldi.nl/product/gouda-jong-belegen-48-stuk-1226221.html"
     }
    }
   },
@@ -6075,11 +6055,17 @@
    },
    "aldi": {
     "r": {
-     "n": "De Zaanse Hoeve Halfvolle yoghurt",
-     "p": 1.19,
+     "n": "Halfvolle yoghurt",
+     "p": 0.95,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/halfvolle-yoghurt-1225313.html"
+    },
+    "b": {
+     "n": "Biologische magere yoghurt",
+     "p": 1.39,
+     "g": 1000,
+     "u": "https://www.aldi.nl/product/biologische-magere-yoghurt-1225282.html",
+     "note": "mager"
     }
    }
   },
@@ -6125,11 +6111,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Scharrel kipdijfilet",
-     "p": 6.24,
-     "g": 480,
-     "u": "",
-     "est": "ah"
+     "n": "Scharrelkipdijfilet",
+     "p": 4.99,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/scharrelkipdijfilet-1238981.html"
     }
    }
   },
@@ -6164,11 +6149,10 @@
    },
    "aldi": {
     "r": {
-     "n": "Cucina Kipshoarma",
-     "p": 5.99,
+     "n": "Kipshoarma of -gyros",
+     "p": 5.29,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/kipshoarma-of-gyros-1200251.html"
     }
    }
   },
@@ -6209,11 +6193,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Scharrel kipgehakt",
-     "p": 3.75,
-     "g": 300,
-     "u": "",
-     "est": "ah"
+     "n": "Kipgehakt",
+     "p": 4.99,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/kipgehakt-1235169.html"
     }
    }
   },
@@ -6253,11 +6236,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Speklap",
-     "p": 3.19,
-     "g": 250,
-     "u": "",
-     "est": "ah"
+     "n": "Speklappen",
+     "p": 4.31,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/speklappen-1224126.html"
     }
    }
   },
@@ -6291,11 +6273,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Varkenshaas culinair naturel",
-     "p": 4.2,
-     "g": 325,
-     "u": "",
-     "est": "ah"
+     "n": "Varkenshaas",
+     "p": 6.0,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/varkenshaas-1224343.html",
+     "note": "ca. 500 g"
     }
    }
   },
@@ -6335,11 +6317,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Schouderkarbonade",
-     "p": 3.74,
-     "g": 427,
-     "u": "",
-     "est": "ah"
+     "n": "Schouderkarbonade",
+     "p": 5.57,
+     "g": 700,
+     "u": "https://www.aldi.nl/product/schouderkarbonade-1224120.html"
     }
    }
   },
@@ -6385,11 +6366,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Braadworst 4 stuks",
-     "p": 3.49,
-     "g": 400,
-     "u": "",
-     "est": "ah"
+     "n": "Braadworsten",
+     "p": 3.59,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/braadworsten-1231793.html"
     }
    }
   },
@@ -6436,11 +6416,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Achterham",
-     "p": 1.99,
-     "g": 150,
-     "u": "",
-     "est": "ah"
+     "n": "Achterham",
+     "p": 2.19,
+     "g": 200,
+     "u": "https://www.aldi.nl/product/achterham-1221282.html"
     }
    }
   },
@@ -6474,11 +6453,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Chorizo",
-     "p": 1.69,
+     "n": "Chorizo",
+     "p": 1.58,
      "g": 100,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/chorizo-1205151.html"
     }
    }
   },
@@ -6518,11 +6496,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Runder hamburger 4 stuks",
-     "p": 5.49,
-     "g": 400,
-     "u": "",
-     "est": "ah"
+     "n": "Rundvleeshamburgers",
+     "p": 9.99,
+     "g": 900,
+     "u": "https://www.aldi.nl/product/rundvleeshamburgers-1219007.html",
+     "note": "12 stuks"
     }
    }
   },
@@ -6562,11 +6540,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Kogelbiefstuk",
-     "p": 7.51,
-     "g": 260,
-     "u": "",
-     "est": "ah"
+     "n": "Kogelbiefstuk",
+     "p": 5.99,
+     "g": 250,
+     "u": "https://www.aldi.nl/product/kogelbiefstuk-1203369.html"
     }
    }
   },
@@ -6646,11 +6623,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Kabeljauw",
-     "p": 5.79,
-     "g": 400,
-     "u": "",
-     "est": "ah"
+     "n": "Kabeljauwfilet",
+     "p": 9.99,
+     "g": 540,
+     "u": "https://www.aldi.nl/product/kabeljauwfilet-1237251.html"
     }
    }
   },
@@ -6686,11 +6662,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Koolvisfilet",
-     "p": 2.69,
+     "n": "Alaska koolvisfilets",
+     "p": 2.79,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/alaska-koolvisfilets-1220139.html"
     }
    }
   },
@@ -6729,11 +6704,11 @@
    },
    "aldi": {
     "r": {
-     "n": "Jumbo Tonijnstukken in Water 160 g",
-     "p": 2.09,
-     "g": 112,
-     "u": "",
-     "est": "ah"
+     "n": "Tonijnfilets in eigen vocht",
+     "p": 1.79,
+     "g": 140,
+     "u": "https://www.aldi.nl/product/tonijnfilets-in-eigen-vocht-1225669.html",
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -6782,11 +6757,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Garnalen",
-     "p": 5.49,
-     "g": 200,
-     "u": "",
-     "est": "ah"
+     "n": "Roerbakgarnalen naturel",
+     "p": 6.39,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/roerbakgarnalen-naturel-1209911.html"
     }
    }
   },
@@ -6834,11 +6808,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Gerookte zalm",
-     "p": 7.99,
+     "n": "Gerookte Noorse zalm",
+     "p": 5.95,
      "g": 200,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/gerookte-noorse-zalm-1204846.html"
     }
    }
   },
@@ -6891,11 +6864,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Gerookt ontbijtspek",
-     "p": 2.29,
-     "g": 200,
-     "u": "",
-     "est": "ah"
+     "n": "Ontbijtspek",
+     "p": 1.65,
+     "g": 150,
+     "u": "https://www.aldi.nl/product/ontbijtspek-1205837.html"
     }
    }
   },
@@ -6942,12 +6914,11 @@
     }
    },
    "aldi": {
-    "r": {
-     "n": "Vivera Stevige tofu a la minute",
-     "p": 3.19,
-     "g": 400,
-     "u": "",
-     "est": "ah"
+    "b": {
+     "n": "Biologische tofu",
+     "p": 1.86,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/biologische-tofu-1217335.html"
     }
    }
   },
@@ -6984,11 +6955,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Tempeh",
-     "p": 1.59,
-     "g": 250,
-     "u": "",
-     "est": "ah"
+     "n": "Tempeh blokjes",
+     "p": 1.85,
+     "g": 180,
+     "u": "https://www.aldi.nl/product/tempeh-blokjes-1217192.html"
     }
    }
   },
@@ -7029,11 +6999,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Kikkererwten",
+     "n": "Kikkererwten",
      "p": 0.99,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/kikkererwten-1200258.html"
     }
    }
   },
@@ -7073,11 +7042,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Zwarte bonen",
+     "n": "Zwarte bonen",
      "p": 0.99,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/zwarte-bonen-1200270.html"
     }
    }
   },
@@ -7125,11 +7093,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Witte bonen",
-     "p": 1.59,
-     "g": 800,
-     "u": "",
-     "est": "ah"
+     "n": "Bruine bonen",
+     "p": 0.95,
+     "g": 340,
+     "u": "https://www.aldi.nl/product/bruine-bonen-1220285.html",
+     "note": "bruine bonen"
     }
    }
   },
@@ -7169,11 +7137,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Witte bonen in tomatensaus",
-     "p": 0.85,
-     "g": 400,
-     "u": "",
-     "est": "ah"
+     "n": "Witte bonen in tomatensaus",
+     "p": 0.69,
+     "g": 370,
+     "u": "https://www.aldi.nl/product/witte-bonen-in-tomatensaus-1221151.html"
     }
    }
   },
@@ -7209,11 +7176,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Plantaardig rulgehakt",
-     "p": 1.59,
-     "g": 200,
-     "u": "",
-     "est": "ah"
+     "n": "Plantaardig rulgehakt",
+     "p": 1.3,
+     "g": 175,
+     "u": "https://www.aldi.nl/product/plantaardig-rulgehakt-1200191.html"
     }
    }
   },
@@ -7247,11 +7213,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Linzen",
-     "p": 1.09,
+     "n": "Linzen",
+     "p": 0.99,
      "g": 400,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/linzen-1200277.html",
+     "note": "soort niet vermeld"
     }
    }
   },
@@ -7303,11 +7269,16 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Olijfolie extra vierge",
-     "p": 2.84,
-     "g": 1000,
-     "u": "",
-     "est": "ah"
+     "n": "Olijfolie",
+     "p": 3.25,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/olijfolie-1232084.html"
+    },
+    "b": {
+     "n": "Biologische olijfolie extra virgin",
+     "p": 5.99,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/biologische-olijfolie-extra-virgin-1217708.html"
     }
    }
   },
@@ -7353,11 +7324,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Zonnebloemolie",
-     "p": 1.79,
+     "n": "Zonnebloemolie",
+     "p": 1.29,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/zonnebloemolie-1204498.html"
     }
    }
   },
@@ -7406,11 +7376,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Sojasaus",
-     "p": 1.89,
+     "n": "Sojasaus",
+     "p": 1.87,
      "g": 250,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/sojasaus-1245874.html"
     }
    }
   },
@@ -7444,11 +7413,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Sambal oelek",
-     "p": 0.85,
-     "g": 280,
-     "u": "",
-     "est": "ah"
+     "n": "Sambal",
+     "p": 1.95,
+     "g": 550,
+     "u": "https://www.aldi.nl/product/sambal-1238825.html"
     }
    }
   },
@@ -7484,11 +7452,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Mosterd mild",
-     "p": 0.85,
+     "n": "Mosterd",
+     "p": 0.71,
      "g": 250,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/mosterd-1236382.html"
     }
    }
   },
@@ -7531,11 +7498,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Mayonaise zacht en romig",
-     "p": 1.29,
-     "g": 360,
-     "u": "",
-     "est": "ah"
+     "n": "Mayonaise",
+     "p": 0.99,
+     "g": 650,
+     "u": "https://www.aldi.nl/product/mayonaise-1207427.html"
     }
    }
   },
@@ -7575,11 +7541,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Tomatenketchup",
-     "p": 0.55,
+     "n": "Tomatenketchup",
+     "p": 0.99,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/tomatenketchup-1208643.html"
     }
    }
   },
@@ -7625,11 +7590,16 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Honing",
-     "p": 1.75,
-     "g": 350,
-     "u": "",
-     "est": "ah"
+     "n": "Vloeibare bloemenhoning",
+     "p": 2.13,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/vloeibare-bloemenhoning-1230609.html"
+    },
+    "b": {
+     "n": "Biologisch honing knijpfles",
+     "p": 2.42,
+     "g": 340,
+     "u": "https://www.aldi.nl/product/honing-knijpfles-1241034.html"
     }
    }
   },
@@ -7675,11 +7645,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Tomaten passata gezeefd",
-     "p": 0.79,
+     "n": "Gezeefde tomaten",
+     "p": 0.58,
      "g": 500,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/gezeefde-tomaten-1229071.html"
     }
    }
   },
@@ -7725,11 +7694,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Pastasaus klassiek",
-     "p": 1.09,
-     "g": 500,
-     "u": "",
-     "est": "ah"
+     "n": "Pastasaus",
+     "p": 1.32,
+     "g": 420,
+     "u": "https://www.aldi.nl/product/pastasaus-1209825.html"
     }
    }
   },
@@ -7816,11 +7784,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Smeuïge pindakaas",
-     "p": 3.69,
+     "n": "Pindakaas extra smeuïg",
+     "p": 1.79,
      "g": 600,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/pindakaas-extra-smeuig-1231840.html"
     }
    }
   },
@@ -7868,11 +7835,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Pijnboompitten",
-     "p": 5.29,
-     "g": 80,
-     "u": "",
-     "est": "ah"
+     "n": "Pijnboompitten",
+     "p": 1.99,
+     "g": 50,
+     "u": "https://www.aldi.nl/product/pijnboompitten-1219660.html"
     }
    }
   },
@@ -7914,11 +7880,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Cashewnoten ongezouten",
+     "n": "Cashewnoten ongezouten",
      "p": 3.19,
-     "g": 250,
-     "u": "",
-     "est": "ah"
+     "g": 170,
+     "u": "https://www.aldi.nl/product/cashewnoten-ongezouten-1200448.html"
     }
    }
   },
@@ -7966,11 +7931,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Walnoten ongebrand",
-     "p": 2.99,
+     "n": "Walnoten ongebrand",
+     "p": 2.55,
      "g": 200,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/walnoten-ongebrand-1218579.html"
     }
    }
   },
@@ -8008,11 +7972,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Bouillon kip",
-     "p": 0.59,
+     "n": "Bouillonblokjes kip",
+     "p": 0.54,
      "g": 120,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/bouillonblokjes-kip-1228219.html"
     }
    }
   },
@@ -8049,11 +8012,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Bouillon rund",
-     "p": 0.59,
+     "n": "Bouillonblokjes rundvlees",
+     "p": 0.42,
      "g": 120,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/bouillonblokjes-rundvlees-1228220.html"
     }
    }
   },
@@ -8087,11 +8049,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Paprika mild gemalen",
+     "n": "Paprikapoeder",
      "p": 0.79,
-     "g": 48,
-     "u": "",
-     "est": "ah"
+     "g": 50,
+     "u": "https://www.aldi.nl/product/paprikapoeder-1227393.html"
     }
    }
   },
@@ -8163,11 +8124,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Italiaanse kruidenmix",
-     "p": 1.69,
-     "g": 20,
-     "u": "",
-     "est": "ah"
+     "n": "Italiaanse kruiden",
+     "p": 0.66,
+     "g": 18,
+     "u": "https://www.aldi.nl/product/italiaanse-kruiden-1227291.html"
     }
    }
   },
@@ -8201,11 +8161,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Kaneel gemalen",
-     "p": 0.85,
-     "g": 45,
-     "u": "",
-     "est": "ah"
+     "n": "Kaneel",
+     "p": 0.95,
+     "g": 40,
+     "u": "https://www.aldi.nl/product/kaneel-1200283.html"
     }
    }
   },
@@ -8240,11 +8199,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Fajita seasoning mix",
-     "p": 0.59,
-     "g": 30,
-     "u": "",
-     "est": "ah"
+     "n": "Taco of fajita specerijenmix",
+     "p": 0.39,
+     "g": 28,
+     "u": "https://www.aldi.nl/product/taco-of-fajita-specerijenmix-1217221.html"
     }
    }
   },
@@ -8285,11 +8243,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Zwarte olijven zonder pit",
-     "p": 0.95,
-     "g": 235,
-     "u": "",
-     "est": "ah"
+     "n": "Spaanse olijven",
+     "p": 1.59,
+     "g": 320,
+     "u": "https://www.aldi.nl/product/spaanse-olijven-1203350.html"
     }
    }
   },
@@ -8331,11 +8288,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Augurken zoetzuur",
-     "p": 1.19,
+     "n": "Augurken",
+     "p": 1.09,
      "g": 670,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/augurken-1200554.html"
     }
    }
   },
@@ -8381,11 +8337,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Natuurazijn wit",
-     "p": 0.65,
-     "g": 1250,
-     "u": "",
-     "est": "ah"
+     "n": "Natuurazijn",
+     "p": 0.89,
+     "g": 1500,
+     "u": "https://www.aldi.nl/product/natuurazijn-1206009.html"
     }
    }
   },
@@ -8439,11 +8394,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Rijkgevulde tomatensoep",
-     "p": 1.79,
+     "n": "Rijkgevulde tomatensoep",
+     "p": 1.48,
      "g": 800,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/rijkgevulde-tomatensoep-1210949.html"
     }
    }
   },
