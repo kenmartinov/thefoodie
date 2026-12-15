@@ -20,7 +20,7 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 ## Sources
 
 - Prices: [checkjebon](https://github.com/supermarkt/checkjebon) (MIT), Lidl via boodschaapje.nl, Aldi from aldi.nl category pages (allowed by robots.txt, read weekly with pauses and an honest User-Agent).
-- Calories: approximate for now; to be replaced with NEVO online version 2025/9.0, RIVM, Bilthoven.
+- Calories: from NEVO-online version 2025/9.0, RIVM, licence CC BY 4.0 (mapping in nevo/map.csv). Cite: "Dutch Food Composition Database, NEVO-online version 2025/9.0, National Institute for Public Health and the Environment (RIVM). License: CC BY 4.0."
 
 ## Accounts (Supabase)
 

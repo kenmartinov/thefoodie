@@ -3,7 +3,7 @@
  "ing": {
   "aardappelen": {
    "name": "Aardappelen (kruimig)",
-   "kcal": 80,
+   "kcal": 88,
    "al": [],
    "ah": {
     "r": {
@@ -65,7 +65,7 @@
   },
   "krieltjes": {
    "name": "Krieltjes",
-   "kcal": 80,
+   "kcal": 88,
    "al": [],
    "ah": {
     "r": {
@@ -108,7 +108,7 @@
   },
   "winterpeen": {
    "name": "Winterpeen / wortelen",
-   "kcal": 38,
+   "kcal": 34,
    "al": [],
    "ah": {
     "r": {
@@ -163,7 +163,7 @@
   },
   "uien": {
    "name": "Gele uien",
-   "kcal": 36,
+   "kcal": 37,
    "al": [],
    "ah": {
     "r": {
@@ -224,7 +224,7 @@
   },
   "runderlappen": {
    "name": "Sukadelappen / braadlappen (for klapstuk)",
-   "kcal": 150,
+   "kcal": 135,
    "al": [],
    "ah": {
     "r": {
@@ -262,7 +262,7 @@
   },
   "boter": {
    "name": "Roomboter",
-   "kcal": 740,
+   "kcal": 737,
    "al": [
     "melk"
    ],
@@ -325,7 +325,7 @@
   },
   "boerenkool": {
    "name": "Boerenkool",
-   "kcal": 42,
+   "kcal": 33,
    "al": [],
    "ah": {
     "r": {
@@ -375,7 +375,7 @@
   },
   "rookworst": {
    "name": "Rookworst",
-   "kcal": 290,
+   "kcal": 304,
    "al": [
     "mosterd"
    ],
@@ -426,7 +426,7 @@
   },
   "melk": {
    "name": "Halfvolle melk",
-   "kcal": 46,
+   "kcal": 45,
    "al": [
     "melk"
    ],
@@ -490,7 +490,7 @@
   },
   "spekjes": {
    "name": "Spekblokjes / spekreepjes",
-   "kcal": 300,
+   "kcal": 325,
    "al": [],
    "ah": {
     "r": {
@@ -540,7 +540,7 @@
   },
   "spaghetti": {
    "name": "Spaghetti",
-   "kcal": 355,
+   "kcal": 356,
    "al": [
     "gluten"
    ],
@@ -599,7 +599,7 @@
   },
   "rundergehakt": {
    "name": "Rundergehakt",
-   "kcal": 230,
+   "kcal": 225,
    "al": [],
    "ah": {
     "r": {
@@ -660,7 +660,7 @@
   },
   "tomatenblokjes": {
    "name": "Tomatenblokjes (blik)",
-   "kcal": 22,
+   "kcal": 24,
    "al": [],
    "ah": {
     "r": {
@@ -716,7 +716,7 @@
   },
   "knoflook": {
    "name": "Knoflook",
-   "kcal": 130,
+   "kcal": 158,
    "al": [],
    "ah": {
     "r": {
@@ -774,7 +774,7 @@
   },
   "parmigiano": {
    "name": "Parmigiano Reggiano",
-   "kcal": 400,
+   "kcal": 404,
    "al": [
     "melk"
    ],
@@ -832,7 +832,7 @@
   },
   "rijst": {
    "name": "Witte rijst",
-   "kcal": 350,
+   "kcal": 352,
    "al": [],
    "ah": {
     "r": {
@@ -890,7 +890,7 @@
   },
   "kipfilet": {
    "name": "Kipfilet",
-   "kcal": 105,
+   "kcal": 109,
    "al": [],
    "ah": {
     "r": {
@@ -939,7 +939,7 @@
   },
   "eieren": {
    "name": "Eieren (1 egg = 60 g)",
-   "kcal": 135,
+   "kcal": 132,
    "al": [
     "ei"
    ],
@@ -1004,7 +1004,7 @@
   },
   "wokgroente": {
    "name": "Nasi- / wokgroente",
-   "kcal": 30,
+   "kcal": 29,
    "al": [],
    "ah": {
     "r": {
@@ -1041,7 +1041,7 @@
   },
   "ketjap": {
    "name": "Ketjap manis",
-   "kcal": 270,
+   "kcal": 234,
    "al": [
     "soja",
     "gluten"
@@ -1082,7 +1082,7 @@
   },
   "macaroni": {
    "name": "Macaroni",
-   "kcal": 355,
+   "kcal": 356,
    "al": [
     "gluten"
    ],
@@ -1133,7 +1133,7 @@
   },
   "hamblokjes": {
    "name": "Hamblokjes",
-   "kcal": 115,
+   "kcal": 134,
    "al": [],
    "ah": {
     "r": {
@@ -1191,7 +1191,7 @@
   },
   "geraspte kaas": {
    "name": "Geraspte kaas (Goudse)",
-   "kcal": 365,
+   "kcal": 370,
    "al": [
     "melk"
    ],
@@ -1250,7 +1250,7 @@
   },
   "tomatenpuree": {
    "name": "Tomatenpuree",
-   "kcal": 85,
+   "kcal": 87,
    "al": [],
    "ah": {
     "r": {
@@ -1300,7 +1300,7 @@
   },
   "paprika": {
    "name": "Rode paprika (1 = 170 g, guess)",
-   "kcal": 30,
+   "kcal": 25,
    "al": [],
    "ah": {
     "r": {
@@ -1363,7 +1363,7 @@
   },
   "spliterwten": {
    "name": "Spliterwten (groen)",
-   "kcal": 340,
+   "kcal": 359,
    "al": [],
    "ah": {
     "r": {
@@ -1400,7 +1400,7 @@
   },
   "prei": {
    "name": "Prei (1 = 250 g, guess)",
-   "kcal": 30,
+   "kcal": 28,
    "al": [],
    "ah": {
     "r": {
@@ -1456,7 +1456,7 @@
   },
   "knolselderij": {
    "name": "Knolselderij (1 = 700 g, guess)",
-   "kcal": 25,
+   "kcal": 38,
    "al": [
     "selderij"
    ],
@@ -1502,7 +1502,7 @@
   },
   "kokosmelk": {
    "name": "Kokosmelk",
-   "kcal": 190,
+   "kcal": 173,
    "al": [],
    "ah": {
     "r": {
@@ -1557,7 +1557,7 @@
   },
   "kerrie": {
    "name": "Kerriepoeder",
-   "kcal": 330,
+   "kcal": 370,
    "al": [
     "mosterd",
     "selderij"
@@ -1655,7 +1655,7 @@
   },
   "stroop": {
    "name": "Schenkstroop",
-   "kcal": 300,
+   "kcal": 288,
    "al": [],
    "ah": {
     "r": {
@@ -1692,7 +1692,7 @@
   },
   "kidneybonen": {
    "name": "Kidneybonen (blik)",
-   "kcal": 100,
+   "kcal": 116,
    "al": [],
    "ah": {
     "r": {
@@ -1742,7 +1742,7 @@
   },
   "mais": {
    "name": "Maiskorrels",
-   "kcal": 80,
+   "kcal": 91,
    "al": [],
    "ah": {
     "r": {
@@ -1798,7 +1798,7 @@
   },
   "zalmfilet": {
    "name": "Zalmfilet",
-   "kcal": 205,
+   "kcal": 179,
    "al": [
     "vis"
    ],
@@ -1857,7 +1857,7 @@
   },
   "broccoli": {
    "name": "Broccoli (1 = 500 g)",
-   "kcal": 35,
+   "kcal": 27,
    "al": [],
    "ah": {
     "r": {
@@ -1912,7 +1912,7 @@
   },
   "zuurkool": {
    "name": "Zuurkool",
-   "kcal": 20,
+   "kcal": 13,
    "al": [],
    "ah": {
     "b": {
@@ -1961,7 +1961,7 @@
   },
   "andijvie": {
    "name": "Andijvie (gesneden)",
-   "kcal": 17,
+   "kcal": 16,
    "al": [],
    "ah": {
     "r": {
@@ -1998,7 +1998,7 @@
   },
   "hoh gehakt": {
    "name": "Half-om-half gehakt",
-   "kcal": 250,
+   "kcal": 233,
    "al": [],
    "ah": {
     "r": {
@@ -2041,7 +2041,7 @@
   },
   "sperziebonen": {
    "name": "Sperziebonen",
-   "kcal": 30,
+   "kcal": 25,
    "al": [],
    "ah": {
     "r": {
@@ -2148,7 +2148,7 @@
   },
   "mie": {
    "name": "Mie nestjes",
-   "kcal": 370,
+   "kcal": 356,
    "al": [
     "gluten",
     "ei"
@@ -2195,7 +2195,7 @@
   },
   "bamigroente": {
    "name": "Bamigroente",
-   "kcal": 30,
+   "kcal": 27,
    "al": [],
    "ah": {
     "r": {
@@ -2232,7 +2232,7 @@
   },
   "soepgroente": {
    "name": "Soepgroente",
-   "kcal": 30,
+   "kcal": 32,
    "al": [
     "selderij"
    ],
@@ -2271,7 +2271,7 @@
   },
   "soepballetjes": {
    "name": "Soepballetjes",
-   "kcal": 220,
+   "kcal": 189,
    "al": [
     "gluten"
    ],
@@ -2317,7 +2317,7 @@
   },
   "bouillon": {
    "name": "Groentebouillon (blokjes)",
-   "kcal": 200,
+   "kcal": 273,
    "al": [
     "selderij"
    ],
@@ -2363,7 +2363,7 @@
   },
   "stokbrood": {
    "name": "Stokbrood",
-   "kcal": 260,
+   "kcal": 270,
    "al": [
     "gluten"
    ],
@@ -2410,7 +2410,7 @@
   },
   "creme fraiche": {
    "name": "Crème fraîche",
-   "kcal": 300,
+   "kcal": 293,
    "al": [
     "melk"
    ],
@@ -2455,7 +2455,7 @@
   },
   "kibbeling": {
    "name": "Kibbeling",
-   "kcal": 230,
+   "kcal": 210,
    "al": [
     "vis",
     "gluten"
@@ -2495,7 +2495,7 @@
   },
   "friet": {
    "name": "Ovenfriet",
-   "kcal": 150,
+   "kcal": 146,
    "al": [],
    "ah": {
     "r": {
@@ -2569,7 +2569,7 @@
   },
   "rode linzen": {
    "name": "Rode linzen",
-   "kcal": 340,
+   "kcal": 306,
    "al": [],
    "ah": {
     "b": {
@@ -2608,7 +2608,7 @@
   },
   "spinazie": {
    "name": "Bladspinazie (diepvries)",
-   "kcal": 23,
+   "kcal": 20,
    "al": [],
    "ah": {
     "r": {
@@ -2663,7 +2663,7 @@
   },
   "wraps": {
    "name": "Tortilla wraps",
-   "kcal": 300,
+   "kcal": 298,
    "al": [
     "gluten"
    ],
@@ -2704,7 +2704,7 @@
   },
   "lasagne": {
    "name": "Lasagnebladen",
-   "kcal": 350,
+   "kcal": 356,
    "al": [
     "gluten",
     "ei"
@@ -2756,7 +2756,7 @@
   },
   "rode kool": {
    "name": "Rode kool met appel (pot)",
-   "kcal": 60,
+   "kcal": 58,
    "al": [],
    "ah": {
     "r": {
@@ -2813,7 +2813,7 @@
   },
   "witlof": {
    "name": "Witlof",
-   "kcal": 17,
+   "kcal": 19,
    "al": [],
    "ah": {
     "r": {
@@ -2856,7 +2856,7 @@
   },
   "doperwten": {
    "name": "Doperwten (pot)",
-   "kcal": 70,
+   "kcal": 94,
    "al": [],
    "ah": {
     "r": {
@@ -2900,7 +2900,7 @@
   },
   "drumsticks": {
    "name": "Kipdrumsticks",
-   "kcal": 190,
+   "kcal": 147,
    "al": [],
    "ah": {
     "r": {
@@ -2949,7 +2949,7 @@
   },
   "appelmoes": {
    "name": "Appelmoes",
-   "kcal": 75,
+   "kcal": 76,
    "al": [],
    "ah": {
     "r": {
@@ -3004,7 +3004,7 @@
   },
   "risottorijst": {
    "name": "Risottorijst",
-   "kcal": 350,
+   "kcal": 352,
    "al": [],
    "ah": {
     "r": {
@@ -3042,7 +3042,7 @@
   },
   "champignons": {
    "name": "Champignons",
-   "kcal": 22,
+   "kcal": 18,
    "al": [],
    "ah": {
     "r": {
@@ -3097,7 +3097,7 @@
   },
   "satesaus": {
    "name": "Satésaus (kant-en-klaar)",
-   "kcal": 200,
+   "kcal": 247,
    "al": [
     "pinda",
     "soja"
@@ -3137,7 +3137,7 @@
   },
   "penne": {
    "name": "Penne",
-   "kcal": 355,
+   "kcal": 356,
    "al": [
     "gluten"
    ],
@@ -3182,7 +3182,7 @@
   },
   "couscous": {
    "name": "Couscous",
-   "kcal": 360,
+   "kcal": 363,
    "al": [
     "gluten"
    ],
@@ -3234,7 +3234,7 @@
   },
   "courgette": {
    "name": "Courgette (1 = 300 g)",
-   "kcal": 17,
+   "kcal": 18,
    "al": [],
    "ah": {
     "r": {
@@ -3358,7 +3358,7 @@
   },
   "vissticks": {
    "name": "Vissticks",
-   "kcal": 210,
+   "kcal": 194,
    "al": [
     "vis",
     "gluten"
@@ -3399,7 +3399,7 @@
   },
   "pesto": {
    "name": "Groene pesto",
-   "kcal": 450,
+   "kcal": 444,
    "al": [
     "melk",
     "noten"
@@ -3451,7 +3451,7 @@
   },
   "kapucijners": {
    "name": "Kapucijners (pot)",
-   "kcal": 100,
+   "kcal": 108,
    "al": [],
    "ah": {
     "r": {
@@ -3489,7 +3489,7 @@
   },
   "tomaten": {
    "name": "Tomaten",
-   "kcal": 18,
+   "kcal": 25,
    "al": [],
    "ah": {
     "r": {
@@ -3550,7 +3550,7 @@
   },
   "cherrytomaten": {
    "name": "Cherrytomaten",
-   "kcal": 20,
+   "kcal": 30,
    "al": [],
    "ah": {
     "r": {
@@ -3599,7 +3599,7 @@
   },
   "komkommer": {
    "name": "Komkommer",
-   "kcal": 12,
+   "kcal": 13,
    "al": [],
    "ah": {
     "r": {
@@ -3668,7 +3668,7 @@
   },
   "rucola": {
    "name": "Rucola",
-   "kcal": 25,
+   "kcal": 22,
    "al": [],
    "ah": {
     "r": {
@@ -3717,7 +3717,7 @@
   },
   "verse spinazie": {
    "name": "Verse spinazie",
-   "kcal": 23,
+   "kcal": 26,
    "al": [],
    "ah": {
     "r": {
@@ -3755,7 +3755,7 @@
   },
   "rode ui": {
    "name": "Rode uien",
-   "kcal": 40,
+   "kcal": 37,
    "al": [],
    "ah": {
     "r": {
@@ -3854,7 +3854,7 @@
   },
   "aubergine": {
    "name": "Aubergine",
-   "kcal": 25,
+   "kcal": 20,
    "al": [],
    "ah": {
     "r": {
@@ -3902,7 +3902,7 @@
   },
   "pompoen": {
    "name": "Pompoen",
-   "kcal": 26,
+   "kcal": 14,
    "al": [],
    "ah": {
     "b": {
@@ -3943,7 +3943,7 @@
   },
   "zoete aardappel": {
    "name": "Zoete aardappelen",
-   "kcal": 86,
+   "kcal": 91,
    "al": [],
    "ah": {
     "r": {
@@ -3981,7 +3981,7 @@
   },
   "bleekselderij": {
    "name": "Bleekselderij",
-   "kcal": 16,
+   "kcal": 14,
    "al": [
     "selderij"
    ],
@@ -4030,7 +4030,7 @@
   },
   "venkel": {
    "name": "Venkel",
-   "kcal": 31,
+   "kcal": 17,
    "al": [],
    "ah": {
     "r": {
@@ -4071,7 +4071,7 @@
   },
   "spruitjes": {
    "name": "Spruitjes",
-   "kcal": 43,
+   "kcal": 46,
    "al": [],
    "ah": {
     "r": {
@@ -4108,7 +4108,7 @@
   },
   "rode bieten": {
    "name": "Rode bieten (gekookt)",
-   "kcal": 43,
+   "kcal": 30,
    "al": [],
    "ah": {
     "r": {
@@ -4157,7 +4157,7 @@
   },
   "peultjes": {
    "name": "Peultjes / sugarsnaps",
-   "kcal": 42,
+   "kcal": 33,
    "al": [],
    "ah": {
     "r": {
@@ -4196,7 +4196,7 @@
   },
   "tauge": {
    "name": "Taugé",
-   "kcal": 30,
+   "kcal": 25,
    "al": [],
    "ah": {
     "r": {
@@ -4239,7 +4239,7 @@
   },
   "paksoi": {
    "name": "Paksoi",
-   "kcal": 13,
+   "kcal": 14,
    "al": [],
    "ah": {
     "r": {
@@ -4280,7 +4280,7 @@
   },
   "spitskool": {
    "name": "Spitskool",
-   "kcal": 25,
+   "kcal": 42,
    "al": [],
    "ah": {
     "r": {
@@ -4335,7 +4335,7 @@
   },
   "avocado": {
    "name": "Avocado",
-   "kcal": 160,
+   "kcal": 186,
    "al": [],
    "ah": {
     "r": {
@@ -4427,7 +4427,7 @@
   },
   "gember": {
    "name": "Verse gember",
-   "kcal": 80,
+   "kcal": 81,
    "al": [],
    "ah": {
     "b": {
@@ -4466,7 +4466,7 @@
   },
   "rode peper": {
    "name": "Rode pepers",
-   "kcal": 40,
+   "kcal": 30,
    "al": [],
    "ah": {
     "b": {
@@ -4507,7 +4507,7 @@
   },
   "citroen": {
    "name": "Citroenen",
-   "kcal": 30,
+   "kcal": 36,
    "al": [],
    "ah": {
     "r": {
@@ -4551,7 +4551,7 @@
   },
   "limoen": {
    "name": "Limoenen",
-   "kcal": 30,
+   "kcal": 41,
    "al": [],
    "ah": {
     "r": {
@@ -4596,7 +4596,7 @@
   },
   "verse kruiden": {
    "name": "Verse kruiden (peterselie/koriander)",
-   "kcal": 36,
+   "kcal": 37,
    "al": [],
    "ah": {
     "r": {
@@ -4635,7 +4635,7 @@
   },
   "appels": {
    "name": "Appels",
-   "kcal": 52,
+   "kcal": 56,
    "al": [],
    "ah": {
     "r": {
@@ -4684,7 +4684,7 @@
   },
   "diepvries groente": {
    "name": "Diepvries erwtjes & worteltjes",
-   "kcal": 50,
+   "kcal": 58,
    "al": [],
    "ah": {
     "r": {
@@ -4722,7 +4722,7 @@
   },
   "fusilli": {
    "name": "Fusilli",
-   "kcal": 355,
+   "kcal": 356,
    "al": [
     "gluten"
    ],
@@ -4767,7 +4767,7 @@
   },
   "tagliatelle": {
    "name": "Tagliatelle",
-   "kcal": 360,
+   "kcal": 356,
    "al": [
     "gluten",
     "ei"
@@ -4814,7 +4814,7 @@
   },
   "volkoren pasta": {
    "name": "Volkoren pasta",
-   "kcal": 340,
+   "kcal": 344,
    "al": [
     "gluten"
    ],
@@ -4854,7 +4854,7 @@
   },
   "zilvervliesrijst": {
    "name": "Zilvervliesrijst",
-   "kcal": 350,
+   "kcal": 357,
    "al": [],
    "ah": {
     "r": {
@@ -4904,7 +4904,7 @@
   },
   "basmatirijst": {
    "name": "Basmatirijst",
-   "kcal": 350,
+   "kcal": 352,
    "al": [],
    "ah": {
     "r": {
@@ -5000,7 +5000,7 @@
   },
   "quinoa": {
    "name": "Quinoa",
-   "kcal": 360,
+   "kcal": 354,
    "al": [],
    "ah": {
     "r": {
@@ -5044,7 +5044,7 @@
   },
   "havermout": {
    "name": "Havermout",
-   "kcal": 370,
+   "kcal": 366,
    "al": [
     "gluten"
    ],
@@ -5133,7 +5133,7 @@
   },
   "gnocchi": {
    "name": "Gnocchi",
-   "kcal": 150,
+   "kcal": 174,
    "al": [
     "gluten"
    ],
@@ -5256,7 +5256,7 @@
   },
   "paneermeel": {
    "name": "Paneermeel",
-   "kcal": 370,
+   "kcal": 357,
    "al": [
     "gluten"
    ],
@@ -5295,7 +5295,7 @@
   },
   "maizena": {
    "name": "Maizena (maïszetmeel)",
-   "kcal": 350,
+   "kcal": 354,
    "al": [],
    "ah": {
     "r": {
@@ -5377,7 +5377,7 @@
   },
   "pita": {
    "name": "Pitabroodjes",
-   "kcal": 250,
+   "kcal": 245,
    "al": [
     "gluten"
    ],
@@ -5461,7 +5461,7 @@
   },
   "hamburgerbroodjes": {
    "name": "Hamburgerbroodjes",
-   "kcal": 270,
+   "kcal": 262,
    "al": [
     "gluten"
    ],
@@ -5503,7 +5503,7 @@
   },
   "tortillachips": {
    "name": "Tortillachips (nacho's)",
-   "kcal": 500,
+   "kcal": 480,
    "al": [],
    "ah": {
     "r": {
@@ -5546,7 +5546,7 @@
   },
   "taco schelpen": {
    "name": "Tacoschelpen",
-   "kcal": 470,
+   "kcal": 480,
    "al": [],
    "ah": {
     "r": {
@@ -5584,7 +5584,7 @@
   },
   "kookroom": {
    "name": "Kookroom",
-   "kcal": 180,
+   "kcal": 212,
    "al": [
     "melk"
    ],
@@ -5623,7 +5623,7 @@
   },
   "slagroom": {
    "name": "Slagroom",
-   "kcal": 340,
+   "kcal": 339,
    "al": [
     "melk"
    ],
@@ -5675,7 +5675,7 @@
   },
   "griekse yoghurt": {
    "name": "Griekse yoghurt",
-   "kcal": 120,
+   "kcal": 122,
    "al": [
     "melk"
    ],
@@ -5726,7 +5726,7 @@
   },
   "kwark": {
    "name": "Kwark (mager)",
-   "kcal": 60,
+   "kcal": 51,
    "al": [
     "melk"
    ],
@@ -5777,7 +5777,7 @@
   },
   "roomkaas": {
    "name": "Roomkaas",
-   "kcal": 250,
+   "kcal": 316,
    "al": [
     "melk"
    ],
@@ -5816,7 +5816,7 @@
   },
   "mozzarella": {
    "name": "Mozzarella",
-   "kcal": 250,
+   "kcal": 253,
    "al": [
     "melk"
    ],
@@ -5869,7 +5869,7 @@
   },
   "feta": {
    "name": "Feta",
-   "kcal": 265,
+   "kcal": 274,
    "al": [
     "melk"
    ],
@@ -5967,7 +5967,7 @@
   },
   "goudse kaas": {
    "name": "Goudse kaas (plakken/stuk)",
-   "kcal": 360,
+   "kcal": 370,
    "al": [
     "melk"
    ],
@@ -6071,7 +6071,7 @@
   },
   "kippendijen": {
    "name": "Kippendijfilet",
-   "kcal": 165,
+   "kcal": 139,
    "al": [],
    "ah": {
     "r": {
@@ -6120,7 +6120,7 @@
   },
   "kipshoarma": {
    "name": "Kipshoarma",
-   "kcal": 170,
+   "kcal": 139,
    "al": [],
    "ah": {
     "r": {
@@ -6158,7 +6158,7 @@
   },
   "kipgehakt": {
    "name": "Kipgehakt",
-   "kcal": 150,
+   "kcal": 147,
    "al": [],
    "ah": {
     "r": {
@@ -6202,7 +6202,7 @@
   },
   "speklappen": {
    "name": "Speklappen",
-   "kcal": 300,
+   "kcal": 320,
    "al": [],
    "ah": {
     "r": {
@@ -6245,7 +6245,7 @@
   },
   "varkenshaas": {
    "name": "Varkenshaas",
-   "kcal": 120,
+   "kcal": 105,
    "al": [],
    "ah": {
     "r": {
@@ -6283,7 +6283,7 @@
   },
   "karbonade": {
    "name": "Karbonades",
-   "kcal": 230,
+   "kcal": 186,
    "al": [],
    "ah": {
     "r": {
@@ -6326,7 +6326,7 @@
   },
   "braadworst": {
    "name": "Braadworst",
-   "kcal": 280,
+   "kcal": 226,
    "al": [],
    "ah": {
     "r": {
@@ -6375,7 +6375,7 @@
   },
   "hamplakjes": {
    "name": "Ham (plakjes)",
-   "kcal": 120,
+   "kcal": 134,
    "al": [],
    "ah": {
     "r": {
@@ -6425,7 +6425,7 @@
   },
   "chorizo": {
    "name": "Chorizo",
-   "kcal": 450,
+   "kcal": 358,
    "al": [],
    "ah": {
     "r": {
@@ -6462,7 +6462,7 @@
   },
   "hamburgers": {
    "name": "Hamburgers (rund)",
-   "kcal": 230,
+   "kcal": 239,
    "al": [],
    "ah": {
     "r": {
@@ -6506,7 +6506,7 @@
   },
   "biefstuk": {
    "name": "Biefstuk",
-   "kcal": 130,
+   "kcal": 108,
    "al": [],
    "ah": {
     "r": {
@@ -6593,7 +6593,7 @@
   },
   "kabeljauw": {
    "name": "Kabeljauwfilet",
-   "kcal": 80,
+   "kcal": 75,
    "al": [
     "vis"
    ],
@@ -6632,7 +6632,7 @@
   },
   "witvis": {
    "name": "Witvis (koolvis/pangasius)",
-   "kcal": 85,
+   "kcal": 72,
    "al": [
     "vis"
    ],
@@ -6671,7 +6671,7 @@
   },
   "tonijn blik": {
    "name": "Tonijn (blik)",
-   "kcal": 120,
+   "kcal": 109,
    "al": [
     "vis"
    ],
@@ -6714,7 +6714,7 @@
   },
   "garnalen": {
    "name": "Garnalen (gepeld)",
-   "kcal": 90,
+   "kcal": 94,
    "al": [
     "schaaldieren"
    ],
@@ -6766,7 +6766,7 @@
   },
   "gerookte zalm": {
    "name": "Gerookte zalm",
-   "kcal": 180,
+   "kcal": 188,
    "al": [
     "vis"
    ],
@@ -6817,7 +6817,7 @@
   },
   "bacon": {
    "name": "Bacon / ontbijtspek",
-   "kcal": 400,
+   "kcal": 312,
    "al": [],
    "ah": {
     "r": {
@@ -6873,7 +6873,7 @@
   },
   "tofu": {
    "name": "Tofu",
-   "kcal": 120,
+   "kcal": 119,
    "al": [
     "soja"
    ],
@@ -6924,7 +6924,7 @@
   },
   "tempeh": {
    "name": "Tempeh",
-   "kcal": 190,
+   "kcal": 128,
    "al": [
     "soja"
    ],
@@ -6964,7 +6964,7 @@
   },
   "kikkererwten": {
    "name": "Kikkererwten",
-   "kcal": 120,
+   "kcal": 140,
    "al": [],
    "ah": {
     "r": {
@@ -7008,7 +7008,7 @@
   },
   "zwarte bonen": {
    "name": "Zwarte bonen",
-   "kcal": 110,
+   "kcal": 113,
    "al": [],
    "ah": {
     "r": {
@@ -7051,7 +7051,7 @@
   },
   "witte bonen": {
    "name": "Witte bonen",
-   "kcal": 100,
+   "kcal": 105,
    "al": [],
    "ah": {
     "r": {
@@ -7103,7 +7103,7 @@
   },
   "bonen in tomatensaus": {
    "name": "Bonen in tomatensaus",
-   "kcal": 90,
+   "kcal": 101,
    "al": [],
    "ah": {
     "r": {
@@ -7146,7 +7146,7 @@
   },
   "vegagehakt": {
    "name": "Vegetarisch gehakt",
-   "kcal": 190,
+   "kcal": 110,
    "al": [
     "soja"
    ],
@@ -7185,7 +7185,7 @@
   },
   "groene linzen": {
    "name": "Linzen (bruin/groen, pot)",
-   "kcal": 90,
+   "kcal": 112,
    "al": [],
    "ah": {
     "r": {
@@ -7223,7 +7223,7 @@
   },
   "olijfolie": {
    "name": "Olijfolie",
-   "kcal": 884,
+   "kcal": 900,
    "al": [],
    "ah": {
     "r": {
@@ -7284,7 +7284,7 @@
   },
   "zonnebloemolie": {
    "name": "Zonnebloemolie / bakolie",
-   "kcal": 884,
+   "kcal": 897,
    "al": [],
    "ah": {
     "r": {
@@ -7333,7 +7333,7 @@
   },
   "sojasaus": {
    "name": "Sojasaus",
-   "kcal": 60,
+   "kcal": 40,
    "al": [
     "soja",
     "gluten"
@@ -7385,7 +7385,7 @@
   },
   "sambal": {
    "name": "Sambal",
-   "kcal": 80,
+   "kcal": 36,
    "al": [],
    "ah": {
     "r": {
@@ -7422,7 +7422,7 @@
   },
   "mosterd": {
    "name": "Mosterd",
-   "kcal": 150,
+   "kcal": 129,
    "al": [
     "mosterd"
    ],
@@ -7461,7 +7461,7 @@
   },
   "mayonaise": {
    "name": "Mayonaise",
-   "kcal": 680,
+   "kcal": 664,
    "al": [
     "ei",
     "mosterd"
@@ -7507,7 +7507,7 @@
   },
   "ketchup": {
    "name": "Tomatenketchup",
-   "kcal": 110,
+   "kcal": 77,
    "al": [],
    "ah": {
     "r": {
@@ -7550,7 +7550,7 @@
   },
   "honing": {
    "name": "Honing",
-   "kcal": 320,
+   "kcal": 321,
    "al": [],
    "ah": {
     "r": {
@@ -7605,7 +7605,7 @@
   },
   "passata": {
    "name": "Passata (gezeefde tomaten)",
-   "kcal": 30,
+   "kcal": 39,
    "al": [],
    "ah": {
     "r": {
@@ -7654,7 +7654,7 @@
   },
   "pastasaus": {
    "name": "Pastasaus (pot)",
-   "kcal": 60,
+   "kcal": 68,
    "al": [],
    "ah": {
     "r": {
@@ -7703,7 +7703,7 @@
   },
   "currypasta": {
    "name": "Currypasta (rood/groen)",
-   "kcal": 150,
+   "kcal": 306,
    "al": [],
    "ah": {
     "r": {
@@ -7742,7 +7742,7 @@
   },
   "pindakaas": {
    "name": "Pindakaas",
-   "kcal": 600,
+   "kcal": 654,
    "al": [
     "pinda"
    ],
@@ -7793,7 +7793,7 @@
   },
   "pijnboompitten": {
    "name": "Pijnboompitten",
-   "kcal": 670,
+   "kcal": 675,
    "al": [
     "noten"
    ],
@@ -7844,7 +7844,7 @@
   },
   "cashewnoten": {
    "name": "Cashewnoten",
-   "kcal": 580,
+   "kcal": 615,
    "al": [
     "noten"
    ],
@@ -7889,7 +7889,7 @@
   },
   "walnoten": {
    "name": "Walnoten",
-   "kcal": 650,
+   "kcal": 706,
    "al": [
     "noten"
    ],
@@ -7940,7 +7940,7 @@
   },
   "kippenbouillon": {
    "name": "Kippenbouillon (blokjes)",
-   "kcal": 250,
+   "kcal": 273,
    "al": [
     "selderij"
    ],
@@ -7981,7 +7981,7 @@
   },
   "runderbouillon": {
    "name": "Runderbouillon (blokjes)",
-   "kcal": 250,
+   "kcal": 273,
    "al": [
     "selderij"
    ],
@@ -8021,7 +8021,7 @@
   },
   "paprikapoeder": {
    "name": "Paprikapoeder",
-   "kcal": 280,
+   "kcal": 359,
    "al": [],
    "ah": {
     "r": {
@@ -8058,7 +8058,7 @@
   },
   "komijn": {
    "name": "Komijn (gemalen)",
-   "kcal": 375,
+   "kcal": 427,
    "al": [],
    "ah": {
     "r": {
@@ -8096,7 +8096,7 @@
   },
   "italiaanse kruiden": {
    "name": "Italiaanse kruiden",
-   "kcal": 280,
+   "kcal": 360,
    "al": [],
    "ah": {
     "r": {
@@ -8133,7 +8133,7 @@
   },
   "kaneel": {
    "name": "Kaneel",
-   "kcal": 250,
+   "kcal": 316,
    "al": [],
    "ah": {
     "r": {
@@ -8170,7 +8170,7 @@
   },
   "tacokruiden": {
    "name": "Taco-/fajitakruiden",
-   "kcal": 300,
+   "kcal": 373,
    "al": [],
    "ah": {
     "r": {
@@ -8208,7 +8208,7 @@
   },
   "olijven": {
    "name": "Olijven",
-   "kcal": 145,
+   "kcal": 122,
    "al": [],
    "ah": {
     "r": {
@@ -8252,7 +8252,7 @@
   },
   "augurken": {
    "name": "Augurken",
-   "kcal": 20,
+   "kcal": 27,
    "al": [],
    "ah": {
     "r": {
@@ -8297,7 +8297,7 @@
   },
   "azijn": {
    "name": "Azijn (wit/wijn)",
-   "kcal": 20,
+   "kcal": 22,
    "al": [],
    "ah": {
     "r": {
@@ -8346,7 +8346,7 @@
   },
   "tomatensoep": {
    "name": "Tomatensoep (kant-en-klaar)",
-   "kcal": 40,
+   "kcal": 47,
    "al": [
     "selderij"
    ],
@@ -8403,7 +8403,7 @@
   },
   "sesamzaad": {
    "name": "Sesamzaad",
-   "kcal": 570,
+   "kcal": 632,
    "al": [
     "sesam"
    ],
