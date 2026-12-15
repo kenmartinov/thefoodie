@@ -290,3 +290,24 @@ UI.update({
 "edited":_t("bewerkt","bearbeitet","edited","modifiée"),
 })
 UI["edited_how"]=_t("uitgesneden, warmer gekleurd en op een vaste ondergrond gezet door thefoodie.nl; dezelfde licentie","zugeschnitten, wärmer gefärbt und auf einen festen Hintergrund gesetzt von thefoodie.nl; gleiche Lizenz","cropped, warmed and set on a fixed background by thefoodie.nl; same licence","recadrées, réchauffées et posées sur un fond fixe par thefoodie.nl ; même licence")
+
+UI.update({
+"nums_label":_t("In cijfers","In Zahlen","In numbers","En chiffres"),
+"nums_dinners":_t("gerechten met recept","Gerichte mit Rezept","dinners with recipe","plats avec recette"),
+"nums_shops":_t("supermarkten vergeleken","Supermärkte verglichen","supermarkets compared","supermarchés comparés"),
+"nums_products":_t("producten met prijs","Produkte mit Preis","products with a price","produits avec prix"),
+"nums_bio":_t("gerechten bijna helemaal bio","Gerichte fast ganz bio","dinners almost fully organic","plats presque entièrement bio"),
+"nums_date":_t("prijzen bijgewerkt","Preise aktualisiert","prices updated","prix mis à jour"),
+"drop_eyebrow":_t("Nieuw deze week","Neu diese Woche","New this week","Nouveau cette semaine"),
+"drop_h":_t("Goedkoper dan vorige week","Günstiger als letzte Woche","Cheaper than last week","Moins cher que la semaine dernière"),
+"drop_p":_t("Biologische prijs per persoon, vergeleken met de prijzen van {date}, en hoeveel bio nog meer kost dan gewoon.","Bio-Preis pro Person, verglichen mit den Preisen vom {date}, und wie viel Bio noch mehr kostet als normal.","Organic price per person, compared with the prices of {date}, and how much more organic still costs than regular.","Prix bio par personne, comparé aux prix du {date}, et combien le bio coûte encore de plus que le normal."),
+"drop_wait":_t("Elke zaterdag halen we nieuwe prijzen op. Vanaf {date} zie je hier welke gerechten goedkoper zijn geworden.","Jeden Samstag holen wir neue Preise. Ab dem {date} siehst du hier, welche Gerichte günstiger geworden sind.","We fetch new prices every Saturday. From {date} you'll see here which dinners got cheaper.","Chaque samedi, nous récupérons de nouveaux prix. À partir du {date}, vous verrez ici quels plats sont devenus moins chers."),
+"drop_none":_t("Deze week is geen gerecht goedkoper geworden. Volgende update: {date}.","Diese Woche ist kein Gericht günstiger geworden. Nächstes Update: {date}.","No dinner got cheaper this week. Next update: {date}.","Aucun plat n'est moins cher cette semaine. Prochaine mise à jour : {date}."),
+"drop_add":_t("+ Mijn week","+ Meine Woche","+ My week","+ Ma semaine"),
+"drop_in":_t("✓ In mijn week","✓ In meiner Woche","✓ In my week","✓ Dans ma semaine"),
+"gap_extra":_t("Bio kost {x} meer dan gewoon","Bio kostet {x} mehr als normal","Organic costs {x} more than regular","Le bio coûte {x} de plus"),
+"gap_win":_t("Bio is nu {x} goedkoper dan gewoon!","Bio ist jetzt {x} günstiger als normal!","Organic is now {x} cheaper than regular!","Le bio est {x} moins cher que normal !"),
+"gap_closer":_t("▼ vorige week {x}","▼ letzte Woche {x}","▼ last week {x}","▼ semaine dernière {x}"),
+"gap_wider":_t("▲ vorige week {x}","▲ letzte Woche {x}","▲ last week {x}","▲ semaine dernière {x}"),
+"drop_was":_t("was","vorher","was","avant"),
+})

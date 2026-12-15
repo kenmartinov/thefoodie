@@ -255,6 +255,33 @@ h2{font-size:clamp(26px,2.6vw,36px)}
 .card .ph,.wcard .ph,.tipcard .ph{display:flex}
 @media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card{padding-bottom:12px;border-radius:18px}.card>*:not(.cimg){margin-inline:10px}.cimg,.card .ph{margin-bottom:8px}.card h3{font-size:16px}.card p{display:none}.bp b{font-size:21px}.bp small{font-size:12px}.card .vg{font-size:12px}.biob{top:8px;left:8px;font-size:12px;padding:2px 8px}.cw .heart{top:6px;right:6px;width:36px;height:36px;min-height:36px;font-size:18px}.ph span{font-size:16px}.ph small{display:none}.chips .chip{padding:6px 12px}}
 .card .vg{flex-wrap:wrap;column-gap:10px;row-gap:0}.card .vg>*{white-space:nowrap}
+.numsband{padding:0 max(5vw,16px) 28px}
+.numrow{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.numrow li{background:var(--card);border-radius:18px;padding:14px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.numrow b{font:700 30px/1.1 Fraunces,Georgia,serif;color:var(--kale)}
+.numrow span{font-size:15px;color:var(--soft)}
+:root[data-theme=dark] .numrow b{color:var(--leaf)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .numrow b{color:var(--leaf)}}
+.drop{padding-bottom:8px}
+.droprow{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);gap:16px;overflow-x:auto;padding:18px 2px 14px;scroll-snap-type:x mandatory}
+.droprow:empty{display:none}
+.dw{display:flex;flex-direction:column;gap:8px;scroll-snap-align:start}
+.dw .dcard{flex:1}
+.dadd[aria-pressed=true]{background:var(--leaf-bg);color:var(--leaf)}
+.dcard{position:relative;background:var(--card);border-radius:18px;overflow:hidden;text-decoration:none;box-shadow:var(--shadow);display:flex;flex-direction:column;border:2px solid transparent}
+.dcard:hover,.dcard:focus-visible{border-color:var(--leaf)}
+.dcard img,.dcard .ph{width:100%;height:auto;flex:none;aspect-ratio:4/3;object-fit:contain;background:#E9DEC9;display:flex}
+.dcard .b{padding:10px 14px 14px;display:flex;flex-direction:column;gap:2px;flex:1}
+.dcard .n{font:600 17px/1.25 Fraunces,Georgia,serif;flex:1}
+.dcard .dpr b{font:700 22px Fraunces,Georgia,serif;color:var(--leaf)}
+.dcard .dpr s{color:var(--soft);font-size:14px;margin-left:8px}
+.dcard .ph span{font-size:18px}
+.dcard .meta{font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gap{font-size:14px;font-weight:700;color:var(--kale);background:var(--leaf-bg);border-radius:10px;padding:5px 9px;margin-top:6px}
+.gap.win{background:var(--leaf);color:#fff}
+.gap.wider{background:var(--peach);color:#5A2A12}
+.gap small{font-weight:400;font-size:13px;display:block}
+.dcard .pct{position:absolute;top:10px;left:10px;background:var(--carrot);color:#fff;border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700}
+@media(max-width:600px){.numrow{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.numrow b{font-size:24px}.numrow span{font-size:13px}.droprow{grid-auto-columns:62%}.numrow li:last-child{grid-column:1/-1}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -277,7 +304,13 @@ h2{font-size:clamp(26px,2.6vw,36px)}
 <div class="tipbtns"><button class="round" id="tipno" aria-label="{{tip_no}}" title="{{tip_no}}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><span class="meta">{{tip_hint}}</span><button class="round yes" id="tipyes" aria-label="{{tip_yes}}" title="{{tip_yes}}"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></button></div>
 <p class="meta" id="tipmsg" aria-live="polite" style="margin:0"></p></div>
 </div></section>
+<div class="numsband"><div class="wrap"><ul class="numrow" id="nums" aria-label="{{nums_label}}"></ul></div></div>
 <div class="ticker" aria-label="{{ticker_label}}"><div class="in" id="ticker"></div></div>
+
+<section class="band drop" id="goedkoper"><div class="wrap">
+<p class="eyebrow">{{drop_eyebrow}}</p><h2>{{drop_h}}</h2><p class="lead" id="droplead" style="margin:0"></p>
+<div class="droprow" id="drops"></div>
+</div></section>
 
 <section class="band" id="gerechten"><div class="wrap">
 <div class="headrow"><div><h2>{{all_h}}</h2><p class="lead" style="margin:0">{{all_lead}}</p></div>
@@ -499,6 +532,24 @@ function tip(){
   const x=list[tipI%list.length],b=bioBest(x);el.href='#'+x.id;el.dataset.id=x.id;
   el.innerHTML=`${img(x,'')}<div class="b"><span class="k">${tr('tip_k',{pct:Math.round(b.share*100)})}</span><h3 style="font-size:28px">${esc(x.name)}</h3><div class="r"><span class="meta">${tr('reg_from',{price:eur(cheapest(x))})}</span><b>${bioPrice(x)}</b></div><div class="pills"><span class="pill g">${vegG(x)} g ${T.veg_word.toLowerCase()}</span><span class="pill">≈ ${kcalOf(x)} kcal</span>${x.min?`<span class="pill">${x.min} min</span>`:''}</div></div>`;
 }
+function nums(){
+  const prod=new Set();for(const i of Object.values(D.ing))for(const k of SK)for(const t of ['r','b']){const p=i[k]&&i[k][t];if(p&&!p.est)prod.add(p.u||p.n)}
+  const nb=D.dinners.filter(x=>bioBest(x).share>=0.9).length;
+  const items=[[D.dinners.length,T.nums_dinners],[SK.length,T.nums_shops],[prod.size,T.nums_products],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),T.nums_date]];
+  document.getElementById('nums').innerHTML=items.map(([n,l])=>`<li><b>${typeof n==='number'?n.toLocaleString(T.locale):esc(n)}</b><span>${esc(l)}</span></li>`).join('');
+}
+function gapLine(d){
+  if(d.gap_now==null)return '';
+  const g=d.gap_now,w=d.gap_was,cls=g<=0?'win':g<w-0.005?'closer':g>w+0.005?'wider':'same';
+  const txt=g<=0?tr('gap_win',{x:eur(-g)}):tr('gap_extra',{x:eur(g)});
+  const trend=g<=0||cls==='same'?'':cls==='closer'?tr('gap_closer',{x:eur(w)}):tr('gap_wider',{x:eur(w)});
+  return `<span class="gap ${cls}">${txt}${trend?` <small>${trend}</small>`:''}</span>`;
+}
+function drops(){
+  const r=D.drop||{list:[]},n=st.pers,list=(r.list||[]).map(d=>[d,byId(d.id)]).filter(([d,x])=>x);
+  document.getElementById('droplead').textContent=!r.prev?tr('drop_wait',{date:r.next_txt}):list.length?tr('drop_p',{date:r.prev_txt}):tr('drop_none',{date:r.next_txt});
+  document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${Math.round((1-d.now/d.was)*100)}%</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span>${gapLine(d)}</div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${st.week.includes(x.id)}">${st.week.includes(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
+}
 function ticker(){
   const a=[...D.dinners].filter(x=>bioBest(x).share>=0.9).sort((a,b)=>bioBest(a).cost-bioBest(b).cost).slice(0,10);
   const one=a.map(x=>`<a href="#${x.id}">${esc(x.name)} <em>${eur(bioBest(x).cost)}</em></a>`).join('');
@@ -580,7 +631,7 @@ function home(){
   for(const b of document.querySelectorAll('[data-s]'))b.setAttribute('aria-pressed',b.dataset.s===sortBy);
   document.getElementById('count').textContent=tr('count',{a:sorted.length,b:D.dinners.length});
   document.getElementById('cards').innerHTML=sorted.map(card).join('')||`<p class="meta">${st.onlyfav&&!st.fav.length?T.nofav:T.nomatch}</p>`;
-  tip();ticker();extras();week();
+  tip();ticker();extras();week();nums();drops();
 }
 
 let cur=null;
@@ -680,6 +731,7 @@ document.getElementById('onlyfav').addEventListener('click',()=>{st.onlyfav=!st.
 document.getElementById('q').addEventListener('input',e=>{query=e.target.value;tipI=0;home()});
 document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);tipI=0;home()});
 document.querySelector('.seg2').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sortBy=b.dataset.s;home()});
+document.getElementById('drops').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const id=b.dataset.add;if(st.week.includes(id))st.week=st.week.filter(i=>i!==id);else{if(st.week.length>=7)st.week.shift();st.week.push(id)}save();drops();week()});
 document.getElementById('tipno').addEventListener('click',()=>{tipI++;document.getElementById('tipmsg').textContent='';tip()});
 document.getElementById('tipyes').addEventListener('click',()=>{const id=document.getElementById('tipcard').dataset.id,x=id&&byId(id);if(!x)return;if(!st.week.includes(id)){if(st.week.length>=7)st.week.shift();st.week.push(id);save()}document.getElementById('tipmsg').textContent=tr('tip_added',{name:x.name});tipI++;tip();week()});
 document.getElementById('wauto').addEventListener('click',autoWeek);

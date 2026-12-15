@@ -5,6 +5,7 @@ import sys,json,os,copy,html
 from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,UNITS,VEG,FISH,MEAT,PLANT
 from i18n_ui import UI,LANGS,LABEL,date_txt
 import i18n_de,i18n_en,i18n_fr
+import price_drop
 TR={"de":i18n_de,"en":i18n_en,"fr":i18n_fr}
 SITE="https://thefoodie.nl/"
 base=json.load(open(sys.argv[1]))
@@ -12,9 +13,11 @@ tpl=open(sys.argv[2]).read()
 out_nl=sys.argv[3]; root=os.path.dirname(out_nl)
 # shops that have their own prices (same rule as the page)
 own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get('est')) or i[k].get('b')) for i in base['ing'].values())]
+DROP=price_drop.drops(base,own)
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
     d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT
+    d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))
     if SUPA.get('url') and SUPA.get('key') and CONTACT: d['supa']=SUPA
     for iid,i in d['ing'].items():
         i['name']=TR[lang].ING[iid] if lang!='nl' else i['name'].split(' (')[0]
