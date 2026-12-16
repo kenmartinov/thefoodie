@@ -138,6 +138,17 @@ textarea.inp{min-height:120px;resize:vertical}
 .nat{display:block;font-size:13px;color:var(--soft);white-space:nowrap}
 .ghost{background:var(--oat);color:var(--ink)}
 .danger{background:transparent;color:#b3261e;border:1px solid #b3261e}
+.phead{background:var(--card);border-radius:22px;padding:20px 22px;display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center;margin:10px 0 6px}
+.pav{width:64px;height:64px;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;font:700 28px Fraunces,Georgia,serif;flex:none}
+.pwho{flex:1 1 220px;min-width:0}.pwho b{font-size:22px;display:block;overflow-wrap:anywhere}
+.plev{flex:1 1 240px}.plev .pts{font:700 30px Fraunces,Georgia,serif}.pbar{height:10px;border-radius:99px;background:var(--oat);overflow:hidden;margin:6px 0}.pbar i{display:block;height:100%;background:var(--leaf)}
+.pstats{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+.psec{margin:26px 0 10px}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
+.badge{background:var(--card);border-radius:16px;padding:12px;text-align:center;border:2px solid var(--leaf)}.badge .e{font-size:32px;display:block}.badge b{display:block;margin:4px 0 2px}.badge small{color:var(--soft);font-size:14px;display:block}
+.badge.off{border-color:var(--line);opacity:.55;filter:grayscale(1)}
+.pfavs{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:12px}
+.pfav{background:var(--card);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit;position:relative}.pfav img,.pfav .ph{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:var(--oat)}.pfav span{padding:8px 10px 10px;font-weight:700;line-height:1.3}.pfav small{padding:0 10px 10px;color:var(--soft)}
 .rlist{list-style:none;padding:0;margin:16px 0;display:flex;flex-direction:column;gap:10px}
 .rlist li{background:var(--oat);border-radius:14px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
 .rlist li b{flex:1 1 200px}
@@ -406,7 +417,7 @@ h1{font-size:34px}
 <p class="lead" id="dblurb"></p>
 <div class="pills" id="dbal" style="margin-top:6px"></div>
 <p class="meta" id="duser" hidden>{{user_recipe}}</p>
-<div class="row" style="gap:12px;margin-top:10px"><button class="dfav" id="dfav" aria-pressed="false">{{fav_save}}</button><span class="meta" id="dalg"></span></div>
+<div class="row" style="gap:12px;margin-top:10px"><button class="dfav" id="dfav" aria-pressed="false">{{fav_save}}</button><button class="dfav" id="dcook" type="button">{{cook_btn}}</button><span class="meta" id="dcookmsg" aria-live="polite"></span><span class="meta" id="dalg"></span></div>
 <figure id="dfig" hidden><img id="dimg" alt="" width="800" height="450"><figcaption class="meta" id="dcred"></figcaption></figure>
 <div class="row" style="margin-top:16px">
 <div class="seg" role="group" aria-label="{{shop}}"><button id="s-ah" aria-pressed="true">Albert Heijn</button><button id="s-jumbo" aria-pressed="false">Jumbo</button><button id="s-lidl" aria-pressed="false">Lidl</button><button id="s-aldi" aria-pressed="false" hidden>Aldi</button></div>
@@ -443,6 +454,12 @@ h1{font-size:34px}
 <main id="mine" class="band"><div class="wrap">
 <a class="back" href="#gerechten">{{back}}</a>
 <h1>{{my_h}}</h1>
+<div class="phead" id="phead"></div>
+<h2 class="psec">{{prof_badges_h}}</h2>
+<div class="badges" id="pbadges"></div>
+<h2 class="psec">{{prof_favs_h}}</h2>
+<div class="pfavs" id="pfavs"></div>
+<h2 class="psec">{{my_recipes_h}}</h2>
 <p class="lead">{{my_p}}</p>
 <div id="mbody"></div>
 <form id="rform" class="stack2" hidden novalidate data-id="">
@@ -469,7 +486,7 @@ h1{font-size:34px}
 
 <dialog id="dlg" aria-labelledby="dlg-h">
 <button class="xbtn" id="dlg-x" type="button" aria-label="{{close}}">✕</button>
-<div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p>{{login_p}}</p>
+<div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p>{{login_p}}</p><p><a href="#mijn" style="color:inherit;font-weight:700">{{prof_open}}</a></p>
 <form id="lform" class="stack2" novalidate><label class="meta" for="lemail">{{email_label}}</label><input class="inp" id="lemail" type="email" autocomplete="email" placeholder="{{email_ph}}"><button class="pri" type="submit">{{login_btn}}</button><p class="meta" id="lmsg" aria-live="polite"></p></form>
 <p class="meta">{{login_priv}} <a href="#privacy">{{privacy}}</a></p></div>
 <div id="dlg-in" hidden><h2>{{acct}}</h2><p id="dlg-who"></p>
@@ -499,15 +516,15 @@ const frac=n=>{const w=Math.floor(n),r=n-w,f=r<0.125?'':r<0.375?'¼':r<0.625?'½
 function natural(id,g){const u=U[id]||{};for(const k of ['st','teen','blik','pot','bos']){if(!u[k])continue;const n=g/u[k];if(n>=0.2&&n<=60){const q=Math.round(n*4)/4||0.25;return '≈ '+frac(q)+' '+ulab(k,q)}}return ''}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-let st={pers:2,shop:'ah',fav:[],no:[],onlyfav:false,week:[],wshop:'mix',wstock:true};
-try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))st.week=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.wstock===false)st.wstock=false}catch(e){}
+let st={pers:2,shop:'ah',fav:[],no:[],onlyfav:false,week:[],wshop:'mix',wstock:true,name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0}};
+try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))st.week=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.wstock===false)st.wstock=false;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
 const ALG=['gluten','melk','ei','vis','schaaldieren','pinda','noten','sesam','soja','selderij','mosterd'];
 const algOf=x=>[...new Set(x.lines.flatMap(([id])=>D.ing[id].al||[]))];
 const ok=x=>!st.no.some(a=>algOf(x).includes(a));
 const isFav=x=>st.fav.includes(x.id);
 const toggleFav=x=>{st.fav=isFav(x)?st.fav.filter(i=>i!==x.id):[...st.fav,x.id];save()};
 let SBc=null,SBu=null,pushT=0;
-const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,week:st.week,wshop:st.wshop,wstock:st.wstock}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
+const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,week:st.week,wshop:st.wshop,wstock:st.wstock,name:st.name,stats:st.stats}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
 
 /* cost model: per line, regular and organic cost for one portion at one shop */
 function lines(dish,shop){
@@ -646,6 +663,7 @@ function week(){
   document.getElementById('wgrid').innerHTML=ws.length?ws.map((x,i)=>{const v=vegG(x),c=wc(x);return `<div class="wcard">${img(x,'')}<div class="b"><span class="d">${days[i%7]}</span><a class="n" href="#${x.id}">${esc(x.name)}</a><div class="vg"><span>${v} g ${T.veg_word.toLowerCase()}</span><span>≈ ${kcalOf(x)} kcal</span></div><div class="vbar"><i class="${v<200?'lo':''}" style="width:${Math.min(100,v/2.5)}%"></i></div><div class="row"><span><b>${eur(c.cost*n)}</b> <span class="meta">${tr('for_n',{n})} · ${SHORT[c.shop]}${c.share>0.004?' · '+Math.round(c.share*100)+'% '+T.bio:''}</span>${DROP[x.id]?` <span class="pill g">${T.w_cheaper}</span>`:''}</span><span class="row" style="gap:6px"><button class="small" data-w="swap" data-i="${i}">${T.week_swap}</button><button class="small" data-w="rm" data-i="${i}" aria-label="${tr('week_rm',{name:esc(x.name)})}">✕</button></span></div></div></div>`}).join(''):`<p class="meta">${T.week_empty}</p>`;
   const t=document.getElementById('wtots'),bk=document.getElementById('wbask'),tp=document.getElementById('wtips');
   t.hidden=bk.hidden=!ws.length;if(!ws.length){tp.innerHTML='';return}
+  logWeek(ws);
   const B=basket(st.week),vg=Math.round(ws.reduce((a,x)=>a+vegG(x),0)/ws.length),kc=Math.round(ws.reduce((a,x)=>a+kcalOf(x),0)/ws.length/10)*10;
   const plate=ws.reduce((a,x)=>a+wc(x).cost*n,0);
   t.innerHTML=`<div><span class="meta">${T.w_checkout}</span><b>${eur(B.tot)}</b><span class="meta">${tr('w_checkout_p',{persons:per(n),plate:eur(plate)})}</span></div><div><span class="meta">${T.w_veg}</span><b class="g">${vg} g</b></div><div><span class="meta">${T.w_kcal}</span><b>≈ ${kc} kcal</b></div><div class="stack2" style="margin:0"><button class="btn" id="wcopy" type="button">${T.w_list}</button>${AFF.picnic?`<a class="btn o" href="${esc(AFF.picnic)}" rel="sponsored noopener">${T.order_picnic}</a>`:`<button class="btn o" disabled>${T.order_picnic} · ${T.soon}</button>`}</div>`;
@@ -662,6 +680,40 @@ function weekList(){
   for(const s of [...new Set(B.items.map(e=>e.shop))]){const a=B.items.filter(e=>e.shop===s&&(!e.stock||!st.wstock));if(!a.length)continue;out.push('',SH[s]+':');for(const e of a.sort((a,b)=>a.name.localeCompare(b.name,T.locale)))out.push(`- ${e.packs}× ${e.pr.n} (${gtxt(e.pr.g)})${e.bio?' · '+T.bio:''} · ${eur(e.cost)}`)}
   const s0=B.items.filter(e=>e.stock&&st.wstock);if(s0.length)out.push('',T.w_stock_h+': '+s0.map(e=>e.name).join(', '));
   out.push('',T.w_checkout+': '+eur(B.tot),'thefoodie.nl');return out.join('\n');
+}
+/* ---------- profile: points and badges (own progress only, kept on this device and in the account) ---------- */
+const isoWeek=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const day=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-day);const y=new Date(Date.UTC(t.getUTCFullYear(),0,1));return t.getUTCFullYear()+'-W'+String(Math.ceil(((t-y)/864e5+1)/7)).padStart(2,'0')};
+const today=()=>new Date().toISOString().slice(0,10);
+function logWeek(ws){
+  if(ws.length<3)return;const S=st.stats,k=isoWeek(new Date());let ch=false;
+  if(!S.weeks.includes(k)){S.weeks=[...S.weeks,k].slice(-60);ch=true}
+  const bio=ws.reduce((a,x)=>a+wc(x).share,0)/ws.length,veg=ws.reduce((a,x)=>a+vegG(x),0)/ws.length;
+  if(bio>=0.75&&S.bioW!==k){S.bioW=k;S.bioN=(S.bioN||0)+1;ch=true}
+  if(veg>=250&&S.vegW!==k){S.vegW=k;S.vegN=(S.vegN||0)+1;ch=true}
+  if(ws.length>=5&&ws.every(isVega)&&S.vegaW!==k){S.vegaW=k;S.vegaN=(S.vegaN||0)+1;ch=true}
+  if(ch)save();
+}
+function cooked(x){const S=st.stats,c=S.cook[x.id]||[0,''];if(c[1]===today())return false;S.cook[x.id]=[c[0]+1,today()];save();return true}
+function score(){
+  const S=st.stats,cookN=Object.values(S.cook).reduce((a,c)=>a+c[0],0),cookD=Object.keys(S.cook).length,favN=st.fav.length,weekN=S.weeks.length;
+  const pts=cookN*10+weekN*20+favN*2+(S.rc||0)*15+(S.rs||0)*10+(S.bioN||0)*25+(S.vegN||0)*25+(S.vegaN||0)*25;
+  const B=[['fav1','🧡',favN>=1],['fav10','⭐',favN>=10],['cook1','🍳',cookN>=1],['cook10','🥘',cookN>=10],['explore','🧭',cookD>=5],['week1','📅',weekN>=1],['week4','🗓️',weekN>=4],['bio','🌱',(S.bioN||0)>=1],['veg','🥦',(S.vegN||0)>=1],['vega','🥕',(S.vegaN||0)>=1],['rec1','✍️',(S.rc||0)>=1],['share1','🔗',(S.rs||0)>=1]];
+  return {pts,cookN,favN,weekN,B};
+}
+const LEV=[0,100,300,700,1500];
+function profile(){
+  const s=score(),li=LEV.filter(v=>s.pts>=v).length-1,lo=LEV[li],hi=LEV[li+1],names=T.prof_levels.split('|');
+  const who=st.name||(SBu&&SBu.email?SBu.email.split('@')[0]:'')||T.prof_guest;
+  document.getElementById('phead').innerHTML=`<div class="pav" aria-hidden="true">${esc((who[0]||'?').toUpperCase())}</div>
+<div class="pwho"><b>${esc(who)}</b><span class="meta">${SBu?esc(tr('signed_in',{email:SBu.email||''})):T.prof_device}</span>
+<form id="pname" class="row" style="gap:6px;margin-top:6px"><input class="inp" id="pname-i" maxlength="40" value="${esc(st.name)}" placeholder="${esc(T.prof_name_ph)}" aria-label="${esc(T.prof_name_ph)}" style="max-width:14em"><button class="small" type="submit">${T.prof_name_save}</button></form></div>
+<div class="plev"><span class="meta">${tr('prof_level',{n:li+1,name:names[li]||''})}</span><div class="pts">${s.pts} ${T.prof_pts}</div><div class="pbar"><i style="width:${hi?Math.round((s.pts-lo)/(hi-lo)*100):100}%"></i></div><span class="meta">${hi?tr('prof_next',{n:hi-s.pts,name:names[li+1]||''}):T.prof_top}</span></div>
+<div class="pstats"><span class="pill">${tr('prof_cooked',{n:s.cookN})}</span><span class="pill">${tr('prof_weeks',{n:s.weekN})}</span><span class="pill">${tr('prof_favn',{n:s.favN})}</span><span class="pill">${tr('prof_recn',{n:st.stats.rc||0})}</span></div>
+<p class="meta" style="margin:0;width:100%">${T.prof_how}</p>`;
+  document.getElementById('pname').addEventListener('submit',e=>{e.preventDefault();st.name=document.getElementById('pname-i').value.trim().slice(0,40);save();profile()});
+  document.getElementById('pbadges').innerHTML=s.B.map(([k,e,on])=>`<div class="badge${on?'':' off'}"><span class="e" aria-hidden="true">${e}</span><b>${T['badge_'+k]}</b><small>${on?T.prof_earned:T['badge_'+k+'_how']}</small></div>`).join('');
+  const fs=st.fav.map(byId).filter(Boolean);
+  document.getElementById('pfavs').innerHTML=fs.length?fs.map(x=>`<a class="pfav" href="#${x.id}">${img(x,'')}<span>${esc(x.name)}</span><small>${bioPrice(x)} · ${tr('prof_cookn',{n:(st.stats.cook[x.id]||[0])[0]})}</small></a>`).join(''):`<p class="meta">${T.prof_nofav}</p>`;
 }
 function home(){
   const sorted0=pick(),sorted=st.onlyfav?sorted0.filter(isFav):sorted0;
@@ -732,7 +784,7 @@ function setView(v){document.body.className='v-'+v+(v==='dish'?' dish':'')}
 function showDish(x){
   cur=x;orderUI();document.getElementById('copied').textContent='';setView('dish');
   document.getElementById('dname').textContent=x.name;
-  document.getElementById('dfav').hidden=!!x.user;if(!x.user)favUI();
+  document.getElementById('dfav').hidden=document.getElementById('dcook').hidden=!!x.user;if(!x.user)favUI();document.getElementById('dcookmsg').textContent='';
   document.getElementById('duser').hidden=!x.user;
   {const a=algOf(x);document.getElementById('dalg').textContent=a.length?tr('contains',{list:a.map(z=>T['alg_'+z]).join(', ')}):T.contains_none}
   document.getElementById('dblurb').textContent=x.blurb||'';
@@ -758,13 +810,14 @@ async function showShared(id){
 function route(){
   const h=location.hash.slice(1),x=D.dinners.find(z=>z.id===h);
   if(x)showDish(x);
-  else if(h==='mijn'){setView('mine');renderMine();window.scrollTo(0,0)}
+  else if(h==='mijn'||h==='profiel'){setView('mine');profile();renderMine();window.scrollTo(0,0)}
   else if(h==='privacy'){setView('priv');window.scrollTo(0,0)}
   else if(h.startsWith('r='))showShared(h.slice(2));
   else{setView('home');home();const el=h&&document.getElementById(h);if(el)el.scrollIntoView()}
 }
 function favUI(){const b=document.getElementById('dfav'),f=isFav(cur);b.setAttribute('aria-pressed',f);b.textContent=f?T.fav_on:T.fav_save}
 document.getElementById('dfav').addEventListener('click',()=>{toggleFav(cur);favUI()});
+document.getElementById('dcook').addEventListener('click',()=>{document.getElementById('dcookmsg').textContent=cooked(cur)?tr('cook_done',{n:10}):T.cook_today});
 document.getElementById('cards').addEventListener('click',e=>{const b=e.target.closest('.heart');if(!b)return;e.preventDefault();toggleFav(D.dinners.find(z=>z.id===b.dataset.f));home()});
 document.getElementById('algs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const a=b.dataset.a;st.no=st.no.includes(a)?st.no.filter(z=>z!==a):[...st.no,a];save();home()});
 document.getElementById('onlyfav').addEventListener('click',()=>{st.onlyfav=!st.onlyfav;home()});
@@ -795,7 +848,7 @@ function acctUI(){
   const b=document.getElementById('acct');b.classList.toggle('on',!!SBu);
   document.getElementById('dlg-out').hidden=!!SBu;document.getElementById('dlg-in').hidden=!SBu;
   if(SBu)document.getElementById('dlg-who').textContent=tr('signed_in',{email:SBu.email||''});
-  if(document.body.classList.contains('v-mine')&&!location.hash.startsWith('#r='))renderMine();
+  if(document.body.classList.contains('v-mine')&&!location.hash.startsWith('#r=')){profile();renderMine()}
 }
 async function pullProfile(){
   if(!SBu)return;
@@ -803,12 +856,15 @@ async function pullProfile(){
   if(error)return;
   st.fav=[...new Set([...(data&&data.favs||[]),...st.fav])].filter(i=>D.dinners.some(z=>z.id===i));
   const pr=data&&data.prefs||{};if(pr.pers>=1&&pr.pers<=6)st.pers=pr.pers;if(SK.includes(pr.shop))st.shop=pr.shop;
+  if(typeof pr.name==='string'&&!st.name)st.name=pr.name.slice(0,40);
+  if(pr.stats&&typeof pr.stats==='object'){const a=st.stats,b=pr.stats;for(const [id,c] of Object.entries(b.cook||{})){const m=a.cook[id]||[0,''];a.cook[id]=[Math.max(m[0],c[0]||0),m[1]>(c[1]||'')?m[1]:(c[1]||'')]}
+    a.weeks=[...new Set([...(b.weeks||[]),...a.weeks])].sort().slice(-60);for(const k of ['bioN','vegN','vegaN','rc','rs'])a[k]=Math.max(a[k]||0,b[k]||0);for(const k of ['bioW','vegW','vegaW'])if((b[k]||'')>(a[k]||''))a[k]=b[k]}
   document.getElementById('pers').value=st.pers;document.getElementById('pers2').value=st.pers;
   save();route();
 }
 async function pushProfile(){
   if(!SBu)return;
-  await SBc.from('profiles').upsert({id:SBu.id,favs:st.fav,prefs:{pers:st.pers,shop:st.shop},updated_at:new Date().toISOString()});
+  await SBc.from('profiles').upsert({id:SBu.id,favs:st.fav,prefs:{pers:st.pers,shop:st.shop,name:st.name,stats:st.stats},updated_at:new Date().toISOString()});
 }
 if(D.supa&&D.supa.url&&D.supa.key){
   document.getElementById('acct').hidden=false;
@@ -897,6 +953,7 @@ async function renderMine(msg){
   const {data,error}=await SBc.from('recipes').select('*').eq('owner',SBu.id).order('updated_at',{ascending:false});
   if(!document.getElementById('rform').hidden)return;
   if(error){b.innerHTML=`<p>${T.save_err}</p>`;return}
+  {const S=st.stats,rc=data.length,rs=data.filter(r=>r.visibility==='link').length;if(S.rc!==rc||S.rs!==rs){S.rc=rc;S.rs=rs;save();profile()}}
   b.innerHTML=`${msg?`<p class="meta">${esc(msg)}</p>`:''}<button class="pri" id="m-new">${T.new_recipe}</button>${data.length?`<ul class="rlist">${data.map(r=>`<li data-id="${r.id}"><b>${esc(r.title)}</b><span class="meta">${r.visibility==='link'?T.vis_link:T.vis_private}</span><a href="#r=${r.id}">${T.view}</a><button class="ghost" data-a="edit">${T.edit}</button><button class="ghost" data-a="share">${T.share}</button><button class="danger" data-a="del">${T.del}</button></li>`).join('')}</ul>`:`<p class="meta">${T.empty_my}</p>`}<p class="meta" id="m-msg" aria-live="polite"></p>`;
   document.getElementById('m-new').addEventListener('click',()=>openForm(null));
   b.querySelectorAll('li').forEach(li=>{const r=data.find(z=>z.id===li.dataset.id);
