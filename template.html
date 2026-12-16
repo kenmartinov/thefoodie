@@ -282,6 +282,19 @@ h2{font-size:clamp(26px,2.6vw,36px)}
 .gap small{font-weight:400;font-size:13px;display:block}
 .dcard .pct{position:absolute;top:10px;left:10px;background:var(--carrot);color:#fff;border-radius:999px;padding:2px 10px;font-size:14px;font-weight:700}
 @media(max-width:600px){.numrow{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.numrow b{font-size:24px}.numrow span{font-size:13px}.droprow{grid-auto-columns:62%}.numrow li:last-child{grid-column:1/-1}}
+/* borrowed details: icon strip, arch photo frame, nutrition line */
+.numsband{background:var(--kale);padding:22px max(5vw,16px);margin-bottom:0}
+.numrow{gap:12px 28px}
+.numrow li{background:none;box-shadow:none;padding:0;flex-direction:row;align-items:center;gap:12px}
+.numrow li svg{flex:none;width:34px;height:34px;color:#A8D5B0}
+.numrow li div{display:flex;flex-direction:column;line-height:1.25}
+.numrow b,:root[data-theme=dark] .numrow b{color:#fff;font-size:24px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .numrow b{color:#fff}}
+.numrow span{color:#CFE3D5;font-size:14px}
+.ticker{border-top:1px solid rgba(255,255,255,.12)}
+.tipcard img,.tipcard .ph{border-radius:999px 999px 0 0;margin:18px 18px 0;width:calc(100% - 36px)}
+.mac{display:block;margin-top:8px;font-size:13px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){.numrow{grid-template-columns:repeat(2,minmax(0,1fr))}.numrow li:last-child{grid-column:1/-1}.numrow li svg{width:26px;height:26px}.numrow b,:root[data-theme=dark] .numrow b{font-size:19px}.numrow span{font-size:12px}.mac{font-size:11px;white-space:normal}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -506,6 +519,8 @@ const VEG=new Set(D.veg||[]),FISH=new Set(D.fish||[]),MEAT=new Set(D.meat||[]),P
 const vegG=x=>Math.round(x.lines.reduce((a,[id,g])=>a+(VEG.has(id)?g:0),0));
 const isVega=x=>!x.lines.some(([id])=>MEAT.has(id)||FISH.has(id));
 function protOf(x){const s={fish:0,plant:0,egg:0,meat:0};for(const [id,g] of x.lines){if(FISH.has(id))s.fish+=g;else if(MEAT.has(id))s.meat+=g;else if(PLANT.has(id))s.plant+=g;else if(id==='eieren')s.egg+=g}const k=Object.entries(s).sort((a,b)=>b[1]-a[1])[0];return k[1]>0?k[0]:''}
+const macOf=x=>{let p=0,f=0,c=0,miss=false;for(const [id,g] of x.lines){const n=D.ing[id].nv;if(!n){miss=true;continue}p+=n[0]*g/100;f+=n[1]*g/100;c+=n[2]*g/100}return {p:Math.round(p),f:Math.round(f),c:Math.round(c),miss}};
+const macLine=x=>{const m=macOf(x);return `<span class="mac">${m.miss?'≈ ':''}${T.mac_p} ${m.p} g · ${T.mac_f} ${m.f} g · ${T.mac_c} ${m.c} g</span>`};
 const kcalOf=x=>Math.round(P[x.id][SK[0]].kcal/10)*10;
 /* best organic option over all shops: highest organic share first, then lowest price */
 const BB={};
@@ -524,7 +539,7 @@ function card(x){
   const b=bioBest(x),v=vegG(x);
   return `<div class="cw"><a class="card" href="#${x.id}">${b.share>0.004?`<span class="biob">${Math.round(b.share*100)}% ${T.bio}</span>`:''}${img(x,'cimg')}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
 <div class="bp"><b>${bioPrice(x)}</b><small>${tr('reg_from',{price:eur(cheapest(x))})}</small></div>
-<div class="vg"><b>${T.veg_word} ${v} g</b><span class="meta">≈ ${kcalOf(x)} kcal${x.min?' · '+x.min+' min':''}</span></div><div class="vbar"><i class="${v<200?'lo':''}" style="width:${Math.min(100,v/2.5)}%"></i></div></a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?'♥':'♡'}</button></div>`;
+<div class="vg"><b>${T.veg_word} ${v} g</b><span class="meta">≈ ${kcalOf(x)} kcal${x.min?' · '+x.min+' min':''}</span></div><div class="vbar"><i class="${v<200?'lo':''}" style="width:${Math.min(100,v/2.5)}%"></i></div>${macLine(x)}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?'♥':'♡'}</button></div>`;
 }
 function tip(){
   const list=pick(),el=document.getElementById('tipcard');
@@ -536,7 +551,8 @@ function nums(){
   const prod=new Set();for(const i of Object.values(D.ing))for(const k of SK)for(const t of ['r','b']){const p=i[k]&&i[k][t];if(p&&!p.est)prod.add(p.u||p.n)}
   const nb=D.dinners.filter(x=>bioBest(x).share>=0.9).length;
   const items=[[D.dinners.length,T.nums_dinners],[SK.length,T.nums_shops],[prod.size,T.nums_products],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),T.nums_date]];
-  document.getElementById('nums').innerHTML=items.map(([n,l])=>`<li><b>${typeof n==='number'?n.toLocaleString(T.locale):esc(n)}</b><span>${esc(l)}</span></li>`).join('');
+  const IC=['<path d="M4 13h16M6 13a6 6 0 0 0 12 0"/><path d="M12 4v5M9 6l3-2 3 2"/>','<path d="M4 8h16l-1.5 11h-13z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>','<path d="M4 7h16M4 12h16M4 17h10"/>','<path d="M12 21c-5-3-8-7-8-11a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 4-3 8-8 11z"/>','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'];
+  document.getElementById('nums').innerHTML=items.map(([n,l],i)=>`<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[i]}</svg><div><b>${typeof n==='number'?n.toLocaleString(T.locale):esc(n)}</b><span>${esc(l)}</span></div></li>`).join('');
 }
 function gapLine(d){
   if(d.gap_now==null)return '';
