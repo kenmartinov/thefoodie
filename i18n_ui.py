@@ -314,3 +314,5 @@ UI.update({
 })
 
 UI.update({"mac_p":_t("Eiwit","Eiweiß","Protein","Protéines"),"mac_f":_t("Vet","Fett","Fat","Lipides"),"mac_c":_t("Koolh.","KH","Carbs","Glucides")})
+
+UI.update({"nav_sections":_t("Onderdelen","Bereiche","Sections","Rubriques"),"nav_cheaper":_t("Goedkoper","Günstiger","Cheaper","Moins cher")})

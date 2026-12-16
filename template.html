@@ -295,12 +295,33 @@ h2{font-size:clamp(26px,2.6vw,36px)}
 .tipcard img,.tipcard .ph{border-radius:999px 999px 0 0;margin:18px 18px 0;width:calc(100% - 36px)}
 .mac{display:block;margin-top:8px;font-size:13px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:600px){.numrow{grid-template-columns:repeat(2,minmax(0,1fr))}.numrow li:last-child{grid-column:1/-1}.numrow li svg{width:26px;height:26px}.numrow b,:root[data-theme=dark] .numrow b{font-size:19px}.numrow span{font-size:12px}.mac{font-size:11px;white-space:normal}}
+/* phone: sliding header with swipeable section tabs; hero in one column */
+header{transition:transform .25s ease}
+header.away{transform:translateY(-100%)}
+.ptabs{display:none}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.tip{justify-self:center}}
+@media(max-width:600px){
+.ptabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:8px calc(-1*max(5vw,16px)) -2px;padding:2px max(5vw,16px) 6px;scroll-snap-type:x proximity}
+.ptabs::-webkit-scrollbar{display:none}
+.ptabs a{display:block;flex:none;scroll-snap-align:start;text-decoration:none;font-weight:700;font-size:15px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);white-space:nowrap}
+.ptabs a[aria-current=true]{background:var(--kale);border-color:var(--kale);color:#fff}
+.stack3{width:min(100%,300px)}
+.quick,.seg2,#algs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}
+.quick::-webkit-scrollbar,.seg2::-webkit-scrollbar,#algs::-webkit-scrollbar{display:none}
+.quick .chip,.seg2 button,#algs .chip{flex:none}
+.seg2{display:flex}
+.filters{flex-wrap:nowrap;min-width:0}
+.fl{flex:none}
+#algs{flex:1;min-width:0}
+#onlyfav{white-space:nowrap;flex:none}
+h1{font-size:34px}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="#">thefoodie<span>.nl</span></a>
-<nav><a href="#gerechten">{{nav_dishes}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-label="{{acct}}" title="{{acct}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></button><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div></header>
+<nav><a href="#gerechten">{{nav_dishes}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-label="{{acct}}" title="{{acct}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></button><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div><nav class="ptabs" aria-label="{{nav_sections}}"><a href="#gerechten">{{nav_dishes}}</a><a href="#goedkoper">{{nav_cheaper}}</a><a href="#week">{{nav_week}}</a><a href="#mail">{{nav_news}}</a><a href="#hoe">{{nav_how}}</a></nav></header>
 
 <main id="home">
 <section class="band hero"><div class="wrap">
@@ -892,6 +913,11 @@ document.getElementById('lang').addEventListener('change',e=>{const l=e.target.v
 document.getElementById('pers').value=st.pers;document.getElementById('pers2').value=st.pers;
 route();
 }
+
+/* header slides away on scroll down, back on scroll up; phone tabs follow the section in view */
+{let ly=scrollY;const hd=document.querySelector('header');addEventListener('scroll',()=>{const y=scrollY;if(y>ly+8&&y>140)hd.classList.add('away');else if(y<ly-8||y<140)hd.classList.remove('away');ly=y},{passive:true});
+const tabs=[...document.querySelectorAll('.ptabs a')];const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){for(const t of tabs){const on=t.getAttribute('href')==='#'+e.target.id;t.setAttribute('aria-current',on);if(on){const r=t.parentNode;r.scrollTo({left:t.offsetLeft-(r.clientWidth-t.offsetWidth)/2,behavior:'smooth'})}}}},{rootMargin:'-45% 0px -50% 0px'});
+for(const t of tabs){const el=document.getElementById(t.getAttribute('href').slice(1));if(el)io.observe(el)}}
 </script>
 </body>
 </html>
