@@ -312,3 +312,5 @@ UI.update({
 "gap_wider":_t("▲ vorige week {x}","▲ letzte Woche {x}","▲ last week {x}","▲ semaine dernière {x}"),
 "drop_was":_t("was","vorher","was","avant"),
 })
+
+UI.update({"mac_p":_t("Eiwit","Eiweiß","Protein","Protéines"),"mac_f":_t("Vet","Fett","Fat","Lipides"),"mac_c":_t("Koolh.","KH","Carbs","Glucides")})

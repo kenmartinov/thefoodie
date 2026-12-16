@@ -14,6 +14,19 @@ out_nl=sys.argv[3]; root=os.path.dirname(out_nl)
 # shops that have their own prices (same rule as the page)
 own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get('est')) or i[k].get('b')) for i in base['ing'].values())]
 DROP=price_drop.drops(base,own)
+# protein, fat, carbs per 100 g from NEVO-online 2025/9.0 (RIVM, CC BY 4.0), via nevo/map.csv
+import csv
+def _num(v):
+    try: return float(v.replace(',','.'))
+    except Exception: return None
+try:
+    _rows=list(csv.reader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'nevo','NEVO2025_v9.0.csv'),encoding='utf-8',errors='replace'),delimiter='|'))
+    _h=_rows[0]; _ix=[_h.index(c) for c in ('PROT (g)','FAT (g)','CHO (g)')]
+    _nv={r[_h.index('NEVO-code')]:[_num(r[i]) for i in _ix] for r in _rows[1:]}
+    for _r in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'nevo','map.csv'))):
+        v=_nv.get(_r['nevo_code'])
+        if v and None not in v and _r['ingredient_id'] in base['ing']: base['ing'][_r['ingredient_id']]['nv']=[round(x,1) for x in v]
+except FileNotFoundError: pass
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
     d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT
