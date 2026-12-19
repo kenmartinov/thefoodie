@@ -2,7 +2,7 @@
 Usage: python3 build_site.py data.json template.html site/index.html
 Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/ index.html next to it."""
 import sys,json,os,copy,html
-from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,UNITS,VEG,FISH,MEAT,PLANT
+from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT
 from i18n_ui import UI,LANGS,LABEL,date_txt
 import i18n_de,i18n_en,i18n_fr
 import price_drop
@@ -13,7 +13,9 @@ tpl=open(sys.argv[2]).read()
 out_nl=sys.argv[3]; root=os.path.dirname(out_nl)
 # shops that have their own prices (same rule as the page)
 own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get('est')) or i[k].get('b')) for i in base['ing'].values())]
-DROP=price_drop.drops(base,own)
+PREV=price_drop.previous(base['date'])
+DROP=price_drop.drops(base,own,prev=PREV)
+PREVP=price_drop.prices(PREV,own)
 # protein, fat, carbs per 100 g from NEVO-online 2025/9.0 (RIVM, CC BY 4.0), via nevo/map.csv
 import csv
 def _num(v):
@@ -31,6 +33,8 @@ for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
     d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT
     d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))
+    if PREVP: d['prev']=dict(PREVP,txt=date_txt(lang,PREVP['date']))
+    d['feedback']=FEEDBACK
     if SUPA.get('url') and SUPA.get('key') and CONTACT: d['supa']=SUPA
     for iid,i in d['ing'].items():
         i['name']=TR[lang].ING[iid] if lang!='nl' else i['name'].split(' (')[0]
