@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-19",
  "ing": {
   "aardappelen": {
    "name": "Aardappelen (kruimig)",
@@ -50,7 +50,7 @@
    "aldi": {
     "r": {
      "n": "Kruimige aardappelen",
-     "p": 1.09,
+     "p": 1.19,
      "g": 1000,
      "u": "https://www.aldi.nl/product/kruimige-aardappelen-1220801.html"
     },
@@ -475,7 +475,7 @@
    "aldi": {
     "r": {
      "n": "Verse halfvolle melk",
-     "p": 0.79,
+     "p": 0.85,
      "g": 2000,
      "u": "https://www.aldi.nl/product/verse-halfvolle-melk-1225283.html"
     },
@@ -532,7 +532,7 @@
    "aldi": {
     "r": {
      "n": "Spekreepjes",
-     "p": 3.83,
+     "p": 3.39,
      "g": 200,
      "u": "https://www.aldi.nl/product/spekreepjes-1237137.html"
     }
@@ -591,7 +591,7 @@
    "aldi": {
     "r": {
      "n": "Spaghetti",
-     "p": 0.39,
+     "p": 0.45,
      "g": 500,
      "u": "https://www.aldi.nl/product/spaghetti-1211282.html"
     }
@@ -995,7 +995,7 @@
     },
     "b": {
      "n": "Biologisch eieren",
-     "p": 2.31,
+     "p": 2.49,
      "g": 360,
      "u": "https://www.aldi.nl/product/eieren-1211124.html",
      "note": "6 stuks, gewicht geschat"
@@ -1848,7 +1848,7 @@
    "aldi": {
     "r": {
      "n": "Wilde zalmfilets",
-     "p": 5.29,
+     "p": 5.55,
      "g": 500,
      "u": "https://www.aldi.nl/product/wilde-zalmfilets-1204877.html",
      "note": "wilde zalm"
@@ -1898,7 +1898,7 @@
    "aldi": {
     "r": {
      "n": "Broccoli",
-     "p": 1.15,
+     "p": 1.19,
      "g": 500,
      "u": "https://www.aldi.nl/product/broccoli-1219260.html"
     },
@@ -2561,9 +2561,9 @@
    "aldi": {
     "r": {
      "n": "IJsbergsla",
-     "p": 1.09,
+     "p": 1.19,
      "g": 200,
-     "u": "https://www.aldi.nl/product/ijsbergsla-1222286.html"
+     "u": "https://www.aldi.nl/product/ijsbergsla-1219343.html"
     }
    }
   },
@@ -2848,7 +2848,7 @@
    "aldi": {
     "r": {
      "n": "Witlof",
-     "p": 1.19,
+     "p": 1.25,
      "g": 500,
      "u": "https://www.aldi.nl/product/witlof-1219323.html"
     }
@@ -2891,7 +2891,7 @@
    "aldi": {
     "r": {
      "n": "Doperwten",
-     "p": 0.37,
+     "p": 0.45,
      "g": 370,
      "u": "https://www.aldi.nl/product/doperwten-1220292.html",
      "note": "pot"
@@ -3089,7 +3089,7 @@
    "aldi": {
     "r": {
      "n": "Grove champignons",
-     "p": 1.55,
+     "p": 1.59,
      "g": 400,
      "u": "https://www.aldi.nl/product/grove-champignons-1210746.html"
     }
@@ -3287,7 +3287,7 @@
    "aldi": {
     "r": {
      "n": "Courgette",
-     "p": 0.72,
+     "p": 0.59,
      "g": 300,
      "u": "https://www.aldi.nl/product/courgette-1219382.html",
      "note": "gewicht geschat"
@@ -3349,7 +3349,7 @@
    "aldi": {
     "r": {
      "n": "Bloemkool",
-     "p": 1.85,
+     "p": 1.89,
      "g": 600,
      "u": "https://www.aldi.nl/product/bloemkool-1219445.html",
      "note": "gewicht geschat"
@@ -3536,13 +3536,13 @@
    "aldi": {
     "r": {
      "n": "Ronde tomaten",
-     "p": 1.69,
+     "p": 1.89,
      "g": 500,
      "u": "https://www.aldi.nl/product/ronde-tomaten-1219299.html"
     },
     "b": {
      "n": "Biologische trostomaten",
-     "p": 2.49,
+     "p": 2.69,
      "g": 500,
      "u": "https://www.aldi.nl/product/biologische-trostomaten-1230687.html"
     }
@@ -3591,7 +3591,7 @@
    "aldi": {
     "r": {
      "n": "Cherrytomaten",
-     "p": 0.95,
+     "p": 0.99,
      "g": 250,
      "u": "https://www.aldi.nl/product/cherrytomaten-1220657.html"
     }
@@ -3798,7 +3798,8 @@
      "n": "Rode uien",
      "p": 0.89,
      "g": 750,
-     "u": "https://www.aldi.nl/product/rode-uien-1207878.html"
+     "u": "https://www.aldi.nl/product/rode-uien-1207878.html",
+     "stale": true
     }
    }
   },
@@ -4498,7 +4499,7 @@
    "aldi": {
     "r": {
      "n": "2-pack pepers",
-     "p": 0.89,
+     "p": 0.99,
      "g": 30,
      "u": "https://www.aldi.nl/product/2-pack-pepers-1221128.html",
      "note": "2 stuks, gewicht geschat"
@@ -4676,7 +4677,7 @@
    "aldi": {
     "r": {
      "n": "Hollandse Jonagold appels",
-     "p": 1.89,
+     "p": 1.99,
      "g": 1500,
      "u": "https://www.aldi.nl/product/hollandse-jonagold-appels-1220096.html"
     }
@@ -5494,7 +5495,7 @@
    "aldi": {
     "r": {
      "n": "Hamburgerbroodjes",
-     "p": 1.39,
+     "p": 1.35,
      "g": 300,
      "u": "https://www.aldi.nl/product/hamburgerbroodjes-1232347.html",
      "note": "4-6 stuks, gewicht geschat"
@@ -5918,7 +5919,7 @@
    "aldi": {
     "r": {
      "n": "Feta",
-     "p": 1.65,
+     "p": 1.59,
      "g": 200,
      "u": "https://www.aldi.nl/product/feta-1203449.html"
     }
