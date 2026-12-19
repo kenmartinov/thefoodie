@@ -53,8 +53,22 @@ def best_shop(data,dish,shops):
     if not opts: return None
     return sorted(opts,key=lambda kv:(-kv[1][1],kv[1][0]))[0][0]
 
-def drops(cur,shops,min_pct=3,min_eur=0.05):
-    prev=previous(cur['date'])
+def prices(prev,shops):
+    """last week's pack prices, trimmed for the page: {ingredient: {shop: [reg price, reg grams, bio price, bio grams]}}"""
+    if not prev: return None
+    out={}
+    for iid,i in prev.get('ing',{}).items():
+        row={}
+        for k in shops:
+            s=i.get(k) or {}
+            r,b=s.get('r') or {},s.get('b') or {}
+            v=[r.get('p'),r.get('g'),b.get('p'),b.get('g')]
+            if any(x is not None for x in v): row[k]=v
+        if row: out[iid]=row
+    return {'date':prev['date'],'ing':out}
+
+def drops(cur,shops,min_pct=3,min_eur=0.05,prev=False):
+    if prev is False: prev=previous(cur['date'])
     nxt=datetime.date.fromisoformat(cur['date'])
     nxt+=datetime.timedelta(days=(5-nxt.weekday())%7 or 7)  # next Saturday
     out={'prev':prev['date'] if prev else None,'next':nxt.isoformat(),'list':[]}

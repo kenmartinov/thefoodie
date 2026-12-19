@@ -282,6 +282,8 @@ SUPA={"url":"https://ygapreloczkwntseaepu.supabase.co","key":"sb_publishable_zjt
 # Shown on the privacy page: who runs the site and how to reach them.
 OWNER=""
 CONTACT="privacy@thefoodie.nl"
+# Feedback on prices, recipes and the site (footer, dish page, recipe form). Needs mail forwarding, like privacy@.
+FEEDBACK="feedback@thefoodie.nl"
 
 # Cooking steps, written for thefoodie.nl, matched to the ingredient lists above.
 # name: (minutes, [steps])

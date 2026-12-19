@@ -222,7 +222,6 @@ UI.update({
 "nav_week":_t("Mijn week","Meine Woche","My week","Ma semaine"),
 "search_ph":_t("Wat heb je in huis? Bijv. linzen, spinazie","Was hast du zu Hause? Z. B. Linsen, Spinat","What's in your fridge? E.g. lentils, spinach","Qu'avez-vous chez vous ? Ex. lentilles, épinards"),
 "quick_label":_t("Snel kiezen","Schnellauswahl","Quick picks","Choix rapide"),
-"q_bio":_t("Bijna helemaal bio","Fast komplett bio","Almost all organic","Presque tout bio"),
 "q_veg":_t("Veel groente","Viel Gemüse","Lots of veg","Beaucoup de légumes"),
 "q_vega":_t("Vegetarisch","Vegetarisch","Vegetarian","Végétarien"),
 "q_fast":_t("Binnen 30 min","In 30 Min.","Within 30 min","En 30 min"),
@@ -345,7 +344,6 @@ UI.update({
 "nums_dinners":_t("gerechten met recept","Gerichte mit Rezept","dinners with recipe","plats avec recette"),
 "nums_shops":_t("supermarkten vergeleken","Supermärkte verglichen","supermarkets compared","supermarchés comparés"),
 "nums_products":_t("producten met prijs","Produkte mit Preis","products with a price","produits avec prix"),
-"nums_bio":_t("gerechten bijna helemaal bio","Gerichte fast ganz bio","dinners almost fully organic","plats presque entièrement bio"),
 "nums_date":_t("prijzen bijgewerkt","Preise aktualisiert","prices updated","prix mis à jour"),
 "drop_eyebrow":_t("Nieuw deze week","Neu diese Woche","New this week","Nouveau cette semaine"),
 "drop_h":_t("Goedkoper dan vorige week","Günstiger als letzte Woche","Cheaper than last week","Moins cher que la semaine dernière"),
@@ -364,3 +362,26 @@ UI.update({
 UI.update({"mac_p":_t("Eiwit","Eiweiß","Protein","Protéines"),"mac_f":_t("Vet","Fett","Fat","Lipides"),"mac_c":_t("Koolh.","KH","Carbs","Glucides")})
 
 UI.update({"nav_sections":_t("Onderdelen","Bereiche","Sections","Rubriques"),"nav_cheaper":_t("Goedkoper","Günstiger","Cheaper","Moins cher")})
+
+# 2026-12-19 feedback round: price back in the headline, a real organic threshold,
+# honest prices on own recipes, week-on-week trend per dinner, feedback address
+UI.update({
+"h1":_t("Biologisch koken, en je ziet wat het kost.","Bio kochen, und du siehst, was es kostet.","Cook organic, and see what it costs.","Cuisiner bio, en voyant ce que ça coûte."),
+"hero_p":_t("Wat elke Hollandse avondmaaltijd per portie kost bij {shops}, biologisch en gewoon. We rekenen per portie, niet per pak, en laten zien hoeveel groente er op je bord ligt.","Was jedes niederländische Abendessen pro Portion bei {shops} kostet, bio und normal. Wir rechnen pro Portion, nicht pro Packung, und zeigen, wie viel Gemüse auf deinem Teller liegt.","What each everyday Dutch dinner costs per portion at {shops}, organic and regular. We count per portion, not per pack, and show how much veg is on your plate.","Ce que coûte chaque dîner néerlandais par portion chez {shops}, bio et normal. Nous calculons par portion, pas par paquet, et montrons la quantité de légumes dans votre assiette."),
+"eyebrow":_t("Biologisch · prijs per portie · in balans","Bio · Preis pro Portion · ausgewogen","Organic · price per portion · balanced","Bio · prix par portion · équilibré"),
+"q_bio":_t("90%+ bio","90 %+ bio","90%+ organic","90 %+ bio"),
+"bio_def":_t("Minstens 90% van het gewicht aan ingrediënten is biologisch, bij de winkel met het meeste bio.","Mindestens 90 % des Zutatengewichts ist bio, im Laden mit dem meisten Bio.","At least 90% of the ingredients by weight are organic, at the shop with the most organic.","Au moins 90 % du poids des ingrédients est bio, dans le magasin le plus bio."),
+"nums_bio":_t("gerechten voor minstens 90% bio","Gerichte zu mindestens 90 % bio","dinners at least 90% organic","plats bio à 90 % au moins"),
+"trend_down":_t("▼ {x} goedkoper dan vorige week ({date})","▼ {x} günstiger als letzte Woche ({date})","▼ {x} cheaper than last week ({date})","▼ {x} moins cher que la semaine dernière ({date})"),
+"trend_up":_t("▲ {x} duurder dan vorige week ({date})","▲ {x} teurer als letzte Woche ({date})","▲ {x} more than last week ({date})","▲ {x} plus cher que la semaine dernière ({date})"),
+"trend_same":_t("Zelfde prijs als vorige week ({date})","Gleicher Preis wie letzte Woche ({date})","Same price as last week ({date})","Même prix que la semaine dernière ({date})"),
+"nop_h":_t("Geen prijs voor dit recept","Kein Preis für dieses Rezept","No price for this recipe","Pas de prix pour cette recette"),
+"nop_p":_t("We rekenen alleen een prijs uit als elk ingrediënt in onze productlijst staat. Deze staan er niet in: {list}. De prijzen per ingrediënt in de tabel kloppen wel.","Wir berechnen nur einen Preis, wenn jede Zutat in unserer Produktliste steht. Diese fehlen: {list}. Die Preise pro Zutat in der Tabelle stimmen trotzdem.","We only work out a price when every ingredient is in our product list. These are not: {list}. The prices per ingredient in the table are still right.","Nous ne calculons un prix que si chaque ingrédient figure dans notre liste de produits. Ceux-ci n'y sont pas : {list}. Les prix par ingrédient dans le tableau restent justes."),
+"nop_gone":_t("{n} ingrediënt(en) die niet meer in onze lijst staan","{n} Zutat(en), die nicht mehr in unserer Liste stehen","{n} ingredient(s) no longer in our list","{n} ingrédient(s) qui ne sont plus dans notre liste"),
+"user_ok":_t("Elk ingrediënt staat in onze productlijst, dus de prijs is uitgerekend zoals bij onze eigen recepten.","Jede Zutat steht in unserer Produktliste, der Preis ist also so berechnet wie bei unseren eigenen Rezepten.","Every ingredient is in our product list, so the price is worked out the same way as for our own recipes.","Chaque ingrédient figure dans notre liste de produits : le prix est calculé comme pour nos propres recettes."),
+"f_extras":_t("Staat een ingrediënt niet in de lijst? Zet het hier, één per regel. Dan tonen we geen totaalprijs, want die zou niet kloppen. Zout, peper en water tellen niet mee.","Steht eine Zutat nicht in der Liste? Schreib sie hier hin, eine pro Zeile. Dann zeigen wir keinen Gesamtpreis, weil er nicht stimmen würde. Salz, Pfeffer und Wasser zählen nicht.","Ingredient not in the list? Put it here, one per line. We then show no total price, because it would be wrong. Salt, pepper and water don't count.","Un ingrédient manque dans la liste ? Notez-le ici, un par ligne. Nous n'affichons alors pas de prix total, car il serait faux. Le sel, le poivre et l'eau ne comptent pas."),
+"f_rule":_t("Kies elk ingrediënt uit de lijst, dan klopt de prijs. Mis je er een? Mail het naar {mail}, dan voegen we het toe.","Wähle jede Zutat aus der Liste, dann stimmt der Preis. Fehlt eine? Schick sie an {mail}, dann nehmen wir sie auf.","Pick every ingredient from the list, so the price is right. Missing one? Email it to {mail} and we'll add it.","Choisissez chaque ingrédient dans la liste pour un prix juste. Il en manque un ? Envoyez-le à {mail}, nous l'ajouterons."),
+"f_err_row":_t("Regel {n}: kies een ingrediënt en vul een hoeveelheid in, of haal de regel weg.","Zeile {n}: Wähle eine Zutat und gib eine Menge ein, oder entferne die Zeile.","Line {n}: choose an ingredient and fill in an amount, or remove the line.","Ligne {n} : choisissez un ingrédient et indiquez une quantité, ou supprimez la ligne."),
+"fb_foot":_t("Klopt er iets niet, of heb je een idee? Mail {mail}.","Stimmt etwas nicht, oder hast du eine Idee? Schreib an {mail}.","Something wrong, or got an idea? Email {mail}.","Une erreur, une idée ? Écrivez à {mail}."),
+"fb_dish":_t("Klopt een prijs niet? Mail {mail}.","Stimmt ein Preis nicht? Schreib an {mail}.","Price looks wrong? Email {mail}.","Un prix vous semble faux ? Écrivez à {mail}."),
+})
