@@ -441,6 +441,20 @@ h1{font-size:clamp(34px,3.6vw,50px);line-height:1.1}h2{font-size:clamp(26px,2.6v
 .dcard .n,.wcard .n{font-size:17px;line-height:1.25}.wbask summary{font-size:20px}.wshop h4{font-size:18px}.ph span{font-size:21px}
 @media(max-width:600px){.card h3{font-size:16px}h1{font-size:32px}}
 .card h3{padding-bottom:0;border-bottom:0;margin-bottom:14px;box-shadow:0 7px 0 -5.5px rgba(180,70,47,.35);overflow:hidden;max-height:2.5em}
+/* ingredients on the dish page: a paper notepad */
+.ipad{position:relative;background:light-dark(#FFFEF9,#1b241d);border:1px solid light-dark(#E6DECB,#2d382f);border-radius:3px 3px 6px 6px;box-shadow:var(--shadow);padding:22px 20px 10px 64px;margin-top:22px;overflow:visible;
+background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px 48px,transparent 48px)}
+.ipad::before{content:"";position:absolute;left:0;right:0;top:-9px;height:18px;background:radial-gradient(circle at 9px 9px,var(--bg) 5px,transparent 6px) 8px 0/32px 18px repeat-x}
+.ipad table{margin-top:0;font-size:16px}
+.ipad th{font:600 18px Fraunces,Georgia,serif;color:var(--leaf);border-bottom:2px solid light-dark(#D3DEE8,#2a3640)}
+.ipad td{border-bottom:1px solid light-dark(#D3DEE8,#2a3640);padding:9px 8px}
+.ipad tbody tr{cursor:pointer}
+.ipad tbody td:first-child{position:relative}
+.ipad tbody td:first-child::before{content:"";position:absolute;left:-44px;top:10px;width:22px;height:22px;border:1.6px solid #8C8475;border-radius:3px 5px 4px 3px;background:var(--card) center/120% no-repeat}
+.ipad tbody tr.tk td:first-child::before{background-image:var(--tick)}
+.ipad tbody tr.tk td:first-child>b{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;color:var(--soft)}
+.ipad td.num{font-variant-numeric:tabular-nums}
+@media(max-width:600px){.ipad{padding:18px 10px 8px 46px;background-image:linear-gradient(90deg,transparent 34px,rgba(180,70,47,.45) 34px 36px,transparent 36px)}.ipad tbody td:first-child::before{left:-38px;width:20px;height:20px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -540,7 +554,7 @@ h1{font-size:clamp(34px,3.6vw,50px);line-height:1.1}h2{font-size:clamp(26px,2.6v
 </div>
 <div class="dhead" style="margin-top:20px">
 <div>
-<div class="scroll"><table id="ingt"><thead><tr><th>Ingredient and product</th><th class="num">Amount</th><th class="num">Cost</th></tr></thead><tbody></tbody></table></div>
+<div class="scroll ipad"><table id="ingt"><thead><tr><th>Ingredient and product</th><th class="num">Amount</th><th class="num">Cost</th></tr></thead><tbody></tbody></table></div>
 <p class="meta">Cost = the part of the pack you use. Products open in the online shop. ≈ = less certain price (estimated weight, last week&#x27;s price, another shop&#x27;s price, or Lidl via a second source). Product names are as the shop lists them, in Dutch.</p>
 <p class="meta fb" id="dfb"></p>
 <section class="recipe"><h2>How to make it</h2><p class="meta" id="dmin"></p><div id="dext" hidden><h3>Also needed (not in the price)</h3><ul id="dextl"></ul></div><ol id="dsteps"></ol>
@@ -963,6 +977,7 @@ document.getElementById('drops').addEventListener('click',e=>{const b=e.target.c
 {const wl=document.getElementById('wlist'),tk=r=>{const n=r.dataset.t;TICK.has(n)?TICK.delete(n):TICK.add(n);r.setAttribute('aria-checked',TICK.has(n))};
 wl.addEventListener('click',e=>{const r=e.target.closest('.wrow');if(r)tk(r)});
 wl.addEventListener('keydown',e=>{const r=e.target.closest('.wrow');if(r&&(e.key===' '||e.key==='Enter')){e.preventDefault();tk(r)}})}
+document.querySelector('#ingt tbody').addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('tr');if(r)r.classList.toggle('tk')});
 document.getElementById('tipno').addEventListener('click',()=>{tipI++;document.getElementById('tipmsg').textContent='';tip()});
 document.getElementById('tipyes').addEventListener('click',()=>{const id=document.getElementById('tipcard').dataset.id,x=id&&byId(id);if(!x)return;if(!st.week.includes(id)){if(st.week.length>=7)st.week.shift();st.week.push(id);save()}document.getElementById('tipmsg').textContent=tr('tip_added',{name:x.name});tipI++;tip();week()});
 document.getElementById('wauto').addEventListener('click',autoWeek);
