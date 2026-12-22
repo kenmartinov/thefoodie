@@ -373,6 +373,8 @@ UI.update({
 "q_bio":_t("90%+ bio","90 %+ bio","90%+ organic","90 %+ bio"),
 "bio_def":_t("Minstens 90% van het gewicht aan ingrediënten is biologisch, bij de winkel met het meeste bio.","Mindestens 90 % des Zutatengewichts ist bio, im Laden mit dem meisten Bio.","At least 90% of the ingredients by weight are organic, at the shop with the most organic.","Au moins 90 % du poids des ingrédients est bio, dans le magasin le plus bio."),
 "nums_bio":_t("gerechten voor minstens 90% bio","Gerichte zu mindestens 90 % bio","dinners at least 90% organic","plats bio à 90 % au moins"),
+"ct_down":_t("▼ {x} goedkoper","▼ {x} günstiger","▼ {x} cheaper","▼ {x} moins cher"),
+"ct_up":_t("▲ {x} duurder","▲ {x} teurer","▲ {x} dearer","▲ {x} plus cher"),
 "trend_down":_t("▼ {x} goedkoper dan vorige week ({date})","▼ {x} günstiger als letzte Woche ({date})","▼ {x} cheaper than last week ({date})","▼ {x} moins cher que la semaine dernière ({date})"),
 "trend_up":_t("▲ {x} duurder dan vorige week ({date})","▲ {x} teurer als letzte Woche ({date})","▲ {x} more than last week ({date})","▲ {x} plus cher que la semaine dernière ({date})"),
 "trend_same":_t("Zelfde prijs als vorige week ({date})","Gleicher Preis wie letzte Woche ({date})","Same price as last week ({date})","Même prix que la semaine dernière ({date})"),

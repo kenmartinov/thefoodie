@@ -451,6 +451,20 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 .ipad tbody tr.tk td:first-child>b{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;color:var(--soft)}
 .ipad td.num{font-variant-numeric:tabular-nums}
 @media(max-width:600px){.ipad{padding:18px 10px 8px 46px;background-image:linear-gradient(90deg,transparent 34px,rgba(180,70,47,.45) 34px 36px,transparent 36px)}.ipad tbody td:first-child::before{left:-38px;width:20px;height:20px}}
+/* Vonk fixes: plate placeholder, one-line cheaper section, fade on swipe rows, card trend */
+.ph .plate{display:block;width:58%;max-width:150px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,light-dark(#FBF7EF,#2a332b) 0 52%,light-dark(#F1EADB,#232b24) 53% 64%,light-dark(#FBF7EF,#2a332b) 65%);box-shadow:0 6px 14px rgba(60,45,20,.15)}
+.ph small{font-size:13px;color:var(--soft)}
+#goedkoper.one{padding-block:14px 4px}
+#goedkoper.one .wrap{display:flex;gap:6px 14px;align-items:baseline;flex-wrap:wrap}
+#goedkoper.one .eyebrow{margin:0;white-space:nowrap}
+#goedkoper.one h2{display:none}
+#goedkoper.one .lead{font-size:15px}
+.ctr{flex-basis:100%;order:3;font-size:13px;font-weight:700}
+.ctr.dn{color:var(--leaf)}.ctr.up{color:var(--red)}
+@media(max-width:600px){
+.ptabs,.quick,.seg2,#algs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);padding-right:30px}
+.ptabs.end,.quick.end,.seg2.end,#algs.end{-webkit-mask-image:none;mask-image:none}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -688,13 +702,13 @@ const vegG=x=>Math.round(x.lines.reduce((a,[id,g])=>a+(VEG.has(id)?g:0),0));
 const isVega=x=>!x.lines.some(([id])=>MEAT.has(id)||FISH.has(id));
 function protOf(x){const s={fish:0,plant:0,egg:0,meat:0};for(const [id,g] of x.lines){if(FISH.has(id))s.fish+=g;else if(MEAT.has(id))s.meat+=g;else if(PLANT.has(id))s.plant+=g;else if(id==='eieren')s.egg+=g}const k=Object.entries(s).sort((a,b)=>b[1]-a[1])[0];return k[1]>0?k[0]:''}
 const macOf=x=>{let p=0,f=0,c=0,miss=false;for(const [id,g] of x.lines){const n=D.ing[id].nv;if(!n){miss=true;continue}p+=n[0]*g/100;f+=n[1]*g/100;c+=n[2]*g/100}return {p:Math.round(p),f:Math.round(f),c:Math.round(c),miss}};
-const macLine=x=>{const m=macOf(x);return `<span class="mac">${m.miss?'≈ ':''}${T.mac_p} ${m.p} g · ${T.mac_f} ${m.f} g · ${T.mac_c} ${m.c} g</span>`};
+const macLine=x=>{const m=macOf(x);return `<span class="mac">≈ ${T.mac_p} ${m.p} g · ${T.mac_f} ${m.f} g · ${T.mac_c} ${m.c} g</span>`};
 const kcalOf=x=>Math.round(P[x.id][SK[0]].kcal/10)*10;
 /* best organic option over all shops: highest organic share first, then lowest price */
 const BB={};
 function bioBest(x){if(BB[x.id])return BB[x.id];const [k,p]=SK.map(k=>[k,P[x.id][k]]).sort((a,b)=>last(b[1].steps).share-last(a[1].steps).share||last(a[1].steps).cost-last(b[1].steps).cost)[0];const s=last(p.steps);return BB[x.id]={shop:k,cost:s.cost,share:s.share,on:s.on,extra:s.cost-cheapest(x)}}
 const bioPrice=x=>{const b=bioBest(x);return ap(unsure(x,b.shop,b.on),eur(b.cost))};
-const img=(x,cls)=>x.img?`<img class="${cls}" src="${esc(x.img.file)}" alt="${esc(x.name)}" loading="lazy" width="800" height="800">`:`<div class="${cls} ph"><span>${esc(x.name)}</span><small>${T.photo_soon}</small></div>`;
+const img=(x,cls)=>x.img?`<img class="${cls}" src="${esc(x.img.file)}" alt="${esc(x.name)}" loading="lazy" width="800" height="800">`:`<div class="${cls} ph" role="img" aria-label="${T.photo_soon}"><i class="plate" aria-hidden="true"></i><small>${T.photo_soon}</small></div>`;
 let qf=new Set(),sortBy='veg',query='',tipI=0;
 const words=x=>(x.name+' '+x.lines.map(([id])=>D.ing[id].name).join(' ')).toLowerCase();
 function pick(){
@@ -703,10 +717,11 @@ function pick(){
   const by={veg:(a,b)=>vegG(b)-vegG(a)||bioBest(a).cost-bioBest(b).cost,bio:(a,b)=>bioBest(b).share-bioBest(a).share||bioBest(a).cost-bioBest(b).cost,price:(a,b)=>bioBest(a).cost-bioBest(b).cost,time:(a,b)=>(a.min||999)-(b.min||999)};
   return a.sort(by[sortBy]);
 }
+function cardTrend(x,b){const pc=prevCost(x,b.shop,b.on);if(pc==null)return'';const df=b.cost-pc;if(Math.abs(df)<0.05)return'';const o={x:eur(Math.abs(df))};return `<span class="ctr ${df<0?'dn':'up'}" title="${esc(tr(df<0?'trend_down':'trend_up',{x:eur(Math.abs(df)),date:PV.txt}))}">${tr(df<0?'ct_down':'ct_up',o)}</span>`}
 function card(x){
   const b=bioBest(x),v=vegG(x);
   return `<div class="cw"><a class="card" href="#${x.id}">${b.share>0.004?`<span class="biob">${Math.round(b.share*100)}% ${T.bio}</span>`:''}${img(x,'cimg')}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
-<div class="bp"><b>${bioPrice(x)}</b><small>${tr('reg_from',{price:eur(cheapest(x))})}</small>${b.extra>=0.005&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}</div>
+<div class="bp"><b>${bioPrice(x)}</b><small>${tr('reg_from',{price:eur(cheapest(x))})}</small>${cardTrend(x,b)}${b.extra>=0.005&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}</div>
 <div class="vg"><b>${T.veg_word} ${v} g</b><span class="meta">≈ ${kcalOf(x)} kcal${x.min?' · '+x.min+' min':''}</span></div><div class="vbar"><i class="${v<200?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"><span>250 g</span></span></div>${macLine(x)}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?'♥':'♡'}</button></div>`;
 }
 function tip(){
@@ -731,6 +746,7 @@ function gapLine(d){
 }
 function drops(){
   const r=D.drop||{list:[]},n=st.pers,list=(r.list||[]).map(d=>[d,byId(d.id)]).filter(([d,x])=>x);
+  document.getElementById('goedkoper').classList.toggle('one',!list.length);
   document.getElementById('droplead').textContent=!r.prev?tr('drop_wait',{date:r.next_txt}):list.length?tr('drop_p',{date:r.prev_txt}):tr('drop_none',{date:r.next_txt});
   document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${Math.round((1-d.now/d.was)*100)}%</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span>${gapLine(d)}</div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${st.week.includes(x.id)}">${st.week.includes(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
 }
@@ -974,6 +990,7 @@ document.getElementById('drops').addEventListener('click',e=>{const b=e.target.c
 wl.addEventListener('click',e=>{const r=e.target.closest('.wrow');if(r)tk(r)});
 wl.addEventListener('keydown',e=>{const r=e.target.closest('.wrow');if(r&&(e.key===' '||e.key==='Enter')){e.preventDefault();tk(r)}})}
 document.querySelector('#ingt tbody').addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('tr');if(r)r.classList.toggle('tk')});
+for(const r of document.querySelectorAll('.ptabs,.quick,.seg2,#algs')){const f=()=>r.classList.toggle('end',r.scrollLeft+r.clientWidth>=r.scrollWidth-4);r.addEventListener('scroll',f,{passive:true});addEventListener('resize',f);setTimeout(f,300)}
 document.getElementById('tipno').addEventListener('click',()=>{tipI++;document.getElementById('tipmsg').textContent='';tip()});
 document.getElementById('tipyes').addEventListener('click',()=>{const id=document.getElementById('tipcard').dataset.id,x=id&&byId(id);if(!x)return;if(!st.week.includes(id)){if(st.week.length>=7)st.week.shift();st.week.push(id);save()}document.getElementById('tipmsg').textContent=tr('tip_added',{name:x.name});tipI++;tip();week()});
 document.getElementById('wauto').addEventListener('click',autoWeek);
