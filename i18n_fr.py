@@ -184,12 +184,12 @@ DISH={
 "Faites cuire le poulet dans un peu d'huile 8 à 10 minutes, bien doré et cuit à cœur.",
 "Réchauffez la sauce saté avec un filet d'eau.",
 "Servez le poulet avec le riz, la sauce saté dessus et la salade à côté."]),
-"Pasta met zalm en spinazie":("Pâtes au saumon et aux épinards","Pâtes crémeuses au saumon et aux épinards en 25 minutes.",[
-"Faites cuire les penne selon l'emballage.",
-"Faites cuire le saumon 3 minutes de chaque côté dans un peu d'huile. Retirez-le et émiettez-le.",
-"Faites revenir brièvement l'ail haché. Ajoutez les épinards et laissez-les tomber ou décongeler. Faites évaporer le liquide.",
-"Incorporez la crème fraîche et assaisonnez de sel, de poivre et éventuellement d'un peu de citron.",
-"Mélangez les pâtes et le saumon à la sauce et servez aussitôt."]),
+"Pasta met zalm en rucola":("Pâtes au saumon et à la roquette","Pâtes crémeuses au saumon, roquette fraîche et pignons de pin en 25 minutes.",[
+"Faites cuire les fusilli selon l'emballage.",
+"Faites griller les pignons 2 minutes à sec dans une poêle jusqu'à ce qu'ils soient dorés. Réservez.",
+"Faites cuire le saumon 3 minutes de chaque côté dans un peu d'huile. Retirez-le et effeuillez-le.",
+"Faites revenir brièvement l'ail haché, ajoutez la crème fraîche et le jus de citron, salez et poivrez.",
+"Mélangez les pâtes à la sauce, puis la roquette pour qu'elle tombe à peine. Ajoutez le saumon et les pignons et servez aussitôt."]),
 "Kip met sperziebonen en krieltjes":("Poulet, haricots verts et grenailles","Tout simplement bon : poulet, haricots et grenailles poêlées.",[
 "Lavez les grenailles et faites-les dorer dans la moitié du beurre dans une poêle couverte 20 à 25 minutes, jusqu'à ce qu'elles soient cuites. Secouez la poêle de temps en temps.",
 "Équeutez les haricots verts et faites-les cuire 8 minutes, encore croquants.",
@@ -251,12 +251,12 @@ DISH={
 "Faites dorer le tofu 8 minutes dans la moitié de l'huile. Retirez-le du wok.",
 "Faites sauter le brocoli et le poivron 5 minutes dans le reste d'huile. Ajoutez l'ail haché et le gingembre râpé et faites revenir 1 minute.",
 "Ajoutez le tofu et la sauce soja, mélangez et servez avec le riz."]),
-"Spaghetti met linzensaus":("Spaghetti à la sauce aux lentilles","Une bolognaise aux lentilles à la place de la viande hachée.",[
-"Émincez l'oignon et hachez l'ail. Coupez la carotte et le céleri en très petits dés.",
-"Faites revenir l'oignon, la carotte et le céleri 8 minutes dans l'huile. Ajoutez l'ail et faites revenir 1 minute.",
-"Ajoutez les dés de tomates et les herbes italiennes et laissez mijoter doucement 15 minutes.",
-"Pendant ce temps, faites cuire les spaghetti selon l'emballage.",
-"Ajoutez les lentilles égouttées à la sauce et réchauffez 3 minutes. Salez, poivrez et versez sur les spaghetti."]),
+"Pasta met rode linzensaus":("Pâtes à la sauce aux lentilles corail","Fusilli avec une sauce tomate épaisse aux lentilles corail, garnies de quelques pousses de soja.",[
+"Émincez l'oignon, hachez l'ail et râpez grossièrement la carotte.",
+"Faites fondre l'oignon et la carotte 5 minutes dans l'huile. Ajoutez l'ail et faites revenir 1 minute.",
+"Rincez les lentilles corail. Ajoutez-les avec les tomates concassées, les herbes italiennes et 150 ml d'eau par personne. Laissez mijoter 15 à 20 minutes jusqu'à ce que les lentilles se défassent, en remuant de temps en temps.",
+"Pendant ce temps, faites cuire les fusilli selon l'emballage.",
+"Salez et poivrez la sauce, mélangez aux pâtes et ajoutez les pousses de soja."]),
 "Boerenkoolstamppot met tempeh":("Stamppot au chou frisé et tempeh","Purée au chou frisé sans saucisse, avec tempeh poêlé, oignon et moutarde.",[
 "Épluchez les pommes de terre et coupez-les en morceaux. Mettez-les dans une casserole d'eau et posez le chou frisé dessus. Faites cuire le tout 20 minutes.",
 "Coupez le tempeh en dés et l'oignon en rondelles.",
