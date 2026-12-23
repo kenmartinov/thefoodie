@@ -537,6 +537,24 @@ for _iid,_nm,_k,_picks in ING:
 # Photos per dinner (free licences from Wikimedia Commons). Files live in site/img/.
 # name: {"file": "img/<slug>.jpg", "author": "...", "license": "CC BY-SA 4.0", "url": "<Commons file page>"}
 IMG={
+"Hachee met rode kool": {
+"file": "img/hachee-met-rode-kool.jpg",
+"author": "Flanamsterdam",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Hachee_met_rode_kool_en_aardappelpuree.jpg"
+},
+"Gehaktballen met doperwten": {
+"file": "img/gehaktballen-met-doperwten.jpg",
+"author": "Silar",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:02023_0181_meatballs_and_potatoes_with_peas_and_carrots_stew.jpg"
+},
+"Kip met sperziebonen en krieltjes": {
+"file": "img/kip-met-sperziebonen-en-krieltjes.jpg",
+"author": "Daderot",
+"license": "CC0",
+"url": "https://commons.wikimedia.org/wiki/File:Potatoes,_chicken_breast,_and_green_beans,_peas,_and_asparagus_-_Boston,_MA.jpg"
+},
 "Hutspot met klapstuk": {
 "file": "img/hutspot-met-klapstuk.jpg",
 "author": "Takeaway",
