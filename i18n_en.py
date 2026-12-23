@@ -172,11 +172,11 @@ DISH={
 "Beat the eggs with the grated cheese and plenty of black pepper.",
 "Take the pan off the heat. Add the spaghetti to the bacon, pour the egg mix over and toss quickly. Add a splash of cooking water until creamy. The egg shouldn't scramble.",
 "Serve straight away with extra pepper."]),
-"Prei-ovenschotel met ham":("Leek and ham bake","Leek and ham in cheese sauce over potatoes.",[
+"Prei-ovenschotel met kaas":("Leek and cheese bake","Soft leek in cheese sauce over mashed potato, from the oven.",[
 "Preheat the oven to 200 °C. Peel the potatoes, boil them until tender and mash with a splash of the milk.",
 "Slice the leek into rings and fry for 5 minutes in half the butter.",
-"Cheese sauce: melt the rest of the butter, stir in the flour, pour in the milk and stir until smooth. Season with salt, pepper and nutmeg.",
-"Put the mash in an oven dish, with the leek and ham on top. Pour the sauce over and sprinkle with the cheese.",
+"Cheese sauce: melt the rest of the butter, stir in the flour, pour in the milk and stir until smooth. Stir in half the cheese and season with salt, pepper and nutmeg.",
+"Put the mash in an oven dish with the leek on top. Pour the sauce over and sprinkle with the rest of the cheese.",
 "Bake for 20 minutes until golden on top."]),
 "Kipsaté met rijst":("Chicken satay with rice","Chicken with peanut sauce and rice, with fresh lettuce on the side.",[
 "Dice the chicken and mix it with the ketjap. Leave for 10 minutes. Thread onto skewers if you like.",
@@ -207,11 +207,11 @@ DISH={
 "Fry the vegetables in the same pan for 6 to 8 minutes. Fry the garlic briefly with them.",
 "Pour boiling water over the couscous (the same amount as the couscous, with a pinch of salt), cover and leave for 5 minutes. Fluff it up with a fork.",
 "Stir the chicken and vegetables through the couscous."]),
-"Broccoli-ovenschotel met kip":("Broccoli and chicken bake","Broccoli, chicken and baby potatoes with crème fraîche and cheese.",[
-"Preheat the oven to 200 °C. Boil the baby potatoes for 10 minutes and the broccoli florets for 4 minutes. Drain.",
-"Dice the chicken and fry for 5 minutes in a little oil with salt and pepper.",
-"Put the potatoes, broccoli and chicken in an oven dish. Mix the crème fraîche with salt, pepper and nutmeg and stir it through.",
-"Sprinkle the cheese on top and bake for 20 minutes until golden."]),
+"Broccoli-aardappelgratin met garnalen":("Broccoli and potato gratin with shrimp","Sliced potato, broccoli and shrimp under a golden cheese crust.",[
+"Preheat the oven to 200 °C. Peel the potatoes, slice them thinly and boil for 5 minutes. Boil the broccoli florets for 3 minutes. Drain everything.",
+"Mix the crème fraîche with the milk, salt, pepper and a pinch of nutmeg.",
+"Put the potato, broccoli and shrimp in an oven dish and pour the cream mixture over.",
+"Sprinkle the cheese on top and bake for 25 minutes until golden."]),
 "Bloemkool met kaassaus en gehaktbal":("Cauliflower cheese with meatball","Cauliflower with cheese sauce, potatoes and a meatball.",[
 "Shape the mince, salt and pepper into one ball per person. Brown them all over in half the butter, add water and cook for 20 minutes.",
 "Peel the potatoes and boil them for 20 minutes until tender.",

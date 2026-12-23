@@ -9739,9 +9739,9 @@
    }
   },
   {
-   "id": "prei-ovenschotel-met-ham",
-   "name": "Prei-ovenschotel met ham",
-   "blurb": "Prei en ham in kaassaus over de aardappelen.",
+   "id": "prei-ovenschotel-met-kaas",
+   "name": "Prei-ovenschotel met kaas",
+   "blurb": "Zachte prei in kaassaus over aardappelpuree, uit de oven.",
    "lines": [
     [
      "aardappelen",
@@ -9749,15 +9749,11 @@
     ],
     [
      "prei",
-     150
-    ],
-    [
-     "hamblokjes",
-     50
+     200
     ],
     [
      "geraspte kaas",
-     30
+     40
     ],
     [
      "melk",
@@ -9776,8 +9772,8 @@
    "steps": [
     "Verwarm de oven voor op 200 °C. Schil de aardappelen, kook ze gaar en stamp ze met een scheutje van de melk.",
     "Snijd de prei in ringen en bak 5 minuten in de helft van de boter.",
-    "Kaassaus: smelt de rest van de boter, roer de bloem erdoor, giet de melk erbij en roer tot een gladde saus. Breng op smaak met zout, peper en nootmuskaat.",
-    "Leg de puree in een ovenschaal, met daarop de prei en de ham. Giet de saus erover en strooi de kaas erop.",
+    "Kaassaus: smelt de rest van de boter, roer de bloem erdoor, giet de melk erbij en roer tot een gladde saus. Roer de helft van de kaas erdoor en breng op smaak met zout, peper en nootmuskaat.",
+    "Leg de puree in een ovenschaal met de prei erop. Giet de saus erover en strooi de rest van de kaas erop.",
     "Bak 20 minuten in de oven tot de bovenkant goudbruin is."
    ],
    "img": null
@@ -9986,24 +9982,28 @@
    }
   },
   {
-   "id": "broccoli-ovenschotel-met-kip",
-   "name": "Broccoli-ovenschotel met kip",
-   "blurb": "Broccoli, kip en krieltjes met crème fraîche en kaas.",
+   "id": "broccoli-aardappelgratin-met-garnalen",
+   "name": "Broccoli-aardappelgratin met garnalen",
+   "blurb": "Plakjes aardappel, broccoli en garnalen onder een goudbruin kaaskorstje.",
    "lines": [
+    [
+     "aardappelen",
+     200
+    ],
     [
      "broccoli",
      200
     ],
     [
-     "kipfilet",
-     100
-    ],
-    [
-     "krieltjes",
-     200
+     "garnalen",
+     80
     ],
     [
      "creme fraiche",
+     50
+    ],
+    [
+     "melk",
      50
     ],
     [
@@ -10011,14 +10011,19 @@
      30
     ]
    ],
-   "min": 40,
+   "min": 45,
    "steps": [
-    "Verwarm de oven voor op 200 °C. Kook de krieltjes 10 minuten en de broccoliroosjes 4 minuten. Laat uitlekken.",
-    "Snijd de kip in blokjes en bak 5 minuten in een beetje olie met zout en peper.",
-    "Doe krieltjes, broccoli en kip in een ovenschaal. Meng de crème fraîche met zout, peper en nootmuskaat en schep het erdoor.",
-    "Strooi de kaas erover en bak 20 minuten in de oven tot hij goudbruin is."
+    "Verwarm de oven voor op 200 °C. Schil de aardappelen, snijd ze in dunne plakjes en kook ze 5 minuten. Kook de broccoliroosjes 3 minuten. Laat alles uitlekken.",
+    "Meng de crème fraîche met de melk, zout, peper en een snufje nootmuskaat.",
+    "Leg de aardappel, broccoli en garnalen in een ovenschaal en giet het roommengsel erover.",
+    "Strooi de kaas erover en bak 25 minuten in de oven tot de bovenkant goudbruin is."
    ],
-   "img": null
+   "img": {
+    "file": "img/broccoli-aardappelgratin-met-garnalen.jpg",
+    "author": "pelican from Tokyo, Japan",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Potato_gratin_with_shrimp_and_broccoli_(379175770).jpg"
+   }
   },
   {
    "id": "bloemkool-met-kaassaus-en-gehaktbal",
