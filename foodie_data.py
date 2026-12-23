@@ -743,6 +743,9 @@ ALLERGENS={
 "rookworst":["mosterd"],
 }
 
+# Allergens in optional extras that only the cooking steps mention (dinner id -> allergens)
+STEP_ALLERGENS={"andijviestamppot-met-gehaktbal":["gluten","ei"],"kibbeling-met-friet":["ei"]}
+
 # Kitchen units per ingredient: unit -> grams. Used by the recipe form (people type "2 eggs", not "120 g")
 # and to show "about 2 pieces" next to the grams on every dinner. Grams ("g") are always allowed too.
 # Units: st = piece, teen = clove, el = tablespoon, tl = teaspoon, blik = tin, pot = jar, ml = millilitre.

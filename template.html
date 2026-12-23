@@ -170,8 +170,8 @@ textarea.inp{min-height:120px;resize:vertical}
 .dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
 .lead{color:var(--soft);max-width:44em}
 /* dinner view */
-#dish,#mine,#priv{display:none}
-body.dish #home,body.v-mine #home,body.v-priv #home{display:none}body.dish #dish,body.v-mine #mine,body.v-priv #priv{display:block}
+#dish,#mine,#priv,#diets{display:none}
+body.dish #home,body.v-mine #home,body.v-priv #home,body.v-diets #home{display:none}body.dish #dish,body.v-mine #mine,body.v-priv #priv,body.v-diets #diets{display:block}
 .back{display:inline-block;margin-bottom:16px;font-weight:600;padding:10px 0}
 .dhead{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
 .panel{background:var(--oat);border-radius:18px;padding:clamp(16px,2.4vw,28px)}
@@ -485,12 +485,25 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 #algs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);padding-right:56px}
 #algs.end{-webkit-mask-image:none;mask-image:none}
 }
+/* diets page */
+.diets{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:22px;margin-top:26px}
+.diet{background:var(--card) var(--grain);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);padding:22px;display:flex;flex-direction:column;gap:12px}
+.diet h2{margin:0;font-size:26px}.diet p{margin:0}.diet .n{font:700 24px/1 Hand,cursive;color:var(--red)}
+.diet ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.diet li a{display:flex;gap:12px;align-items:center;min-height:44px;color:inherit;font-weight:700;text-decoration:none}.diet li a:hover{text-decoration:underline}
+.diet li img,.diet li .ph{width:44px;height:44px;min-height:0;border-radius:50%;object-fit:cover;flex:none;background:var(--oat);padding:0;font-size:0}
+.diet li .ph *{display:none}
+.diet .btn{margin-top:auto;min-height:46px}
+.dnum{max-width:900px}.dnum td:first-child a{color:inherit;font-weight:700}
+.dnote{margin-top:40px;max-width:900px}
+.seg2 button{cursor:pointer}
+@media(max-width:600px){#di-sort{grid-template-columns:1fr}.dnum th,.dnum td{padding-inline:4px}.dnum td.num{font-size:15px}.dnum td:first-child{font-size:15px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="#">thefoodie<span>.nl</span></a>
-<nav><a href="#gerechten">{{nav_dishes}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-label="{{acct}}" title="{{acct}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></button><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div><nav class="ptabs" aria-label="{{nav_sections}}"><a href="#gerechten">{{nav_dishes}}</a><a href="#goedkoper">{{nav_cheaper}}</a><a href="#week">{{nav_week}}</a><a href="#mail">{{nav_news}}</a><a href="#hoe">{{nav_how}}</a></nav></header>
+<nav><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-label="{{acct}}" title="{{acct}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></button><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div><nav class="ptabs" aria-label="{{nav_sections}}"><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#goedkoper">{{nav_cheaper}}</a><a href="#week">{{nav_week}}</a><a href="#mail">{{nav_news}}</a><a href="#hoe">{{nav_how}}</a></nav></header>
 
 <main id="home">
 <section class="band hero"><div class="wrap">
@@ -642,6 +655,19 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 </form>
 </div></main>
 
+<main id="diets" class="band"><div class="wrap">
+<a class="back" href="#gerechten">{{back}}</a>
+<h1>{{nav_diets}}</h1>
+<p class="lead">{{di_lead}}</p>
+<p class="meta" id="di-no" hidden></p>
+<div class="diets" id="di-cards"></div>
+<h2 style="margin-top:56px">{{di_num_h}}</h2>
+<p class="lead">{{di_num_p}}</p>
+<div class="seg2" id="di-sort" role="group" aria-label="{{sort_label}}"><button data-k="c" aria-pressed="true">{{di_s_c}}</button><button data-k="s" aria-pressed="false">{{di_s_s}}</button><button data-k="b" aria-pressed="false">{{di_s_b}}</button></div>
+<table class="dnum"><thead><tr><th>{{di_th}}</th><th class="num">{{di_c}}</th><th class="num">{{di_s}}</th><th class="num">{{di_b}}</th></tr></thead><tbody id="di-rows"></tbody></table>
+<div class="box dnote"><h2 style="margin:0">{{di_dia_h}}</h2><p style="margin:0">{{di_dia_p}}</p></div>
+</div></main>
+
 <main id="priv" class="band"><div class="wrap prose">
 <a class="back" href="#gerechten">{{back}}</a>
 <h1>{{privacy_h}}</h1>
@@ -684,7 +710,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 let st={pers:2,shop:'ah',fav:[],no:[],onlyfav:false,week:[],wshop:'mix',wstock:true,name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0}};
 try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))st.week=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.wstock===false)st.wstock=false;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
 const ALG=['gluten','melk','ei','vis','schaaldieren','pinda','noten','sesam','soja','selderij','mosterd'];
-const algOf=x=>[...new Set(x.lines.flatMap(([id])=>D.ing[id].al||[]))];
+const algOf=x=>[...new Set([...x.lines.flatMap(([id])=>D.ing[id].al||[]),...(x.al||[])])];
 const ok=x=>!st.no.some(a=>algOf(x).includes(a));
 const isFav=x=>st.fav.includes(x.id);
 const toggleFav=x=>{st.fav=isFav(x)?st.fav.filter(i=>i!==x.id):[...st.fav,x.id];save()};
@@ -721,9 +747,10 @@ const last=a=>a[a.length-1];
 const VEG=new Set(D.veg||[]),FISH=new Set(D.fish||[]),MEAT=new Set(D.meat||[]),PLANT=new Set(D.plant||[]),NOTVEGA=new Set(D.notvega||[]);
 const vegG=x=>Math.round(x.lines.reduce((a,[id,g])=>a+(VEG.has(id)?g:0),0));
 const noMeat=x=>!x.lines.some(([id])=>MEAT.has(id)||FISH.has(id));
+const isVegan=x=>isVega(x)&&!x.lines.some(([id])=>id==='honing')&&!algOf(x).some(a=>a==='melk'||a==='ei');
 const isVega=x=>noMeat(x)&&!x.lines.some(([id])=>NOTVEGA.has(id));
 function protOf(x){const s={fish:0,plant:0,egg:0,meat:0};for(const [id,g] of x.lines){if(FISH.has(id))s.fish+=g;else if(MEAT.has(id))s.meat+=g;else if(PLANT.has(id))s.plant+=g;else if(id==='eieren')s.egg+=g}const k=Object.entries(s).sort((a,b)=>b[1]-a[1])[0];return k[1]>0?k[0]:''}
-const macOf=x=>{let p=0,f=0,c=0,miss=false;for(const [id,g] of x.lines){const n=D.ing[id].nv;if(!n){miss=true;continue}p+=n[0]*g/100;f+=n[1]*g/100;c+=n[2]*g/100}return {p:Math.round(p),f:Math.round(f),c:Math.round(c),miss}};
+const macOf=x=>{let p=0,f=0,c=0,s=0,b=0,miss=false;for(const [id,g] of x.lines){const n=D.ing[id].nv;if(!n){miss=true;continue}p+=n[0]*g/100;f+=n[1]*g/100;c+=n[2]*g/100;s+=n[3]*g/100;b+=n[4]*g/100}return {s:Math.round(s),b:Math.round(b),p:Math.round(p),f:Math.round(f),c:Math.round(c),miss}};
 /* carbs per portion at most CARB_MAX g; dinners with an ingredient without nutrition data never match */
 const CARB_MAX=50,lowCarb=x=>{const m=macOf(x);return !m.miss&&m.c<=CARB_MAX};
 const macLine=x=>{const m=macOf(x);return `<span class="mac">≈ ${T.mac_p} ${m.p} g · ${T.mac_f} ${m.f} g · ${T.mac_c} ${m.c} g</span>`};
@@ -993,10 +1020,25 @@ async function showShared(id){
   P[x.id]={};for(const k of SK)P[x.id][k]=plan(x,k);
   showDish(x);
 }
+/* diets page: every group uses the same rules as the filters on the home page */
+const DIETS=[['vega',isVega,()=>qf.add('vega')],['vegan',isVegan,null],['carb',lowCarb,()=>qf.add('carb')],['glu',x=>!algOf(x).includes('gluten'),()=>addNo('gluten')],['milk',x=>!algOf(x).includes('melk'),()=>addNo('melk')]];
+const addNo=a=>{if(!st.no.includes(a))st.no=[...st.no,a];save()};
+let diSort='c';
+function diets(){
+  const no=document.getElementById('di-no');no.hidden=!st.no.length;no.textContent=st.no.length?tr('di_no',{list:st.no.map(a=>T['alg_'+a]).join(', ')}):'';
+  document.getElementById('di-cards').innerHTML=DIETS.map(([k,f,go])=>{const a=D.dinners.filter(ok).filter(f),show=a.slice(0,4);
+    return `<section class="diet"><h2>${T['di_'+k+'_h']}</h2><span class="n">${tr(a.length===1?'di_n1':'di_n',{n:a.length})}</span><p>${T['di_'+k+'_p']}</p><ul>${show.map(x=>`<li><a href="#${x.id}">${img(x,'')}<span>${esc(x.name)}</span></a></li>`).join('')}</ul>${go&&a.length>show.length?`<button class="btn o" data-d="${k}">${tr('di_all',{n:a.length})}</button>`:''}</section>`}).join('');
+  for(const b of document.querySelectorAll('#di-sort button'))b.setAttribute('aria-pressed',b.dataset.k===diSort);
+  const g=v=>`${v} g`,rows=D.dinners.filter(ok).map(x=>[x,macOf(x)]).sort((a,b)=>a[1].miss-b[1].miss||(diSort==='b'?b[1].b-a[1].b:a[1][diSort]-b[1][diSort]));
+  document.getElementById('di-rows').innerHTML=rows.map(([x,m])=>`<tr><td><a href="#${x.id}">${esc(x.name)}</a></td>${m.miss?`<td class="num" colspan="3">${T.di_unknown}</td>`:`<td class="num">${g(m.c)}</td><td class="num">${g(m.s)}</td><td class="num">${g(m.b)}</td>`}</tr>`).join('');
+}
+document.getElementById('di-sort').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){diSort=b.dataset.k;diets()}});
+document.getElementById('di-cards').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;qf.clear();query='';document.getElementById('q').value='';st.onlyfav=false;DIETS.find(d=>d[0]===b.dataset.d)[2]();tipI=0;location.hash='gerechten'});
 function route(){
   const h=location.hash.slice(1),x=D.dinners.find(z=>z.id===h);
   if(x)showDish(x);
   else if(h==='mijn'||h==='profiel'){setView('mine');profile();renderMine();window.scrollTo(0,0)}
+  else if(h==='dieten'){setView('diets');diets();window.scrollTo(0,0)}
   else if(h==='privacy'){setView('priv');window.scrollTo(0,0)}
   else if(h.startsWith('r='))showShared(h.slice(2));
   else{setView('home');home();const el=h&&document.getElementById(h);if(el)el.scrollIntoView()}

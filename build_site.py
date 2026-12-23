@@ -2,7 +2,7 @@
 Usage: python3 build_site.py data.json template.html site/index.html
 Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/ index.html next to it."""
 import sys,json,os,copy,html
-from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA
+from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,STEP_ALLERGENS
 from i18n_ui import UI,LANGS,LABEL,date_txt
 import i18n_de,i18n_en,i18n_fr
 import price_drop
@@ -16,14 +16,14 @@ own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get(
 PREV=price_drop.previous(base['date'])
 DROP=price_drop.drops(base,own,prev=PREV)
 PREVP=price_drop.prices(PREV,own)
-# protein, fat, carbs per 100 g from NEVO-online 2025/9.0 (RIVM, CC BY 4.0), via nevo/map.csv
+# protein, fat, carbs, sugar, fibre per 100 g from NEVO-online 2025/9.0 (RIVM, CC BY 4.0), via nevo/map.csv
 import csv
 def _num(v):
     try: return float(v.replace(',','.'))
     except Exception: return None
 try:
     _rows=list(csv.reader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'nevo','NEVO2025_v9.0.csv'),encoding='utf-8',errors='replace'),delimiter='|'))
-    _h=_rows[0]; _ix=[_h.index(c) for c in ('PROT (g)','FAT (g)','CHO (g)')]
+    _h=_rows[0]; _ix=[_h.index(c) for c in ('PROT (g)','FAT (g)','CHO (g)','SUGAR (g)','FIBT (g)')]
     _nv={r[_h.index('NEVO-code')]:[_num(r[i]) for i in _ix] for r in _rows[1:]}
     for _r in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'nevo','map.csv'))):
         v=_nv.get(_r['nevo_code'])
@@ -39,6 +39,7 @@ for lang in LANGS:
     for iid,i in d['ing'].items():
         i['name']=TR[lang].ING[iid] if lang!='nl' else i['name'].split(' (')[0]
     for x in d['dinners']:
+        if x['id'] in STEP_ALLERGENS: x['al']=STEP_ALLERGENS[x['id']]
         if lang!='nl':
             n,b,s=TR[lang].DISH[x['name']]
             x['name'],x['blurb'],x['steps']=n,b,s
