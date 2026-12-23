@@ -579,6 +579,7 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 #dy-dlg #dy-opts button{display:grid;grid-template-columns:1fr auto;gap:0 14px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 18px;line-height:1.35}#dy-dlg #dy-opts button:hover{background:var(--leaf-bg)}#dy-opts small{grid-column:1/3;color:var(--soft);font-size:15px}#dy-opts b{color:var(--leaf)}#dy-opts p{padding:14px 18px;margin:0}
 @media(max-width:960px){.dy-main{grid-template-columns:minmax(0,1fr)}.dy-sum{position:static;order:-1}}
 @media(max-width:600px){.dy-top .btn{width:100%}.dy-days{gap:5px}.dy-days button{min-height:58px;font-size:15px}.dy-days small{font-size:13px}.dy-set{gap:10px 16px}.dy-step{flex-basis:100%}.dy-meal{grid-template-columns:minmax(0,1fr)}.dy-pic{height:150px;min-height:0}.dy-pic.ph{display:none}.dy-b{padding:8px 14px 12px}.dy-act{gap:6px}.dy-act button{padding:0 8px}.dy-sum{padding:18px 16px}.wbask.dy-w{background-image:linear-gradient(90deg,transparent 34px,rgba(180,70,47,.45) 34px 36px,transparent 36px)}}
+.credx{margin:28px 0 0;font-size:12px;line-height:1.5;color:var(--soft)}.credx summary{cursor:pointer;display:inline-block;opacity:.75}.credx summary:hover{opacity:1}.credx p{margin:8px 0 0;opacity:.8}.credx a{color:inherit}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -667,7 +668,7 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 <div><b>3</b><h3>{{how3_h}}</h3><p>{{how3_p}}</p></div>
 </div>
 <p class="note">{{sources}}</p>
-<p class="note meta" id="credits"></p>
+<details class="credx" id="credw" hidden><summary id="credsum"></summary><p id="credits"></p></details>
 </div></section>
 </main>
 
@@ -1169,7 +1170,7 @@ for(const f of document.querySelectorAll('.mform'))f.addEventListener('submit',e
   const v=f.querySelector('input').value.trim(),m=f.querySelector('.mmsg');
   m.textContent=/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)?T.mail_ok:T.mail_bad;
 });
-{const c=[...D.dinners,...D.meals].filter(x=>x.img);if(c.length)document.getElementById('credits').innerHTML=T.credits+c.map(x=>`${esc(x.name)} ${T.by} ${esc(x.img.author)} (<a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>)`).join(' · ')+'. '+T.edited[0].toUpperCase()+T.edited.slice(1)+': '+T.edited_how+'.';}
+{const c=[...D.dinners,...D.meals].filter(x=>x.img);if(c.length){document.getElementById('credw').hidden=false;document.getElementById('credsum').textContent=tr('credits_sum',{n:c.length})}if(c.length)document.getElementById('credits').innerHTML=T.credits+c.map(x=>`${esc(x.name)} ${T.by} ${esc(x.img.author)} (<a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>)`).join(' · ')+'. '+T.edited[0].toUpperCase()+T.edited.slice(1)+': '+T.edited_how+'.';}
 function setView(v){document.body.className='v-'+v+(v==='dish'?' dish':'')}
 function showDish(x){
   cur=x;orderUI();document.getElementById('copied').textContent='';setView('dish');
