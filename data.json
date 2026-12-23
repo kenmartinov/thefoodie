@@ -11032,9 +11032,9 @@
    }
   },
   {
-   "id": "wraps-met-zwarte-bonen-en-avocado",
-   "name": "Wraps met zwarte bonen en avocado",
-   "blurb": "Gekruide bonen, avocado en frisse groente in een wrap.",
+   "id": "wraps-met-zwarte-bonen-en-hummus",
+   "name": "Wraps met zwarte bonen en hummus",
+   "blurb": "Zelfgemaakte hummus, gekruide zwarte bonen en geroosterde zoete aardappel in een wrap.",
    "lines": [
     [
      "wraps",
@@ -11045,27 +11045,31 @@
      100
     ],
     [
-     "avocado",
-     60
+     "kikkererwten",
+     80
     ],
     [
-     "tomaten",
-     100
+     "zoete aardappel",
+     150
     ],
     [
-     "ijsbergsla",
-     40
-    ],
-    [
-     "mais",
+     "verse spinazie",
      30
     ],
     [
-     "rode ui",
-     25
+     "tomaten",
+     60
     ],
     [
-     "limoen",
+     "citroen",
+     10
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "olijfolie",
      10
     ],
     [
@@ -11073,14 +11077,19 @@
      3
     ]
    ],
-   "min": 20,
+   "min": 35,
    "steps": [
-    "Snijd de tomaten in blokjes en de rode ui in dunne ringen. Prak de avocado met het limoensap, zout en peper.",
-    "Verwarm de uitgelekte bonen en mais 5 minuten in een pan met wat olie, de tacokruiden en een scheutje water. Druk een deel van de bonen plat.",
-    "Verwarm de wraps kort in een droge koekenpan.",
-    "Besmeer de wraps met avocado en verdeel de bonen, sla, tomaat en ui erover. Rol op en serveer."
+    "Verwarm de oven voor op 200 °C. Schil de zoete aardappel, snijd in blokjes, hussel om met de helft van de olie, zout en peper en rooster 25 minuten.",
+    "Hummus: pureer de uitgelekte kikkererwten met de knoflook, het citroensap, de rest van de olie, zout en 2 tot 3 eetlepels water tot een smeuïge massa.",
+    "Verwarm de uitgelekte zwarte bonen 5 minuten in een pan met de tacokruiden en een scheutje water. Snijd de tomaten in blokjes.",
+    "Verwarm de wraps kort in een droge koekenpan. Besmeer ze met hummus en verdeel de bonen, zoete aardappel, spinazie en tomaat erover. Rol op en serveer."
    ],
-   "img": null
+   "img": {
+    "file": "img/wraps-met-zwarte-bonen-en-hummus.jpg",
+    "author": "Nitsan Simantov",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vegan_meal,_tortilla_wrap,_plant_based.jpg"
+   }
   }
  ]
 }

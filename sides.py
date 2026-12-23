@@ -79,7 +79,7 @@ FIT={
 "zuurkoolstamppot-met-spek":["wortelsalade","komkommersalade","groene-salade"],
 "gehaktballen-met-doperwten":["wortelsalade","komkommersalade","witlofsalade"],
 "wraps-met-kip":["tomatensalade","komkommersalade","snackgroente"],
-"wraps-met-zwarte-bonen-en-avocado":["tomatensalade","komkommersalade","snackgroente"],
+"wraps-met-zwarte-bonen-en-hummus":["tomatensalade","komkommersalade","snackgroente"],
 "boerenomelet":["tomatensalade","groene-salade","spinazie"],
 "ovenschotel-met-gehakt-en-aardappel":["sperziebonen","broccoli","groene-salade"],
 "prei-ovenschotel-met-kaas":["wortelsalade","tomatensalade","groene-salade"],
