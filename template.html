@@ -499,7 +499,7 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 <h1>{{h1}}</h1>
 <p class="sub">{{hero_p}} <b>{{prices_of}}.</b></p>
 <label class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="{{search_ph}}" aria-label="{{search_ph}}" autocomplete="off"></label>
-<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button></div>
+<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button></div>
 <div class="pp"><label for="pers">{{persons_label}}</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
 </div>
@@ -520,6 +520,7 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 <div class="seg2" role="group" aria-label="{{sort_label}}"><button data-s="veg" aria-pressed="true">{{sort_veg}}</button><button data-s="bio" aria-pressed="false">{{sort_bio}}</button><button data-s="price" aria-pressed="false">{{sort_price}}</button><button data-s="time" aria-pressed="false">{{sort_time}}</button></div></div>
 <div class="filters" role="group" aria-label="Filter"><span class="fl">{{without}}</span><span id="algs" class="filters" style="margin:0"></span></div>
 <div class="filters"><button class="chip fav" id="onlyfav" aria-pressed="false">{{onlyfav}}</button><span class="meta" id="count" aria-live="polite"></span></div>
+<p class="meta" id="carbnote" hidden>{{carb_def}}</p>
 <p class="meta">{{alg_note}}</p>
 <div class="grid" id="cards"></div>
 <p class="meta">{{veg_note}}</p>
@@ -717,11 +718,14 @@ const base=x=>SK.map(k=>[k,P[x.id][k].steps[0].cost]).sort((a,b)=>a[1]-b[1]);
 const cheapest=x=>base(x)[0][1];
 const last=a=>a[a.length-1];
 
-const VEG=new Set(D.veg||[]),FISH=new Set(D.fish||[]),MEAT=new Set(D.meat||[]),PLANT=new Set(D.plant||[]);
+const VEG=new Set(D.veg||[]),FISH=new Set(D.fish||[]),MEAT=new Set(D.meat||[]),PLANT=new Set(D.plant||[]),NOTVEGA=new Set(D.notvega||[]);
 const vegG=x=>Math.round(x.lines.reduce((a,[id,g])=>a+(VEG.has(id)?g:0),0));
-const isVega=x=>!x.lines.some(([id])=>MEAT.has(id)||FISH.has(id));
+const noMeat=x=>!x.lines.some(([id])=>MEAT.has(id)||FISH.has(id));
+const isVega=x=>noMeat(x)&&!x.lines.some(([id])=>NOTVEGA.has(id));
 function protOf(x){const s={fish:0,plant:0,egg:0,meat:0};for(const [id,g] of x.lines){if(FISH.has(id))s.fish+=g;else if(MEAT.has(id))s.meat+=g;else if(PLANT.has(id))s.plant+=g;else if(id==='eieren')s.egg+=g}const k=Object.entries(s).sort((a,b)=>b[1]-a[1])[0];return k[1]>0?k[0]:''}
 const macOf=x=>{let p=0,f=0,c=0,miss=false;for(const [id,g] of x.lines){const n=D.ing[id].nv;if(!n){miss=true;continue}p+=n[0]*g/100;f+=n[1]*g/100;c+=n[2]*g/100}return {p:Math.round(p),f:Math.round(f),c:Math.round(c),miss}};
+/* carbs per portion at most CARB_MAX g; dinners with an ingredient without nutrition data never match */
+const CARB_MAX=50,lowCarb=x=>{const m=macOf(x);return !m.miss&&m.c<=CARB_MAX};
 const macLine=x=>{const m=macOf(x);return `<span class="mac">≈ ${T.mac_p} ${m.p} g · ${T.mac_f} ${m.f} g · ${T.mac_c} ${m.c} g</span>`};
 const kcalOf=x=>Math.round(P[x.id][SK[0]].kcal/10)*10;
 /* best organic option over all shops: highest organic share first, then lowest price */
@@ -733,7 +737,7 @@ let qf=new Set(),sortBy='veg',query='',tipI=0;
 const words=x=>(x.name+' '+x.lines.map(([id])=>D.ing[id].name).join(' ')).toLowerCase();
 function pick(){
   const terms=query.toLowerCase().split(/[,\s]+/).filter(w=>w.length>=3);
-  let a=D.dinners.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
+  let a=D.dinners.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
   const by={veg:(a,b)=>vegG(b)-vegG(a)||bioBest(a).cost-bioBest(b).cost,bio:(a,b)=>bioBest(b).share-bioBest(a).share||bioBest(a).cost-bioBest(b).cost,price:(a,b)=>bioBest(a).cost-bioBest(b).cost,time:(a,b)=>(a.min||999)-(b.min||999)};
   return a.sort((p,q)=>(p.img?0:1)-(q.img?0:1)||by[sortBy](p,q));
 }
@@ -857,7 +861,7 @@ function logWeek(ws){
   const bio=ws.reduce((a,x)=>a+wc(x).share,0)/ws.length,veg=ws.reduce((a,x)=>a+vegG(x),0)/ws.length;
   if(bio>=0.75&&S.bioW!==k){S.bioW=k;S.bioN=(S.bioN||0)+1;ch=true}
   if(veg>=250&&S.vegW!==k){S.vegW=k;S.vegN=(S.vegN||0)+1;ch=true}
-  if(ws.length>=5&&ws.every(isVega)&&S.vegaW!==k){S.vegaW=k;S.vegaN=(S.vegaN||0)+1;ch=true}
+  if(ws.length>=5&&ws.every(noMeat)&&S.vegaW!==k){S.vegaW=k;S.vegaN=(S.vegaN||0)+1;ch=true}
   if(ch)save();
 }
 function cooked(x){const S=st.stats,c=S.cook[x.id]||[0,''];if(c[1]===today())return false;S.cook[x.id]=[c[0]+1,today()];save();return true}
@@ -887,6 +891,7 @@ function home(){
   document.getElementById('algs').innerHTML=ALG.map(a=>`<button class="chip" data-a="${a}" aria-pressed="${st.no.includes(a)}">${T['alg_'+a]}</button>`).join('');
   document.getElementById('onlyfav').setAttribute('aria-pressed',st.onlyfav);
   for(const b of document.querySelectorAll('[data-q]'))b.setAttribute('aria-pressed',qf.has(b.dataset.q));
+  document.getElementById('carbnote').hidden=!qf.has('carb');
   for(const b of document.querySelectorAll('[data-s]'))b.setAttribute('aria-pressed',b.dataset.s===sortBy);
   document.getElementById('count').textContent=tr('count',{a:sorted.length,b:D.dinners.length});
   document.getElementById('cards').innerHTML=sorted.map(card).join('')||`<p class="meta">${st.onlyfav&&!st.fav.length?T.nofav:T.nomatch}</p>`;

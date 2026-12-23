@@ -224,6 +224,8 @@ UI.update({
 "quick_label":_t("Snel kiezen","Schnellauswahl","Quick picks","Choix rapide"),
 "q_veg":_t("Veel groente","Viel Gemüse","Lots of veg","Beaucoup de légumes"),
 "q_vega":_t("Vegetarisch","Vegetarisch","Vegetarian","Végétarien"),
+"q_carb":_t("Max. 50 g koolhydraten","Max. 50 g Kohlenhydrate","Up to 50 g carbs","Max. 50 g de glucides"),
+"carb_def":_t("Hoogstens 50 g koolhydraten per portie. Dit is een schatting op basis van de gewone ingrediënten (NEVO), geen medisch advies.","Höchstens 50 g Kohlenhydrate pro Portion. Das ist eine Schätzung anhand der üblichen Zutaten (NEVO), kein medizinischer Rat.","At most 50 g of carbs per portion. This is an estimate based on the usual ingredients (NEVO), not medical advice.","Au plus 50 g de glucides par portion. C'est une estimation d'après les ingrédients habituels (NEVO), pas un avis médical."),
 "q_fast":_t("Binnen 30 min","In 30 Min.","Within 30 min","En 30 min"),
 "tip_k":_t("Tip · {pct}% biologisch","Tipp · {pct}% bio","Tip · {pct}% organic","Idée · {pct}% bio"),
 "tip_no":_t("Nee, laat een ander zien","Nein, zeig ein anderes","No, show another","Non, montrez-en un autre"),
