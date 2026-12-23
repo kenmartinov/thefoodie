@@ -611,6 +611,12 @@ for _iid,_nm,_k,_picks in ING:
 # Photos per dinner (free licences from Wikimedia Commons). Files live in site/img/.
 # name: {"file": "img/<slug>.jpg", "author": "...", "license": "CC BY-SA 4.0", "url": "<Commons file page>"}
 IMG={
+"Boerenomelet": {
+"file": "img/boerenomelet.jpg",
+"author": "Kobako",
+"license": "CC BY-SA 2.5",
+"url": "https://commons.wikimedia.org/wiki/File:Bauernfr%C3%BChst%C3%BCck.jpg"
+},
 "Wraps met zwarte bonen en hummus": {
 "file": "img/wraps-met-zwarte-bonen-en-hummus.jpg",
 "author": "Nitsan Simantov",
