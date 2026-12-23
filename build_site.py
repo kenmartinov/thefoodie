@@ -5,6 +5,7 @@ import sys,json,os,copy,html
 from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,STEP_ALLERGENS
 from i18n_ui import UI,LANGS,LABEL,date_txt
 import i18n_de,i18n_en,i18n_fr
+from sides import SIDES,FIT,DEFAULT
 import price_drop
 TR={"de":i18n_de,"en":i18n_en,"fr":i18n_fr}
 SITE="https://thefoodie.nl/"
@@ -32,6 +33,7 @@ except FileNotFoundError: pass
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
     d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA
+    d['sides']={k:{'parts':v['parts'],'min':v['min'],'name':v[lang][0],'step':v[lang][1]} for k,v in SIDES.items()}; d['fit']=FIT; d['fit0']=DEFAULT
     d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))
     if PREVP: d['prev']=dict(PREVP,txt=date_txt(lang,PREVP['date']))
     d['feedback']=FEEDBACK
