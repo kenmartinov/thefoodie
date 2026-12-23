@@ -611,6 +611,42 @@ for _iid,_nm,_k,_picks in ING:
 # Photos per dinner (free licences from Wikimedia Commons). Files live in site/img/.
 # name: {"file": "img/<slug>.jpg", "author": "...", "license": "CC BY-SA 4.0", "url": "<Commons file page>"}
 IMG={
+"Prei-ovenschotel met kaas": {
+"file": "img/prei-ovenschotel-met-kaas.jpg",
+"author": "Lablascovegmenu from London",
+"license": "CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Vegan_leek_au_gratin_-_Puerros_gratinados_veganos_(5960472609).jpg"
+},
+"Chili sin carne": {
+"file": "img/chili-sin-carne.jpg",
+"author": "Benreis",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Chilli_sine_carne_Zur_Tanne_Harsdorf.jpg"
+},
+"Kikkererwtencurry met bloemkool": {
+"file": "img/kikkererwtencurry-met-bloemkool.jpg",
+"author": "Jim Reynolds from Cleveland, USA",
+"license": "CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Curried_cauliflower_and_chickpea_stew.jpg"
+},
+"Tofu uit de wok met broccoli": {
+"file": "img/tofu-uit-de-wok-met-broccoli.jpg",
+"author": "Miscellaneous contributor",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Baked_Tofu_with_Broccoli_and_Rice.jpg"
+},
+"Couscous met geroosterde groente": {
+"file": "img/couscous-met-geroosterde-groente.jpg",
+"author": "Karen and Brad Emerson",
+"license": "CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Grilled_veggies_with_couscous_(3756130734).jpg"
+},
+"Erwtensoep zonder vlees": {
+"file": "img/erwtensoep-zonder-vlees.jpg",
+"author": "J Doll",
+"license": "CC BY 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Pea_Soup_(140491801).jpeg"
+},
 "Broccoli-aardappelgratin met garnalen": {
 "file": "img/broccoli-aardappelgratin-met-garnalen.jpg",
 "author": "pelican from Tokyo, Japan",
