@@ -103,7 +103,6 @@ html,body{overflow-x:clip}
 .wtips{display:grid;gap:10px;margin-top:14px}.wtip{background:var(--card);border-radius:16px;padding:12px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .wbask{background:var(--card);border-radius:22px;padding:16px 22px;margin-top:14px}.wbask summary{font-weight:700;cursor:pointer;font-size:18px}
 .wshop{margin-top:14px}.wshop h4{margin:0 0 6px;font-size:17px;display:flex;justify-content:space-between}.wrow{display:grid;grid-template-columns:2.6em minmax(0,1fr) auto;gap:4px 10px;padding:7px 0;border-top:1px solid var(--line);align-items:baseline}.wrow small{grid-column:2/4;color:var(--soft)}
-.wtog{display:flex;gap:8px;align-items:center;margin-top:12px}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
 .box{background:var(--card);border-radius:28px;padding:clamp(24px,3vw,40px);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:14px}
 .box.dark{background:var(--kale);color:#fff}.box.dark .eyebrow{color:#A8D5B0}
@@ -382,9 +381,9 @@ header{border-bottom:1.5px dashed var(--line)}
 .chip:hover,.seg2 button:hover,.seg button:hover{background:rgba(217,164,65,.14)}
 .quick .chip,#algs .chip,#onlyfav{border-color:var(--line);background:var(--card)}
 .chip[aria-pressed=true],.chip.fav[aria-pressed=true],.seg2 button[aria-pressed=true],.seg button[aria-pressed=true]{background:var(--oval) center/calc(100% + 4px) calc(100% + 6px) no-repeat;color:var(--ink);font-weight:700;border-color:transparent}
-.seg2,.seg{background:var(--card);border-radius:6px;border:1px solid var(--line)}
+.seg2,.seg{background:none;border:0;padding:4px 0}
 .ptabs a{border-radius:6px;background:var(--card)}
-.ptabs a[aria-current=true]{background:var(--oval) center/100% 100% no-repeat;color:var(--ink);border-color:transparent}
+.ptabs a[aria-current=true]{background:var(--oval) center/100% 100% no-repeat;color:var(--ink);font-weight:700;border-color:transparent}
 /* hand-ticked checkboxes */
 input[type=checkbox]{appearance:none;-webkit-appearance:none;width:24px;height:24px;margin:0;flex:none;border:1.6px solid #8C8475;border-radius:3px 5px 4px 3px;background:var(--card);cursor:pointer;vertical-align:middle}
 input[type=checkbox]:checked{background:var(--card) var(--tick) center/120% no-repeat}
@@ -413,7 +412,7 @@ background-image:linear-gradient(90deg,transparent 52px,rgba(180,70,47,.45) 52px
 .wrow{border-top:0;padding:5px 0;grid-template-columns:24px 2.4em minmax(0,1fr) auto;cursor:pointer}
 .wrow::before{content:"";width:22px;height:22px;border:1.6px solid #8C8475;border-radius:3px 5px 4px 3px;align-self:center;background:var(--card) center/120% no-repeat}
 .wrow[aria-checked=true]::before{background-image:var(--tick)}
-.wrow[aria-checked=true]>span{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;color:var(--soft)}
+.wrow[data-need][aria-checked=false]>b{color:var(--soft)!important;font-weight:400!important}.wrow[data-t][aria-checked=true]>span{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;color:var(--soft)}
 .wrow small{grid-column:3/5}
 .card h3{line-height:1.12;min-height:2.3em;padding-top:2px}
 .ph span{font:700 26px/1.1 Hand,cursive;color:light-dark(#3B4A40,#cfd8cc)}
@@ -545,9 +544,9 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 #day button,#day select,#dy-dlg button{border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}#day button:hover,#dy-dlg button:hover{border-color:var(--mustard)}
 #day .btn{background:var(--kale);color:#fff;border-color:var(--kale)}#day .btn.o{background:transparent;color:var(--leaf);border-color:var(--leaf)}
 .dy-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}.dy-days button{padding:8px 2px;line-height:1.25;min-height:64px}.dy-days b{display:block}.dy-days small{font-size:14px;color:var(--soft)}
-#day .dy-days [aria-pressed=true]{background:var(--card) var(--oval) center/calc(100% - 6px) calc(100% - 6px) no-repeat;border-color:var(--mustard)}
+#day .dy-days [aria-pressed=true]{background:var(--oval) center/100% 100% no-repeat;color:var(--ink);font-weight:700;border-color:transparent}
 .dy-set{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding:18px 0 6px;font-size:16px}.dy-set label,.dy-step{display:flex;align-items:center;gap:8px}.dy-step button{width:44px;padding:0;font-size:20px}.dy-step output{min-width:5.4em;text-align:center;font-weight:700}
-#day [hidden]{display:none!important}#day .chip[aria-pressed=true]{background:var(--card) var(--oval) center/calc(100% - 4px) calc(100% - 4px) no-repeat;font-weight:700}#day .chip{border-radius:6px;padding:0 16px}
+#day [hidden]{display:none!important}#day .chip[aria-pressed=true],#day .seg [aria-pressed=true]{background:var(--oval) center/calc(100% + 4px) calc(100% + 6px) no-repeat;border-color:transparent;font-weight:700}#day .chip:not([aria-pressed=true]){background:none;border-color:transparent}#day .chip{border-radius:6px;padding:0 16px}
 .dy-main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:26px;align-items:start;margin-bottom:34px}
 .dy-meal{background:var(--card) var(--grain);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);display:grid;grid-template-columns:150px minmax(0,1fr);margin-bottom:16px;overflow:hidden}.dy-meal.sn{grid-template-columns:minmax(0,1fr)}
 .dy-pic{width:100%;height:100%;min-height:150px;object-fit:cover;background:light-dark(#EFE6D2,#222c24)}.dy-pic.ph{display:grid;place-content:center;justify-items:center;gap:6px}.dy-pic.ph .plate{width:84px}
@@ -564,7 +563,7 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 .dy-bar{margin-top:11px}.dy-bar p{display:flex;justify-content:space-between;margin:0 0 4px}.dy-bar p span{color:var(--soft)}.dy-bar div{height:10px;border-radius:4px;background:var(--trk);overflow:hidden}.dy-bar i{display:block;height:100%;background:var(--dyd)}.dy-bar i.lo{background:var(--mustard)}
 .dy-sum .meta{margin:12px 0 0;font-size:15px}.dy-tip{display:flex;gap:10px;align-items:center;background:var(--mustard-bg);border-radius:4px;padding:10px 12px;margin-top:14px}.dy-tip span{flex:1}
 .dy-tot{flex-wrap:wrap;display:flex;align-items:end;justify-content:space-between;gap:10px;border-top:1.5px dashed var(--line);margin-top:16px;padding-top:12px}.dy-tot b{display:block;font-size:30px;line-height:1.15;color:var(--leaf);white-space:nowrap}.dy-tot small{font-size:15px;color:var(--soft)}.dy-tot>small{text-align:right;white-space:nowrap;margin-left:auto}
-.dy-w .btn{margin-top:12px}.dy-lh{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}.dy-lh h2{margin:0;font-size:24px}#day .seg [aria-pressed=true]{background:var(--oval) center/calc(100% + 4px) calc(100% + 6px) no-repeat;font-weight:700}#day .seg button{border:0}#dy-tot{margin:12px 0 4px}#dy-tot b{font-size:20px}
+.dy-w .btn{margin-top:12px}.dy-lh{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}.dy-lh h2{margin:0;font-size:24px}#day .seg button{border:0}#dy-tot{margin:12px 0 4px}#dy-tot b{font-size:20px}
 .dy-eats{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:16px;font-size:16px}.dy-eats span{display:flex;flex-wrap:wrap;gap:8px}.dy-eats .chip::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;border:1.5px solid var(--c);margin-right:8px;vertical-align:-1px}.dy-eats .chip[aria-pressed=true]::before{background:var(--c)}.dy-eatp{margin:8px 0 0}#day .dy-eatp{margin-bottom:12px}.dy-eats [data-diet]::before{display:none}
 #week .wgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
 .wday .b{padding:14px 16px 16px}.wday h3{margin:0;font-size:20px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}.wday h3 a{color:inherit;text-decoration:none}.wday h3 a:hover{text-decoration:underline}.wday h3 small{font:400 15px Atkinson,system-ui,sans-serif;color:var(--soft);white-space:nowrap}
@@ -813,15 +812,15 @@ function natural(id,g){const u=U[id]||{};for(const k of ['st','teen','blik','pot
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 let oldWeek=[];
-let st={goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',wstock:true,name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0}};
-try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.goal>=1400&&s.goal<=3000)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(s.wstock===false)st.wstock=false;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
+let st={goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',need:[],name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0}};
+try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.goal>=1400&&s.goal<=3000)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
 const ALG=['gluten','melk','ei','vis','schaaldieren','pinda','noten','sesam','soja','selderij','mosterd'];
 const algOf=x=>[...new Set([...x.lines.flatMap(([id])=>D.ing[id].al||[]),...(x.al||[])])];
 const ok=x=>!st.no.some(a=>algOf(x).includes(a));
 const isFav=x=>st.fav.includes(x.id);
 const toggleFav=x=>{st.fav=isFav(x)?st.fav.filter(i=>i!==x.id):[...st.fav,x.id];save()};
 let SBc=null,SBu=null,pushT=0;
-const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({goal:st.goal,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,wshop:st.wshop,wstock:st.wstock,name:st.name,stats:st.stats}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
+const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({goal:st.goal,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,wshop:st.wshop,need:st.need,name:st.name,stats:st.stats}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
 
 /* cost model: per line, regular and organic cost for one portion at one shop */
 function lines(dish,shop){
@@ -921,13 +920,14 @@ const byId=id=>D.dinners.find(z=>z.id===id);
 /* which shop and which organic swaps a dinner uses in my week: best organic mix over all shops, or one shop (as organic as that shop allows) */
 function wc(x,shop=st.wshop){if(!SK.includes(shop))return bioBest(x);const s=last(P[x.id][shop].steps);return {shop,cost:s.cost,share:s.share,on:s.on}}
 /* staples most kitchens already have; shown apart and not counted unless the user asks */
-const STOCK=new Set(['olijfolie','zonnebloemolie','bloem','suiker','kerrie','paprikapoeder','komijn','italiaanse kruiden','kaneel','tacokruiden','ketjap','sojasaus','sambal','mosterd','mayonaise','ketchup','azijn','bouillon','kippenbouillon','runderbouillon','maizena','paneermeel','honing','stroop','sesamzaad']);
+const STOCK=new Set(['olijfolie','zonnebloemolie','bloem','suiker','kerrie','paprikapoeder','komijn','italiaanse kruiden','kaneel','tacokruiden','ketjap','sojasaus','sambal','mosterd','mayonaise','ketchup','azijn','bouillon','kippenbouillon','runderbouillon','maizena','paneermeel','honing','stroop','sesamzaad']);if(!st.need)st.need=[...STOCK]; /* old setting: count all basics */
 /* basket: whole packs to buy for a list of dinners, per shop; leftovers = what is left of the last pack */
 function basket(ids,shop=st.wshop){
   const n=st.pers,m=new Map();
-  for(const x of ids.map(z=>typeof z==='string'?byId(z):z).filter(Boolean)){const c=wc(x,shop);for(const l of P[x.id][c.shop].L){const useB=c.on.has(l.id)||l.base,pr=useB?l.bio:l.reg;if(!pr||!pr.g)continue;const k=l.id+'|'+c.shop+'|'+useB;const e=m.get(k)||{id:l.id,name:l.name,g:0,shop:c.shop,pr,bio:useB,stock:STOCK.has(l.id),uses:[]};e.g+=l.g*n;if(!e.uses.includes(x.id))e.uses.push(x.id);m.set(k,e)}}
+  for(const x of ids.map(z=>typeof z==='string'?byId(z):z).filter(Boolean)){const c=wc(x,shop);for(const l of P[x.id][c.shop].L){const useB=c.on.has(l.id)||l.base,pr=useB?l.bio:l.reg;if(!pr||!pr.g)continue;const sk=STOCK.has(l.id),k=sk?l.id:l.id+'|'+c.shop+'|'+useB; /* a basic is bought once, organic if any dish wants it */
+    let e=m.get(k);if(e&&sk&&useB&&!e.bio)Object.assign(e,{shop:c.shop,pr,bio:true});e=e||{id:l.id,name:l.name,g:0,shop:c.shop,pr,bio:useB,stock:sk,uses:[]};e.g+=l.g*n;if(!e.uses.includes(x.id))e.uses.push(x.id);m.set(k,e)}}
   let tot=0,left=0,stock=0;
-  for(const e of m.values()){e.packs=Math.max(1,Math.ceil(e.g/e.pr.g-0.05));e.cost=e.packs*e.pr.p;e.left=Math.max(0,e.packs*e.pr.g-e.g);e.leftV=e.left/e.pr.g*e.pr.p;if(e.stock)stock+=e.cost;if(!e.stock||!st.wstock){tot+=e.cost;left+=e.leftV}}
+  for(const e of m.values()){e.packs=Math.max(1,Math.ceil(e.g/e.pr.g-0.05));e.cost=e.packs*e.pr.p;e.left=Math.max(0,e.packs*e.pr.g-e.g);e.leftV=e.left/e.pr.g*e.pr.p;e.buy=!e.stock||st.need.includes(e.id);if(e.buy){if(e.stock)stock+=e.cost;tot+=e.cost;left+=e.leftV}}
   return {items:[...m.values()],tot,left,stock};
 }
 /* dinners that got cheaper since last week get a bonus: twice the drop per portion */
@@ -966,10 +966,10 @@ const TICK=new Set();
 /* shopping list per shop; used by the week and the day planner */
 function shopHtml(B){
   const shops=[...new Set(B.items.map(e=>e.shop))];
-  const row=e=>`<div class="wrow" role="checkbox" tabindex="0" aria-checked="${TICK.has(e.pr.n)}" data-t="${esc(e.pr.n)}"><b>${e.packs}×</b><span>${esc(e.pr.n)}${e.bio?' <span class="pill g">'+T.bio+'</span>':''}</span><b>${ap(shaky(e.pr,e.shop),eur(e.cost))}</b><small>${esc(e.name)} · ${tr('w_need',{need:gtxt(e.g),pack:gtxt(e.pr.g)})}${e.left>=e.pr.g*0.25?' · '+tr('w_left',{amount:gtxt(e.left)}):''}</small></div>`;
+  const row=e=>`<div class="wrow" role="checkbox" tabindex="0" ${e.stock?`aria-checked="${e.buy}" data-need="${e.id}"`:`aria-checked="${TICK.has(e.pr.n)}" data-t="${esc(e.pr.n)}"`}><b>${e.packs}×</b><span>${esc(e.pr.n)}${e.bio?' <span class="pill g">'+T.bio+'</span>':''}</span><b>${ap(shaky(e.pr,e.shop),eur(e.cost))}</b><small>${esc(e.name)} · ${tr('w_need',{need:gtxt(e.g),pack:gtxt(e.pr.g)})}${e.left>=e.pr.g*0.25?' · '+tr('w_left',{amount:gtxt(e.left)}):''}</small></div>`;
   const items=B.items.filter(e=>!e.stock),st0=B.items.filter(e=>e.stock);
   return shops.map(s=>{const a=items.filter(e=>e.shop===s).sort((a,b)=>a.name.localeCompare(b.name,T.locale));return a.length?`<div class="wshop"><h4><span>${SH[s]}</span><span>${eur(a.reduce((v,e)=>v+e.cost,0))}</span></h4>${a.map(row).join('')}</div>`:''}).join('')
-    +(st0.length?`<div class="wshop"><h4><span>${T.w_stock_h}</span><span>${st.wstock?'':eur(B.stock)}</span></h4>${st.wstock?`<p class="meta" style="margin:0 0 4px">${T.w_stock_p}</p>`:''}${st0.map(row).join('')}</div>`:'');
+    +(st0.length?`<div class="wshop"><h4><span>${T.w_stock_h}</span><span>${B.stock?eur(B.stock):''}</span></h4><p class="meta" style="margin:0 0 4px">${T.w_stock_p}</p>${st0.map(row).join('')}</div>`:'');
 }
 function week(){
   dyInit();const n=st.pers,days=T.days.split('|'),plan=st.dy.days.filter(isPlan),ws=plan.flatMap(dyList);
@@ -993,12 +993,12 @@ function week(){
   t.innerHTML=`<div><span class="meta">${T.w_checkout}</span><b>${eur(B.tot)}</b><span class="meta">${tr('w_checkout_p',{persons:per(n),plate:eur(plate)})}</span></div><div><span class="meta">${T.w_veg}</span><b class="g">${vg} g</b></div><div><span class="meta">${T.w_kcal}</span><b>≈ ${kc} kcal</b></div><div class="stack2" style="margin:0"><button class="btn" id="wcopy" type="button">${T.w_list}</button>${AFF.picnic?`<a class="btn o" href="${esc(AFF.picnic)}" rel="sponsored noopener">${T.order_picnic}</a>`:`<button class="btn o" disabled>${T.order_picnic} · ${T.soon}</button>`}</div>`;
   tp.innerHTML=wtips(B).map(({e,x})=>`<div class="wtip"><span>${tr('w_tip',{amount:gtxt(e.left),name:esc(e.name.toLowerCase()),dish:`<a href="#${x.id}">${esc(x.name)}</a>`})}</span><button class="small" data-w="add" data-id="${x.id}">${T.w_add}</button></div>`).join('');
   document.getElementById('wlist').innerHTML=shopHtml(B)
-    +(B.stock?`<label class="wtog"><input type="checkbox" id="wstock"${st.wstock?'':' checked'}> ${T.w_stock_count} (+ ${eur(B.stock)})</label>`:'')+`<p class="wleft">${T.w_left_note}</p><p class="meta">${T.w_list_note}</p>`;
+    +`<p class="wleft">${T.w_left_note}</p><p class="meta">${T.w_list_note}</p>`;
 }
 function weekList(B=basket(st.dy.days.flatMap(dyList)),head='w_list_head'){
   const out=[tr(head,{persons:per(st.pers)})];
-  for(const s of [...new Set(B.items.map(e=>e.shop))]){const a=B.items.filter(e=>e.shop===s&&(!e.stock||!st.wstock));if(!a.length)continue;out.push('',SH[s]+':');for(const e of a.sort((a,b)=>a.name.localeCompare(b.name,T.locale)))out.push(`- ${e.packs}× ${e.pr.n} (${gtxt(e.pr.g)})${e.bio?' · '+T.bio:''} · ${eur(e.cost)}`)}
-  const s0=B.items.filter(e=>e.stock&&st.wstock);if(s0.length)out.push('',T.w_stock_h+': '+s0.map(e=>e.name).join(', '));
+  for(const s of [...new Set(B.items.map(e=>e.shop))]){const a=B.items.filter(e=>e.shop===s&&e.buy);if(!a.length)continue;out.push('',SH[s]+':');for(const e of a.sort((a,b)=>a.name.localeCompare(b.name,T.locale)))out.push(`- ${e.packs}× ${e.pr.n} (${gtxt(e.pr.g)})${e.bio?' · '+T.bio:''} · ${eur(e.cost)}`)}
+  const s0=B.items.filter(e=>!e.buy);if(s0.length)out.push('',T.w_stock_h+': '+s0.map(e=>e.name).join(', '));
   out.push('',T.w_checkout+': '+eur(B.tot),'thefoodie.nl');return out.join('\n');
 }
 /* ---------- profile: points and badges (own progress only, kept on this device and in the account) ---------- */
@@ -1405,7 +1405,7 @@ document.getElementById('q').addEventListener('input',e=>{query=e.target.value;t
 document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);tipI=0;home()});
 document.querySelector('.seg2').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sortBy=b.dataset.s;home()});
 document.getElementById('drops').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const id=b.dataset.add;if(weekHas(id))weekDrop(id);else weekAdd(id);drops();week()});
-for(const wl of [document.getElementById('wlist'),document.getElementById('dy-list')]){const tk=r=>{const n=r.dataset.t;TICK.has(n)?TICK.delete(n):TICK.add(n);r.setAttribute('aria-checked',TICK.has(n))};
+for(const wl of [document.getElementById('wlist'),document.getElementById('dy-list')]){const tk=r=>{const q=r.dataset.need;if(q){st.need=st.need.includes(q)?st.need.filter(z=>z!==q):[...st.need,q];save();wl.id==='wlist'?week():dayView();const f=wl.querySelector(`[data-need="${CSS.escape(q)}"]`);if(f)f.focus({preventScroll:true});return}const n=r.dataset.t;TICK.has(n)?TICK.delete(n):TICK.add(n);r.setAttribute('aria-checked',TICK.has(n))};
 wl.addEventListener('click',e=>{const r=e.target.closest('.wrow');if(r)tk(r)});
 wl.addEventListener('keydown',e=>{const r=e.target.closest('.wrow');if(r&&(e.key===' '||e.key==='Enter')){e.preventDefault();tk(r)}})}
 document.querySelector('#ingt tbody').addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('tr');if(r)r.classList.toggle('tk')});
@@ -1414,7 +1414,6 @@ document.getElementById('tipno').addEventListener('click',()=>{tipI++;document.g
 document.getElementById('tipyes').addEventListener('click',()=>{const id=document.getElementById('tipcard').dataset.id,x=id&&byId(id);if(!x||!weekAdd(id))return;document.getElementById('tipmsg').textContent=tr('tip_added',{name:x.name});tipI++;tip();week()});
 document.getElementById('wauto').addEventListener('click',autoWeek);
 document.getElementById('wshop').addEventListener('change',e=>{st.wshop=e.target.value;save();week()});
-document.getElementById('week').addEventListener('change',e=>{if(e.target.id==='wstock'){st.wstock=!e.target.checked;save();week()}});
 document.getElementById('wclear').addEventListener('click',()=>{st.dy.days=[...Array(7)].map(dyBlank);save();week();drops()});
 document.getElementById('week').addEventListener('click',async e=>{const b=e.target.closest('[data-w],[data-eat],[data-diet]');if(b){
   const {w,t,eat,diet}=b.dataset,i=+b.dataset.i,d=st.dy.days[i];
