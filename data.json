@@ -1698,45 +1698,50 @@
     "r": {
      "n": "AH Terra Kidneybonen",
      "p": 0.49,
-     "g": 400,
-     "u": "https://www.ah.nl/producten/product/wi182914/ah-terra-kidneybonen"
+     "g": 240,
+     "u": "https://www.ah.nl/producten/product/wi182914/ah-terra-kidneybonen",
+     "note": "uitlekgewicht geschat"
     },
     "b": {
      "n": "AH Terra Biologisch kidneybonen",
      "p": 0.99,
-     "g": 360,
-     "u": "https://www.ah.nl/producten/product/wi168814/ah-terra-biologisch-kidneybonen"
+     "g": 216,
+     "u": "https://www.ah.nl/producten/product/wi168814/ah-terra-biologisch-kidneybonen",
+     "note": "uitlekgewicht geschat"
     }
    },
    "jumbo": {
     "r": {
      "n": "Hak Kidney Bonen 380 g",
      "p": 1.35,
-     "g": 380,
-     "u": "https://www.jumbo.com/producten/hak-kidney-bonen-380-g-599247PAK"
+     "g": 228,
+     "u": "https://www.jumbo.com/producten/hak-kidney-bonen-380-g-599247PAK",
+     "note": "uitlekgewicht geschat"
     }
    },
    "lidl": {
     "r": {
      "n": "Kidneybonen",
      "p": 0.62,
-     "g": 390,
-     "u": "https://boodschaapje.nl/product/32717"
+     "g": 234,
+     "u": "https://boodschaapje.nl/product/32717",
+     "note": "uitlekgewicht geschat"
     },
     "b": {
      "n": "Bio kidneybonen",
      "p": 0.94,
-     "g": 400,
+     "g": 240,
      "u": "https://boodschaapje.nl/product/8130803",
-     "note": "gewicht geschat"
+     "note": "uitlekgewicht geschat"
     }
    },
    "aldi": {
     "r": {
      "n": "Rode kidneybonen",
      "p": 0.66,
-     "g": 410,
-     "u": "https://www.aldi.nl/product/rode-kidneybonen-1208996.html"
+     "g": 246,
+     "u": "https://www.aldi.nl/product/rode-kidneybonen-1208996.html",
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -6971,39 +6976,43 @@
     "r": {
      "n": "AH Terra Kikkererwten",
      "p": 0.99,
-     "g": 400,
+     "g": 240,
      "u": "https://www.ah.nl/producten/product/wi167873/ah-terra-kikkererwten",
-     "note": "uitgelekt gewicht geschat"
+     "note": "uitlekgewicht geschat"
     },
     "b": {
      "n": "AH Terra Biologisch kikkererwten",
      "p": 1.39,
-     "g": 350,
-     "u": "https://www.ah.nl/producten/product/wi168813/ah-terra-biologisch-kikkererwten"
+     "g": 210,
+     "u": "https://www.ah.nl/producten/product/wi168813/ah-terra-biologisch-kikkererwten",
+     "note": "uitlekgewicht geschat"
     }
    },
    "jumbo": {
     "r": {
      "n": "Boon Kikkererwt 380 g",
      "p": 1.19,
-     "g": 380,
-     "u": "https://www.jumbo.com/producten/boon-kikkererwt-380-g-560667PAK"
+     "g": 228,
+     "u": "https://www.jumbo.com/producten/boon-kikkererwt-380-g-560667PAK",
+     "note": "uitlekgewicht geschat"
     }
    },
    "lidl": {
     "r": {
      "n": "Kikkererwten",
      "p": 0.62,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/92959"
+     "g": 240,
+     "u": "https://boodschaapje.nl/product/92959",
+     "note": "uitlekgewicht geschat"
     }
    },
    "aldi": {
     "r": {
      "n": "Kikkererwten",
      "p": 0.99,
-     "g": 400,
-     "u": "https://www.aldi.nl/product/kikkererwten-1200258.html"
+     "g": 240,
+     "u": "https://www.aldi.nl/product/kikkererwten-1200258.html",
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -7015,22 +7024,25 @@
     "r": {
      "n": "AH Terra Zwarte bonen",
      "p": 0.99,
-     "g": 400,
-     "u": "https://www.ah.nl/producten/product/wi188265/ah-terra-zwarte-bonen"
+     "g": 240,
+     "u": "https://www.ah.nl/producten/product/wi188265/ah-terra-zwarte-bonen",
+     "note": "uitlekgewicht geschat"
     },
     "b": {
      "n": "AH Terra Biologisch zwarte bonen",
      "p": 2.79,
-     "g": 360,
-     "u": "https://www.ah.nl/producten/product/wi585661/ah-terra-biologisch-zwarte-bonen"
+     "g": 216,
+     "u": "https://www.ah.nl/producten/product/wi585661/ah-terra-biologisch-zwarte-bonen",
+     "note": "uitlekgewicht geschat"
     }
    },
    "jumbo": {
     "r": {
      "n": "HAK Zwarte Bonen 380g",
      "p": 1.49,
-     "g": 380,
-     "u": "https://www.jumbo.com/producten/hak-zwarte-bonen-380g-648351PAK"
+     "g": 228,
+     "u": "https://www.jumbo.com/producten/hak-zwarte-bonen-380g-648351PAK",
+     "note": "uitlekgewicht geschat"
     }
    },
    "lidl": {
@@ -7045,8 +7057,9 @@
     "r": {
      "n": "Zwarte bonen",
      "p": 0.99,
-     "g": 400,
-     "u": "https://www.aldi.nl/product/zwarte-bonen-1200270.html"
+     "g": 240,
+     "u": "https://www.aldi.nl/product/zwarte-bonen-1200270.html",
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -7192,8 +7205,9 @@
     "r": {
      "n": "AH Terra Linzen",
      "p": 1.09,
-     "g": 400,
-     "u": "https://www.ah.nl/producten/product/wi167872/ah-terra-linzen"
+     "g": 240,
+     "u": "https://www.ah.nl/producten/product/wi167872/ah-terra-linzen",
+     "note": "uitlekgewicht geschat"
     }
    },
    "jumbo": {
@@ -7208,17 +7222,18 @@
     "r": {
      "n": "Linzen",
      "p": 0.89,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/178921"
+     "g": 240,
+     "u": "https://boodschaapje.nl/product/178921",
+     "note": "uitlekgewicht geschat"
     }
    },
    "aldi": {
     "r": {
      "n": "Linzen",
      "p": 0.99,
-     "g": 400,
+     "g": 240,
      "u": "https://www.aldi.nl/product/linzen-1200277.html",
-     "note": "soort niet vermeld"
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -9424,7 +9439,12 @@
     "Doe het vlees terug, zet het net onder water en voeg eventueel een laurierblad, een kruidnagel en een scheutje azijn toe. Laat met de deksel op de pan 2 tot 2,5 uur zachtjes stoven.",
     "Kook de laatste 25 minuten de aardappelen gaar en warm de rode kool op. Serveer de hachee met de aardappelen en de rode kool."
    ],
-   "img": null
+   "img": {
+    "file": "img/hachee-met-rode-kool.jpg",
+    "author": "Flanamsterdam",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hachee_met_rode_kool_en_aardappelpuree.jpg"
+   }
   },
   {
    "id": "witlofschotel-met-ham-en-kaas",
@@ -9508,7 +9528,12 @@
     "Schil de aardappelen en kook ze in 20 minuten gaar.",
     "Warm de doperwten op in een pannetje. Serveer alles samen, met de jus over de aardappelen."
    ],
-   "img": null
+   "img": {
+    "file": "img/gehaktballen-met-doperwten.jpg",
+    "author": "Silar",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:02023_0181_meatballs_and_potatoes_with_peas_and_carrots_stew.jpg"
+   }
   },
   {
    "id": "kippenpootjes-met-appelmoes-en-friet",
@@ -9863,7 +9888,12 @@
     "Bestrooi de kip met zout, peper en paprikapoeder en bak in de rest van de boter 5 tot 6 minuten per kant gaar.",
     "Snijd de kip in plakken en serveer met de boontjes en de krieltjes."
    ],
-   "img": null
+   "img": {
+    "file": "img/kip-met-sperziebonen-en-krieltjes.jpg",
+    "author": "Daderot",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Potatoes,_chicken_breast,_and_green_beans,_peas,_and_asparagus_-_Boston,_MA.jpg"
+   }
   },
   {
    "id": "gevulde-paprika",
