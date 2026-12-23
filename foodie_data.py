@@ -743,6 +743,9 @@ ALLERGENS={
 "rookworst":["mosterd"],
 }
 
+# Allergens in optional extras that only the cooking steps mention (dinner id -> allergens)
+STEP_ALLERGENS={"andijviestamppot-met-gehaktbal":["gluten","ei"],"kibbeling-met-friet":["ei"]}
+
 # Kitchen units per ingredient: unit -> grams. Used by the recipe form (people type "2 eggs", not "120 g")
 # and to show "about 2 pieces" next to the grams on every dinner. Grams ("g") are always allowed too.
 # Units: st = piece, teen = clove, el = tablespoon, tl = teaspoon, blik = tin, pot = jar, ml = millilitre.
@@ -766,6 +769,8 @@ ALLERGENS.update({"bleekselderij": ["selderij"], "fusilli": ["gluten"], "tagliat
 
 # Food groups for the balance check (veg grams, main protein). Vegetables as the Voedingscentrum counts them; potatoes, pulses and fruit are not veg.
 VEG=["andijvie","aubergine","bamigroente","bleekselderij","bloemkool","boerenkool","broccoli","champignons","cherrytomaten","courgette","diepvries groente","doperwten","ijsbergsla","knolselderij","komkommer","lente-ui","mais","paksoi","paprika","passata","peultjes","pompoen","prei","rode bieten","rode kool","rode ui","rucola","sjalotten","soepgroente","sperziebonen","spinazie","spitskool","spruitjes","tauge","tomaten","tomatenblokjes","uien","venkel","verse spinazie","winterpeen","witlof","wokgroente","zuurkool"]
+# No meat or fish, but not vegetarian either: animal rennet or meat stock
+NOTVEGA=["parmigiano","pesto","kippenbouillon","runderbouillon","tortellini"]
 FISH=["garnalen","gerookte zalm","kabeljauw","kibbeling","tonijn blik","vissticks","witvis","zalmfilet"]
 MEAT=["bacon","biefstuk","braadworst","chorizo","drumsticks","hamblokjes","hamburgers","hamplakjes","hoh gehakt","kalkoenfilet","karbonade","kipfilet","kipgehakt","kippendijen","kipshoarma","rookworst","rundergehakt","runderlappen","slavink","soepballetjes","spekjes","speklappen","varkenshaas"]
 PLANT=["bonen in tomatensaus","groene linzen","kapucijners","kidneybonen","kikkererwten","rode linzen","spliterwten","tempeh","tofu","vegagehakt","witte bonen","zwarte bonen"]
