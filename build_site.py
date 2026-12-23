@@ -13,7 +13,7 @@ tpl=open(sys.argv[2]).read()
 out_nl=sys.argv[3]; root=os.path.dirname(out_nl)
 # shops that have their own prices (same rule as the page)
 own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get('est')) or i[k].get('b')) for i in base['ing'].values())]
-PREV=price_drop.previous(base['date'])
+PREV=price_drop.same_weights(price_drop.previous(base['date']),base)
 DROP=price_drop.drops(base,own,prev=PREV)
 PREVP=price_drop.prices(PREV,own)
 # protein, fat, carbs, sugar, fibre per 100 g from NEVO-online 2025/9.0 (RIVM, CC BY 4.0), via nevo/map.csv

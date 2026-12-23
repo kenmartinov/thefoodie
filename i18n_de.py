@@ -113,7 +113,7 @@ DISH={
 "Die Pommes in 20 bis 25 Minuten goldbraun und knusprig backen. Nach der Hälfte wenden.",
 "Den Kibbeling die letzten 10 bis 12 Minuten mitbacken oder in einer Pfanne mit etwas Öl braten.",
 "Mit Salat und einer Soße nach Wahl servieren, zum Beispiel Ravigote- oder Knoblauchsoße."]),
-"Linzencurry":("Linsencurry","Vegetarisch, cremig und sättigend, mit roten Linsen und Spinat.",[
+"Linzencurry":("Linsencurry","Vegan, cremig und sättigend, mit roten Linsen und Spinat.",[
 "Den Reis nach Packungsangabe kochen.",
 "Zwiebel würfeln und Knoblauch fein hacken. In einem Topf mit etwas Öl 3 Minuten andünsten.",
 "Das Currypulver dazugeben und 1 Minute mitbraten.",
@@ -233,6 +233,53 @@ DISH={
 "Die Speckwürfel in einer Pfanne auslassen. Die Zwiebel in Ringe schneiden und 8 Minuten mitbraten, bis sie braun und weich ist.",
 "Die Erbsen abtropfen lassen und in einem kleinen Topf erwärmen.",
 "Die Erbsen mit Speck und Zwiebel obendrauf servieren, die Kartoffeln daneben. Lecker mit einer Gewürzgurke oder etwas Piccalilli."]),
+"Chili sin carne":("Chili sin Carne","Chili mit zwei Sorten Bohnen, Mais und Paprika. Ohne Fleisch.",[
+"Den Reis nach Packungsangabe kochen.",
+"Die Zwiebel würfeln, den Knoblauch fein hacken und die Paprika in Stücke schneiden. Alles 5 Minuten in etwas Öl anbraten.",
+"Den Kreuzkümmel zugeben und 1 Minute mitbraten.",
+"Die Tomatenstücke und die abgetropften Bohnen und den Mais zugeben. 15 Minuten sanft köcheln lassen.",
+"Mit Salz, Pfeffer und nach Wunsch etwas Chilipulver abschmecken. Mit dem Reis servieren."]),
+"Kikkererwtencurry met bloemkool":("Kichererbsencurry mit Blumenkohl","Mildes Curry mit Kokosmilch, Blumenkohl und Kichererbsen.",[
+"Den Reis nach Packungsangabe kochen.",
+"Den Blumenkohl in kleine Röschen teilen. Die Zwiebel würfeln und den Knoblauch fein hacken.",
+"Zwiebel und Knoblauch 3 Minuten in etwas Öl andünsten. Das Currypulver zugeben und 1 Minute mitbraten.",
+"Blumenkohl, Tomatenstücke, Kokosmilch und einen Schuss Wasser zugeben. Zugedeckt 12 Minuten kochen.",
+"Die abgetropften Kichererbsen unterrühren und 3 Minuten erwärmen. Mit Salz abschmecken und mit dem Reis servieren."]),
+"Tofu uit de wok met broccoli":("Tofu aus dem Wok mit Brokkoli","Knuspriger Tofu mit Brokkoli und Paprika, dazu eine kleine Portion Reis.",[
+"Den Reis nach Packungsangabe kochen.",
+"Den Tofu trocken tupfen und würfeln. Den Brokkoli in kleine Röschen und die Paprika in Streifen schneiden.",
+"Den Tofu in der Hälfte des Öls in 8 Minuten rundum knusprig braten. Aus dem Wok nehmen.",
+"Brokkoli und Paprika 5 Minuten im restlichen Öl unter Rühren braten. Fein gehackten Knoblauch und geriebenen Ingwer zugeben und 1 Minute mitbraten.",
+"Tofu und Sojasauce zugeben, durchschwenken und mit dem Reis servieren."]),
+"Spaghetti met linzensaus":("Spaghetti mit Linsensauce","Bolognese mit Linsen statt Hackfleisch.",[
+"Die Zwiebel würfeln und den Knoblauch fein hacken. Möhren und Staudensellerie sehr klein würfeln.",
+"Zwiebel, Möhren und Sellerie 8 Minuten im Öl weich braten. Den Knoblauch zugeben und 1 Minute mitbraten.",
+"Tomatenstücke und italienische Kräuter zugeben und 15 Minuten sanft köcheln lassen.",
+"Inzwischen die Spaghetti nach Packungsangabe kochen.",
+"Die abgetropften Linsen in die Sauce rühren und 3 Minuten erwärmen. Mit Salz und Pfeffer abschmecken und über die Spaghetti geben."]),
+"Boerenkoolstamppot met tempeh":("Grünkohl-Stampf mit Tempeh","Stampfkartoffeln mit Grünkohl, ohne Wurst, mit gebratenem Tempeh, Zwiebel und Senf.",[
+"Die Kartoffeln schälen und in Stücke schneiden. Mit Wasser in einen Topf geben und den Grünkohl darauflegen. Alles in 20 Minuten gar kochen.",
+"Den Tempeh würfeln und die Zwiebel in Ringe schneiden.",
+"Tempeh und Zwiebel in der Hälfte des Öls in 8 Minuten braun braten. Mit Salz und Pfeffer bestreuen.",
+"Kartoffeln und Grünkohl abgießen und eine Tasse Kochwasser aufheben.",
+"Mit dem restlichen Öl, dem Senf und einem Schuss Kochwasser stampfen. Tempeh und Zwiebel daraufgeben."]),
+"Couscous met geroosterde groente":("Couscous mit Ofengemüse","Ofengemüse mit Kichererbsen, Zitrone und Kreuzkümmel.",[
+"Den Backofen auf 200 Grad vorheizen.",
+"Zucchini und Paprika in Stücke und die rote Zwiebel in Spalten schneiden. Auf einem Blech mit den abgetropften Kichererbsen, Öl, Kreuzkümmel, Salz und Pfeffer mischen.",
+"Alles 25 Minuten im Ofen rösten und nach der Hälfte wenden.",
+"Den Couscous nach Packungsangabe zubereiten und mit einer Gabel auflockern.",
+"Das Gemüse unter den Couscous heben und mit Zitronensaft beträufeln."]),
+"Erwtensoep zonder vlees":("Erbsensuppe ohne Fleisch","Dicke Erbsensuppe mit viel Gemüse, ohne Wurst und Speck.",[
+"Die Schälerbsen abspülen. Mit 500 ml Wasser pro Person und dem Brühwürfel aufkochen. Den Schaum abschöpfen.",
+"Knollensellerie und Möhren würfeln, den Lauch in Ringe schneiden und die Zwiebel fein würfeln.",
+"Die Erbsen 30 Minuten sanft kochen und ab und zu umrühren.",
+"Das ganze Gemüse zugeben und weitere 30 Minuten kochen, bis die Suppe dick ist und die Erbsen zerfallen.",
+"Mit Salz und Pfeffer abschmecken. Zu dick? Einen Schuss Wasser zugeben."]),
+"Wraps met zwarte bonen en avocado":("Wraps mit schwarzen Bohnen und Avocado","Gewürzte Bohnen, Avocado und frisches Gemüse im Wrap.",[
+"Die Tomaten würfeln und die rote Zwiebel in dünne Ringe schneiden. Die Avocado mit Limettensaft, Salz und Pfeffer zerdrücken.",
+"Die abgetropften Bohnen und den Mais 5 Minuten in etwas Öl mit dem Taco-Gewürz und einem Schuss Wasser erwärmen. Einen Teil der Bohnen zerdrücken.",
+"Die Wraps kurz in einer trockenen Pfanne erwärmen.",
+"Die Wraps mit Avocado bestreichen und Bohnen, Salat, Tomaten und Zwiebel darauf verteilen. Aufrollen und servieren."]),
 }
 ING={"aardappelen":"Kartoffeln","krieltjes":"Drillinge","winterpeen":"Möhren","uien":"Zwiebeln","runderlappen":"Rinderschmorfleisch","boter":"Butter","boerenkool":"Grünkohl","rookworst":"Räucherwurst","melk":"Fettarme Milch","spekjes":"Speckwürfel","spaghetti":"Spaghetti","rundergehakt":"Rinderhack","tomatenblokjes":"Gehackte Tomaten","knoflook":"Knoblauch","parmigiano":"Parmigiano Reggiano","rijst":"Weißer Reis","kipfilet":"Hähnchenbrust","eieren":"Eier","wokgroente":"Wokgemüse","ketjap":"Ketjap (süße Sojasoße)","macaroni":"Makkaroni","hamblokjes":"Schinkenwürfel","geraspte kaas":"Geriebener Käse","tomatenpuree":"Tomatenmark","paprika":"Rote Paprika","spliterwten":"Schälerbsen","prei":"Lauch","knolselderij":"Knollensellerie","kokosmelk":"Kokosmilch","kerrie":"Currypulver","bloem":"Weizenmehl","stroop":"Sirup","kidneybonen":"Kidneybohnen","mais":"Mais","zalmfilet":"Lachsfilet","broccoli":"Brokkoli","zuurkool":"Sauerkraut","andijvie":"Endivie","hoh gehakt":"Gemischtes Hack","sperziebonen":"Grüne Bohnen","slavink":"Slavink (Hack im Speckmantel)","mie":"Eiernudeln","bamigroente":"Wokgemüse","soepgroente":"Suppengemüse","soepballetjes":"Suppenklößchen","bouillon":"Gemüsebrühwürfel","stokbrood":"Baguette","creme fraiche":"Crème fraîche","kibbeling":"Kibbeling (Backfisch)","friet":"Ofen-Pommes","ijsbergsla":"Eisbergsalat","rode linzen":"Rote Linsen","spinazie":"Spinat","wraps":"Tortilla-Wraps","lasagne":"Lasagneplatten","rode kool":"Rotkohl mit Apfel","witlof":"Chicorée","doperwten":"Erbsen","drumsticks":"Hähnchenunterschenkel","appelmoes":"Apfelmus","risottorijst":"Risottoreis","champignons":"Champignons","satesaus":"Satésoße","penne":"Penne","couscous":"Couscous","courgette":"Zucchini","bloemkool":"Blumenkohl","vissticks":"Fischstäbchen","pesto":"Grünes Pesto","kapucijners":"Kapuzinererbsen"}
 ING.update({"tomaten": "Tomaten", "cherrytomaten": "Kirschtomaten", "komkommer": "Gurke", "rucola": "Rucola", "verse spinazie": "Frischer Spinat", "rode ui": "Rote Zwiebeln", "sjalotten": "Schalotten", "aubergine": "Aubergine", "pompoen": "Kürbis", "zoete aardappel": "Süßkartoffeln", "bleekselderij": "Staudensellerie", "venkel": "Fenchel", "spruitjes": "Rosenkohl", "rode bieten": "Rote Bete (gekocht)", "peultjes": "Zuckerschoten", "tauge": "Sojasprossen", "paksoi": "Pak Choi", "spitskool": "Spitzkohl", "avocado": "Avocado", "lente-ui": "Frühlingszwiebeln", "gember": "Frischer Ingwer", "rode peper": "Rote Chilischoten", "citroen": "Zitronen", "limoen": "Limetten", "verse kruiden": "Frische Kräuter (Petersilie/Koriander)", "appels": "Äpfel", "diepvries groente": "TK Erbsen & Möhren", "fusilli": "Fusilli", "tagliatelle": "Tagliatelle", "volkoren pasta": "Vollkornnudeln", "zilvervliesrijst": "Naturreis", "basmatirijst": "Basmatireis", "bulgur": "Bulgur", "quinoa": "Quinoa", "havermout": "Haferflocken", "rijstnoedels": "Reisnudeln", "gnocchi": "Gnocchi", "tortellini": "Tortellini", "bladerdeeg": "Blätterteig", "paneermeel": "Paniermehl", "maizena": "Speisestärke", "suiker": "Zucker", "pita": "Pitabrot", "naan": "Naan-Brot", "hamburgerbroodjes": "Burgerbrötchen", "tortillachips": "Tortilla-Chips", "taco schelpen": "Taco-Schalen", "kookroom": "Kochsahne", "slagroom": "Schlagsahne", "griekse yoghurt": "Griechischer Joghurt", "kwark": "Quark", "roomkaas": "Frischkäse", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Gouda-Käse", "yoghurt": "Joghurt", "kippendijen": "Hähnchenschenkel­filet", "kipshoarma": "Hähnchen-Schawarma", "kipgehakt": "Hähnchenhack", "speklappen": "Schweinebauchscheiben", "varkenshaas": "Schweinefilet", "karbonade": "Schweinekoteletts", "braadworst": "Bratwurst", "hamplakjes": "Kochschinken (Scheiben)", "chorizo": "Chorizo", "hamburgers": "Rindfleisch-Burger", "biefstuk": "Rindersteak", "kalkoenfilet": "Putenbrust", "kabeljauw": "Kabeljaufilet", "witvis": "Weißfischfilet", "tonijn blik": "Thunfisch (Dose)", "garnalen": "Garnelen (geschält)", "gerookte zalm": "Räucherlachs", "bacon": "Frühstücksspeck", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Kichererbsen", "zwarte bonen": "Schwarze Bohnen", "witte bonen": "Weiße Bohnen", "bonen in tomatensaus": "Bohnen in Tomatensoße", "vegagehakt": "Vegetarisches Hack", "groene linzen": "Linsen (grün/braun)", "olijfolie": "Olivenöl", "zonnebloemolie": "Sonnenblumenöl", "sojasaus": "Sojasoße", "sambal": "Sambal (Chilipaste)", "mosterd": "Senf", "mayonaise": "Mayonnaise", "ketchup": "Tomatenketchup", "honing": "Honig", "passata": "Passata", "pastasaus": "Pastasoße (Glas)", "currypasta": "Currypaste (rot/grün)", "pindakaas": "Erdnussbutter", "pijnboompitten": "Pinienkerne", "cashewnoten": "Cashewnüsse", "walnoten": "Walnüsse", "kippenbouillon": "Hühnerbrühe (Würfel)", "runderbouillon": "Rinderbrühe (Würfel)", "paprikapoeder": "Paprikapulver", "komijn": "Kreuzkümmel (gemahlen)", "italiaanse kruiden": "Italienische Kräuter", "kaneel": "Zimt", "tacokruiden": "Taco-/Fajita-Gewürz", "olijven": "Oliven", "augurken": "Gewürzgurken", "azijn": "Essig", "tomatensoep": "Tomatensuppe (fertig)", "sesamzaad": "Sesamsamen"})

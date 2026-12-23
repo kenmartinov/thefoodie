@@ -113,7 +113,7 @@ DISH={
 "Faites cuire les frites 20 à 25 minutes, dorées et croustillantes. Retournez-les à mi-cuisson.",
 "Ajoutez le kibbeling les 10 à 12 dernières minutes, ou faites-le cuire à la poêle avec un peu d'huile.",
 "Servez avec de la salade et une sauce au choix, comme une ravigote ou une sauce à l'ail."]),
-"Linzencurry":("Curry de lentilles","Végétarien, crémeux et nourrissant, aux lentilles corail et aux épinards.",[
+"Linzencurry":("Curry de lentilles","Végan, crémeux et nourrissant, aux lentilles corail et aux épinards.",[
 "Faites cuire le riz selon l'emballage.",
 "Émincez l'oignon et hachez finement l'ail. Faites-les revenir 3 minutes dans une casserole avec un peu d'huile.",
 "Ajoutez le curry et faites revenir 1 minute.",
@@ -233,6 +233,53 @@ DISH={
 "Faites dorer les lardons dans une poêle. Coupez l'oignon en rondelles et faites-le revenir 8 minutes avec, jusqu'à ce qu'il soit doré et tendre.",
 "Égouttez les pois et réchauffez-les dans une petite casserole.",
 "Servez les pois avec les lardons et les oignons dessus, et les pommes de terre à côté. Bon avec un cornichon ou un peu de piccalilli."]),
+"Chili sin carne":("Chili sin carne","Chili aux deux haricots, maïs et poivron. Sans viande.",[
+"Faites cuire le riz selon l'emballage.",
+"Émincez l'oignon, hachez l'ail et coupez le poivron en dés. Faites revenir le tout 5 minutes dans un peu d'huile.",
+"Ajoutez le cumin et faites revenir 1 minute.",
+"Ajoutez les dés de tomates, les haricots et le maïs égouttés. Laissez mijoter doucement 15 minutes.",
+"Salez, poivrez et ajoutez un peu de piment en poudre si vous aimez. Servez avec le riz."]),
+"Kikkererwtencurry met bloemkool":("Curry de pois chiches et chou-fleur","Curry doux au lait de coco, chou-fleur et pois chiches.",[
+"Faites cuire le riz selon l'emballage.",
+"Coupez le chou-fleur en petits bouquets. Émincez l'oignon et hachez l'ail.",
+"Faites revenir l'oignon et l'ail 3 minutes dans un peu d'huile. Ajoutez le curry et faites revenir 1 minute.",
+"Ajoutez le chou-fleur, les dés de tomates, le lait de coco et un peu d'eau. Laissez cuire 12 minutes à couvert.",
+"Ajoutez les pois chiches égouttés et réchauffez 3 minutes. Salez et servez avec le riz."]),
+"Tofu uit de wok met broccoli":("Tofu sauté au brocoli","Tofu croustillant, brocoli et poivron, avec une petite portion de riz.",[
+"Faites cuire le riz selon l'emballage.",
+"Séchez le tofu et coupez-le en dés. Coupez le brocoli en petits bouquets et le poivron en lanières.",
+"Faites dorer le tofu 8 minutes dans la moitié de l'huile. Retirez-le du wok.",
+"Faites sauter le brocoli et le poivron 5 minutes dans le reste d'huile. Ajoutez l'ail haché et le gingembre râpé et faites revenir 1 minute.",
+"Ajoutez le tofu et la sauce soja, mélangez et servez avec le riz."]),
+"Spaghetti met linzensaus":("Spaghetti à la sauce aux lentilles","Une bolognaise aux lentilles à la place de la viande hachée.",[
+"Émincez l'oignon et hachez l'ail. Coupez la carotte et le céleri en très petits dés.",
+"Faites revenir l'oignon, la carotte et le céleri 8 minutes dans l'huile. Ajoutez l'ail et faites revenir 1 minute.",
+"Ajoutez les dés de tomates et les herbes italiennes et laissez mijoter doucement 15 minutes.",
+"Pendant ce temps, faites cuire les spaghetti selon l'emballage.",
+"Ajoutez les lentilles égouttées à la sauce et réchauffez 3 minutes. Salez, poivrez et versez sur les spaghetti."]),
+"Boerenkoolstamppot met tempeh":("Stamppot au chou frisé et tempeh","Purée au chou frisé sans saucisse, avec tempeh poêlé, oignon et moutarde.",[
+"Épluchez les pommes de terre et coupez-les en morceaux. Mettez-les dans une casserole d'eau et posez le chou frisé dessus. Faites cuire le tout 20 minutes.",
+"Coupez le tempeh en dés et l'oignon en rondelles.",
+"Faites dorer le tempeh et l'oignon 8 minutes dans la moitié de l'huile. Salez et poivrez.",
+"Égouttez les pommes de terre et le chou et gardez une tasse d'eau de cuisson.",
+"Écrasez avec le reste d'huile, la moutarde et un peu d'eau de cuisson. Déposez le tempeh et l'oignon dessus."]),
+"Couscous met geroosterde groente":("Couscous aux légumes rôtis","Légumes rôtis au four, pois chiches, citron et cumin.",[
+"Préchauffez le four à 200 °C.",
+"Coupez la courgette et le poivron en morceaux et l'oignon rouge en quartiers. Mélangez sur une plaque avec les pois chiches égouttés, l'huile, le cumin, du sel et du poivre.",
+"Faites rôtir 25 minutes en remuant à mi-cuisson.",
+"Préparez le couscous selon l'emballage et égrenez-le à la fourchette.",
+"Mélangez les légumes au couscous et arrosez de jus de citron."]),
+"Erwtensoep zonder vlees":("Soupe de pois sans viande","Soupe de pois épaisse, avec beaucoup de légumes, sans saucisse ni lardons.",[
+"Rincez les pois cassés. Portez à ébullition avec 500 ml d'eau par personne et le cube de bouillon. Retirez l'écume.",
+"Coupez le céleri-rave et la carotte en dés, le poireau en rondelles et émincez l'oignon.",
+"Laissez cuire les pois doucement 30 minutes en remuant de temps en temps.",
+"Ajoutez tous les légumes et faites cuire encore 30 minutes, jusqu'à ce que la soupe soit épaisse et que les pois se défassent.",
+"Salez et poivrez. Trop épais ? Ajoutez un peu d'eau."]),
+"Wraps met zwarte bonen en avocado":("Wraps aux haricots noirs et avocat","Haricots épicés, avocat et crudités dans un wrap.",[
+"Coupez les tomates en dés et l'oignon rouge en fines rondelles. Écrasez l'avocat avec le jus de citron vert, du sel et du poivre.",
+"Réchauffez les haricots et le maïs égouttés 5 minutes dans un peu d'huile avec les épices à tacos et un peu d'eau. Écrasez une partie des haricots.",
+"Réchauffez brièvement les wraps dans une poêle sèche.",
+"Tartinez les wraps d'avocat et garnissez de haricots, de salade, de tomates et d'oignon. Roulez et servez."]),
 }
 ING={"aardappelen":"Pommes de terre","krieltjes":"Grenailles","winterpeen":"Carottes","uien":"Oignons","runderlappen":"Bœuf à braiser","boter":"Beurre","boerenkool":"Chou frisé","rookworst":"Saucisse fumée","melk":"Lait demi-écrémé","spekjes":"Lardons","spaghetti":"Spaghetti","rundergehakt":"Bœuf haché","tomatenblokjes":"Tomates concassées","knoflook":"Ail","parmigiano":"Parmigiano Reggiano","rijst":"Riz blanc","kipfilet":"Blanc de poulet","eieren":"Œufs","wokgroente":"Légumes pour wok","ketjap":"Ketjap (sauce soja sucrée)","macaroni":"Macaronis","hamblokjes":"Dés de jambon","geraspte kaas":"Fromage râpé","tomatenpuree":"Concentré de tomate","paprika":"Poivron rouge","spliterwten":"Pois cassés","prei":"Poireau","knolselderij":"Céleri-rave","kokosmelk":"Lait de coco","kerrie":"Curry en poudre","bloem":"Farine de blé","stroop":"Sirop","kidneybonen":"Haricots rouges","mais":"Maïs","zalmfilet":"Filet de saumon","broccoli":"Brocoli","zuurkool":"Choucroute","andijvie":"Scarole","hoh gehakt":"Haché mixte (bœuf/porc)","sperziebonen":"Haricots verts","slavink":"Slavink (haché entouré de lard)","mie":"Nouilles aux œufs","bamigroente":"Légumes pour wok","soepgroente":"Légumes à soupe","soepballetjes":"Boulettes pour soupe","bouillon":"Cubes de bouillon de légumes","stokbrood":"Baguette","creme fraiche":"Crème fraîche","kibbeling":"Kibbeling (poisson frit)","friet":"Frites au four","ijsbergsla":"Laitue iceberg","rode linzen":"Lentilles corail","spinazie":"Épinards","wraps":"Wraps de tortilla","lasagne":"Feuilles de lasagne","rode kool":"Chou rouge aux pommes","witlof":"Endives","doperwten":"Petits pois","drumsticks":"Pilons de poulet","appelmoes":"Compote de pommes","risottorijst":"Riz à risotto","champignons":"Champignons","satesaus":"Sauce saté","penne":"Penne","couscous":"Semoule de couscous","courgette":"Courgette","bloemkool":"Chou-fleur","vissticks":"Bâtonnets de poisson","pesto":"Pesto vert","kapucijners":"Pois capucins"}
 ING.update({"tomaten": "Tomates", "cherrytomaten": "Tomates cerises", "komkommer": "Concombre", "rucola": "Roquette", "verse spinazie": "Épinards frais", "rode ui": "Oignons rouges", "sjalotten": "Échalotes", "aubergine": "Aubergine", "pompoen": "Courge", "zoete aardappel": "Patates douces", "bleekselderij": "Céleri branche", "venkel": "Fenouil", "spruitjes": "Choux de Bruxelles", "rode bieten": "Betteraves (cuites)", "peultjes": "Pois gourmands", "tauge": "Pousses de soja", "paksoi": "Pak-choï", "spitskool": "Chou pointu", "avocado": "Avocat", "lente-ui": "Oignons nouveaux", "gember": "Gingembre frais", "rode peper": "Piments rouges", "citroen": "Citrons", "limoen": "Citrons verts", "verse kruiden": "Herbes fraîches (persil/coriandre)", "appels": "Pommes", "diepvries groente": "Petits pois-carottes surgelés", "fusilli": "Fusilli", "tagliatelle": "Tagliatelles", "volkoren pasta": "Pâtes complètes", "zilvervliesrijst": "Riz complet", "basmatirijst": "Riz basmati", "bulgur": "Boulgour", "quinoa": "Quinoa", "havermout": "Flocons d'avoine", "rijstnoedels": "Nouilles de riz", "gnocchi": "Gnocchis", "tortellini": "Tortellini", "bladerdeeg": "Pâte feuilletée", "paneermeel": "Chapelure", "maizena": "Maïzena", "suiker": "Sucre", "pita": "Pains pita", "naan": "Pain naan", "hamburgerbroodjes": "Pains à burger", "tortillachips": "Chips tortilla", "taco schelpen": "Coquilles à tacos", "kookroom": "Crème de cuisson", "slagroom": "Crème fraîche liquide", "griekse yoghurt": "Yaourt grec", "kwark": "Fromage blanc (quark)", "roomkaas": "Fromage frais (à tartiner)", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Fromage gouda", "yoghurt": "Yaourt", "kippendijen": "Haut de cuisse de poulet", "kipshoarma": "Poulet shawarma", "kipgehakt": "Haché de poulet", "speklappen": "Tranches de poitrine de porc", "varkenshaas": "Filet mignon de porc", "karbonade": "Côtes de porc", "braadworst": "Saucisse fraîche", "hamplakjes": "Jambon (tranches)", "chorizo": "Chorizo", "hamburgers": "Burgers de bœuf", "biefstuk": "Bifteck", "kalkoenfilet": "Filet de dinde", "kabeljauw": "Filet de cabillaud", "witvis": "Filet de poisson blanc", "tonijn blik": "Thon (boîte)", "garnalen": "Crevettes (décortiquées)", "gerookte zalm": "Saumon fumé", "bacon": "Bacon", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Pois chiches", "zwarte bonen": "Haricots noirs", "witte bonen": "Haricots blancs", "bonen in tomatensaus": "Haricots à la sauce tomate", "vegagehakt": "Haché végétarien", "groene linzen": "Lentilles (vertes/brunes)", "olijfolie": "Huile d'olive", "zonnebloemolie": "Huile de tournesol", "sojasaus": "Sauce soja", "sambal": "Sambal (pâte de piment)", "mosterd": "Moutarde", "mayonaise": "Mayonnaise", "ketchup": "Ketchup", "honing": "Miel", "passata": "Passata", "pastasaus": "Sauce pour pâtes", "currypasta": "Pâte de curry (rouge/verte)", "pindakaas": "Beurre de cacahuète", "pijnboompitten": "Pignons de pin", "cashewnoten": "Noix de cajou", "walnoten": "Noix", "kippenbouillon": "Bouillon de poule (cubes)", "runderbouillon": "Bouillon de bœuf (cubes)", "paprikapoeder": "Paprika en poudre", "komijn": "Cumin moulu", "italiaanse kruiden": "Herbes italiennes", "kaneel": "Cannelle", "tacokruiden": "Épices tacos / fajitas", "olijven": "Olives", "augurken": "Cornichons", "azijn": "Vinaigre", "tomatensoep": "Soupe à la tomate", "sesamzaad": "Graines de sésame"})

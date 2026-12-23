@@ -113,7 +113,7 @@ DISH={
 "Bake the chips for 20 to 25 minutes until golden and crispy. Turn them halfway.",
 "Bake the kibbeling along for the last 10 to 12 minutes, or fry it in a pan with some oil.",
 "Serve with lettuce and a sauce of your choice, such as ravigote or garlic sauce."]),
-"Linzencurry":("Lentil curry","Vegetarian, creamy and filling, with red lentils and spinach.",[
+"Linzencurry":("Lentil curry","Vegan, creamy and filling, with red lentils and spinach.",[
 "Cook the rice as the pack says.",
 "Chop the onion and finely chop the garlic. Soften them for 3 minutes in a pan with some oil.",
 "Add the curry powder and fry for 1 minute.",
@@ -233,6 +233,53 @@ DISH={
 "Fry the bacon bits in a frying pan. Slice the onion into rings and fry with it for 8 minutes until brown and soft.",
 "Drain the peas and warm them in a small pan.",
 "Serve the peas with the bacon and onion on top and the potatoes on the side. Nice with a gherkin or some piccalilli."]),
+"Chili sin carne":("Chilli sin carne","Chilli with two kinds of beans, sweetcorn and pepper. No meat.",[
+"Cook the rice as the pack says.",
+"Chop the onion, finely chop the garlic and dice the pepper. Fry everything for 5 minutes in a pan with some oil.",
+"Add the cumin and fry for 1 minute.",
+"Add the chopped tomatoes and the drained beans and sweetcorn. Simmer gently for 15 minutes.",
+"Season with salt, pepper and a little chilli powder if you like. Serve with the rice."]),
+"Kikkererwtencurry met bloemkool":("Chickpea and cauliflower curry","Mild curry with coconut milk, cauliflower and chickpeas.",[
+"Cook the rice as the pack says.",
+"Cut the cauliflower into small florets. Chop the onion and finely chop the garlic.",
+"Soften the onion and garlic for 3 minutes in some oil. Add the curry powder and fry for 1 minute.",
+"Add the cauliflower, chopped tomatoes, coconut milk and a splash of water. Cook with the lid on for 12 minutes.",
+"Stir in the drained chickpeas and warm through for 3 minutes. Season with salt and serve with the rice."]),
+"Tofu uit de wok met broccoli":("Tofu stir-fry with broccoli","Crispy tofu with broccoli and pepper, and a small portion of rice.",[
+"Cook the rice as the pack says.",
+"Pat the tofu dry and cut it into cubes. Cut the broccoli into small florets and the pepper into strips.",
+"Fry the tofu in half the oil for 8 minutes until crisp all over. Take it out of the wok.",
+"Stir-fry the broccoli and pepper for 5 minutes in the rest of the oil. Add the finely chopped garlic and grated ginger and fry for 1 minute.",
+"Add the tofu and soy sauce, toss and serve with the rice."]),
+"Spaghetti met linzensaus":("Spaghetti with lentil sauce","Bolognese with lentils instead of mince.",[
+"Chop the onion and finely chop the garlic. Cut the carrot and celery into very small cubes.",
+"Fry the onion, carrot and celery in the oil for 8 minutes until soft. Add the garlic and fry for 1 minute.",
+"Add the chopped tomatoes and Italian herbs and simmer gently for 15 minutes.",
+"Meanwhile, cook the spaghetti as the pack says.",
+"Stir the drained lentils into the sauce and warm through for 3 minutes. Season with salt and pepper and spoon over the spaghetti."]),
+"Boerenkoolstamppot met tempeh":("Kale stamppot with tempeh","Kale mash without the sausage, with fried tempeh, onion and mustard.",[
+"Peel the potatoes and cut them into chunks. Put them in a pan of water and lay the kale on top. Boil everything for 20 minutes until tender.",
+"Cut the tempeh into cubes and the onion into rings.",
+"Fry the tempeh and onion in half the oil for 8 minutes until brown. Season with salt and pepper.",
+"Drain the potatoes and kale and keep a cup of the cooking water.",
+"Mash with the rest of the oil, the mustard and a splash of cooking water. Spoon the tempeh and onion on top."]),
+"Couscous met geroosterde groente":("Couscous with roasted vegetables","Oven-roasted vegetables with chickpeas, lemon and cumin.",[
+"Preheat the oven to 200°C.",
+"Cut the courgette and pepper into chunks and the red onion into wedges. Mix on a baking tray with the drained chickpeas, oil, cumin, salt and pepper.",
+"Roast for 25 minutes and turn everything halfway.",
+"Prepare the couscous as the pack says and fluff it with a fork.",
+"Fold the vegetables into the couscous and squeeze over the lemon juice."]),
+"Erwtensoep zonder vlees":("Meat-free Dutch pea soup","Thick pea soup with plenty of veg, without sausage or bacon.",[
+"Rinse the split peas. Bring them to the boil with 500 ml of water per person and the stock cube. Skim off the foam.",
+"Dice the celeriac and carrot, slice the leek into rings and chop the onion.",
+"Simmer the peas gently for 30 minutes, stirring now and then.",
+"Add all the vegetables and cook for another 30 minutes, until the soup is thick and the peas fall apart.",
+"Season with salt and pepper. Too thick? Add a splash of water."]),
+"Wraps met zwarte bonen en avocado":("Black bean and avocado wraps","Spiced beans, avocado and fresh veg in a wrap.",[
+"Dice the tomatoes and slice the red onion into thin rings. Mash the avocado with the lime juice, salt and pepper.",
+"Warm the drained beans and sweetcorn for 5 minutes in a pan with some oil, the taco seasoning and a splash of water. Crush some of the beans.",
+"Warm the wraps briefly in a dry frying pan.",
+"Spread the wraps with avocado and top with the beans, lettuce, tomato and onion. Roll up and serve."]),
 }
 ING={"aardappelen":"Potatoes","krieltjes":"Baby potatoes","winterpeen":"Carrots","uien":"Onions","runderlappen":"Braising beef","boter":"Butter","boerenkool":"Kale","rookworst":"Smoked sausage","melk":"Semi-skimmed milk","spekjes":"Bacon bits","spaghetti":"Spaghetti","rundergehakt":"Minced beef","tomatenblokjes":"Chopped tomatoes","knoflook":"Garlic","parmigiano":"Parmigiano Reggiano","rijst":"White rice","kipfilet":"Chicken breast","eieren":"Eggs","wokgroente":"Stir-fry vegetables","ketjap":"Ketjap (sweet soy sauce)","macaroni":"Macaroni","hamblokjes":"Diced ham","geraspte kaas":"Grated cheese","tomatenpuree":"Tomato paste","paprika":"Red pepper","spliterwten":"Split peas","prei":"Leek","knolselderij":"Celeriac","kokosmelk":"Coconut milk","kerrie":"Curry powder","bloem":"Plain flour","stroop":"Syrup","kidneybonen":"Kidney beans","mais":"Sweetcorn","zalmfilet":"Salmon fillet","broccoli":"Broccoli","zuurkool":"Sauerkraut","andijvie":"Endive","hoh gehakt":"Mixed mince (beef/pork)","sperziebonen":"Green beans","slavink":"Slavink (mince wrapped in bacon)","mie":"Egg noodles","bamigroente":"Stir-fry vegetables","soepgroente":"Soup vegetables","soepballetjes":"Soup meatballs","bouillon":"Vegetable stock cubes","stokbrood":"Baguette","creme fraiche":"Crème fraîche","kibbeling":"Kibbeling (battered fish)","friet":"Oven chips","ijsbergsla":"Iceberg lettuce","rode linzen":"Red lentils","spinazie":"Spinach","wraps":"Tortilla wraps","lasagne":"Lasagne sheets","rode kool":"Red cabbage with apple","witlof":"Chicory","doperwten":"Peas","drumsticks":"Chicken drumsticks","appelmoes":"Apple sauce","risottorijst":"Risotto rice","champignons":"Mushrooms","satesaus":"Satay sauce","penne":"Penne","couscous":"Couscous","courgette":"Courgette","bloemkool":"Cauliflower","vissticks":"Fish fingers","pesto":"Green pesto","kapucijners":"Marrowfat peas"}
 ING.update({"tomaten": "Tomatoes", "cherrytomaten": "Cherry tomatoes", "komkommer": "Cucumber", "rucola": "Rocket", "verse spinazie": "Fresh spinach", "rode ui": "Red onions", "sjalotten": "Shallots", "aubergine": "Aubergine", "pompoen": "Pumpkin / squash", "zoete aardappel": "Sweet potatoes", "bleekselderij": "Celery", "venkel": "Fennel", "spruitjes": "Brussels sprouts", "rode bieten": "Beetroot (cooked)", "peultjes": "Mangetout / sugar snaps", "tauge": "Bean sprouts", "paksoi": "Pak choi", "spitskool": "Pointed cabbage", "avocado": "Avocado", "lente-ui": "Spring onions", "gember": "Fresh ginger", "rode peper": "Red chillies", "citroen": "Lemons", "limoen": "Limes", "verse kruiden": "Fresh herbs (parsley/coriander)", "appels": "Apples", "diepvries groente": "Frozen peas & carrots", "fusilli": "Fusilli", "tagliatelle": "Tagliatelle", "volkoren pasta": "Wholewheat pasta", "zilvervliesrijst": "Brown rice", "basmatirijst": "Basmati rice", "bulgur": "Bulgur", "quinoa": "Quinoa", "havermout": "Rolled oats", "rijstnoedels": "Rice noodles", "gnocchi": "Gnocchi", "tortellini": "Tortellini (filled pasta)", "bladerdeeg": "Puff pastry", "paneermeel": "Breadcrumbs", "maizena": "Cornflour", "suiker": "Sugar", "pita": "Pitta breads", "naan": "Naan bread", "hamburgerbroodjes": "Burger buns", "tortillachips": "Tortilla chips", "taco schelpen": "Taco shells", "kookroom": "Cooking cream", "slagroom": "Whipping cream", "griekse yoghurt": "Greek yoghurt", "kwark": "Quark", "roomkaas": "Cream cheese", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Gouda cheese", "yoghurt": "Yoghurt", "kippendijen": "Chicken thigh fillet", "kipshoarma": "Chicken shawarma strips", "kipgehakt": "Minced chicken", "speklappen": "Pork belly slices", "varkenshaas": "Pork tenderloin", "karbonade": "Pork chops", "braadworst": "Fresh sausage", "hamplakjes": "Sliced ham", "chorizo": "Chorizo", "hamburgers": "Beef burgers", "biefstuk": "Beef steak", "kalkoenfilet": "Turkey breast", "kabeljauw": "Cod fillet", "witvis": "White fish fillet", "tonijn blik": "Tuna (tin)", "garnalen": "Prawns (peeled)", "gerookte zalm": "Smoked salmon", "bacon": "Bacon", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Chickpeas", "zwarte bonen": "Black beans", "witte bonen": "White beans", "bonen in tomatensaus": "Baked beans", "vegagehakt": "Vegetarian mince", "groene linzen": "Lentils (green/brown)", "olijfolie": "Olive oil", "zonnebloemolie": "Sunflower / cooking oil", "sojasaus": "Soy sauce", "sambal": "Sambal (chilli paste)", "mosterd": "Mustard", "mayonaise": "Mayonnaise", "ketchup": "Tomato ketchup", "honing": "Honey", "passata": "Passata", "pastasaus": "Pasta sauce (jar)", "currypasta": "Curry paste (red/green)", "pindakaas": "Peanut butter", "pijnboompitten": "Pine nuts", "cashewnoten": "Cashew nuts", "walnoten": "Walnuts", "kippenbouillon": "Chicken stock cubes", "runderbouillon": "Beef stock cubes", "paprikapoeder": "Paprika powder", "komijn": "Ground cumin", "italiaanse kruiden": "Italian herbs", "kaneel": "Cinnamon", "tacokruiden": "Taco / fajita spice mix", "olijven": "Olives", "augurken": "Gherkins", "azijn": "Vinegar", "tomatensoep": "Tomato soup (ready-made)", "sesamzaad": "Sesame seeds"})

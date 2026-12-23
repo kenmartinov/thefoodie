@@ -22,6 +22,15 @@ def previous(cur_date):
         except Exception: continue
     return None
 
+def same_weights(prev,cur):
+    """Pack weights are set by hand. If we corrected one, use it for last week too, so a correction never looks like a price change."""
+    for iid,i in (prev or {}).get('ing',{}).items():
+        for k in SHOP_ORDER:
+            for t in ('r','b'):
+                a=(i.get(k) or {}).get(t); c=((cur['ing'].get(iid) or {}).get(k) or {}).get(t)
+                if a and c and a.get('n')==c.get('n') and c.get('g'): a['g']=c['g']
+    return prev
+
 def _full_bio(data,dish,shop):
     """cost and organic share when every line that has an organic product uses it"""
     cost=bio=tot=0
