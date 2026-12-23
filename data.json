@@ -10268,7 +10268,12 @@
     "Leg de puree in een ovenschaal met de prei erop. Giet de saus erover en strooi de rest van de kaas erop.",
     "Bak 20 minuten in de oven tot de bovenkant goudbruin is."
    ],
-   "img": null
+   "img": {
+    "file": "img/prei-ovenschotel-met-kaas.jpg",
+    "author": "Lablascovegmenu from London",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Vegan_leek_au_gratin_-_Puerros_gratinados_veganos_(5960472609).jpg"
+   }
   },
   {
    "id": "kipsat-met-rijst",
@@ -10723,7 +10728,12 @@
     "Voeg de tomatenblokjes en de uitgelekte bonen en mais toe. Laat 15 minuten zachtjes pruttelen.",
     "Breng op smaak met zout, peper en eventueel wat chilipoeder. Serveer met de rijst."
    ],
-   "img": null
+   "img": {
+    "file": "img/chili-sin-carne.jpg",
+    "author": "Benreis",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chilli_sine_carne_Zur_Tanne_Harsdorf.jpg"
+   }
   },
   {
    "id": "kikkererwtencurry-met-bloemkool",
@@ -10771,7 +10781,12 @@
     "Voeg de bloemkool, de tomatenblokjes, de kokosmelk en een scheut water toe. Laat 12 minuten met de deksel op de pan koken.",
     "Roer de uitgelekte kikkererwten erdoor en warm 3 minuten mee. Breng op smaak met zout en serveer met de rijst."
    ],
-   "img": null
+   "img": {
+    "file": "img/kikkererwtencurry-met-bloemkool.jpg",
+    "author": "Jim Reynolds from Cleveland, USA",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Curried_cauliflower_and_chickpea_stew.jpg"
+   }
   },
   {
    "id": "tofu-uit-de-wok-met-broccoli",
@@ -10819,7 +10834,12 @@
     "Roerbak de broccoli en paprika 5 minuten in de rest van de olie. Voeg de fijngehakte knoflook en geraspte gember toe en bak 1 minuut mee.",
     "Doe de tofu en de sojasaus erbij, schep om en serveer met de rijst."
    ],
-   "img": null
+   "img": {
+    "file": "img/tofu-uit-de-wok-met-broccoli.jpg",
+    "author": "Miscellaneous contributor",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Baked_Tofu_with_Broccoli_and_Rice.jpg"
+   }
   },
   {
    "id": "spaghetti-met-linzensaus",
@@ -10959,7 +10979,12 @@
     "Bereid de couscous volgens de verpakking en roer los met een vork.",
     "Schep de groente door de couscous en besprenkel met citroensap."
    ],
-   "img": null
+   "img": {
+    "file": "img/couscous-met-geroosterde-groente.jpg",
+    "author": "Karen and Brad Emerson",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grilled_veggies_with_couscous_(3756130734).jpg"
+   }
   },
   {
    "id": "erwtensoep-zonder-vlees",
@@ -10999,7 +11024,12 @@
     "Voeg alle groente toe en kook nog 30 minuten, tot de soep dik is en de erwten uit elkaar vallen.",
     "Breng op smaak met zout en peper. Te dik? Doe er een scheut water bij."
    ],
-   "img": null
+   "img": {
+    "file": "img/erwtensoep-zonder-vlees.jpg",
+    "author": "J Doll",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pea_Soup_(140491801).jpeg"
+   }
   },
   {
    "id": "wraps-met-zwarte-bonen-en-avocado",
