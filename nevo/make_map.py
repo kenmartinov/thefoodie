@@ -54,6 +54,8 @@ M={
 'italiaanse kruiden':(1228,'dried oregano used for the herb mix'),'kaneel':(826,''),
 'tacokruiden':(1221,'chilipoeder used for the spice mix'),'olijven':(3336,''),'augurken':(132,''),
 'azijn':(2615,''),'tomatensoep':(800,'vegetable soup, ready made'),'sesamzaad':(838,''),
+'volkorenbrood':(246,''),'muesli':(2809,''),'banaan':(151,''),'blauwe bessen':(152,''),'mandarijn':(165,''),'peer':(2748,''),
+'cottage cheese':(654,''),'knackebrod':(1779,''),'hummus':(3207,''),
 }
 N={int(r['nevo_code']):r for r in csv.DictReader(open('nevo/nevo.csv',encoding='utf-8'))}
 ids=[i[0] for i in f.ING];old={i[0]:i[2] for i in f.ING}
