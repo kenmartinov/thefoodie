@@ -420,6 +420,30 @@ UI.update({
 "di_unknown":_t("nog niet bekend","noch nicht bekannt","not known yet","pas encore connu"),
 "di_dia_h":_t("Heb je diabetes?","Hast du Diabetes?","Do you have diabetes?","Vous avez du diabète ?"),
 "di_dia_p":_t("We noemen geen gerecht geschikt voor diabetes, want dat verschilt per persoon. Wel zie je hierboven de cijfers. Het zijn schattingen, dus gebruik ze niet om insuline te berekenen. Ga je minder koolhydraten eten en gebruik je insuline of tabletten? Overleg dan eerst met je arts of diëtist.","Wir nennen kein Gericht geeignet bei Diabetes, denn das ist bei jedem anders. Die Zahlen siehst du oben. Es sind Schätzungen, also berechne damit kein Insulin. Willst du weniger Kohlenhydrate essen und nimmst Insulin oder Tabletten? Sprich zuerst mit deinem Arzt oder deiner Ernährungsberatung.","We don't call any dinner suitable for diabetes, because that differs from person to person. You can see the numbers above. They are estimates, so don't use them to work out insulin. Planning to eat fewer carbs while on insulin or tablets? Talk to your doctor or dietitian first.","Nous ne disons d'aucun plat qu'il convient au diabète, car cela varie d'une personne à l'autre. Les chiffres sont ci-dessus. Ce sont des estimations : ne les utilisez pas pour calculer l'insuline. Vous voulez manger moins de glucides et prenez de l'insuline ou des comprimés ? Parlez-en d'abord à votre médecin ou diététicien.")})
+# dish page: nutrition ring, share of the day, veg sides, also try
+UI.update({
+"rp_plate_h":_t("Op je bord","Auf deinem Teller","On your plate","Dans votre assiette"),
+"rp_plate_aria":_t("Verdeling in gram per portie","Verteilung in Gramm pro Portion","Split in grams per portion","Répartition en grammes par portion"),
+"rp_fat":_t("Vet","Fett","Fat","Lipides"),
+"rp_prot":_t("Eiwit","Eiweiß","Protein","Protéines"),
+"rp_carb":_t("Koolhydraten","Kohlenhydrate","Carbs","Glucides"),
+"rp_fib":_t("Vezels","Ballaststoffe","Fibre","Fibres"),
+"rp_kcal":_t("Calorieën","Kalorien","Calories","Calories"),
+"rp_day_h":_t("Deel van je dag","Anteil an deinem Tag","Share of your day","Part de votre journée"),
+"rp_day_avg":_t("100% = een hele dag voor een gemiddelde volwassene: {kcal} kcal, {c} g koolhydraten en {v} g groente. Alles is geschat.","100 % = ein ganzer Tag für einen durchschnittlichen Erwachsenen: {kcal} kcal, {c} g Kohlenhydrate und {v} g Gemüse. Alles geschätzt.","100% = a whole day for an average adult: {kcal} kcal, {c} g carbs and {v} g veg. All estimates.","100 % = une journée entière pour un adulte moyen : {kcal} kcal, {c} g de glucides et {v} g de légumes. Ce sont des estimations."),
+"rp_day_own":_t("100% = jouw dagdoel: {kcal} kcal, {c} g koolhydraten en {v} g groente. Alles is geschat.","100 % = dein Tagesziel: {kcal} kcal, {c} g Kohlenhydrate und {v} g Gemüse. Alles geschätzt.","100% = your daily goal: {kcal} kcal, {c} g carbs and {v} g veg. All estimates.","100 % = votre objectif du jour : {kcal} kcal, {c} g de glucides et {v} g de légumes. Ce sont des estimations."),
+"rp_add_h":_t("Vul aan: nog {g} g groente","Ergänzen: noch {g} g Gemüse","Top it up: {g} g more veg","À compléter : encore {g} g de légumes"),
+"rp_done_h":_t("Genoeg groente voor vandaag","Genug Gemüse für heute","Enough veg for today","Assez de légumes pour aujourd'hui"),
+"rp_done_p":_t("Dit gerecht haalt het groente-advies voor een hele dag al.","Dieses Gericht erfüllt schon die Gemüse-Empfehlung für einen ganzen Tag.","This dinner already meets the veg advice for a whole day.","Ce plat couvre déjà le conseil de légumes pour toute une journée."),
+"rp_add_p":_t("Prijs per persoon. Je hoeft de 250 g niet alleen met het avondeten te halen.","Preis pro Person. Die 250 g müssen nicht allein vom Abendessen kommen.","Price per person. You don't have to get all 250 g from dinner.","Prix par personne. Les 250 g ne doivent pas venir du dîner seul."),
+"rp_side":_t("+{g} g groente · {min} min","+{g} g Gemüse · {min} Min.","+{g} g veg · {min} min","+{g} g de légumes · {min} min"),
+"rp_left":_t("Je houdt {g} {name} over, gebruik die","{g} {name} bleiben übrig, nimm die","You'll have {g} of {name} left over, use that","Il vous reste {g} : {name}. Utilisez-les"),
+"rp_incl":_t("inclusief {x} aan extra groente","inklusive {x} für extra Gemüse","including {x} of extra veg","dont {x} de légumes en plus"),
+"rp_for":_t("voor {side}","für: {side}","for {side}","pour : {side}"),
+"rp_try_h":_t("Ook proberen","Auch ausprobieren","Also try","À essayer aussi"),
+"rp_try_left":_t("Maakt je restje op: {name}","Verbraucht deinen Rest: {name}","Uses up your leftover {name}","Utilise votre reste : {name}"),
+"rp_try_veg":_t("{g} g groente","{g} g Gemüse","{g} g veg","{g} g de légumes"),
+})
 
 # day planner (#mijn-dag)
 UI.update({
