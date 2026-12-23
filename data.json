@@ -8457,6 +8457,498 @@
      "est": "ah"
     }
    }
+  },
+  "volkorenbrood": {
+   "name": "Volkorenbrood",
+   "kcal": 235,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Extra lang lekker volkoren heel",
+     "p": 0.95,
+     "g": 800,
+     "u": "https://www.ah.nl/producten/product/wi589882/ah-extra-lang-lekker-volkoren-heel",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "AH Biologisch Bakkersbrood volkoren swirl half",
+     "p": 1.29,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi596435/ah-biologisch-bakkersbrood-volkoren-swirl-half",
+     "note": "gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo - Fijn Volkoren - Half",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-fijn-volkoren-half-779500STK",
+     "note": "gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Fijn volkoren, heel",
+     "p": 0.93,
+     "g": 800,
+     "u": "https://boodschaapje.nl/product/5327",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Extra lang lekker volkoren heel",
+     "p": 0.95,
+     "g": 800,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "muesli": {
+   "name": "Muesli (volkoren)",
+   "kcal": 341,
+   "al": [
+    "gluten",
+    "noten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Volkoren muesli naturel",
+     "p": 2.79,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi438127/ah-volkoren-muesli-naturel"
+    },
+    "b": {
+     "n": "AH Biologisch Muesli volkoren",
+     "p": 1.89,
+     "g": 475,
+     "u": "https://www.ah.nl/producten/product/wi438131/ah-biologisch-muesli-volkoren"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Muesli Fruit 1 kg",
+     "p": 3.19,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-muesli-fruit-1-kg-626900ZK"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Volkoren Muesli met Rozijnen 500 g",
+     "p": 2.39,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-volkoren-muesli-met-rozijnen-500-g-638140ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Basis muesli 6-granen",
+     "p": 1.87,
+     "g": 375,
+     "u": "https://boodschaapje.nl/product/154420"
+    },
+    "b": {
+     "n": "Bio basis muesli",
+     "p": 2.39,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/131176"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Volkoren muesli naturel",
+     "p": 2.79,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "banaan": {
+   "name": "Bananen",
+   "kcal": 92,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Bananen tros",
+     "p": 1.35,
+     "g": 600,
+     "u": "https://www.ah.nl/producten/product/wi197393/ah-bananen-tros",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "AH Biologisch Fairtrade bananen",
+     "p": 2.25,
+     "g": 600,
+     "u": "https://www.ah.nl/producten/product/wi368480/ah-biologisch-fairtrade-bananen",
+     "note": "5 stuks, gewicht zonder schil geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Dole Bananen 5 Stuks",
+     "p": 1.99,
+     "g": 600,
+     "u": "https://www.jumbo.com/producten/jumbo-dole-bananen-5-stuks-532148ZK",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Jumbo Fairtrade Bio Bananen 850 g",
+     "p": 1.99,
+     "g": 550,
+     "u": "https://www.jumbo.com/producten/jumbo-fairtrade-bio-bananen-850-g-226925ZK",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Bananen",
+     "p": 0.99,
+     "g": 600,
+     "u": "https://boodschaapje.nl/product/8131411",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Bananen tros",
+     "p": 1.35,
+     "g": 600,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "blauwe bessen": {
+   "name": "Blauwe bessen",
+   "kcal": 52,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Blauwe bessen",
+     "p": 6.79,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi495931/ah-blauwe-bessen"
+    },
+    "b": {
+     "n": "AH Biologisch Blauwe bessen",
+     "p": 4.49,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi519637/ah-biologisch-blauwe-bessen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Blauwe Bessen 500 g",
+     "p": 7.29,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-blauwe-bessen-500-g-330479BAK"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Blauwe Bessen 250 g",
+     "p": 3.29,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-blauwe-bessen-250-g-209939DS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Blauwe bessen 400g",
+     "p": 3.49,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/80818"
+    },
+    "b": {
+     "n": "Bio blauwe bessen",
+     "p": 2.49,
+     "g": 125,
+     "u": "https://boodschaapje.nl/product/81685"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Blauwe bessen",
+     "p": 6.79,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "mandarijn": {
+   "name": "Mandarijnen",
+   "kcal": 46,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Mandarijnen",
+     "p": 2.39,
+     "g": 750,
+     "u": "https://www.ah.nl/producten/product/wi94782/ah-mandarijnen",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "AH Biologisch Mandarijnen",
+     "p": 3.19,
+     "g": 560,
+     "u": "https://www.ah.nl/producten/product/wi237311/ah-biologisch-mandarijnen",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Mandarijnen 1 kg",
+     "p": 2.19,
+     "g": 750,
+     "u": "https://www.jumbo.com/producten/jumbo-mandarijnen-1-kg-752487NET",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Mandarijnen 750g",
+     "p": 3.29,
+     "g": 560,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-mandarijnen-750g-609364NET",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Mandarijnen",
+     "p": 1.99,
+     "g": 750,
+     "u": "https://boodschaapje.nl/product/80088",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Bio mandarijnen",
+     "p": 2.49,
+     "g": 560,
+     "u": "https://boodschaapje.nl/product/81522",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Mandarijnen",
+     "p": 2.39,
+     "g": 750,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "peer": {
+   "name": "Peren",
+   "kcal": 55,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Conference bak",
+     "p": 2.09,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi383655/ah-conference-bak"
+    },
+    "b": {
+     "n": "AH Biologisch Conference schaal",
+     "p": 3.15,
+     "g": 700,
+     "u": "https://www.ah.nl/producten/product/wi188474/ah-biologisch-conference-schaal",
+     "note": "4 stuks, gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Conference Peren 1 kg",
+     "p": 1.89,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-conference-peren-1-kg-376677STK"
+    },
+    "b": {
+     "n": "Jumbo Biologische Peren 4 Stuks",
+     "p": 2.99,
+     "g": 700,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-peren-4-stuks-159500BAK",
+     "note": "gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Conference peren",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/80281"
+    },
+    "b": {
+     "n": "Bio peren",
+     "p": 2.89,
+     "g": 700,
+     "u": "https://boodschaapje.nl/product/81578",
+     "note": "gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Conference bak",
+     "p": 2.09,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "cottage cheese": {
+   "name": "Cottage cheese (hüttenkäse)",
+   "kcal": 92,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Cottage cheese",
+     "p": 1.79,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi595367/ah-cottage-cheese"
+    },
+    "b": {
+     "n": "AH Biologisch Cottage cheese",
+     "p": 1.29,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi400468/ah-biologisch-cottage-cheese"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo cottage cheese 2 x 200g",
+     "p": 1.78,
+     "g": 400,
+     "u": "https://www.jumbo.com/producten/jumbo-cottage-cheese-2-x-200g-644778STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Cottage cheese",
+     "p": 1.49,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/150444"
+    },
+    "b": {
+     "n": "Biologische cottage cheese",
+     "p": 1.39,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/5108134"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Cottage cheese",
+     "p": 1.79,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "knackebrod": {
+   "name": "Knäckebröd (volkoren)",
+   "kcal": 363,
+   "al": [
+    "gluten",
+    "sesam"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Knäckebröd volkoren",
+     "p": 1.25,
+     "g": 375,
+     "u": "https://www.ah.nl/producten/product/wi455672/ah-knackebrod-volkoren"
+    },
+    "b": {
+     "n": "AH Biologisch Knäckebröd sesam",
+     "p": 1.55,
+     "g": 225,
+     "u": "https://www.ah.nl/producten/product/wi518134/ah-biologisch-knackebrod-sesam"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Knäckebröd Volkoren 5 x 5 Stuks",
+     "p": 1.19,
+     "g": 375,
+     "u": "https://www.jumbo.com/producten/jumbo-knackebrod-volkoren-5-x-5-stuks-693582PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Volkoren knäckebrod",
+     "p": 1.19,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/22865"
+    },
+    "b": {
+     "n": "Bio knäckebröd",
+     "p": 1.79,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/164097"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Knäckebröd volkoren",
+     "p": 1.25,
+     "g": 375,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "hummus": {
+   "name": "Hummus",
+   "kcal": 320,
+   "al": [
+    "sesam"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Terra Plantaardige hummus naturel",
+     "p": 1.39,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi438961/ah-terra-plantaardige-hummus-naturel"
+    },
+    "b": {
+     "n": "AH Terra Plantaardig biologische hummus naturel",
+     "p": 2.89,
+     "g": 175,
+     "u": "https://www.ah.nl/producten/product/wi451466/ah-terra-plantaardig-biologische-hummus-naturel"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Houmous Naturel 200 g",
+     "p": 1.28,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/jumbo-houmous-naturel-200-g-426812CUP"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Hummus",
+     "p": 1.27,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/3573"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Plantaardige hummus naturel",
+     "p": 1.39,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
+   }
   }
  },
  "dinners": [

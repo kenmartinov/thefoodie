@@ -17,6 +17,8 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 - Dinners, grams per portion, chosen products, cooking steps, affiliate links: `foodie_data.py`
 - Look and text of the site: `template.html`
 
+- Day planner (`#mijn-dag`): breakfasts, lunches and snacks in all four languages are in `day_data.py`. The daily calorie goal is `st.goal` in the browser's `foodie` storage (0 = 2000). It stays on the device and is not synced to the account.
+
 ## Sources
 
 - Prices: [checkjebon](https://github.com/supermarkt/checkjebon) (MIT), Lidl via boodschaapje.nl, Aldi from aldi.nl category pages (allowed by robots.txt, read weekly with pauses and an honest User-Agent).
