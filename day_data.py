@@ -1,10 +1,10 @@
 """Breakfasts, lunches and snacks for the day planner ("Mijn dag").
 Each meal: id, type (b=breakfast, l=lunch, s=snack), minutes, lines [(ingredient id, grams per person)],
 names in nl/de/en/fr and a short how-to in nl/de/en/fr (snacks need none). Own words, not copied from other sites.
-Photos: add "img" the same way as IMG in foodie_data.py. Without one the page shows an empty plate."""
+Photos: see DAY_IMG at the end."""
 LG=("nl","de","en","fr")
-def _m(id,t,mins,lines,names,how=None,img=None):
-    return {"id":"m-"+id,"t":t,"min":mins,"lines":[list(l) for l in lines],"name":dict(zip(LG,names)),"how":dict(zip(LG,how or ("",)*4)),"img":img}
+def _m(id,t,mins,lines,names,how=None):
+    return {"id":"m-"+id,"t":t,"min":mins,"lines":[list(l) for l in lines],"name":dict(zip(LG,names)),"how":dict(zip(LG,how or ("",)*4))}
 MEALS=[
 _m("havermout-appel","b",8,[("havermout",50),("melk",250),("appels",100),("kaneel",1)],
  ("Havermout met appel en kaneel","Haferbrei mit Apfel und Zimt","Oatmeal with apple and cinnamon","Flocons d'avoine, pomme et cannelle"),
@@ -81,3 +81,34 @@ _m("wortel-hummus","s",3,[("winterpeen",100),("hummus",30)],("Wortel met hummus"
 _m("schaaltje-yoghurt","s",0,[("yoghurt",150)],("Schaaltje yoghurt","Schälchen Joghurt","Small bowl of yoghurt","Petit bol de yaourt")),
 ]
 assert len({m["id"] for m in MEALS})==len(MEALS)
+
+# Photos (Wikimedia Commons, free licences), restyled as site/img/m-<id>.jpg. A meal without a file there shows an empty plate.
+DAY_IMG={
+"m-havermout-appel":{"file":"img/m-havermout-appel.jpg","author":"Shisma","license":"CC BY 4.0","url":"https://commons.wikimedia.org/wiki/File:Apple_oatmeal_2.jpg"},
+"m-yoghurt-muesli":{"file":"img/m-yoghurt-muesli.jpg","author":"JIP","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:M%C3%BCsli_at_home_in_June_2026.jpg"},
+"m-brood-pindakaas-banaan":{"file":"img/m-brood-pindakaas-banaan.jpg","author":"Daderot","license":"CC0","url":"https://commons.wikimedia.org/wiki/File:Peanut_butter_and_banana_sandwich_on_homemade_bread_-_Massachusetts.jpg"},
+"m-havermout-pindakaas":{"file":"img/m-havermout-pindakaas.jpg","author":"Shisma","license":"CC BY 4.0","url":"https://commons.wikimedia.org/wiki/File:Banana_oatmeal_2.jpg"},
+"m-brood-avocado-tomaat":{"file":"img/m-brood-avocado-tomaat.jpg","author":"Missvain","license":"CC BY 4.0","url":"https://commons.wikimedia.org/wiki/File:Avocado_tomato_toast_-_Kenwood_Restaurant_-_Sarah_Stierch.jpg"},
+"m-fruitsalade":{"file":"img/m-fruitsalade.jpg","author":"Vani Purushotham","license":"CC BY 4.0","url":"https://commons.wikimedia.org/wiki/File:Home_made_fruit_salad.jpg"},
+"m-brood-kaas-tomaat":{"file":"img/m-brood-kaas-tomaat.jpg","author":"MOs810","license":"CC BY-SA 3.0","url":"https://commons.wikimedia.org/wiki/File:Sandwich._Tomato_and_mozarella.JPG"},
+"m-wrap-kip-avocado":{"file":"img/m-wrap-kip-avocado.jpg","author":"Takeaway","license":"CC BY-SA 3.0","url":"https://commons.wikimedia.org/wiki/File:Smoked_chicken_and_avocado_wrap.jpg"},
+"m-wrap-kikkererwten":{"file":"img/m-wrap-kikkererwten.jpg","author":"Andy Li","license":"CC0","url":"https://commons.wikimedia.org/wiki/File:Falafel_%26_Hummus_Wrap_-_Lavash_2024-08-19.jpg"},
+"m-linzensoep":{"file":"img/m-linzensoep.jpg","author":"Katrin Gilger","license":"CC BY-SA 2.0","url":"https://commons.wikimedia.org/wiki/File:Linsen-M%C3%B6hren-Orangensuppe_(5417587851).jpg"},
+"m-kikkererwtensalade":{"file":"img/m-kikkererwtensalade.jpg","author":"FitTasteTic","license":"CC BY-SA 2.0","url":"https://commons.wikimedia.org/wiki/File:Colorful_healthy_Chickpea_Salad.jpg"},
+"m-uitsmijter":{"file":"img/m-uitsmijter.jpg","author":"Weetjesman","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Uitsmijter_ham_kaas.jpg"},
+"m-brood-zalm-komkommer":{"file":"img/m-brood-zalm-komkommer.jpg","author":"Katrin Morenz from Aachen, Deutschland","license":"CC BY-SA 2.0","url":"https://commons.wikimedia.org/wiki/File:Salmon_Cream_Cheese_Sandwiches.jpg"},
+"m-couscoussalade":{"file":"img/m-couscoussalade.jpg","author":"Karen and Brad Emerson","license":"CC BY 2.0","url":"https://commons.wikimedia.org/wiki/File:Couscous_and_lentil_salad_(3658113458).jpg"},
+"m-appel":{"file":"img/m-appel.jpg","author":"BogTar201213","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Apple_on_a_plate.jpg"},
+"m-mandarijnen":{"file":"img/m-mandarijnen.jpg","author":"Wolfgang Lonien","license":"CC BY-SA 2.0","url":"https://commons.wikimedia.org/wiki/File:Clementines1.jpg"},
+"m-banaan":{"file":"img/m-banaan.jpg","author":"Justus Blümer from Deutschland","license":"CC BY 2.0","url":"https://commons.wikimedia.org/wiki/File:Banane_(6044992549).jpg"},
+"m-walnoten":{"file":"img/m-walnoten.jpg","author":"Famartin","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:2020-05-04_11_51_05_A_sample_of_Giant-brand_raw_walnuts_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg"},
+"m-snoeptomaatjes":{"file":"img/m-snoeptomaatjes.jpg","author":"Loikke","license":"CC BY-SA 3.0","url":"https://commons.wikimedia.org/wiki/File:Cherry_tomato.jpg"},
+"m-wortel-hummus":{"file":"img/m-wortel-hummus.jpg","author":"Vegan Feast Catering","license":"CC BY 2.0","url":"https://commons.wikimedia.org/wiki/File:Hummus_and_carrot_(3841125815).jpg"},
+"m-schaaltje-yoghurt":{"file":"img/m-schaaltje-yoghurt.jpg","author":"Alabama Extension","license":"CC0","url":"https://commons.wikimedia.org/wiki/File:Plain_Yogurt.jpg"},
+"m-yoghurt-peer":{"file":"img/m-yoghurt-peer.jpg","author":"cyclonebill","license":"CC BY-SA 2.0","url":"https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Gr%C3%A6sk_yoghurt_med_honning_og_valn%C3%B8dder.jpg"},
+"m-brood-kaas-appel":{"file":"img/m-brood-kaas-appel.jpg","author":"Takeaway","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:2014_Boterham_oude_kaas.jpg"},
+"m-brood-hummus-wortel":{"file":"img/m-brood-hummus-wortel.jpg","author":"MichaelOpdenacker","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Houmous_on_Paleo_bread.jpg"},
+}
+assert set(DAY_IMG)<={m["id"] for m in MEALS}
+for m in MEALS:
+    m["img"]=DAY_IMG.get(m["id"])
