@@ -478,6 +478,13 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 @media(max-width:600px){.numrow,.numrow b{font-size:21px}
 .ptabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);padding-right:56px}
 }
+@media(max-width:600px){
+.quick,.seg2{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none;padding-right:0}
+.seg2{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:100%}
+.seg2 button{min-width:0}
+#algs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);padding-right:56px}
+#algs.end{-webkit-mask-image:none;mask-image:none}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
