@@ -77,7 +77,7 @@ UI={
 "personsN":{"nl":"{n} personen","de":"{n} Personen","en":"{n} people","fr":"{n} personnes"},
 "cheapest_at":{"nl":"Goedkoopst bij {shop} · {price} per portie","de":"Am günstigsten bei {shop} · {price} pro Portion","en":"Cheapest at {shop} · {price} per portion","fr":"Le moins cher chez {shop} · {price} par portion"},
 "card_meta":{"nl":"tot {pct}% biologisch voor {extra}","de":"bis {pct}% Bio für {extra}","en":"up to {pct}% organic for {extra}","fr":"jusqu'à {pct}% bio pour {extra}"},
-"count":{"nl":"{a} van {b} gerechten","de":"{a} von {b} Gerichten","en":"{a} of {b} dinners","fr":"{a} plats sur {b}"},
+"count":{"nl":"{a} van {b} gerechten","de":"{a} von {b} Gerichten","en":"{a} of {b} dishes","fr":"{a} plats sur {b}"},
 "nofav":{"nl":"Je hebt nog geen favorieten. Tik op het hartje bij een gerecht om het te bewaren.","de":"Du hast noch keine Favoriten. Tippe auf das Herz bei einem Gericht, um es zu speichern.","en":"You don't have any favourites yet. Tap the heart on a dinner to save it.","fr":"Vous n'avez pas encore de favoris. Touchez le cœur d'un plat pour l'enregistrer."},
 "nomatch":{"nl":"Geen gerechten met deze keuze.","de":"Keine Gerichte mit dieser Auswahl.","en":"No dinners match this choice.","fr":"Aucun plat ne correspond à ce choix."},
 "fav_add_aria":{"nl":"Bewaar als favoriet: {name}","de":"Als Favorit speichern: {name}","en":"Save as favourite: {name}","fr":"Ajouter aux favoris : {name}"},
@@ -510,3 +510,6 @@ UI.update({
 })
 
 UI["search_ph_s"]=_t("Bijv. linzen, spinazie","Z. B. Linsen, Spinat","E.g. lentils, spinach","Ex. lentilles, épinards")
+
+UI["course_label"]=_t("Soort maaltijd","Art der Mahlzeit","Kind of meal","Type de repas")
+UI["dy_cost_note"]=_t("Prijs per maaltijd = alleen het deel van het pak dat je gebruikt. Voorbeeld: 200 g uit een emmer yoghurt van 1 kg à € 1,50 kost € 0,30. Op de boodschappenlijst staan hele pakken; wat overblijft gebruik je later in de week.","Preis pro Mahlzeit = nur der Teil der Packung, den du verbrauchst. Beispiel: 200 g aus einem 1-kg-Eimer Joghurt für 1,50 € kosten 0,30 €. Auf der Einkaufsliste stehen ganze Packungen; den Rest verbrauchst du später in der Woche.","Price per meal = only the part of the pack you use. Example: 200 g from a 1 kg tub of yoghurt at € 1.50 costs € 0.30. The shopping list has whole packs; the rest gets used later in the week.","Prix par repas = seulement la part de l'emballage utilisée. Exemple : 200 g d'un pot de yaourt de 1 kg à 1,50 € coûtent 0,30 €. La liste de courses compte des emballages entiers ; le reste sert plus tard dans la semaine.")
