@@ -956,7 +956,7 @@ function wtips(B){
   if(!st.dy.days.some(d=>dyOn(d,'d')&&!d.d))return [];
   const out=[],seen=new Set();
   for(const e of B.items.filter(e=>!e.stock&&!NOTIP.has(e.id)&&e.left>=e.pr.g*0.25&&e.leftV>=0.4).sort((a,b)=>b.leftV-a.leftV)){
-    const x=D.dinners.filter(x=>ok(x)&&dyDiet(x)&&!weekHas(x.id)&&!seen.has(x.id)&&x.lines.some(([id])=>id===e.id)).sort((a,b)=>wscore(a)-wscore(b))[0];
+    const x=D.dinners.filter(x=>x.img&&ok(x)&&dyDiet(x)&&!weekHas(x.id)&&!seen.has(x.id)&&x.lines.some(([id])=>id===e.id)).sort((a,b)=>wscore(a)-wscore(b))[0];
     if(!x)continue;seen.add(x.id);out.push({e,x});if(out.length>=3)break}
   return out;
 }
@@ -1224,7 +1224,7 @@ const isPlan=d=>DYT.some(t=>d[t]);
 const weekHas=id=>st.dy.days.some(d=>(dyBy.get(d.d)||{}).base===id);
 const dyDiet=m=>st.dy.diet==='vegan'?isVegan(m):st.dy.diet==='vega'?isVega(m):true;
 const dyFits=m=>ok(m)&&dyDiet(m);
-const dyOf=t=>DM.filter(m=>m.t===t&&!m.miss&&dyFits(m)); /* a meal without all nutrition values can only be added by hand */
+const dyOf=t=>DM.filter(m=>m.t===t&&!m.miss&&m.img&&dyFits(m)); /* a meal without a photo or without all nutrition values can only be added by hand */
 const dyList=d=>[...DYT.map(t=>d[t]),...d.s].map(i=>dyBy.get(i)).filter(Boolean);
 const dySum=a=>a.reduce((o,m)=>{for(const q of ['k','v','fr','c','p','f','fi'])o[q]+=m[q];return o},{k:0,v:0,fr:0,c:0,p:0,f:0,fi:0});
 const dyCost=m=>wc(m,dyShop()).cost,dyReg=m=>dyShop()==='mix'?cheapest(m):P[m.id][dyShop()].steps[0].cost;
@@ -1276,8 +1276,8 @@ function dyInit(){
   y.days=y.days.map(d=>{d=Object.assign(dyBlank(),d&&typeof d==='object'?d:{});if(!Array.isArray(d.s))d.s=[];d.lock=d.lock||{};d.off=d.off||{};d.ate=y.wk===wk&&d.ate||{};return d});y.wk=wk;
   /* dinners from the older "Mijn week" (dinners only) move to their day */
   oldWeek.forEach((id,n)=>{const d=y.days[n],m=dyBy.get(id);if(m&&ok(m)&&!d.ate.d){d.d=id;d.lock.d=true}});oldWeek=[];
-  y.days.forEach((d,n)=>{let bad=false;for(const t of DYT){if(!d[t])continue;const m=dyBy.get(d[t]);if(!dyOn(d,t)||!m||m.t!==t||!ok(m)||!(dyDiet(m)||d.lock[t])){d[t]='';d.lock[t]=d.ate[t]=false;if(dyOn(d,t)&&dyOf(t).length)bad=true}}
-    const s=dyOn(d,'s')?d.s.filter(i=>{const m=dyBy.get(i);return m&&m.t==='s'&&dyFits(m)}):[];if(s.length!==d.s.length){d.s=s;d.lock.s=d.ate.s=false}
+  y.days.forEach((d,n)=>{let bad=false;for(const t of DYT){if(!d[t])continue;const m=dyBy.get(d[t]);if(!dyOn(d,t)||!m||m.t!==t||!ok(m)||!(dyDiet(m)&&m.img||d.lock[t])){d[t]='';d.lock[t]=d.ate[t]=false;if(dyOn(d,t)&&dyOf(t).length)bad=true}}
+    const s=dyOn(d,'s')?d.s.filter(i=>{const m=dyBy.get(i);return m&&m.t==='s'&&m.img&&dyFits(m)}):[];if(s.length!==d.s.length){d.s=s;d.lock.s=d.ate.s=false}
     if(bad)dyFill(n)});
 }
 /* fill only what is still open on a day */
