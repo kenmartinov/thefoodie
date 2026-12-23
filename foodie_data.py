@@ -225,6 +225,15 @@ REC=[
 ("Vissticks met puree en spinazie",[("vissticks",120),("aardappelen",250),("spinazie",150),("melk",50),("boter",10)]),
 ("Pasta pesto met kip en courgette",[("penne",100),("pesto",40),("kipfilet",100),("courgette",100)]),
 ("Kapucijners met spek en ui",[("kapucijners",180),("spekjes",50),("uien",75),("aardappelen",200)]),
+# vegan dinners (2026-12-23)
+("Chili sin carne",[("kidneybonen",100),("zwarte bonen",60),("tomatenblokjes",200),("paprika",85),("mais",40),("uien",50),("knoflook",3),("komijn",2),("rijst",50)]),
+("Kikkererwtencurry met bloemkool",[("kikkererwten",120),("bloemkool",150),("kokosmelk",75),("tomatenblokjes",100),("uien",50),("knoflook",3),("kerrie",3),("rijst",50)]),
+("Tofu uit de wok met broccoli",[("tofu",125),("broccoli",200),("paprika",85),("sojasaus",15),("gember",5),("knoflook",3),("zonnebloemolie",10),("zilvervliesrijst",40)]),
+("Spaghetti met linzensaus",[("spaghetti",90),("groene linzen",100),("tomatenblokjes",200),("winterpeen",50),("bleekselderij",40),("uien",50),("knoflook",3),("italiaanse kruiden",1),("olijfolie",8)]),
+("Boerenkoolstamppot met tempeh",[("aardappelen",250),("boerenkool",150),("tempeh",90),("uien",50),("mosterd",10),("olijfolie",15)]),
+("Couscous met geroosterde groente",[("couscous",60),("kikkererwten",100),("courgette",150),("paprika",85),("rode ui",50),("olijfolie",12),("citroen",15),("komijn",2)]),
+("Erwtensoep zonder vlees",[("spliterwten",70),("knolselderij",100),("winterpeen",75),("prei",75),("uien",25),("bouillon",5)]),
+("Wraps met zwarte bonen en avocado",[("wraps",80),("zwarte bonen",100),("avocado",60),("tomaten",100),("ijsbergsla",40),("mais",30),("rode ui",25),("limoen",10),("tacokruiden",3)]),
 ]
 
 BLURB={
@@ -237,7 +246,7 @@ BLURB={
 "Groentesoep met balletjes":"Heldere soep met balletjes en stokbrood erbij.",
 "Tomatensoep met brood":"Zelfgemaakte tomatensoep, romig met crème fraîche.",
 "Kibbeling met friet":"Vrijdagavond, maar dan uit de oven.",
-"Linzencurry":"Vegetarisch, romig en vullend, met rode linzen en spinazie.",
+"Linzencurry":"Vegan, romig en vullend, met rode linzen en spinazie.",
 "Hutspot met klapstuk":"Peen, ui en aardappel gestampt, met mals gestoofd rundvlees.",
 "Boerenkool met rookworst":"De wintertopper, met spekjes en een flinke rookworst.",
 "Spaghetti bolognese":"Doordeweekse klassieker met rundergehakt en tomaat.",
@@ -268,6 +277,14 @@ BLURB={
 "Vissticks met puree en spinazie":"Vissticks met puree en spinazie. Snel en vertrouwd.",
 "Pasta pesto met kip en courgette":"Pasta met groene pesto, kip en courgette in 20 minuten.",
 "Kapucijners met spek en ui":"Kapucijners met gebakken spek en ui, met aardappelen.",
+"Chili sin carne":"Chili met twee soorten bonen, mais en paprika. Zonder vlees.",
+"Kikkererwtencurry met bloemkool":"Milde curry met kokosmelk, bloemkool en kikkererwten.",
+"Tofu uit de wok met broccoli":"Krokante tofu met broccoli en paprika, en een kleine portie rijst.",
+"Spaghetti met linzensaus":"Bolognese met linzen in plaats van gehakt.",
+"Boerenkoolstamppot met tempeh":"Stamppot zonder worst, met gebakken tempeh, ui en mosterd.",
+"Couscous met geroosterde groente":"Groente uit de oven met kikkererwten, citroen en komijn.",
+"Erwtensoep zonder vlees":"Dikke snert met veel groente, zonder worst en spek.",
+"Wraps met zwarte bonen en avocado":"Gekruide bonen, avocado en frisse groente in een wrap.",
 }
 SHOPS={"ah":"Albert Heijn","jumbo":"Jumbo","lidl":"Lidl","aldi":"Aldi"}
 KEYS={"ah":("ahr","ahb"),"jumbo":("jr","jb"),"lidl":("lr","lb"),"aldi":("ar","ab")}
@@ -521,6 +538,53 @@ STEPS={
 "Bak de spekjes uit in een koekenpan. Snijd de ui in ringen en bak 8 minuten mee tot hij bruin en zacht is.",
 "Laat de kapucijners uitlekken en warm ze op in een pannetje.",
 "Serveer de kapucijners met de spek en ui erover en de aardappelen ernaast. Lekker met een augurk of wat piccalilly."]),
+"Chili sin carne":(30,[
+"Kook de rijst volgens de verpakking.",
+"Snipper de ui, hak de knoflook fijn en snijd de paprika in blokjes. Bak alles 5 minuten in een pan met wat olie.",
+"Voeg de komijn toe en bak 1 minuut mee.",
+"Voeg de tomatenblokjes en de uitgelekte bonen en mais toe. Laat 15 minuten zachtjes pruttelen.",
+"Breng op smaak met zout, peper en eventueel wat chilipoeder. Serveer met de rijst."]),
+"Kikkererwtencurry met bloemkool":(30,[
+"Kook de rijst volgens de verpakking.",
+"Snijd de bloemkool in kleine roosjes. Snipper de ui en hak de knoflook fijn.",
+"Fruit de ui en knoflook 3 minuten in wat olie. Voeg de kerrie toe en bak 1 minuut mee.",
+"Voeg de bloemkool, de tomatenblokjes, de kokosmelk en een scheut water toe. Laat 12 minuten met de deksel op de pan koken.",
+"Roer de uitgelekte kikkererwten erdoor en warm 3 minuten mee. Breng op smaak met zout en serveer met de rijst."]),
+"Tofu uit de wok met broccoli":(25,[
+"Kook de rijst volgens de verpakking.",
+"Dep de tofu droog en snijd hem in blokjes. Snijd de broccoli in kleine roosjes en de paprika in reepjes.",
+"Bak de tofu in de helft van de olie in 8 minuten rondom krokant. Haal hem uit de wok.",
+"Roerbak de broccoli en paprika 5 minuten in de rest van de olie. Voeg de fijngehakte knoflook en geraspte gember toe en bak 1 minuut mee.",
+"Doe de tofu en de sojasaus erbij, schep om en serveer met de rijst."]),
+"Spaghetti met linzensaus":(35,[
+"Snipper de ui en hak de knoflook fijn. Snijd de peen en bleekselderij in heel kleine blokjes.",
+"Bak de ui, peen en bleekselderij 8 minuten zacht in de olie. Voeg de knoflook toe en bak 1 minuut mee.",
+"Voeg de tomatenblokjes en Italiaanse kruiden toe en laat 15 minuten zachtjes pruttelen.",
+"Kook intussen de spaghetti volgens de verpakking.",
+"Roer de uitgelekte linzen door de saus en warm 3 minuten mee. Breng op smaak met zout en peper en schep over de spaghetti."]),
+"Boerenkoolstamppot met tempeh":(35,[
+"Schil de aardappelen en snijd ze in stukken. Doe ze in een pan met water en leg de boerenkool erop. Kook alles in 20 minuten gaar.",
+"Snijd de tempeh in blokjes en de ui in ringen.",
+"Bak de tempeh en ui in de helft van de olie in 8 minuten bruin. Bestrooi met zout en peper.",
+"Giet de aardappelen en boerenkool af en bewaar een kopje kookvocht.",
+"Stamp met de rest van de olie, de mosterd en een scheut kookvocht. Schep de tempeh en ui erop."]),
+"Couscous met geroosterde groente":(35,[
+"Verwarm de oven voor op 200 graden.",
+"Snijd de courgette en paprika in stukken en de rode ui in parten. Meng op een bakplaat met de uitgelekte kikkererwten, de olie, de komijn, zout en peper.",
+"Rooster alles 25 minuten in de oven en schep halverwege om.",
+"Bereid de couscous volgens de verpakking en roer los met een vork.",
+"Schep de groente door de couscous en besprenkel met citroensap."]),
+"Erwtensoep zonder vlees":(75,[
+"Spoel de spliterwten af. Breng ze met 500 ml water per persoon en het bouillonblokje aan de kook. Schep het schuim eraf.",
+"Snijd de knolselderij en peen in blokjes, de prei in ringen en snipper de ui.",
+"Laat de erwten 30 minuten zachtjes koken en roer af en toe.",
+"Voeg alle groente toe en kook nog 30 minuten, tot de soep dik is en de erwten uit elkaar vallen.",
+"Breng op smaak met zout en peper. Te dik? Doe er een scheut water bij."]),
+"Wraps met zwarte bonen en avocado":(20,[
+"Snijd de tomaten in blokjes en de rode ui in dunne ringen. Prak de avocado met het limoensap, zout en peper.",
+"Verwarm de uitgelekte bonen en mais 5 minuten in een pan met wat olie, de tacokruiden en een scheutje water. Druk een deel van de bonen plat.",
+"Verwarm de wraps kort in een droge koekenpan.",
+"Besmeer de wraps met avocado en verdeel de bonen, sla, tomaat en ui erover. Rol op en serveer."]),
 }
 
 # Lidl picks (prices via boodschaapje.nl in the checkjebon file). Merged into ING picks below.
@@ -773,7 +837,7 @@ UNITS={
 "parmigiano":{"el":7},"kipfilet":{"st":150},"eieren":{"st":60},"ketjap":{"el":18,"tl":6},
 "tomatenpuree":{"el":16},"paprika":{"st":170},"prei":{"st":250},"knolselderij":{"st":700},
 "kokosmelk":{"blik":400,"ml":1},"kerrie":{"tl":3,"el":8},"bloem":{"el":10},"stroop":{"el":20},
-"kidneybonen":{"blik":400},"mais":{"blik":300},"zalmfilet":{"st":125},"broccoli":{"st":500},
+"kidneybonen":{"blik":240},"mais":{"blik":300},"zalmfilet":{"st":125},"broccoli":{"st":500},
 "slavink":{"st":100},"mie":{"st":62},"bouillon":{"st":10},"stokbrood":{"st":300},
 "creme fraiche":{"el":15},"wraps":{"st":40},"rode kool":{"pot":680},"witlof":{"st":125},
 "doperwten":{"pot":350},"drumsticks":{"st":110},"appelmoes":{"el":20},"champignons":{"st":15},
@@ -792,3 +856,10 @@ NOTVEGA=["parmigiano","pesto","kippenbouillon","runderbouillon","tortellini"]
 FISH=["garnalen","gerookte zalm","kabeljauw","kibbeling","tonijn blik","vissticks","witvis","zalmfilet"]
 MEAT=["bacon","biefstuk","braadworst","chorizo","drumsticks","hamblokjes","hamburgers","hamplakjes","hoh gehakt","kalkoenfilet","karbonade","kipfilet","kipgehakt","kippendijen","kipshoarma","rookworst","rundergehakt","runderlappen","slavink","soepballetjes","spekjes","speklappen","varkenshaas"]
 PLANT=["bonen in tomatensaus","groene linzen","kapucijners","kidneybonen","kikkererwten","rode linzen","spliterwten","tempeh","tofu","vegagehakt","witte bonen","zwarte bonen"]
+
+# Tinned pulses: the shops list the weight with liquid, the recipes use drained weight. About 60% is beans (240 g in a 400 g tin).
+DRAINED=["kidneybonen","kikkererwten","zwarte bonen","groene linzen"]
+for _i,_n,_k,_p in ING:
+    if _i in DRAINED:
+        for _s,_v in list(_p.items()):
+            if _v[2]>=300: _p[_s]=(_v[0],_v[1],round(_v[2]*0.6),"uitlekgewicht geschat")

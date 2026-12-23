@@ -401,7 +401,7 @@ UI.update({
 "di_vega_h":_t("Vegetarisch","Vegetarisch","Vegetarian","Végétarien"),
 "di_vega_p":_t("Geen vlees of vis, en geen Parmezaan, want die wordt met dierlijk stremsel gemaakt.","Kein Fleisch oder Fisch, und kein Parmesan, denn der wird mit tierischem Lab gemacht.","No meat or fish, and no Parmesan, because it is made with animal rennet.","Ni viande ni poisson, et pas de parmesan, car il est fait avec de la présure animale."),
 "di_vegan_h":_t("Vegan","Vegan","Vegan","Végan"),
-"di_vegan_p":_t("Ook geen melk, ei of honing.","Auch keine Milch, kein Ei und kein Honig.","No milk, egg or honey either.","Sans lait, œuf ni miel non plus."),
+"di_vegan_p":_t("Ook geen melk, ei of honing. Merken verschillen, dus lees altijd het etiket.","Auch keine Milch, kein Ei und kein Honig. Marken unterscheiden sich, also lies immer das Etikett.","No milk, egg or honey either. Brands differ, so always read the label.","Sans lait, œuf ni miel non plus. Les marques varient : lisez toujours l'étiquette."),
 "di_carb_h":_t("Max. 50 g koolhydraten","Max. 50 g Kohlenhydrate","Up to 50 g carbs","Max. 50 g de glucides"),
 "di_carb_p":_t("Per portie. Wil je nog minder? Neem de helft van de aardappelen, rijst, pasta of het brood.","Pro Portion. Noch weniger? Nimm die Hälfte der Kartoffeln, des Reises, der Nudeln oder des Brots.","Per portion. Want fewer? Take half the potatoes, rice, pasta or bread.","Par portion. Encore moins ? Prenez la moitié des pommes de terre, du riz, des pâtes ou du pain."),
 "di_glu_h":_t("Zonder gluten in het recept","Ohne Gluten im Rezept","No gluten in the recipe","Sans gluten dans la recette"),

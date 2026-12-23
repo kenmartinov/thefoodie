@@ -1698,45 +1698,50 @@
     "r": {
      "n": "AH Terra Kidneybonen",
      "p": 0.49,
-     "g": 400,
-     "u": "https://www.ah.nl/producten/product/wi182914/ah-terra-kidneybonen"
+     "g": 240,
+     "u": "https://www.ah.nl/producten/product/wi182914/ah-terra-kidneybonen",
+     "note": "uitlekgewicht geschat"
     },
     "b": {
      "n": "AH Terra Biologisch kidneybonen",
      "p": 0.99,
-     "g": 360,
-     "u": "https://www.ah.nl/producten/product/wi168814/ah-terra-biologisch-kidneybonen"
+     "g": 216,
+     "u": "https://www.ah.nl/producten/product/wi168814/ah-terra-biologisch-kidneybonen",
+     "note": "uitlekgewicht geschat"
     }
    },
    "jumbo": {
     "r": {
      "n": "Hak Kidney Bonen 380 g",
      "p": 1.35,
-     "g": 380,
-     "u": "https://www.jumbo.com/producten/hak-kidney-bonen-380-g-599247PAK"
+     "g": 228,
+     "u": "https://www.jumbo.com/producten/hak-kidney-bonen-380-g-599247PAK",
+     "note": "uitlekgewicht geschat"
     }
    },
    "lidl": {
     "r": {
      "n": "Kidneybonen",
      "p": 0.62,
-     "g": 390,
-     "u": "https://boodschaapje.nl/product/32717"
+     "g": 234,
+     "u": "https://boodschaapje.nl/product/32717",
+     "note": "uitlekgewicht geschat"
     },
     "b": {
      "n": "Bio kidneybonen",
      "p": 0.94,
-     "g": 400,
+     "g": 240,
      "u": "https://boodschaapje.nl/product/8130803",
-     "note": "gewicht geschat"
+     "note": "uitlekgewicht geschat"
     }
    },
    "aldi": {
     "r": {
      "n": "Rode kidneybonen",
      "p": 0.66,
-     "g": 410,
-     "u": "https://www.aldi.nl/product/rode-kidneybonen-1208996.html"
+     "g": 246,
+     "u": "https://www.aldi.nl/product/rode-kidneybonen-1208996.html",
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -6971,39 +6976,43 @@
     "r": {
      "n": "AH Terra Kikkererwten",
      "p": 0.99,
-     "g": 400,
+     "g": 240,
      "u": "https://www.ah.nl/producten/product/wi167873/ah-terra-kikkererwten",
-     "note": "uitgelekt gewicht geschat"
+     "note": "uitlekgewicht geschat"
     },
     "b": {
      "n": "AH Terra Biologisch kikkererwten",
      "p": 1.39,
-     "g": 350,
-     "u": "https://www.ah.nl/producten/product/wi168813/ah-terra-biologisch-kikkererwten"
+     "g": 210,
+     "u": "https://www.ah.nl/producten/product/wi168813/ah-terra-biologisch-kikkererwten",
+     "note": "uitlekgewicht geschat"
     }
    },
    "jumbo": {
     "r": {
      "n": "Boon Kikkererwt 380 g",
      "p": 1.19,
-     "g": 380,
-     "u": "https://www.jumbo.com/producten/boon-kikkererwt-380-g-560667PAK"
+     "g": 228,
+     "u": "https://www.jumbo.com/producten/boon-kikkererwt-380-g-560667PAK",
+     "note": "uitlekgewicht geschat"
     }
    },
    "lidl": {
     "r": {
      "n": "Kikkererwten",
      "p": 0.62,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/92959"
+     "g": 240,
+     "u": "https://boodschaapje.nl/product/92959",
+     "note": "uitlekgewicht geschat"
     }
    },
    "aldi": {
     "r": {
      "n": "Kikkererwten",
      "p": 0.99,
-     "g": 400,
-     "u": "https://www.aldi.nl/product/kikkererwten-1200258.html"
+     "g": 240,
+     "u": "https://www.aldi.nl/product/kikkererwten-1200258.html",
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -7015,22 +7024,25 @@
     "r": {
      "n": "AH Terra Zwarte bonen",
      "p": 0.99,
-     "g": 400,
-     "u": "https://www.ah.nl/producten/product/wi188265/ah-terra-zwarte-bonen"
+     "g": 240,
+     "u": "https://www.ah.nl/producten/product/wi188265/ah-terra-zwarte-bonen",
+     "note": "uitlekgewicht geschat"
     },
     "b": {
      "n": "AH Terra Biologisch zwarte bonen",
      "p": 2.79,
-     "g": 360,
-     "u": "https://www.ah.nl/producten/product/wi585661/ah-terra-biologisch-zwarte-bonen"
+     "g": 216,
+     "u": "https://www.ah.nl/producten/product/wi585661/ah-terra-biologisch-zwarte-bonen",
+     "note": "uitlekgewicht geschat"
     }
    },
    "jumbo": {
     "r": {
      "n": "HAK Zwarte Bonen 380g",
      "p": 1.49,
-     "g": 380,
-     "u": "https://www.jumbo.com/producten/hak-zwarte-bonen-380g-648351PAK"
+     "g": 228,
+     "u": "https://www.jumbo.com/producten/hak-zwarte-bonen-380g-648351PAK",
+     "note": "uitlekgewicht geschat"
     }
    },
    "lidl": {
@@ -7045,8 +7057,9 @@
     "r": {
      "n": "Zwarte bonen",
      "p": 0.99,
-     "g": 400,
-     "u": "https://www.aldi.nl/product/zwarte-bonen-1200270.html"
+     "g": 240,
+     "u": "https://www.aldi.nl/product/zwarte-bonen-1200270.html",
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -7192,8 +7205,9 @@
     "r": {
      "n": "AH Terra Linzen",
      "p": 1.09,
-     "g": 400,
-     "u": "https://www.ah.nl/producten/product/wi167872/ah-terra-linzen"
+     "g": 240,
+     "u": "https://www.ah.nl/producten/product/wi167872/ah-terra-linzen",
+     "note": "uitlekgewicht geschat"
     }
    },
    "jumbo": {
@@ -7208,17 +7222,18 @@
     "r": {
      "n": "Linzen",
      "p": 0.89,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/178921"
+     "g": 240,
+     "u": "https://boodschaapje.nl/product/178921",
+     "note": "uitlekgewicht geschat"
     }
    },
    "aldi": {
     "r": {
      "n": "Linzen",
      "p": 0.99,
-     "g": 400,
+     "g": 240,
      "u": "https://www.aldi.nl/product/linzen-1200277.html",
-     "note": "soort niet vermeld"
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -9278,7 +9293,7 @@
   {
    "id": "linzencurry",
    "name": "Linzencurry",
-   "blurb": "Vegetarisch, romig en vullend, met rode linzen en spinazie.",
+   "blurb": "Vegan, romig en vullend, met rode linzen en spinazie.",
    "lines": [
     [
      "rode linzen",
@@ -10158,6 +10173,385 @@
     "Bak de spekjes uit in een koekenpan. Snijd de ui in ringen en bak 8 minuten mee tot hij bruin en zacht is.",
     "Laat de kapucijners uitlekken en warm ze op in een pannetje.",
     "Serveer de kapucijners met de spek en ui erover en de aardappelen ernaast. Lekker met een augurk of wat piccalilly."
+   ],
+   "img": null
+  },
+  {
+   "id": "chili-sin-carne",
+   "name": "Chili sin carne",
+   "blurb": "Chili met twee soorten bonen, mais en paprika. Zonder vlees.",
+   "lines": [
+    [
+     "kidneybonen",
+     100
+    ],
+    [
+     "zwarte bonen",
+     60
+    ],
+    [
+     "tomatenblokjes",
+     200
+    ],
+    [
+     "paprika",
+     85
+    ],
+    [
+     "mais",
+     40
+    ],
+    [
+     "uien",
+     50
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "komijn",
+     2
+    ],
+    [
+     "rijst",
+     50
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Kook de rijst volgens de verpakking.",
+    "Snipper de ui, hak de knoflook fijn en snijd de paprika in blokjes. Bak alles 5 minuten in een pan met wat olie.",
+    "Voeg de komijn toe en bak 1 minuut mee.",
+    "Voeg de tomatenblokjes en de uitgelekte bonen en mais toe. Laat 15 minuten zachtjes pruttelen.",
+    "Breng op smaak met zout, peper en eventueel wat chilipoeder. Serveer met de rijst."
+   ],
+   "img": null
+  },
+  {
+   "id": "kikkererwtencurry-met-bloemkool",
+   "name": "Kikkererwtencurry met bloemkool",
+   "blurb": "Milde curry met kokosmelk, bloemkool en kikkererwten.",
+   "lines": [
+    [
+     "kikkererwten",
+     120
+    ],
+    [
+     "bloemkool",
+     150
+    ],
+    [
+     "kokosmelk",
+     75
+    ],
+    [
+     "tomatenblokjes",
+     100
+    ],
+    [
+     "uien",
+     50
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "kerrie",
+     3
+    ],
+    [
+     "rijst",
+     50
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Kook de rijst volgens de verpakking.",
+    "Snijd de bloemkool in kleine roosjes. Snipper de ui en hak de knoflook fijn.",
+    "Fruit de ui en knoflook 3 minuten in wat olie. Voeg de kerrie toe en bak 1 minuut mee.",
+    "Voeg de bloemkool, de tomatenblokjes, de kokosmelk en een scheut water toe. Laat 12 minuten met de deksel op de pan koken.",
+    "Roer de uitgelekte kikkererwten erdoor en warm 3 minuten mee. Breng op smaak met zout en serveer met de rijst."
+   ],
+   "img": null
+  },
+  {
+   "id": "tofu-uit-de-wok-met-broccoli",
+   "name": "Tofu uit de wok met broccoli",
+   "blurb": "Krokante tofu met broccoli en paprika, en een kleine portie rijst.",
+   "lines": [
+    [
+     "tofu",
+     125
+    ],
+    [
+     "broccoli",
+     200
+    ],
+    [
+     "paprika",
+     85
+    ],
+    [
+     "sojasaus",
+     15
+    ],
+    [
+     "gember",
+     5
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "zonnebloemolie",
+     10
+    ],
+    [
+     "zilvervliesrijst",
+     40
+    ]
+   ],
+   "min": 25,
+   "steps": [
+    "Kook de rijst volgens de verpakking.",
+    "Dep de tofu droog en snijd hem in blokjes. Snijd de broccoli in kleine roosjes en de paprika in reepjes.",
+    "Bak de tofu in de helft van de olie in 8 minuten rondom krokant. Haal hem uit de wok.",
+    "Roerbak de broccoli en paprika 5 minuten in de rest van de olie. Voeg de fijngehakte knoflook en geraspte gember toe en bak 1 minuut mee.",
+    "Doe de tofu en de sojasaus erbij, schep om en serveer met de rijst."
+   ],
+   "img": null
+  },
+  {
+   "id": "spaghetti-met-linzensaus",
+   "name": "Spaghetti met linzensaus",
+   "blurb": "Bolognese met linzen in plaats van gehakt.",
+   "lines": [
+    [
+     "spaghetti",
+     90
+    ],
+    [
+     "groene linzen",
+     100
+    ],
+    [
+     "tomatenblokjes",
+     200
+    ],
+    [
+     "winterpeen",
+     50
+    ],
+    [
+     "bleekselderij",
+     40
+    ],
+    [
+     "uien",
+     50
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "italiaanse kruiden",
+     1
+    ],
+    [
+     "olijfolie",
+     8
+    ]
+   ],
+   "min": 35,
+   "steps": [
+    "Snipper de ui en hak de knoflook fijn. Snijd de peen en bleekselderij in heel kleine blokjes.",
+    "Bak de ui, peen en bleekselderij 8 minuten zacht in de olie. Voeg de knoflook toe en bak 1 minuut mee.",
+    "Voeg de tomatenblokjes en Italiaanse kruiden toe en laat 15 minuten zachtjes pruttelen.",
+    "Kook intussen de spaghetti volgens de verpakking.",
+    "Roer de uitgelekte linzen door de saus en warm 3 minuten mee. Breng op smaak met zout en peper en schep over de spaghetti."
+   ],
+   "img": null
+  },
+  {
+   "id": "boerenkoolstamppot-met-tempeh",
+   "name": "Boerenkoolstamppot met tempeh",
+   "blurb": "Stamppot zonder worst, met gebakken tempeh, ui en mosterd.",
+   "lines": [
+    [
+     "aardappelen",
+     250
+    ],
+    [
+     "boerenkool",
+     150
+    ],
+    [
+     "tempeh",
+     90
+    ],
+    [
+     "uien",
+     50
+    ],
+    [
+     "mosterd",
+     10
+    ],
+    [
+     "olijfolie",
+     15
+    ]
+   ],
+   "min": 35,
+   "steps": [
+    "Schil de aardappelen en snijd ze in stukken. Doe ze in een pan met water en leg de boerenkool erop. Kook alles in 20 minuten gaar.",
+    "Snijd de tempeh in blokjes en de ui in ringen.",
+    "Bak de tempeh en ui in de helft van de olie in 8 minuten bruin. Bestrooi met zout en peper.",
+    "Giet de aardappelen en boerenkool af en bewaar een kopje kookvocht.",
+    "Stamp met de rest van de olie, de mosterd en een scheut kookvocht. Schep de tempeh en ui erop."
+   ],
+   "img": null
+  },
+  {
+   "id": "couscous-met-geroosterde-groente",
+   "name": "Couscous met geroosterde groente",
+   "blurb": "Groente uit de oven met kikkererwten, citroen en komijn.",
+   "lines": [
+    [
+     "couscous",
+     60
+    ],
+    [
+     "kikkererwten",
+     100
+    ],
+    [
+     "courgette",
+     150
+    ],
+    [
+     "paprika",
+     85
+    ],
+    [
+     "rode ui",
+     50
+    ],
+    [
+     "olijfolie",
+     12
+    ],
+    [
+     "citroen",
+     15
+    ],
+    [
+     "komijn",
+     2
+    ]
+   ],
+   "min": 35,
+   "steps": [
+    "Verwarm de oven voor op 200 graden.",
+    "Snijd de courgette en paprika in stukken en de rode ui in parten. Meng op een bakplaat met de uitgelekte kikkererwten, de olie, de komijn, zout en peper.",
+    "Rooster alles 25 minuten in de oven en schep halverwege om.",
+    "Bereid de couscous volgens de verpakking en roer los met een vork.",
+    "Schep de groente door de couscous en besprenkel met citroensap."
+   ],
+   "img": null
+  },
+  {
+   "id": "erwtensoep-zonder-vlees",
+   "name": "Erwtensoep zonder vlees",
+   "blurb": "Dikke snert met veel groente, zonder worst en spek.",
+   "lines": [
+    [
+     "spliterwten",
+     70
+    ],
+    [
+     "knolselderij",
+     100
+    ],
+    [
+     "winterpeen",
+     75
+    ],
+    [
+     "prei",
+     75
+    ],
+    [
+     "uien",
+     25
+    ],
+    [
+     "bouillon",
+     5
+    ]
+   ],
+   "min": 75,
+   "steps": [
+    "Spoel de spliterwten af. Breng ze met 500 ml water per persoon en het bouillonblokje aan de kook. Schep het schuim eraf.",
+    "Snijd de knolselderij en peen in blokjes, de prei in ringen en snipper de ui.",
+    "Laat de erwten 30 minuten zachtjes koken en roer af en toe.",
+    "Voeg alle groente toe en kook nog 30 minuten, tot de soep dik is en de erwten uit elkaar vallen.",
+    "Breng op smaak met zout en peper. Te dik? Doe er een scheut water bij."
+   ],
+   "img": null
+  },
+  {
+   "id": "wraps-met-zwarte-bonen-en-avocado",
+   "name": "Wraps met zwarte bonen en avocado",
+   "blurb": "Gekruide bonen, avocado en frisse groente in een wrap.",
+   "lines": [
+    [
+     "wraps",
+     80
+    ],
+    [
+     "zwarte bonen",
+     100
+    ],
+    [
+     "avocado",
+     60
+    ],
+    [
+     "tomaten",
+     100
+    ],
+    [
+     "ijsbergsla",
+     40
+    ],
+    [
+     "mais",
+     30
+    ],
+    [
+     "rode ui",
+     25
+    ],
+    [
+     "limoen",
+     10
+    ],
+    [
+     "tacokruiden",
+     3
+    ]
+   ],
+   "min": 20,
+   "steps": [
+    "Snijd de tomaten in blokjes en de rode ui in dunne ringen. Prak de avocado met het limoensap, zout en peper.",
+    "Verwarm de uitgelekte bonen en mais 5 minuten in een pan met wat olie, de tacokruiden en een scheutje water. Druk een deel van de bonen plat.",
+    "Verwarm de wraps kort in een droge koekenpan.",
+    "Besmeer de wraps met avocado en verdeel de bonen, sla, tomaat en ui erover. Rol op en serveer."
    ],
    "img": null
   }

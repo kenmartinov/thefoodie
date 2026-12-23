@@ -512,7 +512,7 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 <h1>{{h1}}</h1>
 <p class="sub">{{hero_p}} <b>{{prices_of}}.</b></p>
 <label class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="{{search_ph}}" aria-label="{{search_ph}}" autocomplete="off"></label>
-<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button></div>
+<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button></div>
 <div class="pp"><label for="pers">{{persons_label}}</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
 </div>
@@ -764,7 +764,7 @@ let qf=new Set(),sortBy='veg',query='',tipI=0;
 const words=x=>(x.name+' '+x.lines.map(([id])=>D.ing[id].name).join(' ')).toLowerCase();
 function pick(){
   const terms=query.toLowerCase().split(/[,\s]+/).filter(w=>w.length>=3);
-  let a=D.dinners.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
+  let a=D.dinners.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
   const by={veg:(a,b)=>vegG(b)-vegG(a)||bioBest(a).cost-bioBest(b).cost,bio:(a,b)=>bioBest(b).share-bioBest(a).share||bioBest(a).cost-bioBest(b).cost,price:(a,b)=>bioBest(a).cost-bioBest(b).cost,time:(a,b)=>(a.min||999)-(b.min||999)};
   return a.sort((p,q)=>(p.img?0:1)-(q.img?0:1)||by[sortBy](p,q));
 }
@@ -888,7 +888,7 @@ function logWeek(ws){
   const bio=ws.reduce((a,x)=>a+wc(x).share,0)/ws.length,veg=ws.reduce((a,x)=>a+vegG(x),0)/ws.length;
   if(bio>=0.75&&S.bioW!==k){S.bioW=k;S.bioN=(S.bioN||0)+1;ch=true}
   if(veg>=250&&S.vegW!==k){S.vegW=k;S.vegN=(S.vegN||0)+1;ch=true}
-  if(ws.length>=5&&ws.every(noMeat)&&S.vegaW!==k){S.vegaW=k;S.vegaN=(S.vegaN||0)+1;ch=true}
+  if(ws.length>=5&&ws.every(isVega)&&S.vegaW!==k){S.vegaW=k;S.vegaN=(S.vegaN||0)+1;ch=true}
   if(ch)save();
 }
 function cooked(x){const S=st.stats,c=S.cook[x.id]||[0,''];if(c[1]===today())return false;S.cook[x.id]=[c[0]+1,today()];save();return true}
@@ -1021,13 +1021,13 @@ async function showShared(id){
   showDish(x);
 }
 /* diets page: every group uses the same rules as the filters on the home page */
-const DIETS=[['vega',isVega,()=>qf.add('vega')],['vegan',isVegan,null],['carb',lowCarb,()=>qf.add('carb')],['glu',x=>!algOf(x).includes('gluten'),()=>addNo('gluten')],['milk',x=>!algOf(x).includes('melk'),()=>addNo('melk')]];
+const DIETS=[['vega',isVega,()=>qf.add('vega')],['vegan',isVegan,()=>qf.add('vegan')],['carb',lowCarb,()=>qf.add('carb')],['glu',x=>!algOf(x).includes('gluten'),()=>addNo('gluten')],['milk',x=>!algOf(x).includes('melk'),()=>addNo('melk')]];
 const addNo=a=>{if(!st.no.includes(a))st.no=[...st.no,a];save()};
 let diSort='c';
 function diets(){
   const no=document.getElementById('di-no');no.hidden=!st.no.length;no.textContent=st.no.length?tr('di_no',{list:st.no.map(a=>T['alg_'+a]).join(', ')}):'';
   document.getElementById('di-cards').innerHTML=DIETS.map(([k,f,go])=>{const a=D.dinners.filter(ok).filter(f),show=a.slice(0,4);
-    return `<section class="diet"><h2>${T['di_'+k+'_h']}</h2><span class="n">${tr(a.length===1?'di_n1':'di_n',{n:a.length})}</span><p>${T['di_'+k+'_p']}</p><ul>${show.map(x=>`<li><a href="#${x.id}">${img(x,'')}<span>${esc(x.name)}</span></a></li>`).join('')}</ul>${go&&a.length>show.length?`<button class="btn o" data-d="${k}">${tr('di_all',{n:a.length})}</button>`:''}</section>`}).join('');
+    return `<section class="diet"><h2>${T['di_'+k+'_h']}</h2><span class="n">${tr(a.length===1?'di_n1':'di_n',{n:a.length})}</span><p>${T['di_'+k+'_p']}</p><ul>${show.map(x=>`<li><a href="#${x.id}">${img(x,'')}<span>${esc(x.name)}</span></a></li>`).join('')}</ul>${a.length>show.length?`<button class="btn o" data-d="${k}">${tr('di_all',{n:a.length})}</button>`:''}</section>`}).join('');
   for(const b of document.querySelectorAll('#di-sort button'))b.setAttribute('aria-pressed',b.dataset.k===diSort);
   const g=v=>`${v} g`,rows=D.dinners.filter(ok).map(x=>[x,macOf(x)]).sort((a,b)=>a[1].miss-b[1].miss||(diSort==='b'?b[1].b-a[1].b:a[1][diSort]-b[1][diSort]));
   document.getElementById('di-rows').innerHTML=rows.map(([x,m])=>`<tr><td><a href="#${x.id}">${esc(x.name)}</a></td>${m.miss?`<td class="num" colspan="3">${T.di_unknown}</td>`:`<td class="num">${g(m.c)}</td><td class="num">${g(m.s)}</td><td class="num">${g(m.b)}</td>`}</tr>`).join('');
