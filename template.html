@@ -541,14 +541,14 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 .seg2 button{cursor:pointer}
 @media(max-width:600px){#di-sort{grid-template-columns:1fr}.dnum th,.dnum td{padding-inline:4px}.dnum td.num{font-size:15px}.dnum td:first-child{font-size:15px}}
 /* day planner */
-#day{--dyb:#D9A441;--dyl:light-dark(#2D5B8A,#7fb0e0);--dyd:light-dark(#2F5D3A,#6fb884);--dys:light-dark(#B4462F,#e58a73);--trk:light-dark(#ECE5D3,#2d382f)}
+#day,#week{--dyb:#D9A441;--dyl:light-dark(#2D5B8A,#7fb0e0);--dyd:light-dark(#2F5D3A,#6fb884);--dys:light-dark(#B4462F,#e58a73);--trk:light-dark(#ECE5D3,#2d382f)}
 .dy-top{display:flex;gap:18px 40px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:20px}.dy-top>div:first-child{flex:1 1 420px}.dy-top .lead{margin:10px 0 0;max-width:38em}
-#day button,#day select{border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}#day button:hover{border-color:var(--mustard)}
+#day button,#day select,#dy-dlg button{border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}#day button:hover,#dy-dlg button:hover{border-color:var(--mustard)}
 #day .btn{background:var(--kale);color:#fff;border-color:var(--kale)}#day .btn.o{background:transparent;color:var(--leaf);border-color:var(--leaf)}
 .dy-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}.dy-days button{padding:8px 2px;line-height:1.25;min-height:64px}.dy-days b{display:block}.dy-days small{font-size:14px;color:var(--soft)}
 #day .dy-days [aria-pressed=true]{background:var(--card) var(--oval) center/calc(100% - 6px) calc(100% - 6px) no-repeat;border-color:var(--mustard)}
 .dy-set{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding:18px 0 6px;font-size:16px}.dy-set label,.dy-step{display:flex;align-items:center;gap:8px}.dy-step button{width:44px;padding:0;font-size:20px}.dy-step output{min-width:5.4em;text-align:center;font-weight:700}
-#day [hidden]{display:none!important}#dy-few{margin:4px 0 12px}
+#day [hidden]{display:none!important}#dy-few{margin:4px 0 12px}#day .chip[aria-pressed=true]{background:var(--card) var(--oval) center/calc(100% - 4px) calc(100% - 4px) no-repeat;font-weight:700}#day .chip{border-radius:6px;padding:0 16px}
 .dy-main{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(320px,1fr);gap:26px;align-items:start;margin-bottom:34px}
 .dy-meal{background:var(--card) var(--grain);border:1px solid var(--line);border-radius:4px;box-shadow:var(--shadow);display:grid;grid-template-columns:150px minmax(0,1fr);margin-bottom:16px;overflow:hidden}.dy-meal.sn{grid-template-columns:minmax(0,1fr)}
 .dy-pic{width:100%;height:100%;min-height:150px;object-fit:cover;background:light-dark(#EFE6D2,#222c24)}.dy-pic.ph{display:grid;place-content:center;justify-items:center;gap:6px}.dy-pic.ph .plate{width:84px}
@@ -566,9 +566,16 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 .dy-sum .meta{margin:12px 0 0;font-size:15px}.dy-tip{display:flex;gap:10px;align-items:center;background:var(--mustard-bg);border-radius:4px;padding:10px 12px;margin-top:14px}.dy-tip span{flex:1}
 .dy-tot{flex-wrap:wrap;display:flex;align-items:end;justify-content:space-between;gap:10px;border-top:1.5px dashed var(--line);margin-top:16px;padding-top:12px}.dy-tot b{display:block;font-size:30px;line-height:1.15;color:var(--leaf);white-space:nowrap}.dy-tot small{font-size:15px;color:var(--soft)}.dy-tot>small{text-align:right;white-space:nowrap;margin-left:auto}
 .dy-w .btn{margin-top:12px}.dy-lh{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}.dy-lh h2{margin:0;font-size:24px}#day .seg [aria-pressed=true]{background:var(--oval) center/calc(100% + 4px) calc(100% + 6px) no-repeat;font-weight:700}#day .seg button{border:0}#dy-tot{margin:12px 0 4px}#dy-tot b{font-size:20px}
+.dy-eats{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:16px;font-size:16px}.dy-eats span{display:flex;flex-wrap:wrap;gap:8px}.dy-eats .chip::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;border:1.5px solid var(--c);margin-right:8px;vertical-align:-1px}.dy-eats .chip[aria-pressed=true]::before{background:var(--c)}.dy-eatp{margin:8px 0 0}
+#week .wgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
+.wday .b{padding:14px 16px 16px}.wday h3{margin:0;font-size:20px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}.wday h3 a{color:inherit;text-decoration:none}.wday h3 a:hover{text-decoration:underline}.wday h3 small{font:400 15px Atkinson,system-ui,sans-serif;color:var(--soft);white-space:nowrap}
+.wday ul{list-style:none;margin:0;padding:0;flex:1}.wday li{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:center;border-top:1px solid var(--line);padding:7px 0;min-height:66px}
+.wcard.wday li img,.wcard.wday li .ph{width:52px;height:52px;aspect-ratio:1/1;border-radius:4px;object-fit:cover;min-height:0;padding:0}.wday li .ph small{display:none}.wday li .ph .plate{width:36px;height:36px;min-width:0}.wday li .no{width:52px;height:52px;border:1.5px dashed var(--line);border-radius:4px}
+.wday li em{display:block;font-style:normal;font-size:14px;line-height:28px;color:var(--soft)}.wday li em::before{content:"";display:inline-block;width:9px;height:9px;border-radius:2px;background:var(--c);margin-right:6px}.wday li a{font-weight:700;font-size:16px;line-height:1.3;color:inherit;text-decoration:none;display:block;hyphens:auto;overflow-wrap:break-word}.wday li a:hover{text-decoration:underline}
+.wday li>span:last-child{position:absolute;top:1px;right:-8px;display:flex}.wday .ib{width:42px;min-height:40px;height:40px;padding:0;border:0;background:none;color:var(--soft);font-size:18px;cursor:pointer}.wday .ib:hover{color:var(--ink)}.wday .wf{margin:0;font-size:15px;color:var(--soft);padding-right:20px}.wday .wf b{color:var(--leaf);font-size:18px}
 .dy-note{margin-top:22px;font-size:15px;max-width:60em}
 #dy-dlg{width:min(620px,calc(100vw - 24px));max-width:none;max-height:84vh;padding:0;border-radius:6px;background:var(--card)}.dy-dh{position:sticky;top:0;background:var(--card);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;border-bottom:1px solid var(--line)}.dy-dh h2{margin:0;font-size:23px}
-#day #dy-opts button{display:grid;grid-template-columns:1fr auto;gap:0 14px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 18px;line-height:1.35}#day #dy-opts button:hover{background:var(--leaf-bg)}#dy-opts small{grid-column:1/3;color:var(--soft);font-size:15px}#dy-opts b{color:var(--leaf)}#dy-opts p{padding:14px 18px;margin:0}
+#dy-dlg #dy-opts button{display:grid;grid-template-columns:1fr auto;gap:0 14px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 18px;line-height:1.35}#dy-dlg #dy-opts button:hover{background:var(--leaf-bg)}#dy-opts small{grid-column:1/3;color:var(--soft);font-size:15px}#dy-opts b{color:var(--leaf)}#dy-opts p{padding:14px 18px;margin:0}
 @media(max-width:960px){.dy-main{grid-template-columns:minmax(0,1fr)}.dy-sum{position:static;order:-1}}
 @media(max-width:600px){.dy-top .btn{width:100%}.dy-days{gap:5px}.dy-days button{min-height:58px;font-size:15px}.dy-days small{font-size:13px}.dy-set{gap:10px 16px}.dy-step{flex-basis:100%}.dy-meal{grid-template-columns:minmax(0,1fr)}.dy-pic{height:150px;min-height:0}.dy-pic.ph{display:none}.dy-b{padding:8px 14px 12px}.dy-act{gap:6px}.dy-act button{padding:0 8px}.dy-sum{padding:18px 16px}.wbask.dy-w{background-image:linear-gradient(90deg,transparent 34px,rgba(180,70,47,.45) 34px 36px,transparent 36px)}}
 </style>
@@ -615,12 +622,13 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 <section class="band week" id="week"><div class="wrap">
 <div class="headrow"><div><p class="eyebrow">{{week_eyebrow}}</p><h2>{{week_h}}</h2><p class="lead" style="margin:0">{{week_p}}</p></div>
 <div class="row"><label class="meta" for="wshop">{{week_shop}}</label><select class="inp wsel" id="wshop"></select><button class="btn" id="wauto" type="button">{{week_auto}}</button><button class="btn o" id="wclear" type="button">{{week_clear}}</button></div></div>
+<div class="dy-eats" role="group" aria-label="{{dy_eats}}"><b>{{dy_eats}}</b><span data-eats></span></div>
+<p class="meta dy-eatp">{{dy_eats_p}} <a href="#mijn-dag">{{dy_goal}}: <span id="wgoal"></span> kcal</a></p>
 <div class="wgrid" id="wgrid"></div>
 <div class="tots" id="wtots"></div>
 <div id="wtips" class="wtips"></div>
 <details class="wbask" id="wbask"><summary>{{w_list_h}}</summary><div id="wlist"></div></details>
 <p class="meta" id="wmsg" aria-live="polite"></p>
-<p><a href="#mijn-dag">{{dy_tease_h}}</a></p>
 </div></section>
 
 <section class="band"><div class="wrap two">
@@ -748,19 +756,21 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 </div></main>
 
 <main id="day" class="band"><div class="wrap">
-<div class="dy-top"><div><h1>{{dy_h}}</h1><p class="lead">{{dy_lead}}</p></div><div class="row"><button class="btn" id="dy-make" type="button">{{dy_make}}</button><button class="btn o" id="dy-week" type="button">{{dy_week}}</button></div></div>
+<div class="dy-top"><div><h1>{{dy_h}}</h1><p class="lead">{{dy_lead}}</p></div><div class="row"><button class="btn" id="dy-make" type="button">{{dy_make}}</button><a class="btn o" href="#week">{{dy_week}}</a></div></div>
 <div class="dy-days" id="dy-days"></div>
 <div class="dy-set"><div class="dy-step"><b>{{dy_goal}}</b><button type="button" id="dy-less" aria-label="{{dy_less}}">−</button><output id="dy-goal"></output><button type="button" id="dy-more" aria-label="{{dy_more}}">+</button></div>
 <label for="dy-pers"><b>{{f_people}}</b><select id="dy-pers"></select></label>
 <label for="dy-diet"><b>{{dy_eat}}</b><select id="dy-diet"><option value="">{{dy_all}}</option><option value="vega">{{di_vega_h}}</option><option value="vegan">{{di_vegan_h}}</option></select></label>
 <label for="dy-shop"><b>{{week_shop}}</b><select id="dy-shop"></select></label></div>
+<div class="dy-eats" role="group" aria-label="{{dy_eats}}"><b>{{dy_eats}}</b><span data-eats></span></div>
+<p class="meta dy-eatp">{{dy_eats_p}}</p>
 <p class="meta" id="dy-few" aria-live="polite"></p>
 <div class="dy-main"><div id="dy-meals"></div><aside class="dy-sum" id="dy-sum"></aside></div>
 <section class="wbask dy-w"><div class="dy-lh"><h2>{{dy_shop_h}}</h2><div class="seg" id="dy-range"><button type="button" data-r="day">{{dy_day}}</button><button type="button" data-r="week">{{dy_7}}</button></div></div><p id="dy-tot"></p><details class="dy-how"><summary>{{w_list_h}}</summary><div id="dy-list"></div><p class="meta">{{w_list_note}}</p></details><button class="btn" type="button" id="dy-copy">{{w_list}}</button> <span class="meta" id="dy-msg" aria-live="polite"></span></section>
 <p class="meta dy-note">{{dy_note}}</p>
 </div>
-<dialog id="dy-dlg" aria-labelledby="dy-dt"><div class="dy-dh"><h2 id="dy-dt"></h2><button type="button" id="dy-close">{{dy_close}}</button></div><div id="dy-opts"></div></dialog>
 </main>
+<dialog id="dy-dlg" aria-labelledby="dy-dt"><div class="dy-dh"><h2 id="dy-dt"></h2><button type="button" id="dy-close">{{dy_close}}</button></div><div id="dy-opts"></div></dialog>
 
 <main id="priv" class="band"><div class="wrap prose">
 <a class="back" href="#gerechten">{{back}}</a>
@@ -801,15 +811,16 @@ const frac=n=>{const w=Math.floor(n),r=n-w,f=r<0.125?'':r<0.375?'¼':r<0.625?'½
 function natural(id,g){const u=U[id]||{};for(const k of ['st','teen','blik','pot','bos']){if(!u[k])continue;const n=g/u[k];if(n>=0.2&&n<=60){const q=Math.round(n*4)/4||0.25;return '≈ '+frac(q)+' '+ulab(k,q)}}return ''}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
-let st={goal:0,dshop:'',dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,week:[],wshop:'mix',wstock:true,name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0}};
-try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.goal>=1400&&s.goal<=3000)st.goal=+s.goal;if(typeof s.dshop==='string')st.dshop=s.dshop;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))st.week=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.wstock===false)st.wstock=false;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
+let oldWeek=[];
+let st={goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',wstock:true,name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0}};
+try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.goal>=1400&&s.goal<=3000)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(s.wstock===false)st.wstock=false;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
 const ALG=['gluten','melk','ei','vis','schaaldieren','pinda','noten','sesam','soja','selderij','mosterd'];
 const algOf=x=>[...new Set([...x.lines.flatMap(([id])=>D.ing[id].al||[]),...(x.al||[])])];
 const ok=x=>!st.no.some(a=>algOf(x).includes(a));
 const isFav=x=>st.fav.includes(x.id);
 const toggleFav=x=>{st.fav=isFav(x)?st.fav.filter(i=>i!==x.id):[...st.fav,x.id];save()};
 let SBc=null,SBu=null,pushT=0;
-const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({goal:st.goal,dshop:st.dshop,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,week:st.week,wshop:st.wshop,wstock:st.wstock,name:st.name,stats:st.stats}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
+const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({goal:st.goal,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,wshop:st.wshop,wstock:st.wstock,name:st.name,stats:st.stats}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
 
 /* cost model: per line, regular and organic cost for one portion at one shop */
 function lines(dish,shop){
@@ -893,7 +904,7 @@ function drops(){
   const r=D.drop||{list:[]},n=st.pers,list=(r.list||[]).map(d=>[d,byId(d.id)]).filter(([d,x])=>x);
   document.getElementById('goedkoper').classList.toggle('one',!list.length);
   document.getElementById('droplead').textContent=!r.prev?tr('drop_wait',{date:r.next_txt}):list.length?tr('drop_p',{date:r.prev_txt}):tr('drop_none',{date:r.next_txt});
-  document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${Math.round((1-d.now/d.was)*100)}%</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span>${gapLine(d)}</div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${st.week.includes(x.id)}">${st.week.includes(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
+  document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${Math.round((1-d.now/d.was)*100)}%</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span>${gapLine(d)}</div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${weekHas(x.id)}">${weekHas(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
 }
 function ticker(){
   const a=[...D.dinners].filter(x=>bioBest(x).share>=0.9).sort((a,b)=>bioBest(a).cost-bioBest(b).cost).slice(0,10);
@@ -922,28 +933,30 @@ function basket(ids,shop=st.wshop){
 const DROP=Object.fromEntries(((D.drop||{}).list||[]).map(d=>[d.id,Math.max(0,(d.was||0)-(d.now||0))]));
 const dropB=x=>2*(DROP[x.id]||0)*st.pers;
 const wscore=x=>wc(x).cost*st.pers-vegG(x)/250*st.pers-dropB(x);
-/* make me a week: 5 dinners, varied protein, each next pick the one that adds least to the checkout (so open packs get used up) */
+/* make me a week: 7 dinners first, varied protein, each next pick the one that adds least to the checkout (so open packs get used up);
+   then the other meals of each day are filled in around the dinner, up to the daily goal. Kept and eaten meals stay. */
+const wHist={};
 function autoWeek(){
-  const c=D.dinners.filter(ok).sort((a,b)=>wscore(a)-wscore(b)).slice(0,30);
-  const w=[],cnt={};
-  for(const pass of [2,9]){while(w.length<5){const now=basket(w).tot;let best=null,bs=1e9;
-    for(const x of c){const p=protOf(x)||'none';if(w.includes(x.id)||(cnt[p]||0)>=pass)continue;const s=basket([...w,x.id]).tot-now-vegG(x)/250*st.pers-dropB(x);if(s<bs){bs=s;best=x}}
-    if(!best)break;w.push(best.id);const p=protOf(best)||'none';cnt[p]=(cnt[p]||0)+1}}
-  st.week=w;save();week();
-}
-function swap(i){
-  const cur=byId(st.week[i]),rest=st.week.filter((_,j)=>j!==i),now=basket(rest).tot;
-  const c=D.dinners.filter(ok).filter(x=>!st.week.includes(x.id)).map(x=>[x,basket([...rest,x.id]).tot-now-vegG(x)/250*st.pers-dropB(x)]).sort((a,b)=>a[1]-b[1]).map(a=>a[0]);
-  const same=c.filter(x=>protOf(x)!==protOf(cur));const pool=(same.length?same:c).slice(0,6);const nx=pool[(st.swapN=(st.swapN||0)+1)%(pool.length||1)];
-  if(nx){st.week[i]=nx.id;save();week()}
+  dyInit();const days=st.dy.days,stay=d=>d.d&&(d.lock.d||d.ate.d);
+  for(const d of days){const m=!stay(d)&&dyBy.get(d.d);if(m)wHist[m.base]=(wHist[m.base]||0)+1}
+  const sc=x=>(wHist[x.id]||0)*2.5*st.pers-vegG(x)/250*st.pers-dropB(x);
+  const c=D.dinners.filter(x=>dyOf('d').some(m=>m.id===x.id)).sort((a,b)=>wc(a).cost*st.pers+sc(a)-wc(b).cost*st.pers-sc(b)).slice(0,30);
+  const w=days.filter(stay).map(d=>dyBy.get(d.d).base),cnt={},np=x=>{const p=protOf(x)||'none';cnt[p]=(cnt[p]||0)+1};w.map(byId).forEach(np);
+  const open=days.filter(d=>dyOn(d,'d')&&!stay(d)),add=[];
+  for(const pass of [3,9]){while(add.length<open.length){const now=basket(w).tot;let best=null,bs=1e9;
+    for(const x of c){if(w.includes(x.id)||(cnt[protOf(x)||'none']||0)>=pass)continue;const s=basket([...w,x.id]).tot-now+sc(x);if(s<bs){bs=s;best=x}}
+    if(!best)break;w.push(best.id);add.push(best.id);np(best)}}
+  open.forEach((d,i)=>{if(add[i])d.d=add[i]});
+  days.forEach((d,i)=>{const m=dyBy.get(d.d);dyMake(i,true,m&&m.base)});
+  save();week();drops();
 }
 /* leftover tips: a dinner not in the week that uses what is left of an opened pack */
 const NOTIP=new Set(['boter','knoflook','melk','uien','tomatenpuree']);
 function wtips(B){
-  if(st.week.length>=7)return [];
+  if(!st.dy.days.some(d=>dyOn(d,'d')&&!d.d))return [];
   const out=[],seen=new Set();
   for(const e of B.items.filter(e=>!e.stock&&!NOTIP.has(e.id)&&e.left>=e.pr.g*0.25&&e.leftV>=0.4).sort((a,b)=>b.leftV-a.leftV)){
-    const x=D.dinners.filter(ok).filter(x=>!st.week.includes(x.id)&&!seen.has(x.id)&&x.lines.some(([id])=>id===e.id)).sort((a,b)=>wscore(a)-wscore(b))[0];
+    const x=D.dinners.filter(x=>ok(x)&&dyDiet(x)&&!weekHas(x.id)&&!seen.has(x.id)&&x.lines.some(([id])=>id===e.id)).sort((a,b)=>wscore(a)-wscore(b))[0];
     if(!x)continue;seen.add(x.id);out.push({e,x});if(out.length>=3)break}
   return out;
 }
@@ -958,20 +971,30 @@ function shopHtml(B){
     +(st0.length?`<div class="wshop"><h4><span>${T.w_stock_h}</span><span>${st.wstock?'':eur(B.stock)}</span></h4><p class="meta" style="margin:0 0 4px">${T.w_stock_p}</p>${st0.map(row).join('')}</div>`:'');
 }
 function week(){
-  const n=st.pers,ws=st.week.map(byId).filter(Boolean),days=T.days.split('|');
+  dyInit();const n=st.pers,days=T.days.split('|'),plan=st.dy.days.filter(isPlan),ws=plan.flatMap(dyList);
   const sel=document.getElementById('wshop');sel.innerHTML=`<option value="mix">${T.week_mix}</option>`+SK.map(k=>`<option value="${k}"${st.wshop===k?' selected':''}>${SH[k]}</option>`).join('');
-  document.getElementById('wgrid').innerHTML=ws.length?ws.map((x,i)=>{const v=vegG(x),c=wc(x);return `<div class="wcard">${img(x,'')}<div class="b"><span class="d">${days[i%7]}</span><a class="n" href="#${x.id}">${esc(x.name)}</a><div class="vg"><span>${v} g ${T.veg_word.toLowerCase()}</span><span>≈ ${kcalOf(x)} kcal</span></div><div class="vbar"><i class="${v<200?'lo':''}" style="width:${Math.min(100,v/2.5)}%"></i></div><div class="row"><span><b>${eur(c.cost*n)}</b> <span class="meta">${tr('for_n',{n})} · ${SHORT[c.shop]}${c.share>0.004?' · '+Math.round(c.share*100)+'% '+T.bio:''}</span>${DROP[x.id]?` <span class="pill g">${T.w_cheaper}</span>`:''}</span><span class="row" style="gap:6px"><button class="small" data-w="swap" data-i="${i}">${T.week_swap}</button><button class="small" data-w="rm" data-i="${i}" aria-label="${tr('week_rm',{name:esc(x.name)})}">✕</button></span></div></div></div>`}).join(''):`<p class="meta">${T.week_empty}</p>`;
+  eatUI();
+  document.getElementById('wgrid').innerHTML=plan.length?st.dy.days.map((d,i)=>{
+    const a=dyList(d),z=dySum(a),open=`data-w="open" data-i="${i}"`;
+    const btn=(w,t,txt,lab)=>`<button type="button" class="ib" data-w="${w}" data-i="${i}" data-t="${t}" aria-label="${lab}" title="${lab}">${txt}</button>`;
+    const li=[...DYT,'s'].filter(t=>st.dy.eat.includes(t)).map(t=>{
+      const ms=(t==='s'?d.s:[d[t]]).map(q=>dyBy.get(q)).filter(Boolean),m=ms[0],k=`<em>${T['dy_'+t]}</em>`,row=`<li style="--c:var(--dy${t})">`;
+      if(!m)return `${row}<i class="no"></i><span>${k}<span class="meta">${d.off[t]?T.dy_skip:T.dy_open}</span></span><span>${btn('pick',t,'+',tr('dy_choose',{x:T['dy_'+t]}))}</span></li>`;
+      const nm=ms.map(q=>esc(q.name)+(q.big?` (${dySize(q)})`:'')).join(', ');
+      return `${row}${img(m,'')}<span>${k}<a ${t==='d'?`href="#${m.base}"`:`href="#mijn-dag" ${open}`}>${nm}</a></span><span>${t==='s'?'':btn('swap',t,'↻',`${T.week_swap}: ${esc(m.name)}`)}${btn('rm',t,'✕',tr('week_rm',{name:esc(m.name)}))}</span></li>`}).join('');
+    const drop=DROP[(dyBy.get(d.d)||{}).base];
+    return `<article class="wcard wday"><div class="b"><h3><a href="#mijn-dag" ${open}>${days[i]}</a><small>${a.length?`≈ ${dyR(z.k)} kcal`:''}</small></h3><ul>${li}</ul>${a.length?`<p class="wf"><b>${ap(a.some(dyRough),eur(a.reduce((q,m)=>q+dyCost(m),0)*n))}</b> ${tr('for_n',{n})}${z.v>=1?' · '+tr('dy_gveg',{n:Math.round(z.v)}):''}${drop?` <span class="pill g">${T.w_cheaper}</span>`:''}</p>`:''}${DYT.some(t=>dyOn(d,t)&&!d[t])?`<button type="button" class="small" data-w="fill" data-i="${i}">${T.dy_fill}</button>`:''}</div></article>`}).join(''):`<p class="meta">${T.week_empty}</p>`;
   const t=document.getElementById('wtots'),bk=document.getElementById('wbask'),tp=document.getElementById('wtips');
   t.hidden=bk.hidden=!ws.length;if(!ws.length){tp.innerHTML='';return}
-  logWeek(ws);
-  const B=basket(st.week),vg=Math.round(ws.reduce((a,x)=>a+vegG(x),0)/ws.length),kc=Math.round(ws.reduce((a,x)=>a+kcalOf(x),0)/ws.length/10)*10;
+  logWeek(plan);
+  const B=basket(ws),zz=dySum(ws),vg=Math.round(zz.v/plan.length),kc=dyR(zz.k/plan.length);
   const plate=ws.reduce((a,x)=>a+wc(x).cost*n,0);
   t.innerHTML=`<div><span class="meta">${T.w_checkout}</span><b>${eur(B.tot)}</b><span class="meta">${tr('w_checkout_p',{persons:per(n),plate:eur(plate)})}</span></div><div><span class="meta">${T.w_veg}</span><b class="g">${vg} g</b></div><div><span class="meta">${T.w_kcal}</span><b>≈ ${kc} kcal</b></div><div class="stack2" style="margin:0"><button class="btn" id="wcopy" type="button">${T.w_list}</button>${AFF.picnic?`<a class="btn o" href="${esc(AFF.picnic)}" rel="sponsored noopener">${T.order_picnic}</a>`:`<button class="btn o" disabled>${T.order_picnic} · ${T.soon}</button>`}</div>`;
   tp.innerHTML=wtips(B).map(({e,x})=>`<div class="wtip"><span>${tr('w_tip',{amount:gtxt(e.left),name:esc(e.name.toLowerCase()),dish:`<a href="#${x.id}">${esc(x.name)}</a>`})}</span><button class="small" data-w="add" data-id="${x.id}">${T.w_add}</button></div>`).join('');
   document.getElementById('wlist').innerHTML=shopHtml(B)
     +`<p class="wleft">${T.w_left_note}</p><label class="wtog"><input type="checkbox" id="wstock"${st.wstock?'':' checked'}> ${T.w_stock_count}</label><p class="meta">${T.w_list_note}</p>`;
 }
-function weekList(B=basket(st.week),head='w_list_head'){
+function weekList(B=basket(st.dy.days.flatMap(dyList)),head='w_list_head'){
   const out=[tr(head,{persons:per(st.pers)})];
   for(const s of [...new Set(B.items.map(e=>e.shop))]){const a=B.items.filter(e=>e.shop===s&&(!e.stock||!st.wstock));if(!a.length)continue;out.push('',SH[s]+':');for(const e of a.sort((a,b)=>a.name.localeCompare(b.name,T.locale)))out.push(`- ${e.packs}× ${e.pr.n} (${gtxt(e.pr.g)})${e.bio?' · '+T.bio:''} · ${eur(e.cost)}`)}
   const s0=B.items.filter(e=>e.stock&&st.wstock);if(s0.length)out.push('',T.w_stock_h+': '+s0.map(e=>e.name).join(', '));
@@ -980,13 +1003,13 @@ function weekList(B=basket(st.week),head='w_list_head'){
 /* ---------- profile: points and badges (own progress only, kept on this device and in the account) ---------- */
 const isoWeek=d=>{const t=new Date(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate()));const day=t.getUTCDay()||7;t.setUTCDate(t.getUTCDate()+4-day);const y=new Date(Date.UTC(t.getUTCFullYear(),0,1));return t.getUTCFullYear()+'-W'+String(Math.ceil(((t-y)/864e5+1)/7)).padStart(2,'0')};
 const today=()=>new Date().toISOString().slice(0,10);
-function logWeek(ws){
-  if(ws.length<3)return;const S=st.stats,k=isoWeek(new Date());let ch=false;
+function logWeek(plan){
+  if(plan.length<3)return;const S=st.stats,k=isoWeek(new Date()),ws=plan.flatMap(dyList);let ch=false;
   if(!S.weeks.includes(k)){S.weeks=[...S.weeks,k].slice(-60);ch=true}
-  const bio=ws.reduce((a,x)=>a+wc(x).share,0)/ws.length,veg=ws.reduce((a,x)=>a+vegG(x),0)/ws.length;
+  const bio=ws.reduce((a,x)=>a+wc(x).share,0)/ws.length,veg=ws.reduce((a,x)=>a+x.v,0)/plan.length;
   if(bio>=0.75&&S.bioW!==k){S.bioW=k;S.bioN=(S.bioN||0)+1;ch=true}
   if(veg>=250&&S.vegW!==k){S.vegW=k;S.vegN=(S.vegN||0)+1;ch=true}
-  if(ws.length>=5&&ws.every(isVega)&&S.vegaW!==k){S.vegaW=k;S.vegaN=(S.vegaN||0)+1;ch=true}
+  if(plan.length>=5&&ws.every(isVega)&&S.vegaW!==k){S.vegaW=k;S.vegaN=(S.vegaN||0)+1;ch=true}
   if(ch)save();
 }
 function cooked(x){const S=st.stats,c=S.cook[x.id]||[0,''];if(c[1]===today())return false;S.cook[x.id]=[c[0]+1,today()];save();return true}
@@ -1186,17 +1209,22 @@ const FRUIT=new Set(D.fruit||[]),VEG_DAY=250,FRUIT_DAY=200,DYT=['b','l','d'];
 const goal=()=>st.goal||2000;
 const DM=[];
 for(const x of [...D.meals,...D.dinners.map(x=>({...x,t:'d'}))]){
-  if(macOf(x).miss)continue; /* no nutrition values: can't be counted */
-  for(const big of x.t==='s'?[0]:[0,1]){
-    const m=big?{...x,id:x.id+'+',lines:x.lines.map(([i,g])=>[i,g*1.5])}:{...x};m.base=x.id;m.big=big;
+  for(const big of x.t==='s'?[0]:[0,1,2]){
+    const m=big?{...x,id:x.id+'+'.repeat(big),lines:x.lines.map(([i,g])=>[i,g*(1+big/2)])}:{...x};m.base=x.id;m.big=big;
     P[m.id]=P[m.id]||Object.fromEntries(SK.map(k=>[k,plan(m,k)]));
-    const q=macOf(m);m.k=P[m.id][SK[0]].kcal;m.v=vegG(m);m.fr=m.lines.reduce((a,[i,g])=>a+(FRUIT.has(i)?g:0),0);m.c=q.c;m.p=q.p;m.f=q.f;m.fi=q.b;DM.push(m)}
+    const q=macOf(m);m.k=P[m.id][SK[0]].kcal;m.v=vegG(m);m.fr=m.lines.reduce((a,[i,g])=>a+(FRUIT.has(i)?g:0),0);m.c=q.c;m.p=q.p;m.f=q.f;m.fi=q.b;m.miss=q.miss;DM.push(m)}
 }
 const dyBy=new Map(DM.map(m=>[m.id,m]));
-const dyShop=()=>SK.includes(st.dshop)||st.dshop==='mix'?st.dshop:SK.includes(st.shop)?st.shop:SK[0];
+const dyShop=()=>st.wshop;
+const dySize=m=>[T.dy_one,T.dy_big,T.dy_two][m.big];
+/* st.dy.eat = the meals this person eats (letters b, l, d, s); d.off = left out on one day only */
+const dyOn=(d,t)=>st.dy.eat.includes(t)&&!d.off[t];
+const dyFew=d=>DYT.filter(t=>dyOn(d,t)).length<3;
+const isPlan=d=>DYT.some(t=>d[t]);
+const weekHas=id=>st.dy.days.some(d=>(dyBy.get(d.d)||{}).base===id);
 const dyDiet=m=>st.dy.diet==='vegan'?isVegan(m):st.dy.diet==='vega'?isVega(m):true;
 const dyFits=m=>ok(m)&&dyDiet(m);
-const dyOf=t=>DM.filter(m=>m.t===t&&dyFits(m));
+const dyOf=t=>DM.filter(m=>m.t===t&&!m.miss&&dyFits(m)); /* a meal without all nutrition values can only be added by hand */
 const dyList=d=>[...DYT.map(t=>d[t]),...d.s].map(i=>dyBy.get(i)).filter(Boolean);
 const dySum=a=>a.reduce((o,m)=>{for(const q of ['k','v','fr','c','p','f','fi'])o[q]+=m[q];return o},{k:0,v:0,fr:0,c:0,p:0,f:0,fi:0});
 const dyCost=m=>wc(m,dyShop()).cost,dyReg=m=>dyShop()==='mix'?cheapest(m):P[m.id][dyShop()].steps[0].cost;
@@ -1206,71 +1234,98 @@ const dyScore=(k,v,f,eu)=>Math.abs(k-goal())/40+Math.max(0,VEG_DAY-v)/18+Math.ma
 function dyUsed(n){const u={};st.dy.days.forEach((d,j)=>{if(j===n)return;for(const t of DYT){const m=dyBy.get(d[t]);if(m)u[m.base]=(u[m.base]||0)+(t==='d'?9:3)}for(const i of d.s)u[i]=(u[i]||0)+.7});return u}
 let dyI=(new Date().getDay()+6)%7,dyRange='day',dyHist={},dySeen={},dyOpen='';
 const dyNone={id:'',k:0,v:0,fr:0,big:0,cost:0,pen:0,none:1};
-/* fill one day: kept and eaten meals stay, the rest is the best scoring combination */
-function dyMake(n,again){
-  const d=st.dy.days[n],u=dyUsed(n),h=dyHist[n]=dyHist[n]||{},stay=t=>d.lock[t]||d.ate[t];
+/* fill one day: kept and eaten meals stay, the rest is the best scoring combination. din = dinner to use, in the best size.
+   With one or two meals a day bigger portions are allowed, so the day can still reach the goal. */
+function dyMake(n,again,din){
+  const d=st.dy.days[n],u=dyUsed(n),h=dyHist[n]=dyHist[n]||{},stay=t=>d.lock[t]||d.ate[t],few=dyFew(d);
   if(again)for(const t of DYT){const m=dyBy.get(d[t]);if(m&&!stay(t))h[m.base]=(h[m.base]||0)+10}
   for(const i in h)u[i]=(u[i]||0)+h[i];
   const flat=(m,pen)=>({id:m.id,k:m.k,v:m.v,fr:m.fr,cost:dyCost(m),pen,ing:m.lines.map(l=>l[0])});
-  const pool=t=>{const m=dyBy.get(d[t]);if(stay(t)&&m)return [flat(m,0)];
-    const a=dyOf(t).filter(m=>!m.big||t!=='d'||goal()>=2200).map(m=>flat(m,(u[m.base]||0)+(m.big?(t==='d'?6:3):0)));return a.length?a:[dyNone]};
+  const pool=t=>{if(!dyOn(d,t))return [dyNone];const m=dyBy.get(d[t]);if(stay(t)&&m)return [flat(m,0)];
+    const a=dyOf(t).filter(m=>(t!=='d'||!din||m.base===din)&&(few||m.big<2&&(!m.big||t!=='d'||goal()>=2200))).map(m=>flat(m,(u[m.base]||0)+m.big*(few?1:t==='d'?6:3)));return a.length?a:[dyNone]};
   const sn=dyOf('s'),S=[];
-  if(stay('s')){const a=d.s.map(i=>dyBy.get(i)).filter(Boolean),z=dySum(a);S.push({ids:d.s,k:z.k,v:z.v,fr:z.fr,cost:a.reduce((q,m)=>q+dyCost(m),0)})}
+  if(!dyOn(d,'s'))S.push({ids:[],k:0,v:0,fr:0,cost:0});
+  else if(stay('s')){const a=d.s.map(i=>dyBy.get(i)).filter(Boolean),z=dySum(a);S.push({ids:d.s,k:z.k,v:z.v,fr:z.fr,cost:a.reduce((q,m)=>q+dyCost(m),0)})}
   else for(let b=0;b<1<<sn.length;b++){const a=sn.filter((_,j)=>b>>j&1);if(a.length>3)continue;const z=dySum(a);S.push({ids:a.map(m=>m.id),k:z.k,v:z.v,fr:z.fr,cost:a.reduce((q,m)=>q+dyCost(m)+2*(.6+(u[m.id]||0)),0)})}
   const B=pool('b'),L=pool('l'),X=pool('d');let best=null,bs=1e9;
   for(const b of B)for(const l of L){const dup=b.ing&&l.ing&&b.ing.some(i=>i!=='volkorenbrood'&&l.ing.includes(i))?2:0,p0=b.pen+l.pen+dup;if(p0>=bs)continue;
     for(const x of X){const p=p0+x.pen;if(p>=bs)continue;const k=b.k+l.k+x.k,v=b.v+l.v+x.v,f=b.fr+l.fr+x.fr,e=b.cost+l.cost+x.cost;
       for(const s of S){const z=dyScore(k+s.k,v+s.v,f+s.fr,e+s.cost)+p;if(z<bs){bs=z;best=[b,l,x,s]}}}}
+  /* this dinner leaves the day far too small: take another one */
+  if(din&&!stay('d')&&best.reduce((q,m)=>q+m.k,0)<goal()-200)return dyMake(n);
   DYT.forEach((t,i)=>d[t]=best[i].id);d.s=[...best[3].ids];
 }
 /* options for one slot, best fit for this day first, each meal once in its best size */
 function dyRank(t){
-  const d=st.dy.days[dyI],u=dyUsed(dyI),z=dyList(t==='s'?d:{...d,[t]:''}),r=dySum(z),e=z.reduce((a,m)=>a+dyCost(m),0),now=t==='s'?'':(dyBy.get(d[t])||{}).base,got=new Set();
-  return dyOf(t).filter(m=>t==='s'?!d.s.includes(m.id):m.base!==now).map(m=>[dyScore(r.k+m.k,r.v+m.v,r.fr+m.fr,e+dyCost(m))+(u[m.base]||0)+(m.big?3:0),m]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]).filter(m=>!got.has(m.base)&&got.add(m.base));
+  const d=st.dy.days[dyI],few=dyFew(d),u=dyUsed(dyI),z=dyList(t==='s'?d:{...d,[t]:''}),r=dySum(z),e=z.reduce((a,m)=>a+dyCost(m),0),now=t==='s'?'':(dyBy.get(d[t])||{}).base,got=new Set();
+  return dyOf(t).filter(m=>t==='s'?!d.s.includes(m.id):m.base!==now&&(few||m.big<2)).map(m=>[dyScore(r.k+m.k,r.v+m.v,r.fr+m.fr,e+dyCost(m))+(u[m.base]||0)+m.big*(few?1:3),m]).sort((a,b)=>a[0]-b[0]).map(a=>a[1]).filter(m=>!got.has(m.base)&&got.add(m.base));
 }
 function dySwap(t){
   const d=st.dy.days[dyI],key=dyI+t,m=dyBy.get(d[t]),seen=dySeen[key]=dySeen[key]||new Set();if(m)seen.add(m.base);
   let c=dyRank(t).filter(x=>!seen.has(x.base));if(!c.length){dySeen[key]=new Set(m?[m.base]:[]);c=dyRank(t)}
   if(c.length){d[t]=c[0].id;d.ate[t]=false}
 }
-const dyBlank=()=>({b:'',l:'',d:'',s:[],lock:{},ate:{}});
-/* saved days are checked: gone or no longer fitting meals are picked again; ticks for "eaten" last one week */
+const dyBlank=()=>({b:'',l:'',d:'',s:[],lock:{},ate:{},off:{}});
+/* saved days are checked: gone or no longer fitting meals are picked again; ticks for "eaten" last one week.
+   "Mijn week" and "Mijn dag" show the same seven days. A day is only filled when asked for, or when opened in "Mijn dag". */
 function dyInit(){
-  const wk=isoWeek(new Date()),o=st.dy;let fresh=!o||!Array.isArray(o.days)||o.days.length!==7;
-  if(fresh)st.dy={diet:'',wk,days:[...Array(7)].map(dyBlank)};
+  const wk=isoWeek(new Date()),o=st.dy;
+  if(!o||!Array.isArray(o.days)||o.days.length!==7)st.dy={diet:'',wk,days:[...Array(7)].map(dyBlank)};
   const y=st.dy;if(!['','vega','vegan'].includes(y.diet))y.diet='';
-  y.days=y.days.map(d=>{d=Object.assign(dyBlank(),d&&typeof d==='object'?d:{});if(!Array.isArray(d.s))d.s=[];d.lock=d.lock||{};d.ate=y.wk===wk&&d.ate||{};return d});y.wk=wk;
-  if(fresh)dyFromWeek();
-  y.days.forEach((d,n)=>{let bad=false;for(const t of DYT){const m=dyBy.get(d[t]);if(!m||m.t!==t||!dyFits(m)){if(d[t]){d.lock[t]=false;d.ate[t]=false}d[t]='';if(dyOf(t).length)bad=true}}
-    const s=d.s.filter(i=>{const m=dyBy.get(i);return m&&m.t==='s'&&dyFits(m)});if(s.length!==d.s.length){d.s=s;d.lock.s=d.ate.s=false}
-    if(bad){const keep=DYT.filter(t=>d[t]&&!d.lock[t]);for(const t of keep)d.lock[t]=true;dyMake(n);for(const t of keep)d.lock[t]=false}});
+  y.eat=typeof y.eat==='string'?[...DYT,'s'].filter(t=>y.eat.includes(t)).join(''):'blds';if(!DYT.some(t=>y.eat.includes(t)))y.eat='blds';
+  y.days=y.days.map(d=>{d=Object.assign(dyBlank(),d&&typeof d==='object'?d:{});if(!Array.isArray(d.s))d.s=[];d.lock=d.lock||{};d.off=d.off||{};d.ate=y.wk===wk&&d.ate||{};return d});y.wk=wk;
+  /* dinners from the older "Mijn week" (dinners only) move to their day */
+  oldWeek.forEach((id,n)=>{const d=y.days[n],m=dyBy.get(id);if(m&&ok(m)&&!d.ate.d){d.d=id;d.lock.d=true}});oldWeek=[];
+  y.days.forEach((d,n)=>{let bad=false;for(const t of DYT){if(!d[t])continue;const m=dyBy.get(d[t]);if(!dyOn(d,t)||!m||m.t!==t||!ok(m)||!(dyDiet(m)||d.lock[t])){d[t]='';d.lock[t]=d.ate[t]=false;if(dyOn(d,t)&&dyOf(t).length)bad=true}}
+    const s=dyOn(d,'s')?d.s.filter(i=>{const m=dyBy.get(i);return m&&m.t==='s'&&dyFits(m)}):[];if(s.length!==d.s.length){d.s=s;d.lock.s=d.ate.s=false}
+    if(bad)dyFill(n)});
 }
-/* the dinners of "Mijn week" become the dinners here, kept in place */
-function dyFromWeek(){st.week.slice(0,7).forEach((id,n)=>{const m=dyBy.get(id);if(m&&dyFits(m)){const d=st.dy.days[n];if(d.ate.d)return;d.d=id;d.lock.d=true}})}
+/* fill only what is still open on a day */
+function dyFill(n){const d=st.dy.days[n],keep=[...DYT,'s'].filter(t=>(t==='s'?d.s.length:d[t])&&!d.lock[t]);for(const t of keep)d.lock[t]=true;dyMake(n);for(const t of keep)d.lock[t]=false}
+/* after a change of goal or meals: fill the planned days again, but keep each day's dinner */
+const dyRefill=(on=st.dy.days.map(isPlan))=>st.dy.days.forEach((d,i)=>{if(on[i])dyMake(i,false,(dyBy.get(d.d)||{}).base)});
+function setEat(t){
+  const y=st.dy,on=y.days.map(isPlan),e=y.eat.includes(t)?y.eat.replace(t,''):y.eat+t;if(!DYT.some(q=>e.includes(q)))return;
+  y.eat=e;for(const d of y.days){d.off[t]=false;if(!e.includes(t)){if(t==='s')d.s=[];else d[t]='';d.lock[t]=d.ate[t]=false}}
+  dyRefill(on);
+}
+function eatUI(){
+  document.getElementById('wgoal').textContent=goal();
+  const e=st.dy.eat,one=DYT.filter(t=>e.includes(t)).length===1;
+  for(const q of document.querySelectorAll('[data-eats]'))q.innerHTML=[...DYT,'s'].map(t=>`<button type="button" class="chip" style="--c:var(--dy${t})" data-eat="${t}" aria-pressed="${e.includes(t)}"${one&&t!=='s'&&e.includes(t)?' disabled':''}>${T['dy_'+t]}</button>`).join('');
+}
+/* put a dinner in the week: the first day from today without a dinner, else the first one that was not chosen by hand */
+function weekAdd(id){
+  dyInit();const y=st.dy,m=dyBy.get(id);if(!m||!ok(m))return false;if(weekHas(id))return true;
+  if(!y.eat.includes('d'))y.eat+='d';
+  const now=(new Date().getDay()+6)%7,o=[...Array(7)].map((_,i)=>(now+i)%7),f=q=>o.find(i=>q(y.days[i]));
+  const n=[f(d=>!d.d&&!d.off.d),f(d=>d.d&&!d.lock.d&&!d.ate.d),now].find(i=>i!==undefined),d=y.days[n];
+  d.d=id;d.lock.d=true;d.ate.d=d.off.d=false;save();return true;
+}
+function weekDrop(id){for(const d of st.dy.days)if((dyBy.get(d.d)||{}).base===id){d.d='';d.lock.d=d.ate.d=false}save()}
 const dyR=v=>Math.round(v/10)*10;
 const dyFacts=m=>[`≈ ${dyR(m.k)} kcal`,m.v?`<b>${tr('dy_gveg',{n:Math.round(m.v)})}</b>`:'',m.fr?`<b>${tr('dy_gfruit',{n:Math.round(m.fr)})}</b>`:'',m.min?m.min+' min':''].filter(Boolean).join(' · ');
 const dyPr=m=>ap(dyRough(m),eur(dyCost(m)));
 const dyBtn=(a,t,txt,on)=>`<button type="button" data-a="${a}" data-t="${t}"${on==null?'':` aria-pressed="${!!on}" class="${a==='ate'?'dy-eat':on?'on':''}"`}>${txt}</button>`;
 function dyMeal(t,d){
-  const m=dyBy.get(d[t]);if(!m)return `<article class="dy-meal sn" style="--c:var(--dy${t})"><div class="dy-b"><div class="dy-k">${T['dy_'+t]}</div><p>${T.dy_none}</p></div></article>`;
+  const m=dyBy.get(d[t]);if(!m)return `<article class="dy-meal sn" style="--c:var(--dy${t})"><div class="dy-b"><div class="dy-k">${T['dy_'+t]}</div><p>${d.off[t]?T.dy_skip:T.dy_none}</p>${d.off[t]?`<div class="dy-act">${dyBtn('pick',t,T.dy_pick)}</div>`:''}</div></article>`;
   const more=t==='d'?`<a class="dy-rec" href="#${m.base}">${T.dy_recipe}</a>`:`<details class="dy-how" data-h="${t}"${dyOpen===dyI+t+m.base?' open':''}><summary>${T.dy_how}</summary><ul>${m.lines.map(([i,g])=>`<li>${esc(D.ing[i].name)}: ${Math.round(g)} g${natural(i,g)?` (${natural(i,g)})`:''}</li>`).join('')}</ul><p>${esc(m.how)}</p></details>`;
-  return `<article class="dy-meal" style="--c:var(--dy${t})">${img(m,'dy-pic')}<div class="dy-b"><div class="dy-k">${T['dy_'+t]}${dyBtn('ate',t,T.dy_ate,!!d.ate[t])}<b>${dyPr(m)}</b></div><h3>${esc(m.name)}</h3><p class="dy-f">${dyFacts(m)}</p><div class="dy-act">${dyBtn('swap',t,T.dy_swap)}${dyBtn('pick',t,T.dy_pick)}${dyBtn('size',t,m.big?T.dy_big:T.dy_one,m.big)}${dyBtn('lock',t,d.lock[t]?T.dy_locked:T.dy_lock,!!d.lock[t])}</div>${more}</div></article>`;
+  return `<article class="dy-meal" style="--c:var(--dy${t})">${img(m,'dy-pic')}<div class="dy-b"><div class="dy-k">${T['dy_'+t]}${dyBtn('ate',t,T.dy_ate,!!d.ate[t])}<b>${dyPr(m)}</b></div><h3>${esc(m.name)}</h3><p class="dy-f">${dyFacts(m)}</p><div class="dy-act">${dyBtn('swap',t,T.dy_swap)}${dyBtn('pick',t,T.dy_pick)}${dyBtn('size',t,dySize(m),m.big)}${dyBtn('lock',t,d.lock[t]?T.dy_locked:T.dy_lock,!!d.lock[t])}</div>${more}</div></article>`;
 }
 function dayView(){
-  dyInit();save();
-  const d=st.dy.days[dyI],a=dyList(d),z=dySum(a),G=goal(),names=T.days.split('|'),el=i=>document.getElementById(i),sh=dyShop();
+  dyInit();if(DYT.some(t=>dyOn(st.dy.days[dyI],t)&&!st.dy.days[dyI][t]&&dyOf(t).length))dyFill(dyI);save();eatUI();
+  const d=st.dy.days[dyI],eat=DYT.filter(t=>st.dy.eat.includes(t)),a=dyList(d),z=dySum(a),G=goal(),names=T.days.split('|'),el=i=>document.getElementById(i),sh=dyShop();
   el('dy-goal').textContent=G+' kcal';el('dy-less').disabled=G<=1400;el('dy-more').disabled=G>=3000;
   el('dy-pers').innerHTML=document.getElementById('pers').innerHTML;el('dy-pers').value=st.pers;el('dy-diet').value=st.dy.diet;
   el('dy-shop').innerHTML=SK.map(k=>`<option value="${k}">${SH[k]}</option>`).join('')+`<option value="mix">${T.week_mix}</option>`;el('dy-shop').value=sh;
-  el('dy-week').hidden=!st.week.some(i=>dyBy.has(i));
-  const nd=dyOf('d').filter(m=>!m.big).length;el('dy-few').textContent=[st.no.length?tr('di_no',{list:st.no.map(q=>T['alg_'+q]).join(', ')}):'',nd<14?tr('dy_few',{n:nd}):''].filter(Boolean).join(' ');
-  el('dy-days').innerHTML=st.dy.days.map((x,i)=>`<button type="button" data-day="${i}" aria-pressed="${i===dyI}" aria-label="${names[i]}, ${dyR(dySum(dyList(x)).k)} kcal"><b>${names[i].slice(0,2)}</b><small>${dyR(dySum(dyList(x)).k)}</small></button>`).join('');
+  const nd=dyOf('d').filter(m=>!m.big).length;el('dy-few').textContent=[st.no.length?tr('di_no',{list:st.no.map(q=>T['alg_'+q]).join(', ')}):'',nd<14&&eat.includes('d')?tr('dy_few',{n:nd}):''].filter(Boolean).join(' ');
+  el('dy-days').innerHTML=st.dy.days.map((x,i)=>`<button type="button" data-day="${i}" aria-pressed="${i===dyI}" aria-label="${names[i]}, ${isPlan(x)?dyR(dySum(dyList(x)).k)+' kcal':T.dy_open}"><b>${names[i].slice(0,2)}</b><small>${isPlan(x)?dyR(dySum(dyList(x)).k):'–'}</small></button>`).join('');
   const sn=d.s.map(i=>dyBy.get(i)),sc=sn.reduce((q,m)=>q+dyCost(m),0);
-  el('dy-meals').innerHTML=DYT.map(t=>dyMeal(t,d)).join('')+`<article class="dy-meal sn" style="--c:var(--dys)"><div class="dy-b"><div class="dy-k">${T.dy_s}${sn.length?dyBtn('ate','s',T.dy_ate,!!d.ate.s)+`<b>${ap(sn.some(dyRough),eur(sc))}</b>`:''}</div><ul class="dy-sn">${sn.map(m=>`<li><span>${esc(m.name)}<small>${dyFacts(m)}</small></span><b>${dyPr(m)}</b><button type="button" class="dy-x" data-a="rm" data-t="${m.id}" aria-label="${T.remove}: ${esc(m.name)}">✕</button></li>`).join('')||`<li>${T.dy_nosnack}</li>`}</ul><div class="dy-act">${dyBtn('pick','s',T.dy_addsnack)}${dyBtn('lock','s',d.lock.s?T.dy_locked:T.dy_lock,!!d.lock.s)}</div></div></article>`;
-  const part={b:0,l:0,d:0,s:dySum(sn).k};for(const t of DYT)part[t]=(dyBy.get(d[t])||dyNone).k;
+  el('dy-meals').innerHTML=eat.map(t=>dyMeal(t,d)).join('')+(!st.dy.eat.includes('s')?'':`<article class="dy-meal sn" style="--c:var(--dys)"><div class="dy-b"><div class="dy-k">${T.dy_s}${sn.length?dyBtn('ate','s',T.dy_ate,!!d.ate.s)+`<b>${ap(sn.some(dyRough),eur(sc))}</b>`:''}</div><ul class="dy-sn">${sn.map(m=>`<li><span>${esc(m.name)}<small>${dyFacts(m)}</small></span><b>${dyPr(m)}</b><button type="button" class="dy-x" data-a="rm" data-t="${m.id}" aria-label="${T.remove}: ${esc(m.name)}">✕</button></li>`).join('')||`<li>${T.dy_nosnack}</li>`}</ul><div class="dy-act">${dyBtn('pick','s',T.dy_addsnack)}${dyBtn('lock','s',d.lock.s?T.dy_locked:T.dy_lock,!!d.lock.s)}</div></div></article>`);
+  const part={};for(const t of eat)part[t]=0;if(st.dy.eat.includes('s'))part.s=dySum(sn).k;for(const t of eat)part[t]=(dyBy.get(d[t])||dyNone).k;
   const ate=Object.keys(part).reduce((q,t)=>q+(d.ate[t]?part[t]:0),0),df=dyR(z.k-G),pct=v=>Math.min(100,v);
   const bar=(n,v,g,lo)=>`<div class="dy-bar"><p><b>${n}</b><span>${tr('dy_gof',{a:Math.round(v),b:g})}</span></p><div><i class="${lo&&v<g*.9?'lo':''}" style="width:${pct(v/g*100)}%"></i></div></div>`;
-  const wv=z.v<VEG_DAY*.95,wf=z.fr<FRUIT_DAY*.95,add=(wv||wf)?dyRank('s').filter(m=>z.k+m.k<G+130&&(wv?m.v:m.fr)).sort((p,q)=>wv?q.v-p.v:q.fr-p.fr)[0]:null;
+  const wv=z.v<VEG_DAY*.95,wf=z.fr<FRUIT_DAY*.95,add=(wv||wf)&&dyOn(d,'s')?dyRank('s').filter(m=>z.k+m.k<G+130&&(wv?m.v:m.fr)).sort((p,q)=>wv?q.v-p.v:q.fr-p.fr)[0]:null;
   const cost=a.reduce((q,m)=>q+dyCost(m),0),reg=a.reduce((q,m)=>q+dyReg(m),0),rough=a.some(dyRough);
   el('dy-sum').innerHTML=`<h2>${tr('dy_sum',{day:names[dyI]})}</h2><div class="dy-kc"><b>≈ ${dyR(z.k)}</b><span>${tr('dy_of',{goal:G})}, ${Math.abs(df)<=50?T.dy_on:tr(df>0?'dy_over':'dy_under',{n:Math.abs(df)})}</span></div><div class="dy-stk">${Object.entries(part).map(([t,v])=>`<i style="--c:var(--dy${t});width:${v*100/Math.max(G,z.k)}%"></i>`).join('')}</div><div class="dy-key">${Object.entries(part).map(([t,v])=>`<div style="--c:var(--dy${t})">${T['dy_'+t]}<b>${dyR(v)}</b></div>`).join('')}</div>${ate?`<p class="meta" style="margin:0"><b>${tr('dy_eaten',{a:dyR(ate),b:dyR(z.k-ate)})}</b></p>`:''}${bar(T.dy_veg,z.v,VEG_DAY,1)}${bar(T.dy_fruit,z.fr,FRUIT_DAY,1)}${bar(T.dy_carb,z.c,Math.round(260*G/2000))}<p class="meta">${tr('dy_mac',{p:Math.round(z.p),f:Math.round(z.f),b:Math.round(z.fi)})}</p>${add?`<div class="dy-tip"><span>${tr('dy_tip',{x:wv?tr('dy_gveg',{n:Math.round(VEG_DAY-z.v)}):tr('dy_gfruit',{n:Math.round(FRUIT_DAY-z.fr)}),name:esc(add.name)})} ${dyPr(add)}</span>${dyBtn('add',add.id,T.dy_add)}</div>`:''}<div class="dy-tot"><div><small>${T.dy_pp}</small><b>${ap(rough,eur(cost))}</b></div><small>${tr('dy_reg',{x:eur(reg)})}${st.pers>1?`<br>${tr('for_n',{n:st.pers})}: ${eur(cost*st.pers)}`:''}</small></div>`;
   for(const b of document.querySelectorAll('#dy-range button'))b.setAttribute('aria-pressed',b.dataset.r===dyRange);
@@ -1278,36 +1333,46 @@ function dayView(){
   el('dy-list').innerHTML=shopHtml(Bk);el('dy-msg').textContent='';
 }
 const dyBasket=()=>basket((dyRange==='day'?[st.dy.days[dyI]]:st.dy.days).flatMap(dyList),dyShop());
-{const root=document.getElementById('day'),dd=document.getElementById('dy-dlg'),all=()=>st.dy.days.forEach((_,i)=>dyMake(i));
+{const root=document.getElementById('day')
 root.addEventListener('click',async e=>{
-  const b=e.target.closest('button');if(!b){if(e.target===dd)dd.close();return}
-  const d=st.dy.days[dyI],{a,t,id}=b.dataset;
+  const b=e.target.closest('button');if(!b)return;
+  const d=st.dy.days[dyI],{a,t}=b.dataset;
   if(b.dataset.day!=null)dyI=+b.dataset.day;
   else if(b.dataset.r)dyRange=b.dataset.r;
   else if(b.id==='dy-make')dyMake(dyI,true);
-  else if(b.id==='dy-week'){dyFromWeek();all()}
-  else if(b.id==='dy-less'||b.id==='dy-more'){st.goal=Math.min(3000,Math.max(1400,goal()+(b.id==='dy-less'?-100:100)));all()}
-  else if(b.id==='dy-close'){dd.close();return}
+  else if(b.id==='dy-less'||b.id==='dy-more'){st.goal=Math.min(3000,Math.max(1400,goal()+(b.id==='dy-less'?-100:100)));dyRefill()}
+  else if(b.dataset.eat)setEat(b.dataset.eat);
   else if(b.id==='dy-copy'){const m=document.getElementById('dy-msg');try{await navigator.clipboard.writeText(weekList(dyBasket(),'dy_list_head'));m.textContent=T.copied}catch(_){m.textContent=T.copy_fail}return}
   else if(a==='swap')dySwap(t);
-  else if(a==='pick'){document.getElementById('dy-dt').textContent=tr('dy_choose',{x:T['dy_'+t]});document.getElementById('dy-opts').innerHTML=dyRank(t).map(m=>`<button type="button" data-a="set" data-t="${t}" data-id="${m.id}"><span>${esc(m.name)}${m.big?` (${T.dy_big})`:''}</span><b>${dyPr(m)}</b><small>${dyFacts(m)}</small></button>`).join('')||`<p>${T.dy_none}</p>`;dd.showModal();dd.scrollTop=0;return}
-  else if(a==='size'){const m=dyBy.get(d[t]);d[t]=m.big?m.base:m.id+'+'}
+  else if(a==='pick'){dyPick(t);return}
+  else if(a==='size'){const m=dyBy.get(d[t]);d[t]=m.base+'+'.repeat((m.big+1)%3)}
   else if(a==='lock')d.lock[t]=!d.lock[t];
   else if(a==='ate')d.ate[t]=!d.ate[t];
   else if(a==='rm')d.s=d.s.filter(i=>i!==t);
   else if(a==='add')d.s.push(t);
-  else if(a==='set'){if(t==='s')d.s.push(id);else{d[t]=id;d.lock[t]=true;d.ate[t]=false}dd.close()}
   else return;
-  const f=b.id?'#'+b.id:a?`#dy-meals [data-a="${a}"][data-t="${t}"]`:b.dataset.r?`#dy-range [data-r="${b.dataset.r}"]`:`#dy-days [data-day="${b.dataset.day}"]`;
-  dayView();if(a!=='set'){const n=document.querySelector(f);if(n)n.focus({preventScroll:true})}
+  const f=b.id?'#'+b.id:b.dataset.eat?`#day [data-eat="${b.dataset.eat}"]`:a?`#dy-meals [data-a="${a}"][data-t="${t}"]`:b.dataset.r?`#dy-range [data-r="${b.dataset.r}"]`:`#dy-days [data-day="${b.dataset.day}"]`;
+  dayView();const n=document.querySelector(f);if(n)n.focus({preventScroll:true});
 });
 root.addEventListener('toggle',e=>{const h=e.target.dataset&&e.target.dataset.h;if(h){const m=dyBy.get(st.dy.days[dyI][h]);if(e.target.open)dyOpen=dyI+h+m.base;else if(dyOpen===dyI+h+m.base)dyOpen=''}},true);
 document.getElementById('dy-pers').addEventListener('change',e=>setP(e.target.value));
-document.getElementById('dy-shop').addEventListener('change',e=>{st.dshop=e.target.value;dayView()});
+document.getElementById('dy-shop').addEventListener('change',e=>{st.wshop=e.target.value;dayView()});
 document.getElementById('dy-diet').addEventListener('change',e=>{st.dy.diet=e.target.value;all0();dayView()});
-/* new diet: anything kept that no longer fits is let go, then all days are filled again */
-const all0=()=>{for(const d of st.dy.days){for(const t of DYT){const m=dyBy.get(d[t]);if(!m||!dyFits(m)){d[t]='';d.lock[t]=d.ate[t]=false}}if(d.s.some(i=>!dyFits(dyBy.get(i)))){d.s=[];d.lock.s=d.ate.s=false}}all()};
+/* new diet: anything that no longer fits is let go, then the planned days are filled again */
+const all0=()=>{const on=st.dy.days.map(isPlan);for(const d of st.dy.days){for(const t of DYT){const m=dyBy.get(d[t]);if(!m||!dyFits(m)){d[t]='';d.lock[t]=d.ate[t]=false}}if(d.s.some(i=>!dyFits(dyBy.get(i)))){d.s=[];d.lock.s=d.ate.s=false}}dyRefill(on)};
 }
+/* choose a meal from a list, for the day dyI; used by the week and the day page */
+function dyPick(t){
+  document.getElementById('dy-dt').textContent=tr('dy_choose',{x:T['dy_'+t]});
+  document.getElementById('dy-opts').innerHTML=dyRank(t).map(m=>`<button type="button" data-t="${t}" data-id="${m.id}"><span>${esc(m.name)}${m.big?` (${dySize(m)})`:''}</span><b>${dyPr(m)}</b><small>${dyFacts(m)}</small></button>`).join('')||`<p>${T.dy_none}</p>`;
+  const dd=document.getElementById('dy-dlg');dd.showModal();dd.scrollTop=0;
+}
+document.getElementById('dy-dlg').addEventListener('click',e=>{
+  const dd=e.currentTarget,b=e.target.closest('button');if(!b){if(e.target===dd)dd.close();return}
+  const {t,id}=b.dataset,d=st.dy.days[dyI];dd.close();if(!id)return;
+  d.off[t]=false;if(t==='s')d.s.push(id);else{d[t]=id;d.lock[t]=true;d.ate[t]=false}
+  save();if(document.body.classList.contains('v-day'))dayView();else{week();drops()}
+});
 function route(){
   const h=location.hash.slice(1),x=D.dinners.find(z=>z.id===h);
   if(x)showDish(x);
@@ -1328,19 +1393,26 @@ document.getElementById('onlyfav').addEventListener('click',()=>{st.onlyfav=!st.
 document.getElementById('q').addEventListener('input',e=>{query=e.target.value;tipI=0;home()});
 document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);tipI=0;home()});
 document.querySelector('.seg2').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sortBy=b.dataset.s;home()});
-document.getElementById('drops').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const id=b.dataset.add;if(st.week.includes(id))st.week=st.week.filter(i=>i!==id);else{if(st.week.length>=7)st.week.shift();st.week.push(id)}save();drops();week()});
+document.getElementById('drops').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const id=b.dataset.add;if(weekHas(id))weekDrop(id);else weekAdd(id);drops();week()});
 for(const wl of [document.getElementById('wlist'),document.getElementById('dy-list')]){const tk=r=>{const n=r.dataset.t;TICK.has(n)?TICK.delete(n):TICK.add(n);r.setAttribute('aria-checked',TICK.has(n))};
 wl.addEventListener('click',e=>{const r=e.target.closest('.wrow');if(r)tk(r)});
 wl.addEventListener('keydown',e=>{const r=e.target.closest('.wrow');if(r&&(e.key===' '||e.key==='Enter')){e.preventDefault();tk(r)}})}
 document.querySelector('#ingt tbody').addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('tr');if(r)r.classList.toggle('tk')});
 for(const r of document.querySelectorAll('.ptabs,.quick,.seg2,#algs')){const f=()=>r.classList.toggle('end',r.scrollLeft+r.clientWidth>=r.scrollWidth-4);r.addEventListener('scroll',f,{passive:true});addEventListener('resize',f);setTimeout(f,300)}
 document.getElementById('tipno').addEventListener('click',()=>{tipI++;document.getElementById('tipmsg').textContent='';tip()});
-document.getElementById('tipyes').addEventListener('click',()=>{const id=document.getElementById('tipcard').dataset.id,x=id&&byId(id);if(!x)return;if(!st.week.includes(id)){if(st.week.length>=7)st.week.shift();st.week.push(id);save()}document.getElementById('tipmsg').textContent=tr('tip_added',{name:x.name});tipI++;tip();week()});
+document.getElementById('tipyes').addEventListener('click',()=>{const id=document.getElementById('tipcard').dataset.id,x=id&&byId(id);if(!x||!weekAdd(id))return;document.getElementById('tipmsg').textContent=tr('tip_added',{name:x.name});tipI++;tip();week()});
 document.getElementById('wauto').addEventListener('click',autoWeek);
 document.getElementById('wshop').addEventListener('change',e=>{st.wshop=e.target.value;save();week()});
 document.getElementById('week').addEventListener('change',e=>{if(e.target.id==='wstock'){st.wstock=!e.target.checked;save();week()}});
-document.getElementById('wclear').addEventListener('click',()=>{st.week=[];save();week()});
-document.getElementById('week').addEventListener('click',async e=>{const b=e.target.closest('[data-w]');if(b){const i=+b.dataset.i;if(b.dataset.w==='add'){if(st.week.length<7&&!st.week.includes(b.dataset.id)){st.week.push(b.dataset.id);save();week()}return}if(b.dataset.w==='rm'){st.week.splice(i,1);save();week()}else swap(i);return}
+document.getElementById('wclear').addEventListener('click',()=>{st.dy.days=[...Array(7)].map(dyBlank);save();week();drops()});
+document.getElementById('week').addEventListener('click',async e=>{const b=e.target.closest('[data-w],[data-eat]');if(b){
+  const {w,t,eat}=b.dataset,i=+b.dataset.i,d=st.dy.days[i];
+  if(eat)setEat(eat);
+  else if(w==='add')weekAdd(b.dataset.id);
+  else{dyI=i;if(w==='open')return;if(w==='pick'){dyPick(t);return}
+    if(w==='fill')dyFill(i);else if(w==='swap')dySwap(t);
+    else if(w==='rm'){if(t==='s')d.s=[];else d[t]='';d.off[t]=true;d.lock[t]=d.ate[t]=false}}
+  save();week();drops();const n=document.querySelector(eat?`#week [data-eat="${eat}"]`:`#wgrid [data-i="${i}"][data-t="${t}"]`);if(n)n.focus({preventScroll:true});return}
   if(e.target.id==='wcopy'){const m=document.getElementById('wmsg');try{await navigator.clipboard.writeText(weekList());m.textContent=T.copied}catch(_){m.textContent=T.copy_fail}}});
 
 const setP=v=>{st.pers=+v;document.getElementById('pers').value=v;document.getElementById('pers2').value=v;save();home();if(cur&&document.body.classList.contains('dish'))dish();if(document.body.classList.contains('v-day'))dayView()};

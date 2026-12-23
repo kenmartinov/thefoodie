@@ -18,7 +18,7 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 - Vegetable sides on the dish page (names, steps, which side goes with which dinner): `sides.py`
 - Look and text of the site: `template.html`
 
-- Day planner (`#mijn-dag`): breakfasts, lunches and snacks in all four languages are in `day_data.py`. The daily calorie goal is `st.goal` in the browser's `foodie` storage (0 = 2000). It stays on the device and is not synced to the account.
+- Day planner (`#mijn-dag`): breakfasts, lunches and snacks in all four languages are in `day_data.py`. The daily calorie goal is `st.goal` in the browser's `foodie` storage (0 = 2000). It stays on the device and is not synced to the account. "Mijn week" (`#week`) shows the same seven days (`st.dy.days`); `st.dy.eat` holds which meals the person eats (`b`, `l`, `d`, `s`) and the goal is spread over those.
 
 ## Sources
 
