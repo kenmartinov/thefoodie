@@ -9424,7 +9424,12 @@
     "Doe het vlees terug, zet het net onder water en voeg eventueel een laurierblad, een kruidnagel en een scheutje azijn toe. Laat met de deksel op de pan 2 tot 2,5 uur zachtjes stoven.",
     "Kook de laatste 25 minuten de aardappelen gaar en warm de rode kool op. Serveer de hachee met de aardappelen en de rode kool."
    ],
-   "img": null
+   "img": {
+    "file": "img/hachee-met-rode-kool.jpg",
+    "author": "Flanamsterdam",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Hachee_met_rode_kool_en_aardappelpuree.jpg"
+   }
   },
   {
    "id": "witlofschotel-met-ham-en-kaas",
@@ -9508,7 +9513,12 @@
     "Schil de aardappelen en kook ze in 20 minuten gaar.",
     "Warm de doperwten op in een pannetje. Serveer alles samen, met de jus over de aardappelen."
    ],
-   "img": null
+   "img": {
+    "file": "img/gehaktballen-met-doperwten.jpg",
+    "author": "Silar",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:02023_0181_meatballs_and_potatoes_with_peas_and_carrots_stew.jpg"
+   }
   },
   {
    "id": "kippenpootjes-met-appelmoes-en-friet",
@@ -9863,7 +9873,12 @@
     "Bestrooi de kip met zout, peper en paprikapoeder en bak in de rest van de boter 5 tot 6 minuten per kant gaar.",
     "Snijd de kip in plakken en serveer met de boontjes en de krieltjes."
    ],
-   "img": null
+   "img": {
+    "file": "img/kip-met-sperziebonen-en-krieltjes.jpg",
+    "author": "Daderot",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Potatoes,_chicken_breast,_and_green_beans,_peas,_and_asparagus_-_Boston,_MA.jpg"
+   }
   },
   {
    "id": "gevulde-paprika",
