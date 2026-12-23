@@ -243,7 +243,7 @@ REC=[
 ("Boerenkoolstamppot met tempeh",[("aardappelen",250),("boerenkool",150),("tempeh",90),("uien",50),("mosterd",10),("olijfolie",15)]),
 ("Couscous met geroosterde groente",[("couscous",60),("kikkererwten",100),("courgette",150),("paprika",85),("rode ui",50),("olijfolie",12),("citroen",15),("komijn",2)]),
 ("Erwtensoep zonder vlees",[("spliterwten",70),("knolselderij",100),("winterpeen",75),("prei",75),("uien",25),("bouillon",5)]),
-("Wraps met zwarte bonen en avocado",[("wraps",80),("zwarte bonen",100),("avocado",60),("tomaten",100),("ijsbergsla",40),("mais",30),("rode ui",25),("limoen",10),("tacokruiden",3)]),
+("Wraps met zwarte bonen en hummus",[("wraps",80),("zwarte bonen",100),("kikkererwten",80),("zoete aardappel",150),("verse spinazie",30),("tomaten",60),("citroen",10),("knoflook",3),("olijfolie",10),("tacokruiden",3)]),
 ]
 
 BLURB={
@@ -294,7 +294,7 @@ BLURB={
 "Boerenkoolstamppot met tempeh":"Stamppot zonder worst, met gebakken tempeh, ui en mosterd.",
 "Couscous met geroosterde groente":"Groente uit de oven met kikkererwten, citroen en komijn.",
 "Erwtensoep zonder vlees":"Dikke snert met veel groente, zonder worst en spek.",
-"Wraps met zwarte bonen en avocado":"Gekruide bonen, avocado en frisse groente in een wrap.",
+"Wraps met zwarte bonen en hummus":"Zelfgemaakte hummus, gekruide zwarte bonen en geroosterde zoete aardappel in een wrap.",
 }
 SHOPS={"ah":"Albert Heijn","jumbo":"Jumbo","lidl":"Lidl","aldi":"Aldi"}
 KEYS={"ah":("ahr","ahb"),"jumbo":("jr","jb"),"lidl":("lr","lb"),"aldi":("ar","ab")}
@@ -590,11 +590,11 @@ STEPS={
 "Laat de erwten 30 minuten zachtjes koken en roer af en toe.",
 "Voeg alle groente toe en kook nog 30 minuten, tot de soep dik is en de erwten uit elkaar vallen.",
 "Breng op smaak met zout en peper. Te dik? Doe er een scheut water bij."]),
-"Wraps met zwarte bonen en avocado":(20,[
-"Snijd de tomaten in blokjes en de rode ui in dunne ringen. Prak de avocado met het limoensap, zout en peper.",
-"Verwarm de uitgelekte bonen en mais 5 minuten in een pan met wat olie, de tacokruiden en een scheutje water. Druk een deel van de bonen plat.",
-"Verwarm de wraps kort in een droge koekenpan.",
-"Besmeer de wraps met avocado en verdeel de bonen, sla, tomaat en ui erover. Rol op en serveer."]),
+"Wraps met zwarte bonen en hummus":(35,[
+"Verwarm de oven voor op 200 °C. Schil de zoete aardappel, snijd in blokjes, hussel om met de helft van de olie, zout en peper en rooster 25 minuten.",
+"Hummus: pureer de uitgelekte kikkererwten met de knoflook, het citroensap, de rest van de olie, zout en 2 tot 3 eetlepels water tot een smeuïge massa.",
+"Verwarm de uitgelekte zwarte bonen 5 minuten in een pan met de tacokruiden en een scheutje water. Snijd de tomaten in blokjes.",
+"Verwarm de wraps kort in een droge koekenpan. Besmeer ze met hummus en verdeel de bonen, zoete aardappel, spinazie en tomaat erover. Rol op en serveer."]),
 }
 
 # Lidl picks (prices via boodschaapje.nl in the checkjebon file). Merged into ING picks below.
@@ -611,6 +611,12 @@ for _iid,_nm,_k,_picks in ING:
 # Photos per dinner (free licences from Wikimedia Commons). Files live in site/img/.
 # name: {"file": "img/<slug>.jpg", "author": "...", "license": "CC BY-SA 4.0", "url": "<Commons file page>"}
 IMG={
+"Wraps met zwarte bonen en hummus": {
+"file": "img/wraps-met-zwarte-bonen-en-hummus.jpg",
+"author": "Nitsan Simantov",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Vegan_meal,_tortilla_wrap,_plant_based.jpg"
+},
 "Prei-ovenschotel met kaas": {
 "file": "img/prei-ovenschotel-met-kaas.jpg",
 "author": "Lablascovegmenu from London",
