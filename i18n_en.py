@@ -184,12 +184,12 @@ DISH={
 "Fry the chicken in a little oil for 8 to 10 minutes until browned and cooked through.",
 "Warm the satay sauce with a splash of water.",
 "Serve the chicken with rice, satay sauce on top and the lettuce on the side."]),
-"Pasta met zalm en spinazie":("Pasta with salmon and spinach","Creamy pasta with salmon and spinach in 25 minutes.",[
-"Cook the penne as the pack says.",
-"Fry the salmon for 3 minutes per side in a little oil. Take it out of the pan and flake it.",
-"Briefly fry the chopped garlic. Add the spinach and let it wilt or thaw. Let the liquid evaporate.",
-"Stir in the crème fraîche and season with salt, pepper and a little lemon if you like.",
-"Toss the pasta and salmon through the sauce and serve straight away."]),
+"Pasta met zalm en rucola":("Pasta with salmon and rocket","Creamy pasta with salmon, fresh rocket and pine nuts in 25 minutes.",[
+"Cook the fusilli according to the packet.",
+"Toast the pine nuts for 2 minutes in a dry frying pan until golden. Set aside.",
+"Fry the salmon for 3 minutes per side in a little oil. Remove from the pan and flake into pieces.",
+"Briefly fry the chopped garlic, stir in the crème fraîche and lemon juice and season with salt and pepper.",
+"Toss the pasta through the sauce, then the rocket so it just wilts. Top with the salmon and pine nuts and serve straight away."]),
 "Kip met sperziebonen en krieltjes":("Chicken with green beans and baby potatoes","Simply good: chicken, beans and fried baby potatoes.",[
 "Wash the baby potatoes and fry them in half the butter in a frying pan with a lid for 20 to 25 minutes until golden and cooked. Shake the pan now and then.",
 "Top the green beans and boil them for 8 minutes until just tender.",
@@ -251,12 +251,12 @@ DISH={
 "Fry the tofu in half the oil for 8 minutes until crisp all over. Take it out of the wok.",
 "Stir-fry the broccoli and pepper for 5 minutes in the rest of the oil. Add the finely chopped garlic and grated ginger and fry for 1 minute.",
 "Add the tofu and soy sauce, toss and serve with the rice."]),
-"Spaghetti met linzensaus":("Spaghetti with lentil sauce","Bolognese with lentils instead of mince.",[
-"Chop the onion and finely chop the garlic. Cut the carrot and celery into very small cubes.",
-"Fry the onion, carrot and celery in the oil for 8 minutes until soft. Add the garlic and fry for 1 minute.",
-"Add the chopped tomatoes and Italian herbs and simmer gently for 15 minutes.",
-"Meanwhile, cook the spaghetti as the pack says.",
-"Stir the drained lentils into the sauce and warm through for 3 minutes. Season with salt and pepper and spoon over the spaghetti."]),
+"Pasta met rode linzensaus":("Pasta with red lentil sauce","Fusilli with a thick tomato sauce of red lentils, topped with a few bean sprouts.",[
+"Chop the onion, finely chop the garlic and coarsely grate the carrot.",
+"Soften the onion and carrot in the oil for 5 minutes. Add the garlic and fry for 1 minute.",
+"Rinse the red lentils. Add them with the chopped tomatoes, Italian herbs and 150 ml water per person. Simmer gently for 15 to 20 minutes until the lentils fall apart, stirring now and then.",
+"Meanwhile cook the fusilli according to the packet.",
+"Season the sauce with salt and pepper, toss through the pasta and top with the bean sprouts."]),
 "Boerenkoolstamppot met tempeh":("Kale stamppot with tempeh","Kale mash without the sausage, with fried tempeh, onion and mustard.",[
 "Peel the potatoes and cut them into chunks. Put them in a pan of water and lay the kale on top. Boil everything for 20 minutes until tender.",
 "Cut the tempeh into cubes and the onion into rings.",

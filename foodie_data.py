@@ -226,7 +226,7 @@ REC=[
 ("Pasta carbonara",[("spaghetti",100),("spekjes",60),("eieren",60),("parmigiano",20)]),
 ("Prei-ovenschotel met kaas",[("aardappelen",250),("prei",200),("geraspte kaas",40),("melk",100),("bloem",10),("boter",10)]),
 ("Kipsaté met rijst",[("kipfilet",125),("satesaus",60),("rijst",75),("ketjap",10),("ijsbergsla",40)]),
-("Pasta met zalm en spinazie",[("penne",100),("zalmfilet",100),("spinazie",100),("creme fraiche",50),("knoflook",3)]),
+("Pasta met zalm en rucola",[("fusilli",100),("zalmfilet",100),("rucola",50),("creme fraiche",50),("knoflook",3),("pijnboompitten",8),("citroen",10)]),
 ("Kip met sperziebonen en krieltjes",[("kipfilet",125),("sperziebonen",200),("krieltjes",200),("boter",15)]),
 ("Gevulde paprika",[("paprika",170),("hoh gehakt",100),("rijst",40),("tomatenpuree",15),("uien",40),("geraspte kaas",25)]),
 ("Couscous met kip en groente",[("couscous",75),("kipfilet",100),("courgette",150),("paprika",85),("uien",40),("knoflook",3)]),
@@ -239,7 +239,7 @@ REC=[
 ("Chili sin carne",[("kidneybonen",100),("zwarte bonen",60),("tomatenblokjes",200),("paprika",85),("mais",40),("uien",50),("knoflook",3),("komijn",2),("rijst",50)]),
 ("Kikkererwtencurry met bloemkool",[("kikkererwten",120),("bloemkool",150),("kokosmelk",75),("tomatenblokjes",100),("uien",50),("knoflook",3),("kerrie",3),("rijst",50)]),
 ("Tofu uit de wok met broccoli",[("tofu",125),("broccoli",200),("paprika",85),("sojasaus",15),("gember",5),("knoflook",3),("zonnebloemolie",10),("zilvervliesrijst",40)]),
-("Spaghetti met linzensaus",[("spaghetti",90),("groene linzen",100),("tomatenblokjes",200),("winterpeen",50),("bleekselderij",40),("uien",50),("knoflook",3),("italiaanse kruiden",1),("olijfolie",8)]),
+("Pasta met rode linzensaus",[("fusilli",90),("rode linzen",60),("tomatenblokjes",200),("winterpeen",50),("uien",50),("knoflook",3),("italiaanse kruiden",1),("olijfolie",8),("tauge",20)]),
 ("Boerenkoolstamppot met tempeh",[("aardappelen",250),("boerenkool",150),("tempeh",90),("uien",50),("mosterd",10),("olijfolie",15)]),
 ("Couscous met geroosterde groente",[("couscous",60),("kikkererwten",100),("courgette",150),("paprika",85),("rode ui",50),("olijfolie",12),("citroen",15),("komijn",2)]),
 ("Erwtensoep zonder vlees",[("spliterwten",70),("knolselderij",100),("winterpeen",75),("prei",75),("uien",25),("bouillon",5)]),
@@ -278,7 +278,7 @@ BLURB={
 "Pasta carbonara":"Spek, ei en kaas door de spaghetti. Snel en goedkoop.",
 "Prei-ovenschotel met kaas":"Zachte prei in kaassaus over aardappelpuree, uit de oven.",
 "Kipsaté met rijst":"Kip met satésaus en rijst, met frisse sla erbij.",
-"Pasta met zalm en spinazie":"Romige pasta met zalm en spinazie in 25 minuten.",
+"Pasta met zalm en rucola":"Romige pasta met zalm, verse rucola en pijnboompitten in 25 minuten.",
 "Kip met sperziebonen en krieltjes":"Gewoon goed: kip, boontjes en gebakken krieltjes.",
 "Gevulde paprika":"Paprika gevuld met gehakt en rijst, kaas erover.",
 "Couscous met kip en groente":"Snelle couscous met kip, courgette en paprika.",
@@ -290,7 +290,7 @@ BLURB={
 "Chili sin carne":"Chili met twee soorten bonen, mais en paprika. Zonder vlees.",
 "Kikkererwtencurry met bloemkool":"Milde curry met kokosmelk, bloemkool en kikkererwten.",
 "Tofu uit de wok met broccoli":"Krokante tofu met broccoli en paprika, en een kleine portie rijst.",
-"Spaghetti met linzensaus":"Bolognese met linzen in plaats van gehakt.",
+"Pasta met rode linzensaus":"Fusilli met een dikke tomatensaus van rode linzen, met wat taugé erop.",
 "Boerenkoolstamppot met tempeh":"Stamppot zonder worst, met gebakken tempeh, ui en mosterd.",
 "Couscous met geroosterde groente":"Groente uit de oven met kikkererwten, citroen en komijn.",
 "Erwtensoep zonder vlees":"Dikke snert met veel groente, zonder worst en spek.",
@@ -499,12 +499,12 @@ STEPS={
 "Bak de kip in een beetje olie in 8 tot 10 minuten rondom bruin en gaar.",
 "Warm de satésaus op met een scheutje water.",
 "Serveer de kip met rijst, satésaus erover en de sla ernaast."]),
-"Pasta met zalm en spinazie":(25,[
-"Kook de penne volgens de verpakking.",
+"Pasta met zalm en rucola":(25,[
+"Kook de fusilli volgens de verpakking.",
+"Rooster de pijnboompitten 2 minuten in een droge koekenpan tot ze goudbruin zijn. Zet apart.",
 "Bak de zalm 3 minuten per kant in een beetje olie. Haal uit de pan en trek in stukjes.",
-"Bak de fijngehakte knoflook kort. Voeg de spinazie toe en laat slinken of ontdooien. Laat het vocht verdampen.",
-"Roer de crème fraîche erdoor en breng op smaak met zout, peper en eventueel wat citroen.",
-"Schep de pasta en de zalm door de saus en serveer meteen."]),
+"Bak de fijngehakte knoflook kort, roer de crème fraîche en het citroensap erdoor en breng op smaak met zout en peper.",
+"Schep de pasta door de saus en daarna de rucola, zodat die net slinkt. Verdeel de zalm en pijnboompitten erover en serveer meteen."]),
 "Kip met sperziebonen en krieltjes":(30,[
 "Was de krieltjes en bak ze in de helft van de boter in een koekenpan met deksel in 20 tot 25 minuten goudbruin en gaar. Schud de pan af en toe.",
 "Haal de puntjes van de sperziebonen en kook ze in 8 minuten beetgaar.",
@@ -566,12 +566,12 @@ STEPS={
 "Bak de tofu in de helft van de olie in 8 minuten rondom krokant. Haal hem uit de wok.",
 "Roerbak de broccoli en paprika 5 minuten in de rest van de olie. Voeg de fijngehakte knoflook en geraspte gember toe en bak 1 minuut mee.",
 "Doe de tofu en de sojasaus erbij, schep om en serveer met de rijst."]),
-"Spaghetti met linzensaus":(35,[
-"Snipper de ui en hak de knoflook fijn. Snijd de peen en bleekselderij in heel kleine blokjes.",
-"Bak de ui, peen en bleekselderij 8 minuten zacht in de olie. Voeg de knoflook toe en bak 1 minuut mee.",
-"Voeg de tomatenblokjes en Italiaanse kruiden toe en laat 15 minuten zachtjes pruttelen.",
-"Kook intussen de spaghetti volgens de verpakking.",
-"Roer de uitgelekte linzen door de saus en warm 3 minuten mee. Breng op smaak met zout en peper en schep over de spaghetti."]),
+"Pasta met rode linzensaus":(30,[
+"Snipper de ui, hak de knoflook fijn en rasp de peen grof.",
+"Bak de ui en peen 5 minuten zacht in de olie. Voeg de knoflook toe en bak 1 minuut mee.",
+"Spoel de rode linzen af. Voeg ze toe met de tomatenblokjes, de Italiaanse kruiden en 150 ml water per persoon. Laat 15 tot 20 minuten zachtjes koken tot de linzen uit elkaar vallen. Roer af en toe.",
+"Kook intussen de fusilli volgens de verpakking.",
+"Breng de saus op smaak met zout en peper, schep door de pasta en leg de taugé erop."]),
 "Boerenkoolstamppot met tempeh":(35,[
 "Schil de aardappelen en snijd ze in stukken. Doe ze in een pan met water en leg de boerenkool erop. Kook alles in 20 minuten gaar.",
 "Snijd de tempeh in blokjes en de ui in ringen.",
@@ -616,6 +616,30 @@ IMG={
 "author": "Kobako",
 "license": "CC BY-SA 2.5",
 "url": "https://commons.wikimedia.org/wiki/File:Bauernfr%C3%BChst%C3%BCck.jpg"
+},
+"Pasta met zalm en rucola": {
+"file": "img/pasta-met-zalm-en-rucola.jpg",
+"author": "Jw2c",
+"license": "Publiek domein",
+"url": "https://commons.wikimedia.org/wiki/File:Pasta_met_zalm_en_rucola.jpg"
+},
+"Pasta met rode linzensaus": {
+"file": "img/pasta-met-rode-linzensaus.jpg",
+"author": "Katrin Gilger",
+"license": "CC BY-SA 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Pasta,_Tomato_Sauce,_Red_Lentils_%26_Sprouts_(4368525956).jpg"
+},
+"Kapucijners met spek en ui": {
+"file": "img/kapucijners-met-spek-en-ui.jpg",
+"author": "JIP",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg"
+},
+"Boerenkoolstamppot met tempeh": {
+"file": "img/boerenkoolstamppot-met-tempeh.jpg",
+"author": "VegaTeam",
+"license": "CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Colcannon_(5532418361).jpg"
 },
 "Wraps met zwarte bonen en hummus": {
 "file": "img/wraps-met-zwarte-bonen-en-hummus.jpg",
