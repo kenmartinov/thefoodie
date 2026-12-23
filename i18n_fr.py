@@ -172,11 +172,11 @@ DISH={
 "Battez les œufs avec le fromage râpé et beaucoup de poivre noir.",
 "Retirez la poêle du feu. Ajoutez les spaghetti aux lardons, versez le mélange aux œufs et mélangez vite. Ajoutez un peu d'eau de cuisson pour rendre crémeux. L'œuf ne doit pas coaguler.",
 "Servez aussitôt avec encore du poivre."]),
-"Prei-ovenschotel met ham":("Gratin de poireaux au jambon","Poireaux et jambon en sauce au fromage sur des pommes de terre.",[
-"Préchauffez le four à 200 °C. Épluchez les pommes de terre, faites-les cuire et écrasez-les avec un peu de lait.",
+"Prei-ovenschotel met kaas":("Gratin de poireaux au fromage","Poireaux fondants en sauce au fromage sur une purée, au four.",[
+"Préchauffez le four à 200 °C. Épluchez les pommes de terre, faites-les cuire et écrasez-les avec un filet de lait.",
 "Coupez le poireau en rondelles et faites-le revenir 5 minutes dans la moitié du beurre.",
-"Sauce au fromage : faites fondre le reste du beurre, ajoutez la farine, versez le lait et remuez jusqu'à obtenir une sauce lisse. Assaisonnez de sel, de poivre et de muscade.",
-"Mettez la purée dans un plat à four, avec les poireaux et le jambon dessus. Nappez de sauce et parsemez de fromage.",
+"Sauce au fromage : faites fondre le reste du beurre, ajoutez la farine, versez le lait et remuez jusqu'à obtenir une sauce lisse. Incorporez la moitié du fromage et assaisonnez de sel, poivre et muscade.",
+"Mettez la purée dans un plat à four avec les poireaux dessus. Versez la sauce et parsemez du reste du fromage.",
 "Enfournez 20 minutes, jusqu'à ce que le dessus soit doré."]),
 "Kipsaté met rijst":("Saté de poulet et riz","Poulet sauce cacahuète et riz, avec de la salade fraîche.",[
 "Coupez le poulet en dés et mélangez-le avec le ketjap. Laissez reposer 10 minutes. Enfilez-le sur des brochettes si vous voulez.",
@@ -207,11 +207,11 @@ DISH={
 "Faites revenir les légumes 6 à 8 minutes dans la même poêle. Ajoutez brièvement l'ail.",
 "Versez de l'eau bouillante sur la semoule (le même volume que la semoule, avec une pincée de sel), couvrez et laissez gonfler 5 minutes. Égrainez à la fourchette.",
 "Mélangez le poulet et les légumes à la semoule."]),
-"Broccoli-ovenschotel met kip":("Gratin de brocoli au poulet","Brocoli, poulet et grenailles à la crème fraîche et au fromage.",[
-"Préchauffez le four à 200 °C. Faites cuire les grenailles 10 minutes et les fleurettes de brocoli 4 minutes. Égouttez.",
-"Coupez le poulet en dés et faites-le revenir 5 minutes dans un peu d'huile avec du sel et du poivre.",
-"Mettez grenailles, brocoli et poulet dans un plat à four. Mélangez la crème fraîche avec du sel, du poivre et de la muscade et incorporez-la.",
-"Parsemez de fromage et enfournez 20 minutes, jusqu'à ce que ce soit doré."]),
+"Broccoli-aardappelgratin met garnalen":("Gratin de brocoli et pommes de terre aux crevettes","Rondelles de pomme de terre, brocoli et crevettes sous une croûte de fromage dorée.",[
+"Préchauffez le four à 200 °C. Épluchez les pommes de terre, coupez-les en fines rondelles et faites-les cuire 5 minutes. Faites cuire les fleurettes de brocoli 3 minutes. Égouttez le tout.",
+"Mélangez la crème fraîche avec le lait, du sel, du poivre et une pincée de muscade.",
+"Disposez les pommes de terre, le brocoli et les crevettes dans un plat à four et versez le mélange à la crème dessus.",
+"Parsemez de fromage et enfournez 25 minutes, jusqu'à ce que le dessus soit doré."]),
 "Bloemkool met kaassaus en gehaktbal":("Chou-fleur sauce fromage et boulette","Chou-fleur sauce au fromage, pommes de terre et une boulette de viande.",[
 "Formez une boulette par personne avec la viande hachée, du sel et du poivre. Faites-les dorer dans la moitié du beurre, ajoutez de l'eau et laissez cuire 20 minutes.",
 "Épluchez les pommes de terre et faites-les cuire 20 minutes.",

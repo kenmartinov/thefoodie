@@ -172,12 +172,12 @@ DISH={
 "Die Eier mit dem geriebenen Käse und reichlich schwarzem Pfeffer verquirlen.",
 "Die Pfanne vom Herd nehmen. Die Spaghetti zum Speck geben, die Eiermischung darübergießen und schnell vermengen. Einen Schuss Kochwasser zugeben, bis es cremig ist. Das Ei darf nicht stocken.",
 "Sofort mit extra Pfeffer servieren."]),
-"Prei-ovenschotel met ham":("Lauch-Schinken-Auflauf","Lauch und Schinken in Käsesoße über Kartoffeln.",[
-"Den Ofen auf 200 °C vorheizen. Kartoffeln schälen, gar kochen und mit einem Schuss Milch stampfen.",
-"Den Lauch in Ringe schneiden und 5 Minuten in der Hälfte der Butter braten.",
-"Käsesoße: restliche Butter schmelzen, Mehl einrühren, Milch zugießen und glatt rühren. Mit Salz, Pfeffer und Muskat würzen.",
-"Das Püree in eine Auflaufform geben, Lauch und Schinken darauf verteilen. Die Soße darübergießen und mit dem Käse bestreuen.",
-"20 Minuten backen, bis die Oberfläche goldbraun ist."]),
+"Prei-ovenschotel met kaas":("Lauch-Kartoffel-Auflauf mit Käse","Weicher Lauch in Käsesoße über Kartoffelpüree, aus dem Ofen.",[
+"Heize den Ofen auf 200 °C vor. Schäle die Kartoffeln, koche sie gar und stampfe sie mit einem Schuss Milch.",
+"Schneide den Lauch in Ringe und brate ihn 5 Minuten in der Hälfte der Butter.",
+"Käsesoße: Schmelze die restliche Butter, rühre das Mehl ein, gieße die Milch dazu und rühre bis zu einer glatten Soße. Rühre die Hälfte des Käses ein und würze mit Salz, Pfeffer und Muskat.",
+"Gib das Püree in eine Auflaufform und den Lauch darauf. Gieße die Soße darüber und streue den restlichen Käse darauf.",
+"Backe 20 Minuten im Ofen, bis die Oberseite goldbraun ist."]),
 "Kipsaté met rijst":("Hähnchen-Saté mit Reis","Hähnchen mit Erdnusssoße und Reis, dazu frischer Salat.",[
 "Das Hähnchen würfeln und mit dem Ketjap mischen. 10 Minuten ziehen lassen. Nach Belieben auf Spieße stecken.",
 "Den Reis nach Packungsangabe kochen.",
@@ -207,11 +207,11 @@ DISH={
 "Das Gemüse in derselben Pfanne 6 bis 8 Minuten braten. Den Knoblauch kurz mitbraten.",
 "Kochendes Wasser über den Couscous gießen (gleiche Menge wie Couscous, mit einer Prise Salz), abdecken und 5 Minuten quellen lassen. Mit einer Gabel auflockern.",
 "Hähnchen und Gemüse unter den Couscous heben."]),
-"Broccoli-ovenschotel met kip":("Brokkoli-Hähnchen-Auflauf","Brokkoli, Hähnchen und Drillinge mit Crème fraîche und Käse.",[
-"Den Ofen auf 200 °C vorheizen. Die Drillinge 10 Minuten und die Brokkoliröschen 4 Minuten kochen. Abtropfen lassen.",
-"Das Hähnchen würfeln und 5 Minuten in etwas Öl mit Salz und Pfeffer braten.",
-"Drillinge, Brokkoli und Hähnchen in eine Auflaufform geben. Die Crème fraîche mit Salz, Pfeffer und Muskat mischen und unterheben.",
-"Den Käse darüberstreuen und 20 Minuten goldbraun backen."]),
+"Broccoli-aardappelgratin met garnalen":("Brokkoli-Kartoffelgratin mit Garnelen","Kartoffelscheiben, Brokkoli und Garnelen unter einer goldbraunen Käsekruste.",[
+"Heize den Ofen auf 200 °C vor. Schäle die Kartoffeln, schneide sie in dünne Scheiben und koche sie 5 Minuten. Koche die Brokkoliröschen 3 Minuten. Lass alles abtropfen.",
+"Verrühre die Crème fraîche mit der Milch, Salz, Pfeffer und einer Prise Muskat.",
+"Lege Kartoffeln, Brokkoli und Garnelen in eine Auflaufform und gieße die Sahnemischung darüber.",
+"Streue den Käse darüber und backe 25 Minuten im Ofen, bis die Oberseite goldbraun ist."]),
 "Bloemkool met kaassaus en gehaktbal":("Blumenkohl mit Käsesoße und Frikadelle","Blumenkohl mit Käsesoße, Kartoffeln und einer Fleischkugel.",[
 "Aus Hackfleisch, Salz und Pfeffer pro Person eine Kugel formen. In der Hälfte der Butter rundum anbraten, Wasser dazugeben und 20 Minuten garen.",
 "Die Kartoffeln schälen und in 20 Minuten gar kochen.",

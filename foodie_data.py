@@ -214,13 +214,13 @@ REC=[
 ("Boerenomelet",[("eieren",120),("aardappelen",150),("spekjes",30),("uien",40),("paprika",50),("prei",50),("boter",10)]),
 ("Risotto met champignons",[("risottorijst",80),("champignons",150),("uien",40),("bouillon",5),("parmigiano",15),("boter",15)]),
 ("Pasta carbonara",[("spaghetti",100),("spekjes",60),("eieren",60),("parmigiano",20)]),
-("Prei-ovenschotel met ham",[("aardappelen",250),("prei",150),("hamblokjes",50),("geraspte kaas",30),("melk",100),("bloem",10),("boter",10)]),
+("Prei-ovenschotel met kaas",[("aardappelen",250),("prei",200),("geraspte kaas",40),("melk",100),("bloem",10),("boter",10)]),
 ("Kipsaté met rijst",[("kipfilet",125),("satesaus",60),("rijst",75),("ketjap",10),("ijsbergsla",40)]),
 ("Pasta met zalm en spinazie",[("penne",100),("zalmfilet",100),("spinazie",100),("creme fraiche",50),("knoflook",3)]),
 ("Kip met sperziebonen en krieltjes",[("kipfilet",125),("sperziebonen",200),("krieltjes",200),("boter",15)]),
 ("Gevulde paprika",[("paprika",170),("hoh gehakt",100),("rijst",40),("tomatenpuree",15),("uien",40),("geraspte kaas",25)]),
 ("Couscous met kip en groente",[("couscous",75),("kipfilet",100),("courgette",150),("paprika",85),("uien",40),("knoflook",3)]),
-("Broccoli-ovenschotel met kip",[("broccoli",200),("kipfilet",100),("krieltjes",200),("creme fraiche",50),("geraspte kaas",30)]),
+("Broccoli-aardappelgratin met garnalen",[("aardappelen",200),("broccoli",200),("garnalen",80),("creme fraiche",50),("melk",50),("geraspte kaas",30)]),
 ("Bloemkool met kaassaus en gehaktbal",[("bloemkool",250),("aardappelen",250),("hoh gehakt",100),("melk",100),("bloem",10),("boter",20),("geraspte kaas",30)]),
 ("Vissticks met puree en spinazie",[("vissticks",120),("aardappelen",250),("spinazie",150),("melk",50),("boter",10)]),
 ("Pasta pesto met kip en courgette",[("penne",100),("pesto",40),("kipfilet",100),("courgette",100)]),
@@ -266,13 +266,13 @@ BLURB={
 "Boerenomelet":"Grote omelet met aardappel, spek en groente. Klaar in een half uur.",
 "Risotto met champignons":"Romige rijst met champignons en Parmezaanse kaas.",
 "Pasta carbonara":"Spek, ei en kaas door de spaghetti. Snel en goedkoop.",
-"Prei-ovenschotel met ham":"Prei en ham in kaassaus over de aardappelen.",
+"Prei-ovenschotel met kaas":"Zachte prei in kaassaus over aardappelpuree, uit de oven.",
 "Kipsaté met rijst":"Kip met satésaus en rijst, met frisse sla erbij.",
 "Pasta met zalm en spinazie":"Romige pasta met zalm en spinazie in 25 minuten.",
 "Kip met sperziebonen en krieltjes":"Gewoon goed: kip, boontjes en gebakken krieltjes.",
 "Gevulde paprika":"Paprika gevuld met gehakt en rijst, kaas erover.",
 "Couscous met kip en groente":"Snelle couscous met kip, courgette en paprika.",
-"Broccoli-ovenschotel met kip":"Broccoli, kip en krieltjes met crème fraîche en kaas.",
+"Broccoli-aardappelgratin met garnalen":"Plakjes aardappel, broccoli en garnalen onder een goudbruin kaaskorstje.",
 "Bloemkool met kaassaus en gehaktbal":"Bloemkool met kaassaus, aardappelen en een gehaktbal.",
 "Vissticks met puree en spinazie":"Vissticks met puree en spinazie. Snel en vertrouwd.",
 "Pasta pesto met kip en courgette":"Pasta met groene pesto, kip en courgette in 20 minuten.",
@@ -477,11 +477,11 @@ STEPS={
 "Klop de eieren los met de geraspte kaas en flink wat zwarte peper.",
 "Haal de pan van het vuur. Doe de spaghetti bij de spekjes, giet het eimengsel erover en schep snel om. Voeg een scheutje kookwater toe tot het romig is. Het ei mag niet gaan stollen.",
 "Serveer meteen met extra peper."]),
-"Prei-ovenschotel met ham":(50,[
+"Prei-ovenschotel met kaas":(50,[
 "Verwarm de oven voor op 200 °C. Schil de aardappelen, kook ze gaar en stamp ze met een scheutje van de melk.",
 "Snijd de prei in ringen en bak 5 minuten in de helft van de boter.",
-"Kaassaus: smelt de rest van de boter, roer de bloem erdoor, giet de melk erbij en roer tot een gladde saus. Breng op smaak met zout, peper en nootmuskaat.",
-"Leg de puree in een ovenschaal, met daarop de prei en de ham. Giet de saus erover en strooi de kaas erop.",
+"Kaassaus: smelt de rest van de boter, roer de bloem erdoor, giet de melk erbij en roer tot een gladde saus. Roer de helft van de kaas erdoor en breng op smaak met zout, peper en nootmuskaat.",
+"Leg de puree in een ovenschaal met de prei erop. Giet de saus erover en strooi de rest van de kaas erop.",
 "Bak 20 minuten in de oven tot de bovenkant goudbruin is."]),
 "Kipsaté met rijst":(30,[
 "Snijd de kipfilet in blokjes en meng ze met de ketjap. Laat 10 minuten staan. Rijg ze eventueel aan spiesjes.",
@@ -512,11 +512,11 @@ STEPS={
 "Bak de groente 6 tot 8 minuten in dezelfde pan. Bak de knoflook kort mee.",
 "Giet kokend water over de couscous (evenveel als couscous, met een snufje zout), dek af en laat 5 minuten wellen. Maak los met een vork.",
 "Schep de kip en de groente door de couscous."]),
-"Broccoli-ovenschotel met kip":(40,[
-"Verwarm de oven voor op 200 °C. Kook de krieltjes 10 minuten en de broccoliroosjes 4 minuten. Laat uitlekken.",
-"Snijd de kip in blokjes en bak 5 minuten in een beetje olie met zout en peper.",
-"Doe krieltjes, broccoli en kip in een ovenschaal. Meng de crème fraîche met zout, peper en nootmuskaat en schep het erdoor.",
-"Strooi de kaas erover en bak 20 minuten in de oven tot hij goudbruin is."]),
+"Broccoli-aardappelgratin met garnalen":(45,[
+"Verwarm de oven voor op 200 °C. Schil de aardappelen, snijd ze in dunne plakjes en kook ze 5 minuten. Kook de broccoliroosjes 3 minuten. Laat alles uitlekken.",
+"Meng de crème fraîche met de melk, zout, peper en een snufje nootmuskaat.",
+"Leg de aardappel, broccoli en garnalen in een ovenschaal en giet het roommengsel erover.",
+"Strooi de kaas erover en bak 25 minuten in de oven tot de bovenkant goudbruin is."]),
 "Bloemkool met kaassaus en gehaktbal":(45,[
 "Draai van het gehakt, zout en peper een bal per persoon. Bak ze rondom bruin in de helft van de boter, giet er water bij en laat 20 minuten garen.",
 "Schil de aardappelen en kook ze in 20 minuten gaar.",
@@ -601,6 +601,12 @@ for _iid,_nm,_k,_picks in ING:
 # Photos per dinner (free licences from Wikimedia Commons). Files live in site/img/.
 # name: {"file": "img/<slug>.jpg", "author": "...", "license": "CC BY-SA 4.0", "url": "<Commons file page>"}
 IMG={
+"Broccoli-aardappelgratin met garnalen": {
+"file": "img/broccoli-aardappelgratin-met-garnalen.jpg",
+"author": "pelican from Tokyo, Japan",
+"license": "CC BY-SA 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Potato_gratin_with_shrimp_and_broccoli_(379175770).jpg"
+},
 "Hachee met rode kool": {
 "file": "img/hachee-met-rode-kool.jpg",
 "author": "Flanamsterdam",
