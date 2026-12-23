@@ -1,0 +1,35 @@
+hachee.jpg
+Title: File:Hachee met rode kool en aardappelpuree.jpg
+Author: Flanamsterdam
+Licence: CC0
+Page: https://commons.wikimedia.org/wiki/File:Hachee_met_rode_kool_en_aardappelpuree.jpg
+
+gehakt.jpg
+Title: File:02023 0181 meatballs and potatoes with peas and carrots stew.jpg
+Author: Silar
+Licence: CC BY-SA 4.0
+Page: https://commons.wikimedia.org/wiki/File:02023_0181_meatballs_and_potatoes_with_peas_and_carrots_stew.jpg
+
+kip-a.jpg
+Title: File:Kotlet z piersi kurczaka w panierce z ziemniakami i fasolką szparagową - 2025.08.22.jpg
+Author: Aw58
+Licence: CC BY 4.0
+Page: https://commons.wikimedia.org/wiki/File:Kotlet_z_piersi_kurczaka_w_panierce_z_ziemniakami_i_fasolk%C4%85_szparagow%C4%85_-_2025.08.22.jpg
+
+kip-b.jpg
+Title: File:Potatoes, chicken breast, and green beans, peas, and asparagus - Boston, MA.jpg
+Author: Daderot
+Licence: CC0
+Page: https://commons.wikimedia.org/wiki/File:Potatoes,_chicken_breast,_and_green_beans,_peas,_and_asparagus_-_Boston,_MA.jpg
+
+omelet.jpg
+Title: File:Farmer's Omelette (2589705422).jpg
+Author: Mack Male from Edmonton, AB, Canada
+Licence: CC BY-SA 2.0
+Page: https://commons.wikimedia.org/wiki/File:Farmer%27s_Omelette_(2589705422).jpg
+
+broccoli.jpg
+Title: File:Potato gratin with shrimp and broccoli (379175770).jpg
+Author: pelican from Tokyo, Japan
+Licence: CC BY-SA 2.0
+Page: https://commons.wikimedia.org/wiki/File:Potato_gratin_with_shrimp_and_broccoli_(379175770).jpg
