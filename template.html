@@ -465,6 +465,26 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 .ptabs,.quick,.seg2,#algs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);padding-right:30px}
 .ptabs.end,.quick.end,.seg2.end,#algs.end{-webkit-mask-image:none;mask-image:none}
 }
+/* less template: numbers as one handwritten note, varied card details */
+.numsband,:root[data-theme=dark] .numsband{background:transparent;padding:0 max(5vw,16px) 22px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .numsband{background:transparent}}
+.numrow,.numrow li{display:inline;list-style:none;margin:0;padding:0;background:none;box-shadow:none}
+.numrow{display:block;font:400 26px/1.3 Hand,cursive;color:var(--ink)}
+.numrow li+li::before{content:" · ";color:var(--red)}
+.numrow b,:root[data-theme=dark] .numrow b{font:700 26px Hand,cursive;color:var(--leaf)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .numrow b{color:var(--leaf)}}
+.cw:nth-child(3n+1) .biob{transform:rotate(-3deg)}.cw:nth-child(3n+2) .biob{transform:rotate(1.5deg)}.cw:nth-child(3n) .biob{transform:rotate(-1deg) translateX(4px)}
+.cw:nth-child(4n+2) .heart{transform:rotate(6deg)}
+@media(max-width:600px){.numrow,.numrow b{font-size:21px}
+.ptabs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);padding-right:56px}
+}
+@media(max-width:600px){
+.quick,.seg2{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none;padding-right:0}
+.seg2{display:grid;grid-template-columns:1fr 1fr;gap:4px;width:100%}
+.seg2 button{min-width:0}
+#algs{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 64px),transparent);padding-right:56px}
+#algs.end{-webkit-mask-image:none;mask-image:none}
+}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -715,17 +735,17 @@ function pick(){
   const terms=query.toLowerCase().split(/[,\s]+/).filter(w=>w.length>=3);
   let a=D.dinners.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
   const by={veg:(a,b)=>vegG(b)-vegG(a)||bioBest(a).cost-bioBest(b).cost,bio:(a,b)=>bioBest(b).share-bioBest(a).share||bioBest(a).cost-bioBest(b).cost,price:(a,b)=>bioBest(a).cost-bioBest(b).cost,time:(a,b)=>(a.min||999)-(b.min||999)};
-  return a.sort(by[sortBy]);
+  return a.sort((p,q)=>(p.img?0:1)-(q.img?0:1)||by[sortBy](p,q));
 }
 function cardTrend(x,b){const pc=prevCost(x,b.shop,b.on);if(pc==null)return'';const df=b.cost-pc;if(Math.abs(df)<0.05)return'';const o={x:eur(Math.abs(df))};return `<span class="ctr ${df<0?'dn':'up'}" title="${esc(tr(df<0?'trend_down':'trend_up',{x:eur(Math.abs(df)),date:PV.txt}))}">${tr(df<0?'ct_down':'ct_up',o)}</span>`}
 function card(x){
   const b=bioBest(x),v=vegG(x);
   return `<div class="cw"><a class="card" href="#${x.id}">${b.share>0.004?`<span class="biob">${Math.round(b.share*100)}% ${T.bio}</span>`:''}${img(x,'cimg')}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
-<div class="bp"><b>${bioPrice(x)}</b><small>${tr('reg_from',{price:eur(cheapest(x))})}</small>${cardTrend(x,b)}${b.extra>=0.005&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}</div>
+<div class="bp"><b>${bioPrice(x)}</b><small>${tr('reg_from',{price:eur(cheapest(x))})}</small>${cardTrend(x,b)}${b.extra>=0.2&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}</div>
 <div class="vg"><b>${T.veg_word} ${v} g</b><span class="meta">≈ ${kcalOf(x)} kcal${x.min?' · '+x.min+' min':''}</span></div><div class="vbar"><i class="${v<200?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"><span>250 g</span></span></div>${macLine(x)}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?'♥':'♡'}</button></div>`;
 }
 function tip(){
-  const list=pick(),el=document.getElementById('tipcard');
+  const all=pick(),withPic=all.filter(x=>x.img),list=withPic.length?withPic:all,el=document.getElementById('tipcard');
   if(!list.length){el.removeAttribute('href');el.innerHTML=`<div class="b"><p>${T.tip_none}</p></div>`;return}
   const x=list[tipI%list.length],b=bioBest(x);el.href='#'+x.id;el.dataset.id=x.id;
   el.innerHTML=`${img(x,'')}<div class="b"><span class="k">${tr('tip_k',{pct:Math.round(b.share*100)})}</span><h3 style="font-size:28px">${esc(x.name)}</h3><div class="r"><span class="meta">${tr('reg_from',{price:eur(cheapest(x))})}</span><b>${bioPrice(x)}</b></div><div class="pills"><span class="pill g">${vegG(x)} g ${T.veg_word.toLowerCase()}</span><span class="pill">≈ ${kcalOf(x)} kcal</span>${x.min?`<span class="pill">${x.min} min</span>`:''}</div></div>`;
@@ -735,7 +755,7 @@ function nums(){
   const nb=D.dinners.filter(x=>bioBest(x).share>=0.9).length;
   const items=[[D.dinners.length,T.nums_dinners],[SK.length,T.nums_shops],[prod.size,T.nums_products],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),T.nums_date]];
   const IC=['<path d="M4 13h16M6 13a6 6 0 0 0 12 0"/><path d="M12 4v5M9 6l3-2 3 2"/>','<path d="M4 8h16l-1.5 11h-13z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>','<path d="M4 7h16M4 12h16M4 17h10"/>','<path d="M12 21c-5-3-8-7-8-11a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 4-3 8-8 11z"/>','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'];
-  document.getElementById('nums').innerHTML=items.map(([n,l],i)=>`<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[i]}</svg><div><b>${typeof n==='number'?n.toLocaleString(T.locale):esc(n)}</b><span>${esc(l)}</span></div></li>`).join('');
+  document.getElementById('nums').innerHTML=items.map(([n,l])=>`<li><b>${typeof n==='number'?n.toLocaleString(T.locale):esc(n)}</b> ${esc(l)}</li>`).join('');
 }
 function gapLine(d){
   if(d.gap_now==null)return '';
