@@ -10146,7 +10146,12 @@
     "Klop de eieren los met zout en peper en giet ze over de groente. Laat met de deksel op de pan op laag vuur 8 tot 10 minuten stollen.",
     "Snijd de omelet in punten en serveer meteen."
    ],
-   "img": null
+   "img": {
+    "file": "img/boerenomelet.jpg",
+    "author": "Kobako",
+    "license": "CC BY-SA 2.5",
+    "url": "https://commons.wikimedia.org/wiki/File:Bauernfr%C3%BChst%C3%BCck.jpg"
+   }
   },
   {
    "id": "risotto-met-champignons",
@@ -10317,12 +10322,12 @@
    }
   },
   {
-   "id": "pasta-met-zalm-en-spinazie",
-   "name": "Pasta met zalm en spinazie",
-   "blurb": "Romige pasta met zalm en spinazie in 25 minuten.",
+   "id": "pasta-met-zalm-en-rucola",
+   "name": "Pasta met zalm en rucola",
+   "blurb": "Romige pasta met zalm, verse rucola en pijnboompitten in 25 minuten.",
    "lines": [
     [
-     "penne",
+     "fusilli",
      100
     ],
     [
@@ -10330,8 +10335,8 @@
      100
     ],
     [
-     "spinazie",
-     100
+     "rucola",
+     50
     ],
     [
      "creme fraiche",
@@ -10340,17 +10345,30 @@
     [
      "knoflook",
      3
+    ],
+    [
+     "pijnboompitten",
+     8
+    ],
+    [
+     "citroen",
+     10
     ]
    ],
    "min": 25,
    "steps": [
-    "Kook de penne volgens de verpakking.",
+    "Kook de fusilli volgens de verpakking.",
+    "Rooster de pijnboompitten 2 minuten in een droge koekenpan tot ze goudbruin zijn. Zet apart.",
     "Bak de zalm 3 minuten per kant in een beetje olie. Haal uit de pan en trek in stukjes.",
-    "Bak de fijngehakte knoflook kort. Voeg de spinazie toe en laat slinken of ontdooien. Laat het vocht verdampen.",
-    "Roer de crème fraîche erdoor en breng op smaak met zout, peper en eventueel wat citroen.",
-    "Schep de pasta en de zalm door de saus en serveer meteen."
+    "Bak de fijngehakte knoflook kort, roer de crème fraîche en het citroensap erdoor en breng op smaak met zout en peper.",
+    "Schep de pasta door de saus en daarna de rucola, zodat die net slinkt. Verdeel de zalm en pijnboompitten erover en serveer meteen."
    ],
-   "img": null
+   "img": {
+    "file": "img/pasta-met-zalm-en-rucola.jpg",
+    "author": "Jw2c",
+    "license": "Publiek domein",
+    "url": "https://commons.wikimedia.org/wiki/File:Pasta_met_zalm_en_rucola.jpg"
+   }
   },
   {
    "id": "kip-met-sperziebonen-en-krieltjes",
@@ -10676,7 +10694,12 @@
     "Laat de kapucijners uitlekken en warm ze op in een pannetje.",
     "Serveer de kapucijners met de spek en ui erover en de aardappelen ernaast. Lekker met een augurk of wat piccalilly."
    ],
-   "img": null
+   "img": {
+    "file": "img/kapucijners-met-spek-en-ui.jpg",
+    "author": "JIP",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Grey_peas_at_restaurant_Milda_in_Riga.jpg"
+   }
   },
   {
    "id": "chili-sin-carne",
@@ -10842,17 +10865,17 @@
    }
   },
   {
-   "id": "spaghetti-met-linzensaus",
-   "name": "Spaghetti met linzensaus",
-   "blurb": "Bolognese met linzen in plaats van gehakt.",
+   "id": "pasta-met-rode-linzensaus",
+   "name": "Pasta met rode linzensaus",
+   "blurb": "Fusilli met een dikke tomatensaus van rode linzen, met wat taugé erop.",
    "lines": [
     [
-     "spaghetti",
+     "fusilli",
      90
     ],
     [
-     "groene linzen",
-     100
+     "rode linzen",
+     60
     ],
     [
      "tomatenblokjes",
@@ -10861,10 +10884,6 @@
     [
      "winterpeen",
      50
-    ],
-    [
-     "bleekselderij",
-     40
     ],
     [
      "uien",
@@ -10881,17 +10900,26 @@
     [
      "olijfolie",
      8
+    ],
+    [
+     "tauge",
+     20
     ]
    ],
-   "min": 35,
+   "min": 30,
    "steps": [
-    "Snipper de ui en hak de knoflook fijn. Snijd de peen en bleekselderij in heel kleine blokjes.",
-    "Bak de ui, peen en bleekselderij 8 minuten zacht in de olie. Voeg de knoflook toe en bak 1 minuut mee.",
-    "Voeg de tomatenblokjes en Italiaanse kruiden toe en laat 15 minuten zachtjes pruttelen.",
-    "Kook intussen de spaghetti volgens de verpakking.",
-    "Roer de uitgelekte linzen door de saus en warm 3 minuten mee. Breng op smaak met zout en peper en schep over de spaghetti."
+    "Snipper de ui, hak de knoflook fijn en rasp de peen grof.",
+    "Bak de ui en peen 5 minuten zacht in de olie. Voeg de knoflook toe en bak 1 minuut mee.",
+    "Spoel de rode linzen af. Voeg ze toe met de tomatenblokjes, de Italiaanse kruiden en 150 ml water per persoon. Laat 15 tot 20 minuten zachtjes koken tot de linzen uit elkaar vallen. Roer af en toe.",
+    "Kook intussen de fusilli volgens de verpakking.",
+    "Breng de saus op smaak met zout en peper, schep door de pasta en leg de taugé erop."
    ],
-   "img": null
+   "img": {
+    "file": "img/pasta-met-rode-linzensaus.jpg",
+    "author": "Katrin Gilger",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pasta,_Tomato_Sauce,_Red_Lentils_%26_Sprouts_(4368525956).jpg"
+   }
   },
   {
    "id": "boerenkoolstamppot-met-tempeh",
@@ -10931,7 +10959,12 @@
     "Giet de aardappelen en boerenkool af en bewaar een kopje kookvocht.",
     "Stamp met de rest van de olie, de mosterd en een scheut kookvocht. Schep de tempeh en ui erop."
    ],
-   "img": null
+   "img": {
+    "file": "img/boerenkoolstamppot-met-tempeh.jpg",
+    "author": "VegaTeam",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Colcannon_(5532418361).jpg"
+   }
   },
   {
    "id": "couscous-met-geroosterde-groente",

@@ -184,12 +184,12 @@ DISH={
 "Das Hähnchen in etwas Öl 8 bis 10 Minuten rundum braun und gar braten.",
 "Die Satésoße mit einem Schuss Wasser erwärmen.",
 "Das Hähnchen mit Reis und Satésoße servieren, den Salat daneben."]),
-"Pasta met zalm en spinazie":("Pasta mit Lachs und Spinat","Cremige Pasta mit Lachs und Spinat in 25 Minuten.",[
-"Die Penne nach Packungsangabe kochen.",
-"Den Lachs pro Seite 3 Minuten in etwas Öl braten. Aus der Pfanne nehmen und in Stücke zupfen.",
-"Den gehackten Knoblauch kurz anbraten. Den Spinat dazugeben und zusammenfallen oder auftauen lassen. Die Flüssigkeit verdampfen lassen.",
-"Die Crème fraîche unterrühren und mit Salz, Pfeffer und nach Belieben etwas Zitrone abschmecken.",
-"Pasta und Lachs unter die Soße heben und sofort servieren."]),
+"Pasta met zalm en rucola":("Pasta mit Lachs und Rucola","Cremige Pasta mit Lachs, frischem Rucola und Pinienkernen in 25 Minuten.",[
+"Koche die Fusilli nach Packungsangabe.",
+"Röste die Pinienkerne 2 Minuten in einer trockenen Pfanne goldbraun. Beiseitestellen.",
+"Brate den Lachs 3 Minuten pro Seite in etwas Öl. Aus der Pfanne nehmen und in Stücke zupfen.",
+"Brate den fein gehackten Knoblauch kurz an, rühre Crème fraîche und Zitronensaft ein und würze mit Salz und Pfeffer.",
+"Mische die Pasta unter die Soße und dann den Rucola, sodass er gerade zusammenfällt. Lachs und Pinienkerne darauf verteilen und sofort servieren."]),
 "Kip met sperziebonen en krieltjes":("Hähnchen mit grünen Bohnen und Drillingen","Einfach gut: Hähnchen, Bohnen und gebratene Drillinge.",[
 "Die Drillinge waschen und in der Hälfte der Butter in einer Pfanne mit Deckel 20 bis 25 Minuten goldbraun und gar braten. Die Pfanne ab und zu schütteln.",
 "Die Bohnen putzen und in 8 Minuten bissfest kochen.",
@@ -251,12 +251,12 @@ DISH={
 "Den Tofu in der Hälfte des Öls in 8 Minuten rundum knusprig braten. Aus dem Wok nehmen.",
 "Brokkoli und Paprika 5 Minuten im restlichen Öl unter Rühren braten. Fein gehackten Knoblauch und geriebenen Ingwer zugeben und 1 Minute mitbraten.",
 "Tofu und Sojasauce zugeben, durchschwenken und mit dem Reis servieren."]),
-"Spaghetti met linzensaus":("Spaghetti mit Linsensauce","Bolognese mit Linsen statt Hackfleisch.",[
-"Die Zwiebel würfeln und den Knoblauch fein hacken. Möhren und Staudensellerie sehr klein würfeln.",
-"Zwiebel, Möhren und Sellerie 8 Minuten im Öl weich braten. Den Knoblauch zugeben und 1 Minute mitbraten.",
-"Tomatenstücke und italienische Kräuter zugeben und 15 Minuten sanft köcheln lassen.",
-"Inzwischen die Spaghetti nach Packungsangabe kochen.",
-"Die abgetropften Linsen in die Sauce rühren und 3 Minuten erwärmen. Mit Salz und Pfeffer abschmecken und über die Spaghetti geben."]),
+"Pasta met rode linzensaus":("Pasta mit Rote-Linsen-Soße","Fusilli mit einer dicken Tomatensoße aus roten Linsen, mit etwas Sojasprossen obendrauf.",[
+"Würfle die Zwiebel, hacke den Knoblauch fein und raspele die Möhre grob.",
+"Brate Zwiebel und Möhre 5 Minuten weich im Öl. Gib den Knoblauch dazu und brate 1 Minute mit.",
+"Spüle die roten Linsen ab. Gib sie mit den Tomatenstücken, den italienischen Kräutern und 150 ml Wasser pro Person dazu. Lass alles 15 bis 20 Minuten leise köcheln, bis die Linsen zerfallen. Ab und zu umrühren.",
+"Koche inzwischen die Fusilli nach Packungsangabe.",
+"Würze die Soße mit Salz und Pfeffer, mische sie unter die Pasta und lege die Sprossen darauf."]),
 "Boerenkoolstamppot met tempeh":("Grünkohl-Stampf mit Tempeh","Stampfkartoffeln mit Grünkohl, ohne Wurst, mit gebratenem Tempeh, Zwiebel und Senf.",[
 "Die Kartoffeln schälen und in Stücke schneiden. Mit Wasser in einen Topf geben und den Grünkohl darauflegen. Alles in 20 Minuten gar kochen.",
 "Den Tempeh würfeln und die Zwiebel in Ringe schneiden.",

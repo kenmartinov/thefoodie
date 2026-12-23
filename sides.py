@@ -67,7 +67,7 @@ FIT={
 "kippenpootjes-met-appelmoes-en-friet":["snackgroente","sperziebonen","groene-salade"],
 "pasta-carbonara":["doperwten","tomatensalade","groene-salade"],
 "macaroni-met-ham-en-kaas":["doperwten","tomatensalade","groene-salade"],
-"pasta-met-zalm-en-spinazie":["tomatensalade","broccoli","doperwten"],
+"pasta-met-zalm-en-rucola":["tomatensalade","broccoli","doperwten"],
 "pasta-pesto-met-kip-en-courgette":["tomatensalade","groene-salade","sperziebonen"],
 "lasagne":["tomatensalade","groene-salade","broccoli"],
 "kipsat-met-rijst":_ASIA,"nasi-goreng":_ASIA,"bami-goreng":_ASIA,
