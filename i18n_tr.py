@@ -106,6 +106,7 @@ UI={
 "alg_soja":"soya",
 "alg_selderij":"kereviz",
 "alg_mosterd":"hardal",
+"alg_weekdieren":"yumuşakçalar",
 "alg_schaaldieren":"kabuklu deniz ürünleri",
 "alg_sesam":"susam",
 "bio":"organik",
@@ -307,7 +308,7 @@ UI={
 "edited":"düzenlendi",
 "edited_how":"thefoodie.nl tarafından kesildi, renkleri ısıtıldı ve sabit bir zemine yerleştirildi; lisansı aynı",
 "nums_label":"Rakamlarla",
-"nums_dinners":"tarifli yemek",
+"nums_dinners":"tarif",
 "nums_shops":"market karşılaştırıldı",
 "nums_products":"fiyatlı ürün",
 "nums_date":"fiyat güncellemesi",
@@ -1038,6 +1039,102 @@ MEALS={
 "snoeptomaatjes":("Kiraz domates",""),"wortel-hummus":("Humuslu havuç",""),"schaaltje-yoghurt":("Küçük bir kâse yoğurt",""),
 }
 # Vegetable sides: name, cooking step.
+# 100+ recipes round
+ING.update({"sinaasappel": "Portakal", "kiwi": "Kivi", "druiven": "Üzüm", "aardbeien": "Çilek", "frambozen": "Ahududu", "dadels": "Hurma (kuru)", "rozijnen": "Kuru üzüm", "amandelen": "Badem", "chiazaad": "Chia tohumu", "sojadrink": "Soya içeceği (şekersiz)", "sojayoghurt": "Soya yoğurdu", "edamame": "Edamame (soya fasulyesi)", "roggebrood": "Çavdar ekmeği", "rijstwafels": "Pirinç patlağı", "witte bollen": "Yumuşak beyaz ekmekler", "haring": "Tuzlu ringa balığı", "mosselen": "Midye", "geitenkaas": "Yumuşak keçi peyniri", "radijs": "Turp", "pompoenpitten": "Kabak çekirdeği", "kappertjes": "Kapari"})
+DISH.update({
+"Quiche met spinazie en feta":("Ispanaklı ve beyaz peynirli kiş","Hamur üstünde ıspanak, yumurta ve feta. Böreğin Fransız kuzeni, biraz daha kibirli.",[
+"Fırını 200 °C'ye ısıt. Unu, soğuk tereyağını, bir tutam tuzu ve biraz soğuk suyu yoğurup hamur yap. Aç, yağlanmış tart kalıbına yay ve tabanına çatalla delikler aç.",
+"Soğanı ince doğra ve yağda 5 dakika kavur. Ispanağı azar azar soldur ve suyunu iyice sık.",
+"Yumurtaları krema ve biraz karabiberle çırp. Ispanağı, soğanı ve ufalanmış fetayı ekle.",
+"Harcı kalıba dök ve 35 dakika pişir, yumurta tutsun ve kenarları kızarsın. Kesmeden önce 5 dakika beklet."]),
+"Pompoensoep met kokosmelk":("Hindistan cevizi sütlü balkabağı çorbası","Balkabağı, havuç ve hindistan cevizi sütü, yanında ekmek. Kabak tatlısı alınmasın, bu da güzel.",[
+"Balkabağını, havucu ve soğanı parçalara böl. Butternut kabağı soyulur, turuncu hokkaido soyulmaz.",
+"Soğanı ince doğranmış sarımsak ve zencefille yağda 3 dakika çevir.",
+"Balkabağı ve havucu kişi başı 250 ml su ve bulyonla ekle. 20 dakikada yumuşayana kadar pişir.",
+"Çorbayı hindistan cevizi sütüyle pürüzsüz çek. Kabak çekirdeklerini kuru tavada hafif kavur, üstüne serp, ekmekle ye."]),
+"Moussaka":("Yunan usulü musakka","Patlıcan, patates ve kıyma, üstünde yoğurtlu katman. Kimin icadı olduğunu sofrada tartışma.",[
+"Fırını 200 °C'ye ısıt. Patlıcan ve patatesi yarım santim dilimle. Patatesi 5 dakika haşla.",
+"Patlıcanlara yağın yarısını sür ve dilimleri fırında 20 dakika közle.",
+"Doğranmış soğanı, sarımsağı ve kıymayı kalan yağda kavur. Domatesi ve tarçını ekle, 15 dakika kısık ateşte koyulaştır.",
+"Patatesi, kıymayı ve patlıcanı fırın kabına kat kat diz.",
+"Yoğurdu yumurta ve ufalanmış fetayla çırp, üstüne dök ve 30 dakika, üstü kızarana kadar pişir."]),
+"Ratatouille met brood":("Ekmekle ratatouille","Patlıcan, kabak, biber ve domates, yanında ekmek. Yani türlü, ama Fransızca konuşuyor.",[
+"Patlıcanı, kabağı, biberi ve soğanı 2 santimlik küpler hâlinde doğra.",
+"Patlıcanı yağın üçte ikisiyle yüksek ateşte 6 dakika kızart. Tavadan al.",
+"Soğanı, biberi ve sarımsağı kalan yağda 5 dakika çevir. Kabağı ekle, 3 dakika daha pişir.",
+"Patlıcanı geri koy, domatesi ve otları ekle, 20 dakika kısık ateşte pişir. Tuz ve karabiberle tatlandır, ekmekle ye."]),
+"Mosselen met friet":("Patates kızartmalı midye","Tencerede pırasalı, havuçlu midye, yanında patates. Dolma değil ama sen yine de saymayı bırakırsın.",[
+"Patatesleri paketteki tarife göre fırında pişir.",
+"Midyeleri soğuk suda yıka. Kırık olanları at, vurunca kapanmayan açık midyeleri de at.",
+"Pırasayı, havucu, soğanı ve kerevizi küçük doğra, büyük tencerede tereyağında 4 dakika çevir. Biraz su ve karabiber ekle.",
+"Midyeleri ekle, kapağı kapat, yüksek ateşte 6 ila 8 dakika pişir. Yarısında tencereyi salla.",
+"Kapalı kalan midyeleri yeme. Patates ve mayonezle servis et."]),
+"Pad thai met garnalen":("Karidesli pad thai","Pirinç eriştesi, karides, yumurta, soya filizi ve misket limonu. Çay molası yok, wok beklemez.",[
+"Erişteyi paketteki tarife göre sıcak suda beklet ve süz.",
+"Soya sosunu, şekeri, fıstık ezmesini, yarım misket limonunun suyunu ve biraz sıcak suyu karıştırıp sos yap.",
+"Karidesi ve sarımsağı yağda yüksek ateşte 3 dakika pişir. Kenara çek, yumurtayı tavaya kır ve tutana kadar karıştır.",
+"İnce şerit havucu, erişteyi ve sosu ekle, 2 dakika çevir. Soya filizini ve taze soğanı kısaca karıştır.",
+"Kalan misket limonunu dilimleyip yanında ver."]),
+"Goulash met aardappel":("Patatesli gulaş","Dana eti, biber ve patates, ağır ağır pişmiş. Tencere çalışır, sen çayını içersin.",[
+"Eti kuşbaşı doğra ve güveçte yağda her tarafını kızart.",
+"Doğranmış soğanı ve sarımsağı ekle, 5 dakika çevir. Toz biberi kısaca karıştır.",
+"Domatesi, bulyonu ve kişi başı 150 ml suyu ekle. Kapağı kapalı, 1,5 saat kısık ateşte pişir.",
+"Patatesi ve biberi küp küp ekle, et ve patates yumuşayana kadar 30 dakika daha pişir.",
+"Bir kaşık crème fraîche ile servis et."]),
+"Hamburger met friet":("Patates kızartmalı hamburger","Peynirli, marullu, domatesli burger, yanında patates. Beyaz gömlekle oturma.",[
+"Patatesleri paketteki tarife göre fırında pişir.",
+"Domatesi, soğanı ve turşuyu dilimle, marulu elinle parçala.",
+"Köfteleri yağda 8 ila 10 dakika, içi tamamen pişene kadar kızart. Son dakikada peyniri üstüne koy.",
+"Ekmekleri hafifçe kızart. Marul, domates, köfte, soğan, turşu ve ketçapla doldur."]),
+"Groene curry met kip":("Tavuklu yeşil köri","Yeşil hindistan cevizi sosunda tavuk, taze fasulye ve biber. Acıya alışkınım deme, önce tadına bak.",[
+"Pirinci paketteki tarife göre pişir.",
+"Köri ezmesini yağda 1 dakika kavur. Şerit doğranmış tavuğu ekle, 4 dakika pişir.",
+"Hindistan cevizi sütünü ve biraz suyu dök. Fasulyeyi ekle, 8 dakika kısık ateşte pişir.",
+"Şerit doğranmış biberi ekle, tavuk pişene kadar 4 dakika daha tut. Misket limonu suyunu sık, pirinçle servis et."]),
+"Gnocchi met tomaat en mozzarella":("Domatesli ve mozzarellalı gnocchi","Domates soslu gnocchi, üstünde erimiş mozzarella. Yüzeye çıktı mı hazır, mantı kadar nazlı değil.",[
+"Soğanı ve sarımsağı ince doğra, yağda 4 dakika çevir. İkiye bölünmüş domatesleri ekle, 3 dakika pişir.",
+"Domates püresini ekle, tuz ve karabiberle 8 dakika kısık ateşte pişir.",
+"Gnocchiyi paketteki tarife göre haşla, genelde yüzeye çıkınca hazırdır. Süz ve sosa karıştır.",
+"Mozzarellayı parçalayıp üstüne dağıt, kapağı kapat, 2 dakika erisin. Otları serp."]),
+"Salade met gebakken halloumi":("Kızarmış hellimli salata","Roka, salatalık ve domates üstünde sıcak hellim. Ağzında gıcırdıyorsa doğrusunu aldın.",[
+"Salatalığı, domatesleri ve soğanı doğra, havucu rendele. Bir kapta roka ve zeytinlerle karıştır.",
+"Yağın üçte ikisini limon suyu ve biraz karabiberle çırp. Salataya karıştır.",
+"Hellimi dilimle, kalan yağda her yüzünü 2 dakika, altın rengi olana kadar kızart.",
+"Sıcak peyniri salatanın üstüne koy, kabak çekirdeklerini serp. Hemen ye, peynir yumuşakken güzel."]),
+"Aubergine uit de oven met mozzarella":("Fırında mozzarellalı patlıcan","Kat kat patlıcan, domates sosu ve mozzarella. İmam bayılmadı, ama tabağı sıyırdı.",[
+"Fırını 200 °C'ye ısıt. Patlıcanı bir santim dilimle, yağın üçte ikisini sür ve 25 dakika fırınla.",
+"İnce doğranmış soğanı ve sarımsağı kalan yağda çevir. Domates püresini ve otları ekle, 10 dakika kısık ateşte pişir.",
+"Fırın kabına sırayla patlıcan, sos ve mozzarella diz. En üste sos ve mozzarella koy.",
+"20 dakika pişir, peynir kızarsın, sos fokurdasın. 5 dakika dinlendir."]),
+"Broccolisoep met roomkaas":("Krem peynirli brokoli çorbası","Brokoli, patates ve krem peynir, yanında ekmek. Mercimek bugün izinli.",[
+"Soğanı, patatesi ve brokoliyi küçük doğra. Brokolinin sapını da kullan.",
+"Soğanı ve sarımsağı yağda 3 dakika çevir. Patatesi, kişi başı 250 ml suyu ve bulyonu ekle, 5 dakika kaynat.",
+"Brokoliyi ekle, her şey yumuşayana kadar 8 dakika daha pişir.",
+"Çorbayı krem peynirle çek ve karabiberle tatlandır. Ekmekle ye."]),
+})
+MEALS.update({
+"chiapudding":("Ahududulu chia puding","Chia tohumunu soya içeceğine karıştır, 5 dakika bekle, bir daha karıştır. En az 3 saat ya da bir gece buzdolabında tut. Ahududuları ve kıyılmış bademi üstüne koy."),
+"tofu-roerei":("Sebzeli tofu kavurma","Küp doğranmış soğanı ve biberi yağda 4 dakika çevir. Tofuyu üstüne ufala, köriyi ekle, 5 dakika pişir. Ispanağı karıştır, solsun, bir dilim ekmekle ye."),
+"wentelteefjes":("Tarçınlı yumurtalı ekmek","Yumurtayı süt ve tarçınla çırp. Ekmeğin iki yüzünü de içinde beklet. Tereyağında her yüzünü 3 dakika kızart ve üstüne şekeri serp."),
+"kwark-fruit":("Çilekli, muzlu ve yaban mersinli kwark","Kwarkı bir kâseye koy. Çilekleri ve muzu dilimle, yaban mersiniyle birlikte üstüne ekle."),
+"bananenpannenkoekjes":("Yaban mersinli muzlu pankekler","Muzu ez, yumurta ve yulafla çırp. Tereyağında küçük pankekler yap, orta ateşte her yüzünü 2 dakika pişir. Yaban mersinlerini üstüne koy."),
+"griekse-salade":("Fetalı Yunan salatası","Salatalığı, domatesi, biberi ve soğanı iri doğra. Zeytin ve yağla karıştır. Fetayı üstüne koy, ekmekle ye."),
+"caprese":("Baget ekmekle caprese","Domatesi ve mozzarellayı dilimle, tabağa sırayla diz. Fesleğeni, yağı ve biraz karabiberi ekle. Baget ekmekle ye."),
+"broodje-haring":("Ringa balıklı sandviç","Soğanı ince doğra, turşuyu dilimle. Ekmeği aç, ringayı içine koy. Soğanı ve turşuyu üstüne dağıt."),
+"linzensalade":("Domatesli ve havuçlu mercimek salatası","Mercimeği yıka ve süz. Soğanı ve domatesi küçük doğra, havucu rendele. Hepsini limon suyu, yağ, otlar, tuz ve karabiberle karıştır."),
+"bietensalade":("Keçi peynirli pancar salatası","Haşlanmış pancarı küp doğra, yağ ve sirkeyle karıştır. Ispanağın üstüne koy. Keçi peynirini ve kabak çekirdeklerini dağıt, bir dilim ekmekle ye."),
+"roggebrood-kaas":("Peynirli çavdar ekmeği","Çavdar ekmeğine tereyağını sür. Peyniri dilimle ve üstüne koy."),
+"kiwi":("İki kivi","Kivileri ikiye böl ve kaşıkla ye."),
+"sinaasappel":("Bir portakal","Portakalı soy ve dilimlerine ayır."),
+"aardbeien":("Bir kâse çilek","Çilekleri yıka, saplarını al. Donmuş da olur: bir saat çözülsün."),
+"druiven":("Bir salkım üzüm","Üzümleri soğuk suda yıka. Dört yaşından küçük çocuklar için uzunlamasına dörde böl."),
+"amandelen":("Bir avuç badem","Olduğu gibi ye. Bir avuç yaklaşık 25 gram."),
+"edamame":("Bir kâse edamame","Edamameyi 4 dakika haşla ve süz. Üstüne bir tutam tuz serp. Kabukluysa sadece içindeki taneleri ye."),
+"gekookt-ei":("Haşlanmış yumurta","Yumurtayı 8 dakika haşla. Soğuk suya tut ve soy."),
+"rijstwafel-pindakaas":("Fıstık ezmeli ve yoğurtlu pirinç patlağı","Pirinç patlaklarına fıstık ezmesini sür. Üstüne birer kaşık yoğurt koy."),
+"dadels":("Dört hurma","Olduğu gibi ye. Çekirdeği duruyorsa dikkat et."),
+})
+
 SIDES={
 "komkommersalade":("Salatalık salatası","Salatalığı ince dilimle. Biraz sirke, tuz ve karabiberle karıştır."),
 "tomatensalade":("Kırmızı soğanlı domates salatası","Domatesleri dilimlere, kırmızı soğanı ince halkalara böl. Biraz yağ, tuz ve karabiberle karıştır."),

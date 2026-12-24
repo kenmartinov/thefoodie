@@ -1,5 +1,74 @@
 # Deutsch: Name, Kurzbeschreibung, Zubereitung (gleiche Anzahl Schritte wie im Niederländischen).
 DISH={
+"Quiche met spinazie en feta":("Quiche mit Spinat und Feta","Spinat, Ei und Feta auf Mürbeteig. Drück den Spinat gut aus, sonst gibt es Suppe.",[
+"Den Backofen auf 200 °C vorheizen. Mehl, kalte Butter, eine Prise Salz und einen Schuss kaltes Wasser zu einem Teig kneten. Ausrollen, eine gefettete Form damit auslegen und den Boden mehrmals einstechen.",
+"Die Zwiebel fein schneiden und 5 Minuten im Öl braten. Den Spinat portionsweise zusammenfallen lassen und gut ausdrücken.",
+"Die Eier mit der Sahne und etwas Pfeffer verquirlen. Spinat, Zwiebel und zerbröckelten Feta unterrühren.",
+"Die Füllung in die Form geben und 35 Minuten backen, bis das Ei gestockt und der Rand goldbraun ist. Vor dem Schneiden 5 Minuten ruhen lassen."]),
+"Pompoensoep met kokosmelk":("Kürbissuppe mit Kokosmilch","Kürbis, Möhre und Kokosmilch, dazu Brot. Das Kürbisschneiden zählt als Sport.",[
+"Kürbis, Möhre und Zwiebel in Stücke schneiden. Butternut muss man schälen, Hokkaido nicht.",
+"Die Zwiebel mit fein gehacktem Knoblauch und Ingwer 3 Minuten im Öl andünsten.",
+"Kürbis und Möhre mit 250 ml Wasser pro Person und dem Brühwürfel dazugeben. In 20 Minuten weich kochen.",
+"Die Suppe mit der Kokosmilch glatt pürieren. Die Kürbiskerne kurz ohne Fett rösten, darüberstreuen und Brot dazu essen."]),
+"Moussaka":("Moussaka","Aubergine, Kartoffel und Hack unter einer Joghurtschicht. Viele Töpfe, wenig Reue.",[
+"Den Backofen auf 200 °C vorheizen. Aubergine und Kartoffeln in einen halben Zentimeter dicke Scheiben schneiden. Die Kartoffeln 5 Minuten vorkochen.",
+"Die Aubergine mit der Hälfte des Öls bestreichen und 20 Minuten im Ofen rösten.",
+"Zwiebel, Knoblauch und Hackfleisch im restlichen Öl braten. Tomaten und Zimt dazugeben und 15 Minuten einkochen lassen.",
+"Kartoffeln, Hackfleisch und Aubergine in eine Auflaufform schichten.",
+"Joghurt mit Ei und zerbröckeltem Feta verrühren, darübergießen und 30 Minuten goldbraun backen."]),
+"Ratatouille met brood":("Ratatouille mit Brot","Aubergine, Zucchini, Paprika und Tomate, dazu Brot. Die Ratte aus dem Film ist nicht dabei.",[
+"Aubergine, Zucchini, Paprika und Zwiebel in 2 Zentimeter große Würfel schneiden.",
+"Die Aubergine 6 Minuten in zwei Dritteln des Öls bei starker Hitze braten. Aus der Pfanne nehmen.",
+"Zwiebel, Paprika und Knoblauch 5 Minuten im restlichen Öl braten. Die Zucchini dazugeben und 3 Minuten mitbraten.",
+"Die Aubergine zurückgeben, Tomaten und Kräuter unterrühren und 20 Minuten sanft schmoren. Mit Salz und Pfeffer abschmecken und Brot dazu essen."]),
+"Mosselen met friet":("Muscheln mit Pommes","Muscheln mit Lauch und Möhre, dazu Pommes. Die erste leere Schale ist deine Gabel.",[
+"Die Pommes nach Packungsangabe im Ofen backen.",
+"Die Muscheln unter kaltem Wasser abspülen. Kaputte Muscheln wegwerfen, ebenso offene, die sich beim Antippen nicht schließen.",
+"Lauch, Möhre, Zwiebel und Sellerie klein schneiden und in einem großen Topf 4 Minuten in der Butter braten. Einen Schuss Wasser und Pfeffer dazugeben.",
+"Die Muscheln dazugeben, Deckel auflegen und 6 bis 8 Minuten bei starker Hitze kochen. Den Topf nach der Hälfte schütteln.",
+"Geschlossene Muscheln nicht essen. Mit Pommes und Mayonnaise servieren."]),
+"Pad thai met garnalen":("Pad Thai mit Garnelen","Reisnudeln mit Garnelen, Ei, Sprossen und Limette. Leg alles bereit, der Wok wartet nicht.",[
+"Die Nudeln nach Packungsangabe in heißem Wasser einweichen und abgießen.",
+"Sojasauce, Zucker, Erdnussbutter, den Saft der halben Limette und einen Schuss heißes Wasser zu einer Sauce verrühren.",
+"Garnelen und Knoblauch 3 Minuten bei starker Hitze im Öl braten. Zur Seite schieben, das Ei in die Pfanne schlagen und rühren, bis es stockt.",
+"Möhre in Streifen, Nudeln und Sauce dazugeben und 2 Minuten braten. Sprossen und Frühlingszwiebel kurz unterheben.",
+"Mit dem Rest der Limette in Spalten servieren."]),
+"Goulash met aardappel":("Gulasch mit Kartoffeln","Rindfleisch, Paprika und Kartoffel, lange geschmort. Du machst eine halbe Stunde, der Topf den Rest.",[
+"Das Fleisch würfeln und in einem Schmortopf im Öl rundum braun anbraten.",
+"Zwiebel und Knoblauch geschnitten dazugeben und 5 Minuten mitbraten. Das Paprikapulver kurz unterrühren.",
+"Tomaten, Brühwürfel und 150 ml Wasser pro Person dazugeben. Mit Deckel 1,5 Stunden sanft schmoren.",
+"Kartoffeln und Paprika in Würfeln dazugeben und weitere 30 Minuten schmoren, bis Fleisch und Kartoffeln weich sind.",
+"Mit einem Löffel Crème fraîche servieren."]),
+"Hamburger met friet":("Hamburger mit Pommes","Burger mit Käse, Salat und Tomate, dazu Pommes. Sauber essen klappt nicht, also versuch es gar nicht.",[
+"Die Pommes nach Packungsangabe im Ofen backen.",
+"Tomate, Zwiebel und Gurke in Scheiben schneiden, den Salat zerpflücken.",
+"Die Burger im Öl in 8 bis 10 Minuten ganz durchbraten. In der letzten Minute den Käse auflegen.",
+"Die Brötchen kurz rösten und mit Salat, Tomate, Burger, Zwiebel, Gewürzgurke und Ketchup belegen."]),
+"Groene curry met kip":("Grünes Curry mit Hähnchen","Hähnchen, Bohnen und Paprika in grüner Kokossauce. Probier die Currypaste zuerst, die meint es ernst.",[
+"Den Reis nach Packungsangabe kochen.",
+"Die Currypaste 1 Minute im Öl anbraten. Das Hähnchen in Streifen dazugeben und 4 Minuten braten.",
+"Kokosmilch und einen Schuss Wasser angießen. Die Bohnen dazugeben und 8 Minuten sanft kochen.",
+"Die Paprika in Streifen dazugeben und weitere 4 Minuten kochen, bis das Hähnchen gar ist. Mit Limettensaft abschmecken und mit dem Reis servieren."]),
+"Gnocchi met tomaat en mozzarella":("Gnocchi mit Tomate und Mozzarella","Gnocchi in Tomatensauce mit geschmolzenem Mozzarella. Schwimmen sie, sind sie fertig. Einfacher wird es nicht.",[
+"Zwiebel und Knoblauch fein schneiden und 4 Minuten im Öl braten. Die halbierten Tomaten dazugeben und 3 Minuten mitbraten.",
+"Die passierten Tomaten angießen und die Sauce mit Salz und Pfeffer 8 Minuten sanft kochen.",
+"Die Gnocchi nach Packungsangabe kochen, meist bis sie oben schwimmen. Abgießen und unter die Sauce heben.",
+"Den Mozzarella in Stücken darauf verteilen und mit Deckel 2 Minuten schmelzen lassen. Mit den Kräutern bestreuen."]),
+"Salade met gebakken halloumi":("Salat mit gebratenem Halloumi","Gebratener Halloumi auf Rucola, Gurke und Tomate. Der Käse quietscht beim Kauen, das gehört so.",[
+"Gurke, Kirschtomaten und Zwiebel klein schneiden, die Möhre raspeln. Mit Rucola und Oliven in einer Schüssel mischen.",
+"Zwei Drittel des Öls mit Zitronensaft und etwas Pfeffer verrühren und unter den Salat heben.",
+"Den Halloumi in Scheiben schneiden und im restlichen Öl 2 Minuten pro Seite goldbraun braten.",
+"Den warmen Käse auf den Salat legen und mit den Kürbiskernen bestreuen. Sofort essen, dann ist der Käse noch weich."]),
+"Aubergine uit de oven met mozzarella":("Aubergine aus dem Ofen mit Mozzarella","Aubergine, Tomatensauce und Mozzarella in Schichten. Eine Lasagne, die die Nudeln vergessen hat.",[
+"Den Backofen auf 200 °C vorheizen. Die Aubergine in einen Zentimeter dicke Scheiben schneiden, mit zwei Dritteln des Öls bestreichen und 25 Minuten rösten.",
+"Zwiebel und Knoblauch fein schneiden und im restlichen Öl braten. Passierte Tomaten und Kräuter dazugeben und 10 Minuten sanft kochen.",
+"Aubergine, Sauce und Mozzarella abwechselnd in eine Auflaufform schichten. Mit Sauce und Mozzarella abschließen.",
+"20 Minuten backen, bis der Käse goldbraun ist und die Sauce blubbert. 5 Minuten ruhen lassen."]),
+"Broccolisoep met roomkaas":("Brokkolisuppe mit Frischkäse","Brokkoli, Kartoffel und Frischkäse, dazu Brot. Grüner wird dein Dienstag nicht.",[
+"Zwiebel, Kartoffel und Brokkoli klein schneiden. Auch den Strunk vom Brokkoli verwenden.",
+"Zwiebel und Knoblauch 3 Minuten im Öl braten. Kartoffel, 250 ml Wasser pro Person und den Brühwürfel dazugeben und 5 Minuten kochen.",
+"Den Brokkoli dazugeben und weitere 8 Minuten kochen, bis alles weich ist.",
+"Die Suppe mit dem Frischkäse pürieren und mit Pfeffer abschmecken. Brot dazu essen."]),
 "Hutspot met klapstuk":("Hutspot mit Schmorfleisch","Karotten, Zwiebeln und Kartoffeln gestampft, mit zartem Schmorfleisch. Schön ist es nicht, lecker schon.",[
 "Das Fleisch in einem Bräter in etwas Butter rundum anbraten. Mit einer Prise Salz und Pfeffer würzen.",
 "Das Fleisch knapp mit Wasser bedecken und mit Deckel 2 bis 2,5 Stunden sanft schmoren, bis es zerfällt.",
@@ -285,3 +354,5 @@ ING={"aardappelen":"Kartoffeln","krieltjes":"Drillinge","winterpeen":"Möhren","
 ING.update({"tomaten": "Tomaten", "cherrytomaten": "Kirschtomaten", "komkommer": "Gurke", "rucola": "Rucola", "verse spinazie": "Frischer Spinat", "rode ui": "Rote Zwiebeln", "sjalotten": "Schalotten", "aubergine": "Aubergine", "pompoen": "Kürbis", "zoete aardappel": "Süßkartoffeln", "bleekselderij": "Staudensellerie", "venkel": "Fenchel", "spruitjes": "Rosenkohl", "rode bieten": "Rote Bete (gekocht)", "peultjes": "Zuckerschoten", "tauge": "Sojasprossen", "paksoi": "Pak Choi", "spitskool": "Spitzkohl", "avocado": "Avocado", "lente-ui": "Frühlingszwiebeln", "gember": "Frischer Ingwer", "rode peper": "Rote Chilischoten", "citroen": "Zitronen", "limoen": "Limetten", "verse kruiden": "Frische Kräuter (Petersilie/Koriander)", "appels": "Äpfel", "diepvries groente": "TK Erbsen & Möhren", "fusilli": "Fusilli", "tagliatelle": "Tagliatelle", "volkoren pasta": "Vollkornnudeln", "zilvervliesrijst": "Naturreis", "basmatirijst": "Basmatireis", "bulgur": "Bulgur", "quinoa": "Quinoa", "havermout": "Haferflocken", "rijstnoedels": "Reisnudeln", "gnocchi": "Gnocchi", "tortellini": "Tortellini", "bladerdeeg": "Blätterteig", "paneermeel": "Paniermehl", "maizena": "Speisestärke", "suiker": "Zucker", "pita": "Pitabrot", "naan": "Naan-Brot", "hamburgerbroodjes": "Burgerbrötchen", "tortillachips": "Tortilla-Chips", "taco schelpen": "Taco-Schalen", "kookroom": "Kochsahne", "slagroom": "Schlagsahne", "griekse yoghurt": "Griechischer Joghurt", "kwark": "Quark", "roomkaas": "Frischkäse", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Gouda-Käse", "yoghurt": "Joghurt", "kippendijen": "Hähnchenschenkel­filet", "kipshoarma": "Hähnchen-Schawarma", "kipgehakt": "Hähnchenhack", "speklappen": "Schweinebauchscheiben", "varkenshaas": "Schweinefilet", "karbonade": "Schweinekoteletts", "braadworst": "Bratwurst", "hamplakjes": "Kochschinken (Scheiben)", "chorizo": "Chorizo", "hamburgers": "Rindfleisch-Burger", "biefstuk": "Rindersteak", "kalkoenfilet": "Putenbrust", "kabeljauw": "Kabeljaufilet", "witvis": "Weißfischfilet", "tonijn blik": "Thunfisch (Dose)", "garnalen": "Garnelen (geschält)", "gerookte zalm": "Räucherlachs", "bacon": "Frühstücksspeck", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Kichererbsen", "zwarte bonen": "Schwarze Bohnen", "witte bonen": "Weiße Bohnen", "bonen in tomatensaus": "Bohnen in Tomatensoße", "vegagehakt": "Vegetarisches Hack", "groene linzen": "Linsen (grün/braun)", "olijfolie": "Olivenöl", "zonnebloemolie": "Sonnenblumenöl", "sojasaus": "Sojasoße", "sambal": "Sambal (Chilipaste)", "mosterd": "Senf", "mayonaise": "Mayonnaise", "ketchup": "Tomatenketchup", "honing": "Honig", "passata": "Passata", "pastasaus": "Pastasoße (Glas)", "currypasta": "Currypaste (rot/grün)", "pindakaas": "Erdnussbutter", "pijnboompitten": "Pinienkerne", "cashewnoten": "Cashewnüsse", "walnoten": "Walnüsse", "kippenbouillon": "Hühnerbrühe (Würfel)", "runderbouillon": "Rinderbrühe (Würfel)", "paprikapoeder": "Paprikapulver", "komijn": "Kreuzkümmel (gemahlen)", "italiaanse kruiden": "Italienische Kräuter", "kaneel": "Zimt", "tacokruiden": "Taco-/Fajita-Gewürz", "olijven": "Oliven", "augurken": "Gewürzgurken", "azijn": "Essig", "tomatensoep": "Tomatensuppe (fertig)", "sesamzaad": "Sesamsamen"})
 # breakfast and lunch products (day planner)
 ING.update({"volkorenbrood": "Vollkornbrot", "muesli": "Müsli (Vollkorn)", "banaan": "Bananen", "blauwe bessen": "Blaubeeren", "mandarijn": "Mandarinen", "peer": "Birnen", "cottage cheese": "Hüttenkäse", "knackebrod": "Knäckebrot (Vollkorn)", "hummus": "Hummus"})
+# 100+ recipes round
+ING.update({"sinaasappel": "Orangen", "kiwi": "Kiwis", "druiven": "Trauben", "aardbeien": "Erdbeeren", "frambozen": "Himbeeren", "dadels": "Datteln (getrocknet)", "rozijnen": "Rosinen", "amandelen": "Mandeln", "chiazaad": "Chiasamen", "sojadrink": "Sojadrink (ungesüßt)", "sojayoghurt": "Sojajoghurt", "edamame": "Edamame (Sojabohnen)", "roggebrood": "Roggenbrot", "rijstwafels": "Reiswaffeln", "witte bollen": "Weiche weiße Brötchen", "haring": "Matjes (Salzhering)", "mosselen": "Muscheln", "geitenkaas": "Ziegenweichkäse", "radijs": "Radieschen", "pompoenpitten": "Kürbiskerne", "kappertjes": "Kapern"})

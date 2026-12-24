@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-24",
  "ing": {
   "aardappelen": {
    "name": "Aardappelen (kruimig)",
@@ -100,7 +100,7 @@
    "aldi": {
     "r": {
      "n": "Mini krieltjes",
-     "p": 1.29,
+     "p": 0.99,
      "g": 700,
      "u": "https://www.aldi.nl/product/mini-krieltjes-1220126.html"
     }
@@ -253,7 +253,7 @@
    "aldi": {
     "r": {
      "n": "Sukadelappen",
-     "p": 7.19,
+     "p": 7.95,
      "g": 500,
      "u": "https://www.aldi.nl/product/sukadelappen-1224122.html",
      "note": "aanbieding"
@@ -311,7 +311,7 @@
    "aldi": {
     "r": {
      "n": "Roomboter",
-     "p": 0.99,
+     "p": 1.09,
      "g": 250,
      "u": "https://www.aldi.nl/product/roomboter-1225272.html"
     },
@@ -475,7 +475,7 @@
    "aldi": {
     "r": {
      "n": "Verse halfvolle melk",
-     "p": 0.85,
+     "p": 0.89,
      "g": 2000,
      "u": "https://www.aldi.nl/product/verse-halfvolle-melk-1225283.html"
     },
@@ -882,7 +882,7 @@
    "aldi": {
     "r": {
      "n": "Witte snelkook rijst",
-     "p": 0.59,
+     "p": 0.79,
      "g": 1000,
      "u": "https://www.aldi.nl/product/witte-snelkook-rijst-1232970.html"
     }
@@ -1033,7 +1033,7 @@
    "aldi": {
     "r": {
      "n": "Nasi-bamigroenten",
-     "p": 1.79,
+     "p": 1.65,
      "g": 450,
      "u": "https://www.aldi.nl/product/nasi-bamigroenten-1221345.html"
     }
@@ -1125,7 +1125,7 @@
    "aldi": {
     "r": {
      "n": "Macaroni",
-     "p": 0.65,
+     "p": 0.63,
      "g": 1000,
      "u": "https://www.aldi.nl/product/macaroni-1224484.html"
     }
@@ -1903,7 +1903,7 @@
    "aldi": {
     "r": {
      "n": "Broccoli",
-     "p": 1.19,
+     "p": 0.99,
      "g": 500,
      "u": "https://www.aldi.nl/product/broccoli-1219260.html"
     },
@@ -2192,7 +2192,7 @@
    "aldi": {
     "r": {
      "n": "Mie nestjes",
-     "p": 1.18,
+     "p": 1.17,
      "g": 500,
      "u": "https://www.aldi.nl/product/mie-nestjes-1219686.html"
     }
@@ -2229,7 +2229,7 @@
    "aldi": {
     "r": {
      "n": "Nasi-bamigroenten",
-     "p": 1.79,
+     "p": 1.65,
      "g": 450,
      "u": "https://www.aldi.nl/product/nasi-bamigroenten-1221345.html"
     }
@@ -2268,7 +2268,7 @@
    "aldi": {
     "r": {
      "n": "Soepgroenten basis",
-     "p": 1.15,
+     "p": 1.12,
      "g": 400,
      "u": "https://www.aldi.nl/product/soepgroenten-basis-1241135.html"
     }
@@ -2314,7 +2314,7 @@
    "aldi": {
     "r": {
      "n": "Soepballetjes",
-     "p": 3.39,
+     "p": 3.35,
      "g": 250,
      "u": "https://www.aldi.nl/product/soepballetjes-1215675.html"
     }
@@ -2360,7 +2360,7 @@
    "aldi": {
     "r": {
      "n": "Bouillonblokjes groente",
-     "p": 0.54,
+     "p": 0.53,
      "g": 120,
      "u": "https://www.aldi.nl/product/bouillonblokjes-groente-1228225.html"
     }
@@ -2529,7 +2529,7 @@
    "aldi": {
     "r": {
      "n": "Oven en airfryer friet",
-     "p": 1.59,
+     "p": 1.47,
      "g": 1000,
      "u": "https://www.aldi.nl/product/oven-en-airfryer-friet-1235758.html"
     }
@@ -2654,7 +2654,7 @@
    "aldi": {
     "r": {
      "n": "Spinazie",
-     "p": 1.19,
+     "p": 1.09,
      "g": 800,
      "u": "https://www.aldi.nl/product/spinazie-1225360.html"
     },
@@ -2753,7 +2753,7 @@
    "aldi": {
     "r": {
      "n": "Lasagnebladen",
-     "p": 1.65,
+     "p": 1.39,
      "g": 500,
      "u": "https://www.aldi.nl/product/lasagnebladen-1204097.html"
     }
@@ -2810,9 +2810,9 @@
    "aldi": {
     "r": {
      "n": "Rode kool met appel",
-     "p": 0.39,
+     "p": 0.37,
      "g": 720,
-     "u": "https://www.aldi.nl/product/rode-kool-met-appel-1221328.html"
+     "u": "https://www.aldi.nl/product/rode-kool-met-appel-1219402.html"
     }
    }
   },
@@ -3001,7 +3001,7 @@
    "aldi": {
     "r": {
      "n": "Appelmoes",
-     "p": 0.39,
+     "p": 0.59,
      "g": 710,
      "u": "https://www.aldi.nl/product/appelmoes-1238296.html"
     }
@@ -3038,7 +3038,7 @@
    "aldi": {
     "r": {
      "n": "Risotto",
-     "p": 1.94,
+     "p": 1.86,
      "g": 500,
      "u": "https://www.aldi.nl/product/risotto-1215791.html",
      "note": "Arborio"
@@ -3292,7 +3292,7 @@
    "aldi": {
     "r": {
      "n": "Courgette",
-     "p": 0.59,
+     "p": 0.72,
      "g": 300,
      "u": "https://www.aldi.nl/product/courgette-1219382.html",
      "note": "gewicht geschat"
@@ -3354,7 +3354,7 @@
    "aldi": {
     "r": {
      "n": "Bloemkool",
-     "p": 1.89,
+     "p": 1.99,
      "g": 600,
      "u": "https://www.aldi.nl/product/bloemkool-1219445.html",
      "note": "gewicht geschat"
@@ -3448,7 +3448,7 @@
    "aldi": {
     "r": {
      "n": "Pesto alla genovese",
-     "p": 1.19,
+     "p": 1.13,
      "g": 190,
      "u": "https://www.aldi.nl/product/pesto-alla-genovese-1234733.html"
     }
@@ -3657,14 +3657,14 @@
    "aldi": {
     "r": {
      "n": "Komkommer",
-     "p": 0.79,
+     "p": 0.89,
      "g": 400,
      "u": "https://www.aldi.nl/product/komkommer-1219603.html",
      "note": "1 stuk, ca. 400 g"
     },
     "b": {
      "n": "Biologische komkommer",
-     "p": 1.49,
+     "p": 1.39,
      "g": 400,
      "u": "https://www.aldi.nl/product/biologische-komkommer-1230688.html",
      "note": "1 stuk, ca. 400 g"
@@ -4106,7 +4106,7 @@
    "aldi": {
     "r": {
      "n": "Spruiten",
-     "p": 1.19,
+     "p": 1.89,
      "g": 350,
      "u": "https://www.aldi.nl/product/spruiten-1219371.html"
     }
@@ -4462,11 +4462,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Biologisch Gember",
-     "p": 2.19,
-     "g": 150,
-     "u": "",
-     "est": "ah"
+     "n": "Gember",
+     "p": 5.98,
+     "g": 1000,
+     "u": "https://www.aldi.nl/product/gember-1201500.html"
     }
    }
   },
@@ -4902,7 +4901,7 @@
    "aldi": {
     "r": {
      "n": "Zilvervliesrijst",
-     "p": 0.94,
+     "p": 0.95,
      "g": 1000,
      "u": "https://www.aldi.nl/product/zilvervliesrijst-1232972.html"
     }
@@ -5254,7 +5253,7 @@
    "aldi": {
     "r": {
      "n": "Margarinebladerdeeg",
-     "p": 1.17,
+     "p": 0.99,
      "g": 450,
      "u": "https://www.aldi.nl/product/margarinebladerdeeg-1225344.html"
     }
@@ -5375,7 +5374,7 @@
    "aldi": {
     "r": {
      "n": "Kristalsuiker",
-     "p": 0.59,
+     "p": 0.69,
      "g": 1000,
      "u": "https://www.aldi.nl/product/kristalsuiker-1232458.html"
     }
@@ -5621,7 +5620,7 @@
    "aldi": {
     "r": {
      "n": "Kookroom",
-     "p": 0.98,
+     "p": 0.97,
      "g": 250,
      "u": "https://www.aldi.nl/product/kookroom-1219189.html"
     }
@@ -5775,7 +5774,7 @@
    "aldi": {
     "r": {
      "n": "Magere kwark",
-     "p": 1.59,
+     "p": 1.69,
      "g": 500,
      "u": "https://www.aldi.nl/product/magere-kwark-1212158.html"
     }
@@ -5814,7 +5813,7 @@
    "aldi": {
     "r": {
      "n": "Roomkaas",
-     "p": 1.79,
+     "p": 1.89,
      "g": 300,
      "u": "https://www.aldi.nl/product/roomkaas-1239167.html"
     }
@@ -6068,7 +6067,7 @@
     },
     "b": {
      "n": "Biologische magere yoghurt",
-     "p": 1.39,
+     "p": 1.45,
      "g": 1000,
      "u": "https://www.aldi.nl/product/biologische-magere-yoghurt-1225282.html",
      "note": "mager"
@@ -6324,7 +6323,7 @@
    "aldi": {
     "r": {
      "n": "Schouderkarbonade",
-     "p": 5.57,
+     "p": 5.24,
      "g": 700,
      "u": "https://www.aldi.nl/product/schouderkarbonade-1224120.html"
     }
@@ -6711,7 +6710,7 @@
    "aldi": {
     "r": {
      "n": "Tonijnfilets in eigen vocht",
-     "p": 1.79,
+     "p": 1.39,
      "g": 140,
      "u": "https://www.aldi.nl/product/tonijnfilets-in-eigen-vocht-1225669.html",
      "note": "uitlekgewicht geschat"
@@ -6871,9 +6870,9 @@
    "aldi": {
     "r": {
      "n": "Ontbijtspek",
-     "p": 1.65,
+     "p": 1.57,
      "g": 150,
-     "u": "https://www.aldi.nl/product/ontbijtspek-1205837.html"
+     "u": "https://www.aldi.nl/product/ontbijtspek-1221636.html"
     }
    }
   },
@@ -6922,7 +6921,7 @@
    "aldi": {
     "b": {
      "n": "Biologische tofu",
-     "p": 1.86,
+     "p": 1.81,
      "g": 500,
      "u": "https://www.aldi.nl/product/biologische-tofu-1217335.html"
     }
@@ -7108,7 +7107,7 @@
    "aldi": {
     "r": {
      "n": "Bruine bonen",
-     "p": 0.95,
+     "p": 0.91,
      "g": 340,
      "u": "https://www.aldi.nl/product/bruine-bonen-1220285.html",
      "note": "bruine bonen"
@@ -8066,7 +8065,7 @@
    "aldi": {
     "r": {
      "n": "Paprikapoeder",
-     "p": 0.79,
+     "p": 0.76,
      "g": 50,
      "u": "https://www.aldi.nl/product/paprikapoeder-1227393.html"
     }
@@ -8411,7 +8410,7 @@
    "aldi": {
     "r": {
      "n": "Rijkgevulde tomatensoep",
-     "p": 1.48,
+     "p": 1.47,
      "g": 800,
      "u": "https://www.aldi.nl/product/rijkgevulde-tomatensoep-1210949.html"
     }
@@ -8500,11 +8499,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Extra lang lekker volkoren heel",
-     "p": 0.95,
-     "g": 800,
-     "u": "",
-     "est": "ah"
+     "n": "Extra vezelrijk volkorenbrood half",
+     "p": 1.09,
+     "g": 400,
+     "u": "https://www.aldi.nl/product/extra-vezelrijk-volkorenbrood-half-1220478.html",
+     "note": "gewicht geschat"
     }
    }
   },
@@ -8559,11 +8558,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Volkoren muesli naturel",
-     "p": 2.79,
+     "n": "Volkoren muesli",
+     "p": 3.15,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/volkoren-muesli-1210423.html"
     }
    }
   },
@@ -8614,11 +8612,11 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Bananen tros",
-     "p": 1.35,
-     "g": 600,
-     "u": "",
-     "est": "ah"
+     "n": "Bananen",
+     "p": 1.19,
+     "g": 650,
+     "u": "https://www.aldi.nl/product/bananen-1219379.html",
+     "note": "prijs per kg, gewicht zonder schil geschat"
     }
    }
   },
@@ -8670,11 +8668,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Blauwe bessen",
-     "p": 6.79,
-     "g": 500,
-     "u": "",
-     "est": "ah"
+     "n": "Blauwe bessen",
+     "p": 4.49,
+     "g": 750,
+     "u": "https://www.aldi.nl/product/blauwe-bessen-1212978.html"
     }
    }
   },
@@ -8791,11 +8788,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Conference bak",
-     "p": 2.09,
+     "n": "Conference peren",
+     "p": 1.79,
      "g": 1000,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/conference-peren-1220565.html"
     }
    }
   },
@@ -8843,11 +8839,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Cottage cheese",
-     "p": 1.79,
-     "g": 400,
-     "u": "",
-     "est": "ah"
+     "n": "Cottage cheese",
+     "p": 1.29,
+     "g": 200,
+     "u": "https://www.aldi.nl/product/cottage-cheese-1240437.html"
     }
    }
   },
@@ -8896,11 +8891,10 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Knäckebröd volkoren",
-     "p": 1.25,
+     "n": "Knäckebröd volkoren",
+     "p": 1.15,
      "g": 375,
-     "u": "",
-     "est": "ah"
+     "u": "https://www.aldi.nl/product/knackebrod-volkoren-1227379.html"
     }
    }
   },
@@ -8942,11 +8936,972 @@
    },
    "aldi": {
     "r": {
-     "n": "AH Terra Plantaardige hummus naturel",
-     "p": 1.39,
+     "n": "Hummus naturel",
+     "p": 1.27,
      "g": 200,
+     "u": "https://www.aldi.nl/product/hummus-naturel-1201887.html"
+    }
+   }
+  },
+  "sinaasappel": {
+   "name": "Sinaasappels",
+   "kcal": 48,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Handsinaasappelen",
+     "p": 3.29,
+     "g": 1450,
+     "u": "https://www.ah.nl/producten/product/wi67896/ah-handsinaasappelen",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "AH Biologisch Handsinaasappelen",
+     "p": 3.69,
+     "g": 580,
+     "u": "https://www.ah.nl/producten/product/wi519017/ah-biologisch-handsinaasappelen",
+     "note": "4 stuks, gewicht zonder schil geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Handsinaasappelen 2 kg",
+     "p": 2.99,
+     "g": 1450,
+     "u": "https://www.jumbo.com/producten/jumbo-handsinaasappelen-2-kg-40589NET",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Jumbo Biologische Perssinaasappel 1 kg",
+     "p": 3.49,
+     "g": 720,
+     "u": "https://www.jumbo.com/producten/jumbo-biologische-perssinaasappel-1-kg-791233NET",
+     "note": "perssinaasappel, gewicht zonder schil geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Handsinaasappels",
+     "p": 2.89,
+     "g": 1450,
+     "u": "https://boodschaapje.nl/product/80142",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Bio handsinaasappels",
+     "p": 2.49,
+     "g": 720,
+     "u": "https://boodschaapje.nl/product/81532",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Handsinaasappels",
+     "p": 2.89,
+     "g": 1450,
+     "u": "https://www.aldi.nl/product/handsinaasappels-1219056.html",
+     "note": "gewicht zonder schil geschat"
+    }
+   }
+  },
+  "kiwi": {
+   "name": "Kiwi's",
+   "kcal": 62,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Groene kiwi's",
+     "p": 4.99,
+     "g": 870,
+     "u": "https://www.ah.nl/producten/product/wi129242/ah-groene-kiwi-s",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Zespri Sungold kiwi bio",
+     "p": 4.99,
+     "g": 350,
+     "u": "https://www.ah.nl/producten/product/wi505698/zespri-sungold-kiwi-bio",
+     "note": "gele kiwi, 4 stuks, gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Kiwi Groen 1 kg",
+     "p": 4.99,
+     "g": 870,
+     "u": "https://www.jumbo.com/producten/jumbo-kiwi-groen-1-kg-797138BAK",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Zespri Kiwifruit Biologisch Green 4 Stuks",
+     "p": 4.39,
+     "g": 350,
+     "u": "https://www.jumbo.com/producten/zespri-kiwifruit-biologisch-green-4-stuks-191080BAK",
+     "note": "4 stuks, gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kiwi groen schaal",
+     "p": 3.99,
+     "g": 870,
+     "u": "https://boodschaapje.nl/product/80682",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Groene kiwi's",
+     "p": 3.79,
+     "g": 870,
+     "u": "https://www.aldi.nl/product/groene-kiwis-1220525.html",
+     "note": "gewicht zonder schil geschat"
+    }
+   }
+  },
+  "druiven": {
+   "name": "Druiven",
+   "kcal": 78,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Witte druiven pitloos",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi80585/ah-witte-druiven-pitloos"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Pitloze Druiven Wit 500 g",
+     "p": 2.65,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-pitloze-druiven-wit-500-g-306009BAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Druiven mix",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/80475"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Pitloze witte druiven",
+     "p": 2.39,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/pitloze-witte-druiven-1203862.html"
+    }
+   }
+  },
+  "aardbeien": {
+   "name": "Aardbeien",
+   "kcal": 29,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Zakje met aardbeien",
+     "p": 4.65,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi417059/ah-zakje-met-aardbeien",
+     "note": "diepvries"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Vriesverse Aardbeien 250 g",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-vriesverse-aardbeien-250-g-767044DS",
+     "note": "diepvries"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Aardbeien DV",
+     "p": 3.49,
+     "g": 750,
+     "u": "https://boodschaapje.nl/product/12132",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "Bio aardbeien",
+     "p": 2.99,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/81680"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Aardbeien",
+     "p": 3.39,
+     "g": 750,
+     "u": "https://www.aldi.nl/product/aardbeien-1212989.html"
+    }
+   }
+  },
+  "frambozen": {
+   "name": "Frambozen",
+   "kcal": 37,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Zakje met frambozen",
+     "p": 4.89,
+     "g": 750,
+     "u": "https://www.ah.nl/producten/product/wi513739/ah-zakje-met-frambozen",
+     "note": "diepvries"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Frambozen 250 g",
+     "p": 4.39,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-frambozen-250-g-306027DS"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "DV Frambozen",
+     "p": 3.57,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/12134",
+     "note": "diepvries"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Frambozen",
+     "p": 5.36,
+     "g": 750,
+     "u": "https://www.aldi.nl/product/frambozen-1212969.html"
+    }
+   }
+  },
+  "dadels": {
+   "name": "Dadels (gedroogd)",
+   "kcal": 305,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Dadels",
+     "p": 1.89,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi164749/ah-dadels"
+    },
+    "b": {
+     "n": "AH Biologisch Medjoul dadels",
+     "p": 3.69,
+     "g": 225,
+     "u": "https://www.ah.nl/producten/product/wi413082/ah-biologisch-medjoul-dadels"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Dadels Zonder Pit 225 g",
+     "p": 2.39,
+     "g": 225,
+     "u": "https://www.jumbo.com/producten/jumbo-dadels-zonder-pit-225-g-384360CUP"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Dadels zonder pit",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/106493"
+    },
+    "b": {
+     "n": "Bio dadels deglet nour",
+     "p": 1.79,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/172342"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Zongedroogde dadels",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://www.aldi.nl/product/zongedroogde-dadels-1224053.html"
+    }
+   }
+  },
+  "rozijnen": {
+   "name": "Rozijnen",
+   "kcal": 325,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Rozijnen",
+     "p": 1.69,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi164746/ah-rozijnen"
+    },
+    "b": {
+     "n": "AH Biologisch Rozijnen",
+     "p": 1.89,
+     "g": 250,
+     "u": "https://www.ah.nl/producten/product/wi185802/ah-biologisch-rozijnen"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Zongedroogde Sultana Rozijnen 250g",
+     "p": 1.69,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-zongedroogde-sultana-rozijnen-250g-380013ZK"
+    },
+    "b": {
+     "n": "Jumbo Zongedroogde Sultana Rozijnen Biologisch 250g",
+     "p": 2.39,
+     "g": 250,
+     "u": "https://www.jumbo.com/producten/jumbo-zongedroogde-sultana-rozijnen-biologisch-250g-377348ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Rozijnen",
+     "p": 0.79,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/29814"
+    },
+    "b": {
+     "n": "Biologische rozijnen",
+     "p": 1.89,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/172884"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Rozijnen",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/rozijnen-1209225.html"
+    }
+   }
+  },
+  "amandelen": {
+   "name": "Amandelen (ongebrand)",
+   "kcal": 622,
+   "al": [
+    "noten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Terra Ongebrande amandelen",
+     "p": 2.29,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi447633/ah-terra-ongebrande-amandelen"
+    },
+    "b": {
+     "n": "AH Terra Biologisch amandelen ongebrand",
+     "p": 7.99,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi469385/ah-terra-biologisch-amandelen-ongebrand"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Ongebrande Amandelen 200 g",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/jumbo-ongebrande-amandelen-200-g-789732ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Amandelen",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/123652"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Ongebrande amandelen",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://www.aldi.nl/product/ongebrande-amandelen-1200309.html"
+    }
+   }
+  },
+  "chiazaad": {
+   "name": "Chiazaad",
+   "kcal": 443,
+   "al": [],
+   "ah": {
+    "b": {
+     "n": "AH Biologisch Chiazaad",
+     "p": 3.99,
+     "g": 275,
+     "u": "https://www.ah.nl/producten/product/wi470037/ah-biologisch-chiazaad"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "AH Biologisch Chiazaad",
+     "p": 3.99,
+     "g": 275,
      "u": "",
      "est": "ah"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "AH Biologisch Chiazaad",
+     "p": 3.99,
+     "g": 275,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Biologisch Chiazaad",
+     "p": 3.99,
+     "g": 275,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "sojadrink": {
+   "name": "Sojadrink (ongezoet)",
+   "kcal": 34,
+   "al": [
+    "soja"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Terra Plantaardige sojadrink ongezoet",
+     "p": 0.89,
+     "g": 1000,
+     "u": "https://www.ah.nl/producten/product/wi565765/ah-terra-plantaardige-sojadrink-ongezoet"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Sojadrink Ongezoet 1 L",
+     "p": 0.85,
+     "g": 1000,
+     "u": "https://www.jumbo.com/producten/jumbo-sojadrink-ongezoet-1-l-380599PAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Soja drink ongezoet",
+     "p": 0.88,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/5910873"
+    },
+    "b": {
+     "n": "Bio sojadrink ongez.",
+     "p": 0.83,
+     "g": 1000,
+     "u": "https://boodschaapje.nl/product/928090"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Sojadrink ongezoet",
+     "p": 0.83,
+     "g": 1000,
+     "u": "https://www.aldi.nl/product/sojadrink-ongezoet-1226731.html"
+    }
+   }
+  },
+  "sojayoghurt": {
+   "name": "Sojayoghurt (naturel)",
+   "kcal": 39,
+   "al": [
+    "soja"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Terra Plantaardig alternatief voor yoghurt",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi570908/ah-terra-plantaardig-alternatief-voor-yoghurt"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Alpro Plantaardige Variatie Op Yoghurt Naturel Zonder Suiker 500g",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/alpro-plantaardige-variatie-op-yoghurt-naturel-zonder-suiker-500g-192073BAK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Plantaardig alternatief voor yoghurt",
+     "p": 0.76,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/165197"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Sojagurt",
+     "p": 0.76,
+     "g": 500,
+     "u": "https://www.aldi.nl/product/sojagurt-1201678.html"
+    }
+   }
+  },
+  "edamame": {
+   "name": "Edamame (sojabonen)",
+   "kcal": 123,
+   "al": [
+    "soja"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Terra Gepelde edamame boontjes",
+     "p": 2.39,
+     "g": 450,
+     "u": "https://www.ah.nl/producten/product/wi514806/ah-terra-gepelde-edamame-boontjes",
+     "note": "diepvries, gepeld"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Edamame Boontjes Gepeld 450 g",
+     "p": 2.49,
+     "g": 450,
+     "u": "https://www.jumbo.com/producten/jumbo-edamame-boontjes-gepeld-450-g-658961ZK",
+     "note": "diepvries, gepeld"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Edamame sojabonen",
+     "p": 1.49,
+     "g": 400,
+     "u": "https://boodschaapje.nl/product/134827"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Terra Gepelde edamame boontjes",
+     "p": 2.39,
+     "g": 450,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "roggebrood": {
+   "name": "Roggebrood",
+   "kcal": 193,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "Van Dijk Roggebrood",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi369181/van-dijk-roggebrood"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Van Dijk's Ambachtelijk Fries Roggebrood 10 Plakjes 500 g",
+     "p": 1.45,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/van-dijk-s-ambachtelijk-fries-roggebrood-10-plakjes-500-g-469564STK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Fries roggebrood",
+     "p": 1.39,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/6609056"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Van Dijk Roggebrood",
+     "p": 1.29,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "rijstwafels": {
+   "name": "Rijstwafels",
+   "kcal": 390,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Rijstwafels naturel",
+     "p": 0.55,
+     "g": 130,
+     "u": "https://www.ah.nl/producten/product/wi412903/ah-rijstwafels-naturel"
+    },
+    "b": {
+     "n": "AH Biologisch Rijstwafels naturel",
+     "p": 0.75,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi58492/ah-biologisch-rijstwafels-naturel",
+     "note": "13 stuks, gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Rijstwafels Naturel 130 g",
+     "p": 0.62,
+     "g": 130,
+     "u": "https://www.jumbo.com/producten/jumbo-rijstwafels-naturel-130-g-498734ROL"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Rijstwafels Zeezout 130 g",
+     "p": 0.97,
+     "g": 130,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-rijstwafels-zeezout-130-g-527990ROL"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Ongezouten rijstwafels",
+     "p": 0.55,
+     "g": 130,
+     "u": "https://boodschaapje.nl/product/6715397"
+    },
+    "b": {
+     "n": "Bio rijstwafels",
+     "p": 1.95,
+     "g": 100,
+     "u": "https://boodschaapje.nl/product/19055"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Rijstwafels met zeezout",
+     "p": 0.63,
+     "g": 130,
+     "u": "https://www.aldi.nl/product/rijstwafels-met-zeezout-1203516.html"
+    }
+   }
+  },
+  "witte bollen": {
+   "name": "Zachte witte bollen",
+   "kcal": 250,
+   "al": [
+    "gluten"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Witte bollen",
+     "p": 1.35,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi200624/ah-witte-bollen",
+     "note": "10 stuks, gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo - Witte Puntjes - 6 Stuks",
+     "p": 1.59,
+     "g": 300,
+     "u": "https://www.jumbo.com/producten/jumbo-witte-puntjes-6-stuks-300175STK",
+     "note": "6 stuks, gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Witte bollen 10x50g",
+     "p": 1.28,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/6603277"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Witte bollen",
+     "p": 1.89,
+     "g": 600,
+     "u": "https://www.aldi.nl/product/witte-bollen-1225249.html",
+     "note": "12 stuks, gewicht geschat"
+    }
+   }
+  },
+  "haring": {
+   "name": "Zoute haring",
+   "kcal": 172,
+   "al": [
+    "vis"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Zoute haringen",
+     "p": 1.69,
+     "g": 175,
+     "u": "https://www.ah.nl/producten/product/wi502485/ah-zoute-haringen",
+     "note": "gewicht zonder vocht en graat geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Maatjesharing met Uitjes 1 Stuk",
+     "p": 1.75,
+     "g": 75,
+     "u": "https://www.jumbo.com/producten/jumbo-maatjesharing-met-uitjes-1-stuk-695180STK",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Maatjesharing XXL",
+     "p": 2.99,
+     "g": 350,
+     "u": "https://boodschaapje.nl/product/6602212"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Hollandse Nieuwe haring",
+     "p": 2.29,
+     "g": 130,
+     "u": "https://www.aldi.nl/product/hollandse-nieuwe-haring-1236593.html"
+    }
+   }
+  },
+  "mosselen": {
+   "name": "Mosselen",
+   "kcal": 67,
+   "al": [
+    "weekdieren"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Verse mosselen",
+     "p": 8.99,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi226968/ah-verse-mosselen",
+     "note": "2 kg met schelp, gewicht zonder schelp geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Mosselen Super 2kg",
+     "p": 9.99,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-mosselen-super-2kg-683341BAK",
+     "note": "2 kg met schelp, gewicht zonder schelp geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Mosselen MSC",
+     "p": 8.99,
+     "g": 500,
+     "u": "https://boodschaapje.nl/product/7401096",
+     "note": "2 kg met schelp, gewicht zonder schelp geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Verse mosselen",
+     "p": 8.99,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "geitenkaas": {
+   "name": "Zachte geitenkaas",
+   "kcal": 207,
+   "al": [
+    "melk"
+   ],
+   "ah": {
+    "r": {
+     "n": "AH Geitenkaas ongesneden",
+     "p": 1.99,
+     "g": 180,
+     "u": "https://www.ah.nl/producten/product/wi236942/ah-geitenkaas-ongesneden"
+    },
+    "b": {
+     "n": "AH Biologisch Geitenkaas naturel 48+",
+     "p": 2.99,
+     "g": 122,
+     "u": "https://www.ah.nl/producten/product/wi385086/ah-biologisch-geitenkaas-naturel-48"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Chabichou Zachte Geitenkaas 45+ 150 g",
+     "p": 4.99,
+     "g": 150,
+     "u": "https://www.jumbo.com/producten/chabichou-zachte-geitenkaas-45-150-g-747044STK"
+    },
+    "b": {
+     "n": "Jumbo Biologisch Geitenkaas 48+ ca. 125 g",
+     "p": 2.49,
+     "g": 125,
+     "u": "https://www.jumbo.com/producten/jumbo-biologisch-geitenkaas-48-ca-125-g-747040KGR"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Geitenkaasrol",
+     "p": 2.29,
+     "g": 180,
+     "u": "https://boodschaapje.nl/product/142469"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Geitenkaas gerijpt",
+     "p": 1.99,
+     "g": 125,
+     "u": "https://www.aldi.nl/product/geitenkaas-gerijpt-1244653.html"
+    }
+   }
+  },
+  "radijs": {
+   "name": "Radijs",
+   "kcal": 22,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Radijs",
+     "p": 0.79,
+     "g": 200,
+     "u": "https://www.ah.nl/producten/product/wi441049/ah-radijs"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Radijs 200 g",
+     "p": 0.85,
+     "g": 200,
+     "u": "https://www.jumbo.com/producten/jumbo-radijs-200-g-557792ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Snackradijs",
+     "p": 0.89,
+     "g": 250,
+     "u": "https://boodschaapje.nl/product/82273"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Radijs",
+     "p": 0.89,
+     "g": 250,
+     "u": "https://www.aldi.nl/product/radijs-1219620.html"
+    }
+   }
+  },
+  "pompoenpitten": {
+   "name": "Pompoenpitten",
+   "kcal": 574,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Pompoenpitten",
+     "p": 3.29,
+     "g": 100,
+     "u": "https://www.ah.nl/producten/product/wi161495/ah-pompoenpitten"
+    },
+    "b": {
+     "n": "AH Biologisch Pompoenpitten",
+     "p": 6.39,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi470170/ah-biologisch-pompoenpitten"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Pompoenpitten Ongeroosterd 125 g",
+     "p": 3.49,
+     "g": 125,
+     "u": "https://www.jumbo.com/producten/jumbo-pompoenpitten-ongeroosterd-125-g-192036ZK"
+    },
+    "b": {
+     "n": "Jumbo Pompoenpitten Biologisch 500 g",
+     "p": 6.39,
+     "g": 500,
+     "u": "https://www.jumbo.com/producten/jumbo-pompoenpitten-biologisch-500-g-483729ZK"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Pompoenpitten",
+     "p": 1.99,
+     "g": 200,
+     "u": "https://boodschaapje.nl/product/117851"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "AH Pompoenpitten",
+     "p": 3.29,
+     "g": 100,
+     "u": "",
+     "est": "ah"
+    }
+   }
+  },
+  "kappertjes": {
+   "name": "Kappertjes",
+   "kcal": 43,
+   "al": [],
+   "ah": {
+    "r": {
+     "n": "AH Kappertjes",
+     "p": 0.79,
+     "g": 60,
+     "u": "https://www.ah.nl/producten/product/wi62825/ah-kappertjes",
+     "note": "uitgelekt gewicht geschat"
+    },
+    "b": {
+     "n": "AH Biologisch Kappertjes",
+     "p": 0.85,
+     "g": 60,
+     "u": "https://www.ah.nl/producten/product/wi577543/ah-biologisch-kappertjes",
+     "note": "uitgelekt gewicht geschat"
+    }
+   },
+   "jumbo": {
+    "r": {
+     "n": "Jumbo Kappertjes in Azijn 100 g",
+     "p": 0.49,
+     "g": 60,
+     "u": "https://www.jumbo.com/producten/jumbo-kappertjes-in-azijn-100-g-168900POT",
+     "note": "uitgelekt gewicht geschat"
+    }
+   },
+   "lidl": {
+    "r": {
+     "n": "Kappertjes",
+     "p": 0.45,
+     "g": 60,
+     "u": "https://boodschaapje.nl/product/29475",
+     "note": "uitgelekt gewicht geschat"
+    }
+   },
+   "aldi": {
+    "r": {
+     "n": "Kappertjes",
+     "p": 0.48,
+     "g": 60,
+     "u": "https://www.aldi.nl/product/kappertjes-1203981.html",
+     "note": "uitgelekt gewicht geschat"
     }
    }
   }
@@ -11122,6 +12077,746 @@
     "author": "Nitsan Simantov",
     "license": "CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Vegan_meal,_tortilla_wrap,_plant_based.jpg"
+   }
+  },
+  {
+   "id": "quiche-met-spinazie-en-feta",
+   "name": "Quiche met spinazie en feta",
+   "blurb": "Spinazie, ei en feta op een bodem van deeg. Knijp de spinazie goed uit, anders eet je soep.",
+   "lines": [
+    [
+     "bloem",
+     45
+    ],
+    [
+     "boter",
+     22
+    ],
+    [
+     "verse spinazie",
+     150
+    ],
+    [
+     "eieren",
+     90
+    ],
+    [
+     "kookroom",
+     50
+    ],
+    [
+     "feta",
+     40
+    ],
+    [
+     "uien",
+     40
+    ],
+    [
+     "olijfolie",
+     5
+    ]
+   ],
+   "min": 70,
+   "steps": [
+    "Verwarm de oven voor op 200 °C. Kneed de bloem, koude boter, een snufje zout en een scheutje koud water tot een deeg. Rol het uit, bekleed er een ingevette taartvorm mee en prik gaatjes in de bodem.",
+    "Snijd de ui fijn en bak hem 5 minuten in de olie. Laat de spinazie in delen slinken en knijp het vocht er goed uit.",
+    "Klop de eieren los met de room en wat peper. Schep de spinazie, ui en verkruimelde feta erdoor.",
+    "Giet de vulling in de vorm en bak de quiche 35 minuten, tot het ei gestold is en de rand goudbruin is. Laat 5 minuten staan voor je snijdt."
+   ],
+   "img": {
+    "file": "img/quiche-met-spinazie-en-feta.jpg",
+    "author": "E4024",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Chard_quiche.jpg"
+   }
+  },
+  {
+   "id": "pompoensoep-met-kokosmelk",
+   "name": "Pompoensoep met kokosmelk",
+   "blurb": "Pompoen, wortel en kokosmelk, met brood erbij. De pompoen snijden is meteen je sport.",
+   "lines": [
+    [
+     "pompoen",
+     300
+    ],
+    [
+     "winterpeen",
+     75
+    ],
+    [
+     "uien",
+     50
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "gember",
+     5
+    ],
+    [
+     "bouillon",
+     4
+    ],
+    [
+     "kokosmelk",
+     50
+    ],
+    [
+     "olijfolie",
+     5
+    ],
+    [
+     "pompoenpitten",
+     10
+    ],
+    [
+     "stokbrood",
+     75
+    ]
+   ],
+   "min": 35,
+   "steps": [
+    "Snijd de pompoen, wortel en ui in stukken. Een flespompoen moet je schillen, een oranje pompoen niet.",
+    "Fruit de ui met de fijngehakte knoflook en gember 3 minuten in de olie.",
+    "Voeg pompoen en wortel toe met 250 ml water per persoon en het bouillonblokje. Kook in 20 minuten gaar.",
+    "Pureer de soep glad met de kokosmelk. Rooster de pompoenpitten kort in een droge pan, strooi ze erover en eet er brood bij."
+   ],
+   "img": {
+    "file": "img/pompoensoep-met-kokosmelk.jpg",
+    "author": "Schnobby",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:K%C3%BCrbissuppe.jpg"
+   }
+  },
+  {
+   "id": "moussaka",
+   "name": "Moussaka",
+   "blurb": "Aubergine, aardappel en gehakt onder een laag yoghurt. Veel pannen, weinig spijt.",
+   "lines": [
+    [
+     "aubergine",
+     200
+    ],
+    [
+     "aardappelen",
+     150
+    ],
+    [
+     "rundergehakt",
+     100
+    ],
+    [
+     "tomatenblokjes",
+     150
+    ],
+    [
+     "uien",
+     50
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "griekse yoghurt",
+     75
+    ],
+    [
+     "eieren",
+     30
+    ],
+    [
+     "feta",
+     20
+    ],
+    [
+     "olijfolie",
+     10
+    ],
+    [
+     "kaneel",
+     0.5
+    ]
+   ],
+   "min": 80,
+   "steps": [
+    "Verwarm de oven voor op 200 °C. Snijd aubergine en aardappel in plakken van een halve centimeter. Kook de aardappel 5 minuten voor.",
+    "Bestrijk de aubergine met de helft van de olie en rooster de plakken 20 minuten in de oven.",
+    "Bak de gesneden ui, knoflook en het gehakt in de rest van de olie. Voeg de tomaat en kaneel toe en laat 15 minuten inkoken.",
+    "Leg de aardappel, het gehakt en de aubergine in lagen in een ovenschaal.",
+    "Klop de yoghurt met het ei en de verkruimelde feta, giet over de schotel en bak 30 minuten tot de bovenkant goudbruin is."
+   ],
+   "img": {
+    "file": "img/moussaka.jpg",
+    "author": "Willis Lam",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Lamb_Moussaka_(20610440690).jpg"
+   }
+  },
+  {
+   "id": "ratatouille-met-brood",
+   "name": "Ratatouille met brood",
+   "blurb": "Aubergine, courgette, paprika en tomaat, met brood. De rat uit de film doe ik er niet bij.",
+   "lines": [
+    [
+     "aubergine",
+     120
+    ],
+    [
+     "courgette",
+     120
+    ],
+    [
+     "paprika",
+     100
+    ],
+    [
+     "tomatenblokjes",
+     150
+    ],
+    [
+     "uien",
+     60
+    ],
+    [
+     "knoflook",
+     4
+    ],
+    [
+     "olijfolie",
+     12
+    ],
+    [
+     "italiaanse kruiden",
+     1
+    ],
+    [
+     "stokbrood",
+     120
+    ]
+   ],
+   "min": 50,
+   "steps": [
+    "Snijd de aubergine, courgette, paprika en ui in blokjes van 2 centimeter.",
+    "Bak de aubergine 6 minuten in twee derde van de olie op hoog vuur. Schep hem uit de pan.",
+    "Bak de ui, paprika en knoflook 5 minuten in de rest van de olie. Voeg de courgette toe en bak nog 3 minuten.",
+    "Doe de aubergine terug, voeg de tomaat en kruiden toe en laat 20 minuten zacht stoven. Breng op smaak met zout en peper en eet er brood bij."
+   ],
+   "img": {
+    "file": "img/ratatouille-met-brood.jpg",
+    "author": "Schnobby",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Ratatouille_2.jpg"
+   }
+  },
+  {
+   "id": "mosselen-met-friet",
+   "name": "Mosselen met friet",
+   "blurb": "Mosselen met prei en wortel, friet erbij. De eerste lege schelp is je vork.",
+   "lines": [
+    [
+     "mosselen",
+     250
+    ],
+    [
+     "friet",
+     200
+    ],
+    [
+     "prei",
+     75
+    ],
+    [
+     "winterpeen",
+     50
+    ],
+    [
+     "uien",
+     50
+    ],
+    [
+     "bleekselderij",
+     30
+    ],
+    [
+     "boter",
+     8
+    ],
+    [
+     "mayonaise",
+     15
+    ]
+   ],
+   "min": 35,
+   "steps": [
+    "Bak de friet in de oven volgens de verpakking.",
+    "Spoel de mosselen onder koud water. Gooi kapotte mosselen weg, en ook open mosselen die niet dichtgaan als je erop tikt.",
+    "Snijd prei, wortel, ui en selderij klein en bak ze 4 minuten in de boter in een grote pan. Voeg een scheut water en peper toe.",
+    "Doe de mosselen erbij, deksel erop, en kook ze 6 tot 8 minuten op hoog vuur. Schud de pan halverwege om.",
+    "Eet geen mosselen die dicht zijn gebleven. Serveer met de friet en mayonaise."
+   ],
+   "img": {
+    "file": "img/mosselen-met-friet.jpg",
+    "author": "Daderot",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Moules-frites_-_Boston,_MA.jpg"
+   }
+  },
+  {
+   "id": "pad-thai-met-garnalen",
+   "name": "Pad thai met garnalen",
+   "blurb": "Rijstnoedels met garnalen, ei, taugé en limoen. Leg alles klaar, want de wok wacht niet.",
+   "lines": [
+    [
+     "rijstnoedels",
+     80
+    ],
+    [
+     "garnalen",
+     100
+    ],
+    [
+     "eieren",
+     60
+    ],
+    [
+     "tauge",
+     100
+    ],
+    [
+     "lente-ui",
+     25
+    ],
+    [
+     "winterpeen",
+     50
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "limoen",
+     20
+    ],
+    [
+     "sojasaus",
+     15
+    ],
+    [
+     "suiker",
+     6
+    ],
+    [
+     "pindakaas",
+     15
+    ],
+    [
+     "zonnebloemolie",
+     10
+    ]
+   ],
+   "min": 25,
+   "steps": [
+    "Week de noedels in heet water volgens de verpakking en giet ze af.",
+    "Roer de sojasaus, suiker, pindakaas, het sap van de helft van de limoen en een scheut heet water tot een saus.",
+    "Bak de garnalen en knoflook 3 minuten in de olie op hoog vuur. Schuif ze opzij, breek het ei in de pan en roer tot het stolt.",
+    "Voeg de wortel in reepjes, noedels en saus toe en wok 2 minuten. Schep de taugé en lente-ui er kort door.",
+    "Serveer met de rest van de limoen in partjes."
+   ],
+   "img": {
+    "file": "img/pad-thai-met-garnalen.jpg",
+    "author": "Kgbo",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Dish_at_Yim_Thai_Yeronga,_2020,_03.jpg"
+   }
+  },
+  {
+   "id": "goulash-met-aardappel",
+   "name": "Goulash met aardappel",
+   "blurb": "Rundvlees, paprika en aardappel, lang gestoofd. Jij doet een half uur, de pan de rest.",
+   "lines": [
+    [
+     "runderlappen",
+     125
+    ],
+    [
+     "uien",
+     100
+    ],
+    [
+     "paprika",
+     100
+    ],
+    [
+     "tomatenblokjes",
+     100
+    ],
+    [
+     "aardappelen",
+     200
+    ],
+    [
+     "paprikapoeder",
+     4
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "runderbouillon",
+     3
+    ],
+    [
+     "zonnebloemolie",
+     8
+    ],
+    [
+     "creme fraiche",
+     15
+    ]
+   ],
+   "min": 150,
+   "steps": [
+    "Snijd het vlees in blokjes en bak het in de olie rondom bruin in een braadpan.",
+    "Voeg de gesneden ui en knoflook toe en bak 5 minuten mee. Roer het paprikapoeder er kort door.",
+    "Doe de tomaat, het bouillonblokje en 150 ml water per persoon erbij. Laat met het deksel op de pan 1,5 uur zacht stoven.",
+    "Voeg de aardappel en paprika in blokjes toe en stoof nog 30 minuten, tot het vlees en de aardappel zacht zijn.",
+    "Serveer met een lepel crème fraîche."
+   ],
+   "img": {
+    "file": "img/goulash-met-aardappel.jpg",
+    "author": "RitaE",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Goulash_hungarian.jpg"
+   }
+  },
+  {
+   "id": "hamburger-met-friet",
+   "name": "Hamburger met friet",
+   "blurb": "Burger met kaas, sla en tomaat, friet erbij. Netjes eten lukt niet, dus begin er niet aan.",
+   "lines": [
+    [
+     "hamburgers",
+     100
+    ],
+    [
+     "hamburgerbroodjes",
+     60
+    ],
+    [
+     "goudse kaas",
+     20
+    ],
+    [
+     "ijsbergsla",
+     30
+    ],
+    [
+     "tomaten",
+     60
+    ],
+    [
+     "rode ui",
+     20
+    ],
+    [
+     "augurken",
+     20
+    ],
+    [
+     "ketchup",
+     15
+    ],
+    [
+     "friet",
+     150
+    ],
+    [
+     "zonnebloemolie",
+     4
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Bak de friet in de oven volgens de verpakking.",
+    "Snijd de tomaat, ui en augurk in plakjes en scheur de sla.",
+    "Bak de burgers in de olie in 8 tot 10 minuten door en door gaar. Leg de laatste minuut de kaas erop.",
+    "Rooster de broodjes kort. Beleg ze met sla, tomaat, burger, ui, augurk en ketchup."
+   ],
+   "img": {
+    "file": "img/hamburger-met-friet.jpg",
+    "author": "Horacio Cambeiro",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Homemade_Argentine_hamburger_with_fried_potatoes.jpg"
+   }
+  },
+  {
+   "id": "groene-curry-met-kip",
+   "name": "Groene curry met kip",
+   "blurb": "Kip, sperziebonen en paprika in groene kokossaus. Proef de currypasta eerst, die meent het.",
+   "lines": [
+    [
+     "kipfilet",
+     110
+    ],
+    [
+     "kokosmelk",
+     100
+    ],
+    [
+     "currypasta",
+     15
+    ],
+    [
+     "sperziebonen",
+     100
+    ],
+    [
+     "paprika",
+     80
+    ],
+    [
+     "basmatirijst",
+     70
+    ],
+    [
+     "limoen",
+     10
+    ],
+    [
+     "zonnebloemolie",
+     5
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Kook de rijst volgens de verpakking.",
+    "Bak de currypasta 1 minuut in de olie. Voeg de kip in reepjes toe en bak 4 minuten.",
+    "Schenk de kokosmelk en een scheut water erbij. Voeg de boontjes toe en laat 8 minuten zacht koken.",
+    "Doe de paprika in reepjes erbij en kook nog 4 minuten, tot de kip gaar is. Maak af met limoensap en serveer met de rijst."
+   ],
+   "img": {
+    "file": "img/groene-curry-met-kip.jpg",
+    "author": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Rongros_-_Thai_green_curry.jpg"
+   }
+  },
+  {
+   "id": "gnocchi-met-tomaat-en-mozzarella",
+   "name": "Gnocchi met tomaat en mozzarella",
+   "blurb": "Gnocchi in tomatensaus met gesmolten mozzarella. Drijven ze, dan zijn ze klaar. Makkelijker wordt het niet.",
+   "lines": [
+    [
+     "gnocchi",
+     175
+    ],
+    [
+     "passata",
+     150
+    ],
+    [
+     "cherrytomaten",
+     100
+    ],
+    [
+     "mozzarella",
+     50
+    ],
+    [
+     "uien",
+     40
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "olijfolie",
+     8
+    ],
+    [
+     "verse kruiden",
+     3
+    ]
+   ],
+   "min": 25,
+   "steps": [
+    "Snijd de ui en knoflook fijn en bak ze 4 minuten in de olie. Voeg de gehalveerde tomaatjes toe en bak 3 minuten mee.",
+    "Schenk de gezeefde tomaten erbij en laat de saus 8 minuten zacht koken met zout en peper.",
+    "Kook de gnocchi volgens de verpakking, meestal tot ze bovendrijven. Giet af en schep door de saus.",
+    "Verdeel de mozzarella in stukjes erover, leg het deksel op de pan en laat 2 minuten smelten. Strooi de kruiden erover."
+   ],
+   "img": {
+    "file": "img/gnocchi-met-tomaat-en-mozzarella.jpg",
+    "author": "Davide Zambelli",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Gnocchi_alla_sorrentina.jpg"
+   }
+  },
+  {
+   "id": "salade-met-gebakken-halloumi",
+   "name": "Salade met gebakken halloumi",
+   "blurb": "Gebakken halloumi op rucola, komkommer en tomaat. De kaas piept als je kauwt, dat hoort zo.",
+   "lines": [
+    [
+     "halloumi",
+     100
+    ],
+    [
+     "komkommer",
+     100
+    ],
+    [
+     "cherrytomaten",
+     120
+    ],
+    [
+     "winterpeen",
+     60
+    ],
+    [
+     "rucola",
+     50
+    ],
+    [
+     "rode ui",
+     25
+    ],
+    [
+     "olijven",
+     20
+    ],
+    [
+     "citroen",
+     15
+    ],
+    [
+     "olijfolie",
+     12
+    ],
+    [
+     "pompoenpitten",
+     10
+    ]
+   ],
+   "min": 20,
+   "steps": [
+    "Snijd de komkommer, tomaatjes en ui klein en rasp de wortel. Meng met de rucola en olijven in een kom.",
+    "Klop twee derde van de olie met het citroensap en wat peper. Schep door de salade.",
+    "Snijd de halloumi in plakken en bak ze in de rest van de olie 2 minuten per kant goudbruin.",
+    "Leg de warme kaas op de salade en strooi de pompoenpitten erover. Eet meteen, dan is de kaas nog zacht."
+   ],
+   "img": {
+    "file": "img/salade-met-gebakken-halloumi.jpg",
+    "author": "Khaled",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:DSC04493edtrftu.jpg"
+   }
+  },
+  {
+   "id": "aubergine-uit-de-oven-met-mozzarella",
+   "name": "Aubergine uit de oven met mozzarella",
+   "blurb": "Aubergine, tomatensaus en mozzarella in laagjes. Lasagne die de pasta vergeten is.",
+   "lines": [
+    [
+     "aubergine",
+     300
+    ],
+    [
+     "passata",
+     200
+    ],
+    [
+     "mozzarella",
+     90
+    ],
+    [
+     "knoflook",
+     4
+    ],
+    [
+     "uien",
+     40
+    ],
+    [
+     "olijfolie",
+     15
+    ],
+    [
+     "italiaanse kruiden",
+     1
+    ]
+   ],
+   "min": 65,
+   "steps": [
+    "Verwarm de oven voor op 200 °C. Snijd de aubergine in plakken van een centimeter, bestrijk met twee derde van de olie en rooster 25 minuten.",
+    "Bak de fijngesneden ui en knoflook in de rest van de olie. Voeg de gezeefde tomaten en kruiden toe en laat 10 minuten zacht koken.",
+    "Leg om en om aubergine, saus en mozzarella in een ovenschaal. Eindig met saus en mozzarella.",
+    "Bak 20 minuten, tot de kaas goudbruin is en de saus bubbelt. Laat 5 minuten rusten."
+   ],
+   "img": {
+    "file": "img/aubergine-uit-de-oven-met-mozzarella.jpg",
+    "author": "Schellenberg",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Parmigiana_di_melanzane.jpg"
+   }
+  },
+  {
+   "id": "broccolisoep-met-roomkaas",
+   "name": "Broccolisoep met roomkaas",
+   "blurb": "Broccoli, aardappel en roomkaas, met brood erbij. Groener wordt je dinsdag niet.",
+   "lines": [
+    [
+     "broccoli",
+     250
+    ],
+    [
+     "aardappelen",
+     75
+    ],
+    [
+     "uien",
+     50
+    ],
+    [
+     "knoflook",
+     3
+    ],
+    [
+     "bouillon",
+     4
+    ],
+    [
+     "roomkaas",
+     30
+    ],
+    [
+     "olijfolie",
+     5
+    ],
+    [
+     "stokbrood",
+     75
+    ]
+   ],
+   "min": 25,
+   "steps": [
+    "Snijd de ui, aardappel en broccoli klein. Gebruik ook de steel van de broccoli.",
+    "Bak de ui en knoflook 3 minuten in de olie. Voeg de aardappel, 250 ml water per persoon en het bouillonblokje toe en kook 5 minuten.",
+    "Doe de broccoli erbij en kook nog 8 minuten, tot alles zacht is.",
+    "Pureer de soep met de roomkaas en breng op smaak met peper. Eet er brood bij."
+   ],
+   "img": {
+    "file": "img/broccolisoep-met-roomkaas.jpg",
+    "author": "ParentingPatch",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Broccoli_Soup.JPG"
    }
   }
  ]
