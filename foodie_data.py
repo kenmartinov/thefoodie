@@ -279,6 +279,16 @@ REC=[
 ("Salade met gebakken halloumi",[("halloumi",100),("komkommer",100),("cherrytomaten",120),("winterpeen",60),("rucola",50),("rode ui",25),("olijven",20),("citroen",15),("olijfolie",12),("pompoenpitten",10)]),
 ("Aubergine uit de oven met mozzarella",[("aubergine",300),("passata",200),("mozzarella",90),("knoflook",4),("uien",40),("olijfolie",15),("italiaanse kruiden",1)]),
 ("Broccolisoep met roomkaas",[("broccoli",250),("aardappelen",75),("uien",50),("knoflook",3),("bouillon",4),("roomkaas",30),("olijfolie",5),("stokbrood",75)]),
+# meat only (2026-12-24)
+("Biefstuk uit de grillpan",[("biefstuk",200),("boter",10),("knoflook",2)]),
+("Karbonade uit de pan",[("karbonade",200),("boter",15),("mosterd",5)]),
+("Krokante speklappen uit de oven",[("speklappen",150),("paprikapoeder",1)]),
+("Kippendijen uit de oven",[("kippendijen",200),("olijfolie",5),("paprikapoeder",2),("knoflook",3)]),
+("Drumsticks uit de oven",[("drumsticks",300),("olijfolie",5),("paprikapoeder",2),("knoflook",3)]),
+("Varkenshaas met mosterdboter",[("varkenshaas",200),("boter",15),("mosterd",10)]),
+("Hamburgers zonder broodje",[("hamburgers",200),("boter",5),("mosterd",10)]),
+("Braadworst uit de pan",[("braadworst",200),("boter",10),("mosterd",10)]),
+("Gehaktballetjes met mosterd",[("hoh gehakt",150),("eieren",15),("mosterd",10),("boter",15)]),
 ]
 
 BLURB={
@@ -343,6 +353,15 @@ BLURB={
 "Couscous met geroosterde groente":"Groente uit de oven met kikkererwten, citroen en komijn. Snijden, schuiven, wachten.",
 "Erwtensoep zonder vlees":"Dikke snert met veel groente, zonder worst en spek. De lepel blijft ook hier staan.",
 "Wraps met zwarte bonen en hummus":"Zelfgemaakte hummus, zwarte bonen en zoete aardappel in een wrap. Servetten klaarleggen.",
+"Biefstuk uit de grillpan":"Rosé biefstuk met strepen van de grillpan. Vijf minuten laten rusten, en ja, dat duurt lang.",
+"Karbonade uit de pan":"Schouderkarbonade, bruin gebakken in boter, met mosterdjus. Meer staat er niet op het bord, en dat klopt.",
+"Krokante speklappen uit de oven":"Speklappen met zout en paprikapoeder, krokant uit de oven. Je hoort jezelf kauwen.",
+"Kippendijen uit de oven":"Kippendijen met paprikapoeder en knoflook, uit de oven. De kipfilet is jaloers.",
+"Drumsticks uit de oven":"Kippenpootjes met paprikapoeder en een krokant velletje. Het handvat zit er al aan.",
+"Varkenshaas met mosterdboter":"Varkenshaas in plakken, met boter en mosterd. Klinkt als zondag, kan op dinsdag.",
+"Hamburgers zonder broodje":"Twee hamburgers uit de pan, met mosterd. Het broodje is niet vergeten, het was niet uitgenodigd.",
+"Braadworst uit de pan":"Braadworst uit de pan, met mosterd. Doe de deksel erop, dan blijft je fornuis ook te redden.",
+"Gehaktballetjes met mosterd":"Kleine gehaktballetjes zonder paneermeel, gebakken in boter. Tel ze vooraf, anders klopt het straks niet.",
 }
 SHOPS={"ah":"Albert Heijn","jumbo":"Jumbo","lidl":"Lidl","aldi":"Aldi"}
 KEYS={"ah":("ahr","ahb"),"jumbo":("jr","jb"),"lidl":("lr","lb"),"aldi":("ar","ab")}
@@ -712,6 +731,50 @@ STEPS={
 "Hummus: pureer de uitgelekte kikkererwten met de knoflook, het citroensap, de rest van de olie, zout en 2 tot 3 eetlepels water tot een smeuïge massa.",
 "Verwarm de uitgelekte zwarte bonen 5 minuten in een pan met de tacokruiden en een scheutje water. Snijd de tomaten in blokjes.",
 "Verwarm de wraps kort in een droge koekenpan. Besmeer ze met hummus en verdeel de bonen, zoete aardappel, spinazie en tomaat erover. Rol op en serveer."]),
+"Biefstuk uit de grillpan":(15,[
+"Haal de biefstuk een half uur van tevoren uit de koelkast en dep hem droog.",
+"Smelt de boter met de geperste knoflook en bestrijk het vlees ermee.",
+"Maak een grillpan goed heet. Bak de biefstuk 2 tot 3 minuten per kant voor rosé.",
+"Laat het vlees 5 minuten rusten onder folie. Bestrooi met zout en peper."]),
+"Karbonade uit de pan":(25,[
+"Dep de karbonade droog en bestrooi met peper en zout.",
+"Verhit de boter en bak de karbonade in 3 minuten per kant bruin.",
+"Zet het vuur laag en bak het vlees in 10 tot 12 minuten gaar. Keer halverwege.",
+"Roer de mosterd met een scheutje water door het bakvet en schep de jus over het vlees."]),
+"Krokante speklappen uit de oven":(45,[
+"Verwarm de oven voor op 200 graden. Dep de speklappen goed droog.",
+"Wrijf ze in met zout, peper en paprikapoeder en leg ze op een rooster boven een bakplaat.",
+"Bak ze in 35 tot 40 minuten krokant. Keer ze halverwege.",
+"Laat de speklappen kort uitlekken op keukenpapier."]),
+"Kippendijen uit de oven":(35,[
+"Verwarm de oven voor op 200 graden.",
+"Meng de olie met het paprikapoeder, de geperste knoflook, peper en zout. Wrijf de kip ermee in.",
+"Leg de kip in een ovenschaal en bak in 25 tot 30 minuten gaar. Het vlees mag vanbinnen niet meer roze zijn.",
+"Schep het bakvocht uit de schaal over de kip."]),
+"Drumsticks uit de oven":(50,[
+"Verwarm de oven voor op 200 graden. Dep de drumsticks droog.",
+"Meng de olie met het paprikapoeder, de geperste knoflook, peper en zout en wrijf de drumsticks ermee in.",
+"Leg ze op een bakplaat en bak ze in 40 tot 45 minuten bruin en gaar. Keer ze halverwege.",
+"Prik in het dikste deel: het vocht moet helder zijn."]),
+"Varkenshaas met mosterdboter":(30,[
+"Dep de varkenshaas droog en bestrooi met peper en zout.",
+"Verhit de boter in een pan en bak het vlees in 5 minuten rondom bruin.",
+"Zet het vuur laag, doe de deksel schuin op de pan en bak het vlees in 10 tot 12 minuten gaar. Keer af en toe.",
+"Laat het vlees 5 minuten rusten en snijd het in plakken. Roer de mosterd met een scheutje water door de boter en schep dat erover."]),
+"Hamburgers zonder broodje":(15,[
+"Verhit de boter in een pan.",
+"Bak de hamburgers in 4 tot 5 minuten per kant bruin en door en door gaar. Druk ze niet plat, dan blijven ze sappig.",
+"Bestrooi met peper en serveer met de mosterd."]),
+"Braadworst uit de pan":(25,[
+"Verhit de boter in een pan en bak de braadworst rondom bruin.",
+"Voeg een scheutje water toe, doe de deksel op de pan en laat 15 minuten zachtjes garen. Keer af en toe.",
+"Haal de deksel eraf en laat het vocht verdampen, tot de worst weer mooi bruin is.",
+"Serveer met de mosterd."]),
+"Gehaktballetjes met mosterd":(25,[
+"Kneed het gehakt met het losgeklopte ei, de helft van de mosterd, peper en zout. Draai er kleine balletjes van.",
+"Verhit de boter en bak de balletjes in 5 minuten rondom bruin.",
+"Zet het vuur lager en bak ze in 8 tot 10 minuten door en door gaar. Schud de pan af en toe.",
+"Serveer met de rest van de mosterd."]),
 }
 
 # Lidl picks (prices via boodschaapje.nl in the checkjebon file). Merged into ING picks below.
@@ -1056,6 +1119,60 @@ IMG={
 "author": "Shreya13jain",
 "license": "CC BY-SA 4.0",
 "url": "https://commons.wikimedia.org/wiki/File:Basil_pesto_pasta.jpg"
+},
+"Biefstuk uit de grillpan": {
+"file": "img/biefstuk-uit-de-grillpan.jpg",
+"author": "jules / stonesoup",
+"license": "CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:BBQ_steak_-_stonesoup.jpg"
+},
+"Karbonade uit de pan": {
+"file": "img/karbonade-uit-de-pan.jpg",
+"author": "penny from Oakland, California, USA",
+"license": "CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Pork_chops_167541218.jpg"
+},
+"Krokante speklappen uit de oven": {
+"file": "img/krokante-speklappen-uit-de-oven.jpg",
+"author": "Thogru",
+"license": "CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Schweinebauch_gegrillt.jpg"
+},
+"Kippendijen uit de oven": {
+"file": "img/kippendijen-uit-de-oven.jpg",
+"author": "gran",
+"license": "CC BY 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Teriyaki_chicken_thighs.jpg"
+},
+"Drumsticks uit de oven": {
+"file": "img/drumsticks-uit-de-oven.jpg",
+"author": "Mousa Alhaddad",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:6_cooked_chicken_legs.jpg"
+},
+"Varkenshaas met mosterdboter": {
+"file": "img/varkenshaas-met-mosterdboter.jpg",
+"author": "Taylorderek",
+"license": "CC BY 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Pork_Tenderloin_on_cutting_board.jpg"
+},
+"Hamburgers zonder broodje": {
+"file": "img/hamburgers-zonder-broodje.jpg",
+"author": "Horacio Cambeiro",
+"license": "CC BY-SA 3.0",
+"url": "https://commons.wikimedia.org/wiki/File:Cuatro_hamburguesas_argentinas_cocin%C3%A1ndose_en_una_sart%C3%A9n.jpg"
+},
+"Braadworst uit de pan": {
+"file": "img/braadworst-uit-de-pan.jpg",
+"author": "IgorCalzone1",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:Bratw%C3%BCrste_in_Pfanne.jpg"
+},
+"Gehaktballetjes met mosterd": {
+"file": "img/gehaktballetjes-met-mosterd.jpg",
+"author": "EUGASTRONOMES",
+"license": "CC BY-SA 4.0",
+"url": "https://commons.wikimedia.org/wiki/File:KEFTEDES.jpg"
 }
 }
 
