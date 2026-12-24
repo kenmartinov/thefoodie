@@ -1,7 +1,7 @@
 """Build the site in four languages.
 Usage: python3 build_site.py data.json template.html site/index.html
 Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/ index.html next to it."""
-import sys,json,os,copy,html
+import sys,json,os,copy,html,hashlib
 from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,STEP_ALLERGENS,FRUIT
 from day_data import MEALS
 from i18n_ui import UI,LANGS,LABEL,date_txt
@@ -67,6 +67,11 @@ for lang in LANGS:
     fill['privacy_body']=pb
     fill['lang_options']=''.join(f'<option value="{l}"{" selected" if l==lang else ""}>{LABEL[l]}</option>' for l in LANGS)
     fill['hreflang']='\n'.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{"" if l=="nl" else l+"/"}">' for l in LANGS)+f'\n<link rel="alternate" hreflang="x-default" href="{SITE}">'
+    # preview of shared links: apps need full addresses; ?v= changes with the picture so they fetch the new one
+    fill['og_locale']=u['locale'].replace('-','_')
+    fill['page_url']=SITE+('' if lang=='nl' else lang+'/')
+    share=f'share-{lang}.jpg'
+    fill['share_img']=f"{SITE}{share}?v={hashlib.md5(open(os.path.join(root,share),'rb').read()).hexdigest()[:8]}"
     page=tpl
     for k,v in fill.items(): page=page.replace('{{'+k+'}}',v)
     assert '{{' not in page.split('<script id="data"')[0], [l for l in page.splitlines() if '{{' in l][:3]
