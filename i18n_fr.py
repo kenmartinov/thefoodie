@@ -120,7 +120,7 @@ DISH={
 "Laissez reposer la pâte 15 minutes.",
 "Faites fondre une noix de beurre dans une poêle, versez une fine couche de pâte et faites tourner la poêle.",
 "Faites cuire jusqu'à ce que le dessus soit sec, retournez et faites cuire brièvement l'autre face.",
-"Servez avec du sirop. Aussi bon avec des lardons, de la pomme ou du fromage cuits dedans."]),
+"Servez avec du sirop. Aussi bon avec de la pomme ou du fromage cuits dedans."]),
 "Chili con carne":("Chili con carne","Viande hachée, haricots et maïs, avec du riz. Encore meilleur demain.",[
 "Faites cuire le riz selon l'emballage.",
 "Émincez l'oignon, hachez finement l'ail et coupez le poivron en dés.",

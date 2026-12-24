@@ -120,7 +120,7 @@ DISH={
 "Den Teig 15 Minuten ruhen lassen.",
 "Etwas Butter in einer Pfanne schmelzen, eine dünne Schicht Teig hineingießen und die Pfanne schwenken.",
 "Backen, bis die Oberseite trocken ist, wenden und die andere Seite kurz backen.",
-"Mit Sirup servieren. Auch lecker mit Speck, Apfel oder Käse im Teig."]),
+"Mit Sirup servieren. Auch lecker mit Apfel oder Käse im Teig."]),
 "Chili con carne":("Chili con Carne","Hackfleisch, Bohnen und Mais, mit Reis. Morgen schmeckt es noch besser.",[
 "Den Reis nach Packungsangabe kochen.",
 "Zwiebel würfeln, Knoblauch fein hacken und Paprika in Würfel schneiden.",

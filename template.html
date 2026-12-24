@@ -473,7 +473,7 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 .ipad tbody tr.tk td:first-child>b{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;color:var(--soft)}
 .ipad td.num{font-variant-numeric:tabular-nums}
 @media(max-width:600px){.ipad{padding:18px 10px 8px 46px;background-image:linear-gradient(90deg,transparent 34px,rgba(180,70,47,.45) 34px 36px,transparent 36px)}.ipad tbody td:first-child::before{left:-38px;width:20px;height:20px}}
-@media(min-width:601px){.quick{display:grid;grid-template-columns:repeat(3,1fr);width:max-content;max-width:100%}.quick a.chip{grid-column:1/-1}}
+@media(min-width:601px){.quick{display:grid;grid-template-columns:repeat(3,1fr);width:max-content;max-width:100%}.quick a.chip{grid-column:2/-1}}
 .navdrop[hidden]{display:none!important}
 /* Vonk fixes: plate placeholder, one-line cheaper section, fade on swipe rows, card trend */
 .ph .plate{display:block;width:58%;max-width:150px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,light-dark(#FBF7EF,#2a332b) 0 52%,light-dark(#F1EADB,#232b24) 53% 64%,light-dark(#FBF7EF,#2a332b) 65%);box-shadow:0 6px 14px rgba(60,45,20,.15)}
@@ -750,6 +750,10 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 @media(max-width:820px){.ck{left:12px;right:12px;width:auto;max-width:440px;margin:0 auto;bottom:calc(12px + env(safe-area-inset-bottom))}body.v-home .ck,body.v-day .ck,body.v-diets .ck{bottom:calc(74px + env(safe-area-inset-bottom))}}
 @media(max-width:600px){.ck{padding:10px 12px;gap:10px}.ck-c{width:40px;height:40px}.ck h2{font-size:18px}.ck-a{gap:0 12px;margin-top:6px}.ck-a .pri{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){.ck,.ck.eat{transition:none}}
+/* shortcut on the home screen: card under the week, link in the footer */
+.hs{padding-top:0}.hs .yours{flex-wrap:nowrap;justify-content:flex-start;padding:24px 28px}.hs img{flex:none;align-self:flex-start;border-radius:16px;box-shadow:0 4px 12px rgba(60,40,10,.2)}.hs-t{flex:1;min-width:0}.hs h2{font-size:24px;margin:0 0 6px;outline:0}.hs p{margin:0;max-width:38em}.hs ol{margin:14px 0 0;padding-left:1.4em}.hs li{padding:5px 0}.hs li .ic{vertical-align:-4px}.hs p[data-hs]{margin-top:12px}.hs-b{display:flex;gap:10px;flex:none}.hs .btn[hidden]{display:none}
+.hs-f{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}.hs-f:not([hidden])::after{content:" · ";white-space:pre;display:inline-block;text-decoration:none}
+@media(max-width:820px){.hs .yours{flex-wrap:wrap;gap:14px 16px;padding:20px}.hs img{width:56px;height:56px;border-radius:13px}.hs-t{flex:1 1 200px}.hs-b{width:100%}.hs-b .btn{flex:1;padding:0 12px}}
 /* own icons: thin ink lines with one red-pen mark (.rp) */
 .ic{flex:none}.ic .rp{stroke:var(--red);stroke-width:1.7}
 .bl-pill .ic .rp,.round.yes .ic .rp,.btn:not(.o) .ic .rp{stroke:#f09a85}
@@ -769,7 +773,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <p class="sub">{{hero_p}} <b>{{prices_of}}.</b></p>
 <div class="heroMe" id="heroMe"></div>
 <label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input id="q" type="search" placeholder="{{search_ph}}" data-short="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off"></label>
-<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
+<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="halal" aria-pressed="false" title="{{halal_def}}">{{di_halal_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
 <div class="pp"><label for="pers">{{persons_label}}</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
 </div>
@@ -797,6 +801,14 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <p class="meta" id="wmsg" aria-live="polite"></p>
 </div></section>
 
+<section class="band hs" id="hs" aria-labelledby="hs-h" hidden><div class="wrap"><div class="yours">
+<img src="{{root}}apple-touch-icon.png" alt="" width="72" height="72" loading="lazy">
+<div class="hs-t"><h2 id="hs-h" tabindex="-1"></h2><p>{{hs_p}}</p>
+<ol data-hs="ios" hidden><li>{{hs_i1}}</li><li>{{hs_i2}}</li><li>{{hs_i3}}</li><li>{{hs_i4}}</li></ol>
+<ol data-hs="and" hidden><li>{{hs_a1}}</li><li>{{hs_a2}}</li></ol>
+<p data-hs="pc" hidden>{{hs_pc}}</p><p data-hs="lost" hidden>{{hs_lost}}</p></div>
+<div class="hs-b"><button type="button" class="btn" id="hs-go"></button><button type="button" class="btn o" id="hs-no">{{hs_no}}</button></div></div></div></section>
+
 <section class="band drop" id="goedkoper"><div class="wrap">
 <p class="eyebrow">{{drop_eyebrow}}</p><h2>{{drop_h}}</h2><p class="lead" id="droplead" style="margin:0"></p>
 <div class="droprow" id="drops"></div>
@@ -812,6 +824,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <p class="meta" id="carbnote" hidden>{{carb_def}}</p>
 <p class="meta" id="protnote" hidden>{{prot_def}}</p>
 <p class="meta" id="meatnote" hidden>{{meat_def}}</p>
+<p class="meta" id="halalnote" hidden>{{halal_def}}</p>
 <p class="meta">{{alg_note}}</p>
 <div class="grid" id="cards"></div>
 <p class="meta" id="vegnote">{{veg_note}}</p>
@@ -1008,7 +1021,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <p><b>thefoodie.nl</b>. {{footer1}}</p>
 <p>{{prices_of}}. {{footer2}}</p>
 <p class="fb" id="ffb"></p>
-<p><a href="#mijn" style="color:inherit">{{my_h}}</a> · <a href="#privacy" style="color:inherit">{{privacy}}</a></p>
+<p><button type="button" class="hs-f" id="hs-f" hidden></button><a href="#mijn" style="color:inherit">{{my_h}}</a> · <a href="#privacy" style="color:inherit">{{privacy}}</a></p>
 </div></footer>
 
 <script id="data" type="application/json">__DATA__</script>
@@ -1113,7 +1126,11 @@ const CUT=(()=>{const a=D.dinners.flatMap(x=>SK.flatMap(k=>P[x.id][k].L.filter(l
   return [...Array(11)].map((_,i)=>{if(!i)return 0;if(i===10)return Infinity;let c=0;for(const [v,w] of a){c+=w;if(c>=all*i/10)return v}return Infinity})})();
 const stepN=(x,shop)=>P[x.id][shop].prem.filter(v=>v<=CUT[st.bio]+1e-12).length;
 const atBio=(n,f)=>{const o=st.bio;st.bio=n;try{return f()}finally{st.bio=o}};
-const base=x=>SK.map(k=>[k,P[x.id][k].steps[0].cost]).sort((a,b)=>a[1]-b[1]);
+/* halal on (see halSync): shops that sell the halal meat of a dish come first, a shop that would only borrow a price is left out */
+let halOn=false;
+const halGap=(x,k)=>x.lines.filter(([id])=>(D.ing[id][k].r||{}).hal===2).length;
+const shopsOf=x=>{if(!halOn)return SK;const m=Math.min(...SK.map(k=>halGap(x,k)));return SK.filter(k=>halGap(x,k)===m)};
+const base=x=>shopsOf(x).map(k=>[k,P[x.id][k].steps[0].cost]).sort((a,b)=>a[1]-b[1]);
 const cheapest=x=>base(x)[0][1];
 const last=a=>a[a.length-1];
 
@@ -1128,6 +1145,7 @@ function protOf(x){const s={fish:0,plant:0,egg:0,meat:0};for(const [id,g] of x.l
 const macOf=x=>{let p=0,f=0,c=0,s=0,b=0,miss=false;for(const [id,g] of x.lines){const n=D.ing[id].nv;if(!n){miss=true;continue}p+=n[0]*g/100;f+=n[1]*g/100;c+=n[2]*g/100;s+=n[3]*g/100;b+=n[4]*g/100}return {s:Math.round(s),b:Math.round(b),p:Math.round(p),f:Math.round(f),c:Math.round(c),miss}};
 /* carbs per portion at most CARB_MAX g; dinners with an ingredient without nutrition data never match */
 /* meat only: meat (or egg, for breakfasts and snacks) with nothing else than fat, herbs and seasoning */
+const NOHAL=new Set(D.nothalal||[]),isHalal=x=>!x.lines.some(([id])=>NOHAL.has(id));
 const isMeat=x=>x.lines.some(([id])=>MEAT.has(id)||id==='eieren')&&x.lines.every(([id])=>MEAT.has(id)||WITHMEAT.has(id));
 /* 'high protein' as the EU defines it (Regulation 1924/2006, annex): at least 20% of the calories come from protein */
 const hiProt=x=>{let p=0,k=0;for(const [id,g] of x.lines){const n=D.ing[id].nv;if(!n)return false;p+=n[0]*g/100;k+=D.ing[id].kcal*g/100}return k>0&&p*4/k>=0.2};
@@ -1149,12 +1167,12 @@ const protEur=x=>{const m=macOf(x);return m.miss?0:m.p/shown(x).cost};
 const kcalOf=x=>Math.round(P[x.id][SK[0]].kcal/10)*10;
 /* best organic option over all shops: highest organic share first, then lowest price */
 const BB={};
-function bioBest(x){if(BB[x.id])return BB[x.id];const [k,p]=SK.map(k=>[k,P[x.id][k]]).sort((a,b)=>last(b[1].steps).share-last(a[1].steps).share||last(a[1].steps).cost-last(b[1].steps).cost)[0];const s=last(p.steps);return BB[x.id]={shop:k,cost:s.cost,share:s.share,on:s.on,extra:s.cost-cheapest(x)}}
+function bioBest(x){if(BB[x.id])return BB[x.id];const [k,p]=shopsOf(x).map(k=>[k,P[x.id][k]]).sort((a,b)=>last(b[1].steps).share-last(a[1].steps).share||last(a[1].steps).cost-last(b[1].steps).cost)[0];const s=last(p.steps);return BB[x.id]={shop:k,cost:s.cost,share:s.share,on:s.on,extra:s.cost-cheapest(x)}}
 /* what the site shows for a dish at the slider's position: the cheapest shop among those that are organic enough for that position */
 const SB={};
 function shown(x){
   if(st.bio===10)return bioBest(x);const key=x.id+'|'+st.bio;if(SB[key])return SB[key];
-  const a=SK.map(k=>({shop:k,...P[x.id][k].steps[stepN(x,k)]})),m=Math.max(...a.map(s=>s.share))*st.bio/10,s=a.filter(s=>s.share>=m-1e-9).sort((p,q)=>p.cost-q.cost||q.share-p.share)[0];
+  const a=shopsOf(x).map(k=>({shop:k,...P[x.id][k].steps[stepN(x,k)]})),m=Math.max(...a.map(s=>s.share))*st.bio/10,s=a.filter(s=>s.share>=m-1e-9).sort((p,q)=>p.cost-q.cost||q.share-p.share)[0];
   return SB[key]={shop:s.shop,cost:s.cost,share:s.share,on:s.on,extra:s.cost-cheapest(x)};
 }
 const bioPrice=x=>{const b=shown(x);return ap(unsure(x,b.shop,b.on),eur(b.cost))};
@@ -1163,7 +1181,7 @@ let qf=new Set(),sortBy='veg',query='';
 const words=x=>sfold(x.name+' '+x.lines.map(([id])=>D.ing[id].name).join(' '));
 function pick(pool=coursePool()){
   const terms=sfold(query).split(/[,\s]+/).filter(w=>w.length>=3);
-  let a=pool.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('pesc')||isPesc(x))&&(!qf.has('meat')||isMeat(x))&&(!qf.has('prot')||hiProt(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('few')||isFew(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
+  let a=pool.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('pesc')||isPesc(x))&&(!qf.has('meat')||isMeat(x))&&(!qf.has('halal')||isHalal(x))&&(!qf.has('prot')||hiProt(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('few')||isFew(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
   const fg=new Map(foc()?a.map(x=>[x,focG(x)]):[]),dir=foc()==='prot'?-1:1;
   const by={veg:foc()?(a,b)=>(fg.get(a)==null)-(fg.get(b)==null)||dir*(fg.get(a)-fg.get(b))||shown(a).cost-shown(b).cost:(a,b)=>vegG(b)-vegG(a)||shown(a).cost-shown(b).cost,
     /* high-protein dishes first: pancakes are cheap protein per euro, but hold little of it */
@@ -1236,7 +1254,7 @@ function gapLine(d){
   return `<span class="gap ${cls}">${txt}${trend?` <small>${trend}</small>`:''}</span>`;
 }
 function drops(){
-  const r=D.drop||{list:[]},n=st.pers,list=(r.list||[]).map(d=>[d,byId(d.id)]).filter(([d,x])=>x);
+  const r=D.drop||{list:[]},n=st.pers,list=(r.list||[]).map(d=>[d,byId(d.id)]).filter(([d,x])=>x&&!halDish(x));
   document.getElementById('goedkoper').classList.toggle('one',!list.length);
   for(const a of document.querySelectorAll('.navdrop'))a.hidden=!list.length;
   document.getElementById('droplead').textContent=!r.prev?tr('drop_wait',{date:r.next_txt}):list.length?tr('drop_p',{date:r.prev_txt}):tr('drop_none',{date:r.next_txt});
@@ -1262,7 +1280,7 @@ const byId=id=>D.dinners.find(z=>z.id===id)||MX.get(id);
 let mixC=null,mixT={k:'',a:[]};
 function mixPick(ws,l){
   const k=[planN(),st.need.join(),...ws.map(x=>x.id)].join('|');
-  if(mixT.k!==k){const o=mixC,a=[];for(const s of ['',...SK])for(let j=0;j<=10;j++){mixC={s,j};const B=basket(ws,'mix');a.push({s,j,tot:B.tot,share:bioShare(B)})}mixC=o;mixT={k,a}}
+  if(mixT.k!==k){const o=mixC,a=[];for(const s of ['',...SK])for(let j=0;j<=10;j++){mixC={s,j};const B=basket(ws,'mix');if(s&&B.items.some(e=>e.pr.hal===2))break;a.push({s,j,tot:B.tot,share:bioShare(B)})}mixC=o;mixT={k,a}}
   const a=mixT.a,m=a.find(c=>!c.s&&c.j===10).share*l/10;
   return a.filter(c=>c.j>=l&&c.share>=m-1e-9).sort((p,q)=>p.tot-q.tot||q.share-p.share)[0];
 }
@@ -1284,7 +1302,7 @@ function joinPacks(m){
   const by={};for(const [k,e] of m)if(!e.stock)(by[e.id]=by[e.id]||[]).push([k,e]);
   for(const a of Object.values(by)){if(a.length<2)continue;
     const g=a.reduce((q,[,e])=>q+e.g,0),bio=a.some(([,e])=>e.bio),apart=a.reduce((q,[,e])=>q+packs(e.g,e.pr)*e.pr.p,0);
-    const best=[...new Set(a.map(([,e])=>e.shop))].map(shop=>{const I=D.ing[a[0][1].id][shop],b=bio||!I.r,pr=b?I.b:I.r;return pr&&pr.g?{shop,pr,bio:b,alt:b?null:I.b||null,cost:packs(g,pr)*pr.p}:null}).filter(Boolean).sort((p,q)=>p.cost-q.cost)[0];
+    const best=[...new Set(a.map(([,e])=>e.shop))].map(shop=>{const I=D.ing[a[0][1].id][shop],b=bio||!I.r,pr=b?I.b:I.r;return pr&&pr.g?{shop,pr,bio:b,alt:b?null:I.b||null,cost:packs(g,pr)*pr.p}:null}).filter(Boolean).sort((p,q)=>(p.pr.hal===2)-(q.pr.hal===2)||p.cost-q.cost)[0];
     if(!best||best.cost>apart+0.004)continue;
     const {cost,...o}=best;for(const [k] of a)m.delete(k);
     m.set(a[0][0],{...a[0][1],...o,g,uses:[...new Set(a.flatMap(([,e])=>e.uses))]})}
@@ -1415,7 +1433,7 @@ function week(){
       if(!m)return `${row}<i class="no"></i><span>${k}<span class="meta">${d.off[t]?T.dy_skip:T.dy_open}</span></span><span>${btn('pick',t,'+',tr('dy_choose',{x:T['dy_'+t]}))}</span></li>`;
       const nm=ms.map(q=>esc(q.name)+(q.big?` (${dySize(q)})`:'')).join(', ');
       return `${row}${img(m,'')}<span>${k}${ms.map(q=>`<a href="#${q.base}">${esc(q.name)}${q.big?` (${dySize(q)})`:''}</a>`).join(', ')}</span><span>${t==='s'?'':btn('swap',t,'↻',`${T.week_swap}: ${esc(m.name)}`)}${btn('rm',t,'✕',tr('week_rm',{name:esc(m.name)}))}</span></li>`}).join('');
-    const drop=DROP[(dyBy.get(d.d)||{}).base];
+    const dm=dyBy.get(d.d),drop=dm&&!halDish(dm)?DROP[dm.base]:0;
     return `<article class="wcard wday"><div class="b"><h3><a href="#mijn-dag" ${open}>${days[i]}</a><small>${a.length?`≈ ${dyR(z.k)} kcal`:''}</small></h3><ul>${li}</ul>${a.length?`<p class="wf"><b>${ap(a.some(dyRough),eur(a.reduce((q,m)=>q+dyCost(m),0)*planN()))}</b> ${tr('for_n',{n})}${focOf(z)>=1?' · '+focTxt(focOf(z)):''}${drop?` <span class="pill g">${T.w_cheaper}</span>`:''}</p>`:''}${DYT.some(t=>dyOn(d,t)&&!d[t])?`<button type="button" class="small" data-w="fill" data-i="${i}">${T.dy_fill}</button>`:''}</div></article>`}).join(''):`<p class="meta">${T.week_empty}</p>`;
   const t=document.getElementById('wtots'),bk=document.getElementById('wbask'),tp=document.getElementById('wtips');
   t.hidden=bk.hidden=!ws.length;if(!ws.length){tp.innerHTML='';return}
@@ -1477,7 +1495,7 @@ document.getElementById('pswipe').addEventListener('click',e=>{const b=e.target.
 /* ---------- "what matters to you": the site follows these choices. Kept on this device; sent to the account only when the person ticked the box (st.sync). ---------- */
 /* of these four a person has at most one */
 const ONEOF=['vega','vegan','pesc','meat'];
-const MEQ=['vega','vegan','pesc','meat','prot','carb'];
+const MEQ=['vega','vegan','pesc','meat','halal','prot','carb'];
 /* put the saved diet into the filters of the dish list; a filter tapped there itself is not saved */
 function syncMe(){for(const k of MEQ)!st.me.off&&dyHas(k)?qf.add(k):qf.delete(k);few()?qf.add('few'):qf.delete('few');if(sortBy==='ppe'&&foc()!=='prot')sortBy='veg'}
 const meSet=()=>!!st.me.f||MEQ.some(dyHas);
@@ -1522,7 +1540,7 @@ function wizard(n){
     body=`<p class="lead">${T.wz_2p}</p><div id="wz-f">${st.me.fam.map((p,i)=>`<div class="wz-p" data-i="${i}"><label>${T.fa_name}<input class="inp" data-k="n" maxlength="20" value="${esc(p.n)}"></label><label>${T.bd_sex}<select class="inp" data-k="sex">${opt(sexes,p.sex)}</select></label><label>${T.bd_age}<input class="inp" data-k="age" type="number" inputmode="numeric" min="1" max="110" value="${p.age}"></label><button type="button" class="small" data-rm="${i}" aria-label="${T.remove}: ${esc(famName(p))}">✕</button><small data-s>${tr('fa_eats',{n:nTxt(portOf(avgNeed(p.sex,p.age)))})}</small></div>`).join('')||`<p class="meta">${T.fa_alone}</p>`}</div>
 <div class="chips">${st.me.fam.length<5?`<button type="button" class="btn o" data-add="kid">${T.fa_addkid}</button><button type="button" class="btn o" data-add="adu">${T.fa_addadu}</button>`:''}</div><p class="meta">${T.fa_why}</p>`}
   else if(n===3){h=T.wz_3;const d=k=>dyHas(k),any=!ONEOF.some(d);
-    body=`<p class="lead">${st.me.fam.length?T.wz_3fam:T.wz_3p}</p><div class="wz-os">${card('eat','',any,pic(x=>MEAT.size&&protOf(x)==='meat'),T.wz_all,T.wz_allp)}${card('eat','pesc',d('pesc'),pic(x=>protOf(x)==='fish'&&isPesc(x)),T.di_pesc_h,T.wz_pesc)}${card('eat','vega',d('vega'),pic(x=>isVega(x)&&!isVegan(x)),T.di_vega_h,T.wz_vega)}${card('eat','vegan',d('vegan'),pic(isVegan),T.di_vegan_h,T.wz_vegan)}${card('eat','meat',d('meat'),pic(isMeat),T.di_meat_h,T.wz_meat)}</div><h2>${T.wz_no}</h2><div class="chips" role="group" aria-label="${T.wz_no}">${ALG.map(a=>chip('no',a,st.no.includes(a),T['alg_'+a])).join('')}</div><p class="meta">${T.wz_alg}</p>`}
+    body=`<p class="lead">${st.me.fam.length?T.wz_3fam:T.wz_3p}</p><div class="wz-os">${card('eat','',any,pic(x=>MEAT.size&&protOf(x)==='meat'),T.wz_all,T.wz_allp)}${card('eat','pesc',d('pesc'),pic(x=>protOf(x)==='fish'&&isPesc(x)),T.di_pesc_h,T.wz_pesc)}${card('eat','vega',d('vega'),pic(x=>isVega(x)&&!isVegan(x)),T.di_vega_h,T.wz_vega)}${card('eat','vegan',d('vegan'),pic(isVegan),T.di_vegan_h,T.wz_vegan)}${card('eat','meat',d('meat'),pic(isMeat),T.di_meat_h,T.wz_meat)}</div><div class="chips" style="margin-top:14px">${chip('diet','halal',dyHas('halal'),T.di_halal_h)}</div>${dyHas('halal')?`<p class="meta">${T.halal_def}</p>`:''}<h2>${T.wz_no}</h2><div class="chips" role="group" aria-label="${T.wz_no}">${ALG.map(a=>chip('no',a,st.no.includes(a),T['alg_'+a])).join('')}</div><p class="meta">${T.wz_alg}</p>`}
   else if(n===4){h=T.wz_4;const v=k=>b[k]!=null?b[k]:'',num=(k,t,lo,hi)=>`<label${k==='age'?'':' data-ad'}>${t}<input class="inp" type="number" inputmode="numeric" id="wz-${k}" min="${lo}" max="${hi}" step="${k==='kg'?'any':1}" value="${v(k)}"></label>`;
     body=`<p class="lead">${T.wz_4p}</p><div class="bodyf"><label class="wide">${T.prof_name_ph}<input class="inp" id="wz-name" maxlength="40" value="${esc(st.name)}" autocomplete="off"></label><label>${T.bd_sex}<select class="inp" id="wz-sex">${opt([['',T.bd_pick],...sexes],v('sex'))}</select></label>${num('age',T.bd_age,4,110)}${num('cm',T.bd_cm,130,220)}${num('kg',T.bd_kg,35,250)}<p class="meta wide" id="wz-young" hidden>${T.bd_young}</p></div>
 <h2>${T.bd_act}</h2><div class="chips" role="group" aria-label="${T.bd_act}">${ACT.map((a,i)=>chip('act',a,(wzAct||b.act||1.6)===a,T.bd_acts.split('|')[i])).join('')}</div><p class="need" id="wz-need" aria-live="polite"></p><p class="meta" id="wz-res" hidden>${T.bd_res}</p><p class="meta">${T.bd_src}</p>`}
@@ -1550,6 +1568,7 @@ document.getElementById('wz').addEventListener('click',e=>{
   if('f' in d){st.me.f=d.f;st.me.off=false;sortBy='veg';syncMe();dyInit();save();wzStay(`[data-f="${d.f}"]`)}
   else if('few' in d){st.me.few=!st.me.few;st.me.off=false;syncMe();dyInit();save();wzStay('[data-few]')}
   else if('eat' in d){const had=ONEOF.find(dyHas),k=d.eat||had;if(k&&d.eat!==had)setDiet(k);st.me.off=false;syncMe();save();wzStay(`[data-eat="${d.eat}"]`)}
+  else if('diet' in d){setDiet(d.diet);st.me.off=false;syncMe();save();wzStay(`[data-diet="${d.diet}"]`)}
   else if('no' in d){st.no=st.no.includes(d.no)?st.no.filter(a=>a!==d.no):[...st.no,d.no];dyInit();save();wzStay(`[data-no="${d.no}"]`)}
   else if('add' in d){st.me.fam.push({n:'',sex:'x',age:d.add==='kid'?8:35});famSync();save();wzStay(`[data-i="${st.me.fam.length-1}"] input`)}
   else if('rm' in d){st.me.fam.splice(+d.rm,1);famSync();save();wzStay('[data-add]')}
@@ -1652,12 +1671,13 @@ document.getElementById('me').addEventListener('click',e=>{
 });
 document.getElementById('meline').addEventListener('click',e=>{const b=e.target.closest('[data-me]');if(!b)return;st.me.off=b.dataset.me==='off';syncMe();save();home();const n=document.querySelector('#meline button');if(n)n.focus({preventScroll:true})});
 function home(){
+  halSync();
   const sorted0=pick(),sorted=st.onlyfav?sorted0.filter(isFav):sorted0;
   document.getElementById('algs').innerHTML=ALG.map(a=>`<button class="chip" data-a="${a}" aria-pressed="${st.no.includes(a)}">${T['alg_'+a]}</button>`).join('');
   document.getElementById('onlyfav').setAttribute('aria-pressed',st.onlyfav);
   for(const b of document.querySelectorAll('[data-q]'))b.setAttribute('aria-pressed',qf.has(b.dataset.q));
   heroMe();meLine();{const f=foc(),n=document.getElementById('vegnote');n.textContent=T[{prot:'me_note_prot',carb:'me_note_carb'}[f]||'veg_note'];if(!f)n.textContent=v250(T.veg_note);document.querySelector('[data-s=veg]').textContent=T[{prot:'me_s_prot',carb:'me_s_carb'}[f]||'sort_veg'];document.querySelector('[data-s=ppe]').hidden=f!=='prot'}
-  document.getElementById('carbnote').hidden=!qf.has('carb');document.getElementById('protnote').hidden=!qf.has('prot');document.getElementById('meatnote').hidden=!qf.has('meat');
+  document.getElementById('carbnote').hidden=!qf.has('carb');document.getElementById('protnote').hidden=!qf.has('prot');document.getElementById('meatnote').hidden=!qf.has('meat');document.getElementById('halalnote').hidden=!qf.has('halal');
   for(const b of document.querySelectorAll('[data-s]'))b.setAttribute('aria-pressed',b.dataset.s===sortBy);
   document.getElementById('count').textContent=tr('count',{a:sorted.length,b:coursePool().length});
   document.getElementById('course').innerHTML=COURSES.map(c=>`<button class="chip" data-c="${c}" aria-pressed="${c===course}">${T['dy_'+c]} <small>${c==='d'?D.dinners.length:D.meals.filter(m=>m.t===c).length}</small></button>`).join('');
@@ -1782,7 +1802,7 @@ function dish(){
     const useB=l.side?l.useB:s.on.has(l.id)||l.base,pr=useB?l.bio:l.reg,c=l.side?l.cost:useB?l.bc:l.rc;
     const nm=pr.u?`<a href="${esc(pr.u)}" rel="noopener">${esc(pr.n)}</a>`:esc(pr.n);
     const u=shaky(pr,st.shop);
-    return `<tr class="${u?'unc':''}${l.side?' add':''}"><td><b>${esc(l.name)}</b>${useB?` <span class="bio">${T.bio}</span>`:''}<br><span class="prod">${nm}${pr.note?` (${esc(pr.note)})`:''}${pr.stale?T.stale:''}${pr.est?tr('est',{shop:SH[st.shop],other:SH[pr.est]}):''}${l.side?' · '+esc(tr('rp_for',{side:inText(SIDES[l.side].name)})):''}</span></td><td class="num">${Math.round(l.g*n)} g${natural(l.id,l.g*n)?`<span class="nat">${natural(l.id,l.g*n)}</span>`:''}</td><td class="num">${ap(u,eur(c*n))}</td></tr>`}).join('');
+    return `<tr class="${u?'unc':''}${l.side?' add':''}"><td><b>${esc(l.name)}</b>${useB?` <span class="bio">${T.bio}</span>`:''}<br><span class="prod">${nm}${pr.note?` (${esc(pr.note)})`:''}${pr.stale?T.stale:''}${pr.hal===3?T.hal_but:pr.est?tr(pr.hal?'hal_est':'est',{shop:SH[st.shop],other:SH[pr.est]}):''}${l.side?' · '+esc(tr('rp_for',{side:inText(SIDES[l.side].name)})):''}</span></td><td class="num">${Math.round(l.g*n)} g${natural(l.id,l.g*n)?`<span class="nat">${natural(l.id,l.g*n)}</span>`:''}</td><td class="num">${ap(u,eur(c*n))}</td></tr>`}).join('');
   dishLeft(x,s,on);plate(x);
 }
 const AFF=D.aff||{};
@@ -1792,7 +1812,7 @@ const AFF=D.aff||{};
 {const m=D.feedback,a=m?`<a href="mailto:${esc(m)}">${esc(m)}</a>`:'';for(const [id,k] of [['ffb','fb_foot'],['dfb','fb_dish'],['rf-rule','f_rule']]){const e=document.getElementById(id);if(!e)continue;if(m)e.innerHTML=tr(k,{mail:a});else if(k==='f_rule')e.textContent=T.f_rule.split(/[.!?]\s/)[0]+'.';else e.hidden=true}}
 /* last week's price for the same dinner, shop and organic choice (null when unknown) */
 const PV=D.prev&&D.prev.ing?D.prev:null;
-function prevCost(x,shop,on){if(!PV)return null;let c=0;for(const l of P[x.id][shop].L){const v=(PV.ing[l.id]||{})[shop];if(!v)return null;const b=on.has(l.id)||l.base,p=b?v[2]:v[0],g=b?v[3]:v[1];if(p==null||!g)return null;c+=p/g*l.g}return c}
+function prevCost(x,shop,on){if(halDish(x))return null;if(!PV)return null;let c=0;for(const l of P[x.id][shop].L){const v=(PV.ing[l.id]||{})[shop];if(!v)return null;const b=on.has(l.id)||l.base,p=b?v[2]:v[0],g=b?v[3]:v[1];if(p==null||!g)return null;c+=p/g*l.g}return c}
 function orderUI(){
   document.getElementById('shopbtns').innerHTML=[['picnic',T.order_picnic],['ah',T.order_ah]].map(([k,t])=>AFF[k]?
     `<a class="sbtn" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none;font-weight:600" href="${esc(AFF[k])}" rel="sponsored noopener">${t}</a>`:
@@ -1815,6 +1835,7 @@ for(const f of document.querySelectorAll('.mform'))f.addEventListener('submit',e
 {const c=[...D.dinners,...D.meals].filter(x=>x.img);if(c.length){document.getElementById('credw').hidden=false;document.getElementById('credsum').textContent=tr('credits_sum',{n:c.length})}if(c.length)document.getElementById('credits').innerHTML=T.credits+c.map(x=>`${esc(x.name)} ${T.by} ${esc(x.img.author)} (<a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>)`).join(' · ')+'. '+T.edited[0].toUpperCase()+T.edited.slice(1)+': '+T.edited_how+'.';}
 function setView(v){if(v!=='shop')smAwake(false);document.body.className='v-'+v+(v==='dish'?' dish':'')}
 function showDish(x){
+  halSync();
   cur=x;slOwn=false;orderUI();document.getElementById('copied').textContent='';setView('dish');
   document.getElementById('dname').textContent=x.name;
   document.getElementById('dfav').hidden=document.getElementById('dcook').hidden=!!x.user;if(!x.user)favUI();document.getElementById('dcookmsg').textContent='';document.getElementById('dlo-msg').textContent='';
@@ -1849,7 +1870,7 @@ async function showShared(id){
   showDish(x);
 }
 /* diets page: every group uses the same rules as the filters on the home page */
-const DIETS=[['vega',isVega,()=>qf.add('vega')],['vegan',isVegan,()=>qf.add('vegan')],['pesc',isPesc,()=>qf.add('pesc')],['meat',isMeat,()=>qf.add('meat')],['prot',hiProt,()=>qf.add('prot')],['carb',lowCarb,()=>qf.add('carb')],['glu',x=>!algOf(x).includes('gluten'),()=>addNo('gluten')],['milk',x=>!algOf(x).includes('melk'),()=>addNo('melk')]];
+const DIETS=[['vega',isVega,()=>qf.add('vega')],['vegan',isVegan,()=>qf.add('vegan')],['pesc',isPesc,()=>qf.add('pesc')],['meat',isMeat,()=>qf.add('meat')],['halal',isHalal,()=>qf.add('halal')],['prot',hiProt,()=>qf.add('prot')],['carb',lowCarb,()=>qf.add('carb')],['glu',x=>!algOf(x).includes('gluten'),()=>addNo('gluten')],['milk',x=>!algOf(x).includes('melk'),()=>addNo('melk')]];
 const addNo=a=>{if(!st.no.includes(a))st.no=[...st.no,a];save()};
 let diSort='c';
 function diets(){
@@ -1881,6 +1902,20 @@ for(const x of [...D.meals,...D.dinners.map(x=>({...x,t:'d'}))]){
     const q=macOf(m);m.k=P[m.id][SK[0]].kcal;m.v=vegG(m);m.fr=m.lines.reduce((a,[i,g])=>a+(FRUIT.has(i)?g:0),0);m.c=q.c;m.p=q.p;m.f=q.f;m.fi=q.b;m.miss=q.miss;DM.push(m)}
 }
 const dyBy=new Map(DM.map(m=>[m.id,m]));
+/* halal chosen (saved diet, or the filter on the home page): every price and shopping list uses the products from the shops' halal range.
+   D.ing[id].h holds them per shop. hal: 1 = this shop sells it, 2 = price of another shop (est), 3 = no halal product found, so the halal butcher. */
+const HALI=(D.halal||[]).filter(id=>D.ing[id]).map(id=>[id,Object.fromEntries(SK.map(k=>[k,D.ing[id][k]]))]);
+function halSync(){
+  const on=dyHas('halal')||qf.has('halal');if(on===halOn)return;halOn=on;
+  for(const [id,reg] of HALI){const h=D.ing[id].h||{},o=SK.find(k=>h[k]);
+    for(const k of SK){const r=reg[k].r||reg[k].b;D.ing[id][k]=!on?reg[k]:{r:h[k]?{...h[k],hal:1}:o?{...h[o],n:`${h[o].n} (${SH[o]})`,u:'',est:o,hal:2}:{...r,n:T.hal_n,u:'',note:'',est:k,hal:3}}}}
+  for(const x of [...D.dinners,...DM])P[x.id]=Object.fromEntries(SK.map(k=>[k,plan(x,k)]));
+  /* prices worked out before the change are no longer right */
+  for(const c of [BB,SB])for(const k in c)delete c[k];
+  mixT={k:'',a:[]};
+}
+/* last week's prices are those of the regular meat, so with halal on such a dish is not shown as cheaper */
+const halDish=x=>halOn&&(!isHalal(x)||x.lines.some(([id])=>HALI.some(h=>h[0]===id)));
 /* breakfasts, lunches and snacks get the same recipe page and cards as dinners */
 const MX=new Map(D.meals.map(m=>[m.id,{...m,blurb:T['dy_'+m.t],steps:m.how?m.how.split(/(?<=[.!?])\s+/).filter(Boolean):[]}]));
 const COURSES=['d','b','l','s'];let course='d';
@@ -1892,9 +1927,9 @@ const dyOn=(d,t)=>st.dy.eat.includes(t)&&!d.off[t];
 const dyFew=d=>DYT.filter(t=>dyOn(d,t)).length<3;
 const isPlan=d=>DYT.some(t=>d[t]);
 const weekHas=id=>st.dy.days.some(d=>(dyBy.get(d.d)||{}).base===id);
-/* st.dy.diet = chosen diets (vega, vegan, pesc, meat, prot, carb) with spaces between; "no gluten" and "no milk" are the allergen choices in st.no */
+/* st.dy.diet = chosen diets (vega, vegan, pesc, meat, halal, prot, carb) with spaces between; "no gluten" and "no milk" are the allergen choices in st.no */
 const DYNO={glu:'gluten',milk:'melk'},dyHas=k=>DYNO[k]?st.no.includes(DYNO[k]):st.dy.diet.split(' ').includes(k);
-const dyDiet=m=>(!dyHas('vegan')||isVegan(m))&&(!dyHas('vega')||isVega(m))&&(!dyHas('pesc')||isPesc(m))&&(!dyHas('meat')||isMeat(m))&&(!dyHas('prot')||m.t==='s'||hiProt(m))&&(!dyHas('carb')||lowCarb(m))&&(!few()||isFew(m));
+const dyDiet=m=>(!dyHas('vegan')||isVegan(m))&&(!dyHas('vega')||isVega(m))&&(!dyHas('pesc')||isPesc(m))&&(!dyHas('meat')||isMeat(m))&&(!dyHas('halal')||isHalal(m))&&(!dyHas('prot')||m.t==='s'||hiProt(m))&&(!dyHas('carb')||lowCarb(m))&&(!few()||isFew(m));
 const dyFits=m=>ok(m)&&dyDiet(m);
 const dyAll=t=>DM.filter(m=>m.t===t&&!m.miss&&m.img&&dyFits(m)); /* a meal without a photo or without all nutrition values can only be added by hand */
 /* the same without the dinners swiped away, unless nothing else is left */
@@ -1955,6 +1990,7 @@ function dyInit(){
   const wk=isoWeek(new Date()),o=st.dy;
   if(!o||!Array.isArray(o.days)||o.days.length!==7)st.dy={diet:'',wk,days:[...Array(7)].map(dyBlank)};
   const y=st.dy;y.diet=String(y.diet||'').split(' ').filter(k=>MEQ.includes(k)).join(' ');
+  halSync();
   y.eat=typeof y.eat==='string'?[...DYT,'s'].filter(t=>y.eat.includes(t)).join(''):'blds';if(!DYT.some(t=>y.eat.includes(t)))y.eat='blds';
   y.days=y.days.map(d=>{d=Object.assign(dyBlank(),d&&typeof d==='object'?d:{});if(!Array.isArray(d.s))d.s=[];d.lock=d.lock||{};d.off=d.off||{};d.ate=y.wk===wk&&d.ate||{};return d});y.wk=wk;
   /* dinners from the older "Mijn week" (dinners only) move to their day */
@@ -1984,27 +2020,34 @@ const smMeals=()=>smDays().flatMap(i=>dyList(st.dy.days[i]));
 let smL=[],smOpen=false;
 /* a swap keeps the line (and its ticks), only what is bought changes; no swap when this shop has no price for it */
 const altPr=(id,shop,b)=>{const p=D.ing[id]&&D.ing[id][shop]&&D.ing[id][shop][b?'b':'r'];return p&&p.g&&!p.est?p:null};
-const smAlt=e=>{const a=sm.alt[e.key],pr=a&&altPr(a.id,e.shop,a.b);if(!pr)return e;const n=packs(e.g,pr);return {...e,id:a.id,name:D.ing[a.id].name,pr,bio:!!a.b,packs:n,cost:n*pr.p,was:e}};
+const smAlt=e=>{const a=sm.alt[e.key],pr=a&&!(halOn&&NOHAL.has(a.id))&&altPr(a.id,e.shop,a.b);if(!pr)return e;const n=packs(e.g,pr);return {...e,id:a.id,name:D.ing[a.id].name,pr,bio:!!a.b,packs:n,cost:n*pr.p,was:e}};
 /* what else works: the same thing organic or regular, then the ALT list, without what clashes with allergies or diet */
 function altsOf(e){
   const o=e.was||e,shop=e.shop,out=[],al=i=>D.ing[i].al||[],add=(id,b)=>{const pr=altPr(id,shop,b);if(pr&&!(id===e.id&&b===!!e.bio))out.push({id,b,pr,n:packs(o.g,pr),warn:al(id).filter(a=>!al(o.id).includes(a))})};
   if(o!==e)add(o.id,!!o.bio);add(o.id,!o.bio);
-  for(const id of D.alt[o.id]||[]){const x={lines:[[id,1]]};if(!D.ing[id]||al(id).some(a=>st.no.includes(a))||dyHas('vegan')&&!isVegan(x)||dyHas('vega')&&!isVega(x)||dyHas('pesc')&&!isPesc(x)||dyHas('meat')&&!MEAT.has(id)&&!WITHMEAT.has(id))continue;const b=altPr(id,shop,o.bio)?!!o.bio:!o.bio;add(id,b)}
+  for(const id of D.alt[o.id]||[]){const x={lines:[[id,1]]};if(!D.ing[id]||halOn&&NOHAL.has(id)||al(id).some(a=>st.no.includes(a))||dyHas('vegan')&&!isVegan(x)||dyHas('vega')&&!isVega(x)||dyHas('pesc')&&!isPesc(x)||dyHas('meat')&&!MEAT.has(id)&&!WITHMEAT.has(id))continue;const b=altPr(id,shop,o.bio)?!!o.bio:!o.bio;add(id,b)}
   return out.slice(0,4);
 }
-const altHtml=e=>{const A=altsOf(e);return `<p class="big">${esc(tr(A.length?'al_h':'al_none',{name:T[A.length?'al_h':'al_none'][0]==='{'?e.name:inText(e.name)}))}</p>${A.length?`<p class="meta">${T.al_p}</p>`:''}<div class="sc-b">${A.map(a=>`<button type="button" class="btn o sc-alt" data-alt="${esc(e.key)}" data-id="${esc(a.id)}" data-b="${a.b?1:''}"><span>${a.n>1?a.n+'× ':''}${esc(D.ing[a.id].name)}${a.b?' · '+T.bio:a.id===(e.was||e).id?' · '+T.al_reg:''}<small>${esc(a.pr.n)}</small>${a.warn.length?`<small><b>${esc(tr('al_warn',{list:a.warn.map(w=>T['alg_'+w]||w).join(', ')}))}</b></small>`:''}</span><b>${eur(a.n*a.pr.p)}</b></button>`).join('')}<button type="button" class="btn o" data-altno>${T.al_no}</button></div>`};
+const altHtml=e=>{const A=altsOf(e);const hm=!!((e.was||e).pr.hal),none=hm?'al_none_hal':'al_none';return `<p class="big">${esc(tr(A.length?'al_h':none,{name:T[A.length?'al_h':none][0]==='{'?e.name:inText(e.name)}))}</p>${A.length?`<p class="meta">${hm?T.al_p_hal:T.al_p}</p>`:''}<div class="sc-b">${A.map(a=>`<button type="button" class="btn o sc-alt" data-alt="${esc(e.key)}" data-id="${esc(a.id)}" data-b="${a.b?1:''}"><span>${a.n>1?a.n+'× ':''}${esc(D.ing[a.id].name)}${a.b?' · '+T.bio:a.id===(e.was||e).id?' · '+T.al_reg:''}<small>${esc(a.pr.n)}</small>${a.warn.length?`<small><b>${esc(tr('al_warn',{list:a.warn.map(w=>T['alg_'+w]||w).join(', ')}))}</b></small>`:''}</span><b>${eur(a.n*a.pr.p)}</b></button>`).join('')}<button type="button" class="btn o" data-altno>${T.al_no}</button></div>`};
 function altSet(b){const o=smL.find(x=>x.key===b.dataset.alt);if(!o)return;const w=o.was||o,id=b.dataset.id,bb=!!b.dataset.b;if(id===w.id&&bb===!!w.bio)delete sm.alt[o.key];else sm.alt[o.key]={id,b:bb};delete sm.got[o.key];smSave();shopView()}
 function smBasket(){const B=smBasket0();return {...B,items:B.items.map(smAlt)}}
+/* a list kept from before halal was switched on or off gets the right meat */
+function halItem(e){
+  if(!HALI.some(h=>h[0]===e.id)||!!e.pr.hal===halOn)return e;
+  const I=D.ing[e.id][e.shop],pr=I.r||I.b,n=packs(e.g,pr);return {...e,pr,bio:!I.r,packs:n,cost:n*pr.p};
+}
 function smBasket0(){
-  if(sm.src==='dish')return {items:sm.dish.items.map(e=>({...e,name:D.ing[e.id].name,buy:!e.stock||st.need.includes(e.id)})),shops:null};
+  if(sm.src==='dish')return {items:sm.dish.items.map(halItem).map(e=>({...e,name:D.ing[e.id].name,buy:!e.stock||st.need.includes(e.id)})),shops:null};
   const ws=smMeals(),o=mixC;if(!ws.length)return {items:[],shops:null};
   try{mixSet(ws);const all={mix:basket(ws,'mix')};for(const k of SK)all[k]=basket(ws,k);const s=SK.includes(st.wshop)?st.wshop:'mix';return {items:all[s].items,shops:all,s}}finally{mixC=o}
 }
+/* not in this shop's price list, or no halal product found there: where to get it */
+const estT=e=>e.pr.hal===3?T.sm_halb:tr(e.pr.hal?'sm_hal':'sm_est',{shop:SH[e.shop],other:SH[e.pr.est]});
 function shopView(){
   dyInit();if(sm.done)return smDone();
   const B=smBasket(),el=document.getElementById('sm'),days=T.days.split('|'),plan=smPlan(),on=smDays();
   smL=B.items.filter(e=>e.buy||sm.got[e.key]);const rest=B.items.filter(e=>!smL.includes(e)),shops=SK.filter(s=>smL.some(e=>e.shop===s));
-  const row=e=>{const q=sm.got[e.key]||0;return `<li class="${smGot(e)?'got':''}"><button type="button" class="sm-i" role="checkbox" aria-checked="${smGot(e)}" data-k="${esc(e.key)}"><b>${e.packs>1?`<em>${e.packs}×</em>`:''}${esc(e.name)}</b><span>${ap(shaky(e.pr,e.shop),eur(e.cost))}</span><small>${e.pr.est?tr('sm_est',{shop:SH[e.shop]}):`<span class="sm-n">${esc(e.pr.n)}${e.bio?` <span class="pill g">${T.bio}</span>`:''}</span>`}${tr('w_need',{need:gtxt(e.g),pack:gtxt(e.pr.g)})}${q&&q<e.packs?` · <b>${tr('sm_have',{n:q})}</b>`:''}${e.was?`<span class="sm-n">${esc(tr('al_for',{name:e.was.name}))}</span>`:''}</small></button><button type="button" class="sm-alt" data-lost="${esc(e.key)}" aria-label="${esc(T.al_btn+' '+e.name)}" title="${T.al_btn}">⇄</button></li>`};
+  const row=e=>{const q=sm.got[e.key]||0;return `<li class="${smGot(e)?'got':''}"><button type="button" class="sm-i" role="checkbox" aria-checked="${smGot(e)}" data-k="${esc(e.key)}"><b>${e.packs>1?`<em>${e.packs}×</em>`:''}${esc(e.name)}</b><span>${ap(shaky(e.pr,e.shop),eur(e.cost))}</span><small>${e.pr.est?`<span class="sm-n">${estT(e)}</span>`:`<span class="sm-n">${esc(e.pr.n)}${e.bio?` <span class="pill g">${T.bio}</span>`:''}</span>`}${tr('w_need',{need:gtxt(e.g),pack:gtxt(e.pr.g)})}${q&&q<e.packs?` · <b>${tr('sm_have',{n:q})}</b>`:''}${e.was?`<span class="sm-n">${esc(tr('al_for',{name:e.was.name}))}</span>`:''}</small></button><button type="button" class="sm-alt" data-lost="${esc(e.key)}" aria-label="${esc(T.al_btn+' '+e.name)}" title="${T.al_btn}">⇄</button></li>`};
   const grp=(h,a)=>`<section class="sm-grp" data-grp><h3 class="sm-ai">${h}<span></span></h3><ul class="sm-ul">${a}</ul></section>`;
   const list=shops.map(s=>`<section class="sm-grp" data-grp>${shops.length>1||sm.src==='dish'?`<h2 class="sm-shop"><span>${SH[s]}</span><span>${eur(smL.filter(e=>e.shop===s).reduce((q,e)=>q+e.cost,0))}</span></h2>`:''}${AIS.map(a=>{const i=smL.filter(e=>e.shop===s&&aisleOf(e)===a).sort((p,q)=>p.name.localeCompare(q.name,T.locale));return i.length?grp(T['ai_'+a],i.map(row).join('')):''}).join('')}</section>`).join('');
   const lo=B.shops&&Math.min(...Object.values(B.shops).map(b=>b.tot)),nm=B.shops?new Set(B.shops.mix.items.filter(e=>e.buy).map(e=>e.shop)).size:0;
@@ -2083,7 +2126,7 @@ function scGo(){
   const q=scOrder(),all=smL.length+sm.own.length;if(!q.length)return `<div class="sc-go"><p class="big">${T.sm_all}</p><div class="sc-b"><button type="button" class="btn" data-fin>${T.sm_fin}</button></div></div>`;
   scLater=scLater.filter(k=>q.includes(k));if(!q.includes(scT)||scLater.includes(scT))scT=q.find(k=>!scLater.includes(k))||(scLater=scLater.slice(1),q.find(k=>!scLater.includes(k)));
   const e=smL.find(x=>x.key===scT),n=e?e.packs-(sm.got[e.key]||0):1,mix=new Set(smL.map(x=>x.shop)).size>1;
-  return `<div class="sc-go"><p class="meta"><span>${T.sc_find_now} ${e?(mix?SHORT[e.shop]+', ':'')+T['ai_'+aisleOf(e)]:T.sm_own_h}</span><span>${all-q.length}/${all}</span></p><p class="big">${n>1?`<em>${n}×</em> `:''}${esc(e?e.name:scT.slice(1))}</p>${e?`<p class="sc-pr">${esc(e.pr.est?tr('sm_est',{shop:SH[e.shop]}):e.pr.n)}</p>`:''}<div class="sc-b sc-2"><button type="button" class="btn o" data-got="${esc(scT)}">${T.sc_got}</button><button type="button" class="btn o" data-later>${T.sc_later}</button></div>${e?`<div class="sc-b"><button type="button" class="btn o" data-lost="${esc(e.key)}">${T.al_btn}</button></div>`:''}</div>`;
+  return `<div class="sc-go"><p class="meta"><span>${T.sc_find_now} ${e?(mix?SHORT[e.shop]+', ':'')+T['ai_'+aisleOf(e)]:T.sm_own_h}</span><span>${all-q.length}/${all}</span></p><p class="big">${n>1?`<em>${n}×</em> `:''}${esc(e?e.name:scT.slice(1))}</p>${e?`<p class="sc-pr">${esc(e.pr.est?estT(e):e.pr.n)}</p>`:''}<div class="sc-b sc-2"><button type="button" class="btn o" data-got="${esc(scT)}">${T.sc_got}</button><button type="button" class="btn o" data-later>${T.sc_later}</button></div>${e?`<div class="sc-b"><button type="button" class="btn o" data-lost="${esc(e.key)}">${T.al_btn}</button></div>`:''}</div>`;
 }
 const scReady=(m='')=>{if(!scCam)return scType(m);scAsk=false;scOut(m+scGo())};
 /* found: a tick, some paper and a beep */
@@ -2214,6 +2257,7 @@ function setDiet(k){
   const on=st.dy.days.map(isPlan),had=dyHas(k);
   if(DYNO[k])st.no=had?st.no.filter(a=>a!==DYNO[k]):[...st.no,DYNO[k]];
   else{const c=st.dy.diet.split(' ').filter(q=>q&&q!==k&&!(ONEOF.includes(k)&&ONEOF.includes(q)));st.dy.diet=(had?c:[...c,k]).join(' ')}
+  if(k==='halal'){syncMe();halSync()}
   for(const d of st.dy.days){for(const t of DYT){const m=dyBy.get(d[t]);if(!m||!dyFits(m)){d[t]='';d.lock[t]=d.ate[t]=false}}if(d.s.some(i=>!dyFits(dyBy.get(i)))){d.s=[];d.lock.s=d.ate.s=false}}
   dyRefill(on);syncMe();
 }
@@ -2508,6 +2552,29 @@ document.getElementById('lgoo-b').addEventListener('click',async()=>{
   const {error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
   if(error)m.textContent=T.login_err;
 });
+/* shortcut on the home screen. Android and Chrome/Edge on a computer: the browser's own install window (beforeinstallprompt), and the
+   shortcut shares this browser's storage. An iPhone gives a web app its own empty storage, so the week would be gone. There we want a
+   plain bookmark that opens the browser: no manifest, and the steps say to switch "Open as Web App" off. */
+{const $=i=>document.getElementById(i),hs=$('hs'),go=$('hs-go'),ua=navigator.userAgent;
+  const ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),and=/Android/.test(ua),kind=ios?'ios':and?'and':'pc';
+  const app=navigator.standalone===true||matchMedia('(display-mode:standalone)').matches;
+  let ask=null,seen=null,had=null;try{seen=localStorage.getItem('foodie-hs');had=localStorage.getItem('foodie')}catch(e){}
+  const done=()=>{hs.hidden=true;seen='1';try{localStorage.setItem('foodie-hs','1')}catch(e){}};
+  const steps=k=>{for(const e of hs.querySelectorAll('[data-hs]'))e.hidden=e.dataset.hs!==k;go.hidden=true;$('hs-no').textContent=T.sm_fin};
+  /* the iPhone saves the address as it is now, so make it the front page */
+  const how=()=>{if(ios)history.replaceState(null,'',location.pathname);steps(kind)};
+  const start=async()=>{if(!ask)return how();const a=ask;ask=null;a.prompt();const c=await a.userChoice;if(c.outcome==='accepted')done()};
+  $('hs-h').textContent=$('hs-f').textContent=kind==='pc'?T.hs_h_pc:T.hs_h;go.textContent=ios?T.hs_how:T.hs_go;
+  if(app){if(ios&&!had){steps('lost');hs.hidden=false}}
+  else{
+    $('hs-f').hidden=false;if(!seen&&kind!=='pc')hs.hidden=false;
+    addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;if(!seen)hs.hidden=false});
+    addEventListener('appinstalled',()=>{done();$('hs-f').hidden=true});
+    if(!ios){const l=document.createElement('link');l.rel='manifest';l.href='app.webmanifest';document.head.append(l)}
+  }
+  go.addEventListener('click',start);$('hs-no').addEventListener('click',done);
+  $('hs-f').addEventListener('click',()=>{if(ask)return start();if(!document.body.classList.contains('v-home')){history.pushState(null,'',location.pathname);route()}
+    hs.hidden=false;how();hs.scrollIntoView({block:'center'});$('hs-h').focus({preventScroll:true})})}
 /* cookie note: information only, nothing waits for it; remembers on the device that it was read */
 {const ck=document.getElementById('ck');let seen=null;try{seen=localStorage.getItem('foodie-ck')}catch(e){}
   if(!seen)ck.hidden=false;

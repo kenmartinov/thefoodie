@@ -120,7 +120,7 @@ DISH={
 "Let the batter rest for 15 minutes.",
 "Melt a knob of butter in a frying pan, pour in a thin layer of batter and swirl the pan.",
 "Cook until the top is dry, flip it and briefly cook the other side.",
-"Serve with syrup. Also nice with bacon, apple or cheese cooked in."]),
+"Serve with syrup. Also nice with apple or cheese cooked in."]),
 "Chili con carne":("Chili con carne","Mince, beans and sweetcorn, with rice. Even better tomorrow.",[
 "Cook the rice as the pack says.",
 "Chop the onion, finely chop the garlic and dice the pepper.",
