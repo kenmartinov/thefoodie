@@ -502,7 +502,7 @@ STEPS={
 "Laat het beslag 15 minuten rusten.",
 "Smelt een klontje boter in een koekenpan, schenk een laagje beslag erin en draai de pan rond.",
 "Bak de pannenkoek tot de bovenkant droog is, keer hem om en bak de andere kant kort.",
-"Serveer met stroop. Ook lekker met spekjes, appel of kaas erin."]),
+"Serveer met stroop. Ook lekker met appel of kaas erin."]),
 "Chili con carne":(40,[
 "Kook de rijst volgens de verpakking.",
 "Snipper de ui, hak de knoflook fijn en snijd de paprika in blokjes.",
@@ -1226,6 +1226,20 @@ NOTVEGA=["parmigiano","pesto","kippenbouillon","runderbouillon","tortellini"]
 FISH=["garnalen","gerookte zalm","haring","kabeljauw","kibbeling","mosselen","tonijn blik","vissticks","witvis","zalmfilet"]
 MEAT=["bacon","biefstuk","braadworst","chorizo","drumsticks","hamblokjes","hamburgers","hamplakjes","hoh gehakt","kalkoenfilet","karbonade","kipfilet","kipgehakt","kippendijen","kipshoarma","rookworst","rundergehakt","runderlappen","slavink","soepballetjes","spekjes","speklappen","varkenshaas"]
 # "Meat only": besides meat, a dish may hold just egg, fat, herbs and seasoning
+# halal choice: a dish with one of these is left out (pork, half-pork mince, and everything in NOTVEGA)
+NOTHALAL=["bacon","braadworst","chorizo","hamblokjes","hamplakjes","hoh gehakt","karbonade","rookworst","slavink","spekjes","speklappen","varkenshaas"]
+# every other meat: the product from the shop's own halal range, used in place of the regular one. {} = none found, so "ask the halal butcher".
+# (product name in the price file, price, grams, note)
+HALAL={
+"kipfilet":{"ah":("Wahid Halal kipfilet blokjes",6.49,400),"jumbo":("Lezziz Kipfiletblokjes Halal 350 g",5.66,350)},
+"kippendijen":{"ah":("Wahid Halal kipdijfilet",5.39,400),"jumbo":("Lezziz Kipdijfilet Halal 750 g",8.62,750)},
+"drumsticks":{"jumbo":("Lezziz Kipdrumsticks Halal 4 Stuks",3.47,480,"gewicht geschat")},
+"rundergehakt":{"ah":("Marhaba Rundvlees gehakt",7.69,500)},
+"kipgehakt":{"ah":("Wahid Kip gehakt",4.39,300)},
+"kipshoarma":{"ah":("Cucina Kipshoarma",5.99,400)},
+"hamburgers":{"ah":("Wahid Hamburgers",5.99,360)},
+"biefstuk":{},"kalkoenfilet":{},"runderlappen":{},"soepballetjes":{},
+}
 WITHMEAT=["boter","citroen","eieren","knoflook","komijn","mosterd","olijfolie","paprikapoeder","verse kruiden","zonnebloemolie"]
 PLANT=["bonen in tomatensaus","edamame","groene linzen","kapucijners","kidneybonen","kikkererwten","rode linzen","spliterwten","tempeh","tofu","vegagehakt","witte bonen","zwarte bonen"]
 
