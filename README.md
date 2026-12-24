@@ -18,6 +18,7 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 - Vegetable sides on the dish page (names, steps, which side goes with which dinner): `sides.py`
 - Thermomix steps ("I have a Thermomix" on the dish page, 21 dinners, four languages): `thermomix.py`. The build stops if the languages do not match.
 - Look and text of the site: `template.html`
+- Tone of voice: the site is one character, an honest cook with dry Dutch humour who says "I" ("ik", "ich", "je"). One joke at most per text, never about the reader's body, diet, money or children. Allergy, health, privacy and delete texts stay plain. It never claims to have tasted or cooked a dish. Every dinner line (`BLURB` and the `DISH` lists) first says what is on the plate, then the joke.
 - Tab logo: `site/favicon.svg`. Preview card for shared links: `site/share-<lang>.jpg`. After changing the logo or the headline, run `node brand/make_images.js` (needs Playwright), then build.
 
 - Day planner (`#mijn-dag`): breakfasts, lunches and snacks in all four languages are in `day_data.py`. The daily calorie goal is `st.goal` in the browser's `foodie` storage (0 = 2000). It stays on the device and is not synced to the account. "Mijn week" (`#week`) shows the same seven days (`st.dy.days`); `st.dy.eat` holds which meals the person eats (`b`, `l`, `d`, `s`) and the goal is spread over those.
