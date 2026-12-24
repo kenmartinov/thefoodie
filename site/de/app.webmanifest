@@ -1,0 +1,42 @@
+{
+ "id": "/",
+ "name": "thefoodie.nl",
+ "short_name": "thefoodie",
+ "description": "Was kostet dein Abendessen diese Woche bei Albert Heijn, Jumbo, Lidl und Aldi in den Niederlanden? Preis pro Portion und Bio-Aufpreis.",
+ "lang": "de",
+ "start_url": "./",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F7F3EA",
+ "theme_color": "#2F5D3A",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512-round.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Meine Woche",
+   "url": "./#week"
+  },
+  {
+   "name": "Ab in den Laden",
+   "url": "./#winkel"
+  }
+ ]
+}

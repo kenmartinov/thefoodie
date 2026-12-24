@@ -1,0 +1,42 @@
+{
+ "id": "/",
+ "name": "thefoodie.nl",
+ "short_name": "thefoodie",
+ "description": "Wat kost je avondeten deze week bij Albert Heijn, Jumbo, Lidl en Aldi? Prijs per portie en wat biologisch extra kost.",
+ "lang": "nl",
+ "start_url": "./",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F7F3EA",
+ "theme_color": "#2F5D3A",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512-round.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Mijn week",
+   "url": "./#week"
+  },
+  {
+   "name": "Naar de winkel",
+   "url": "./#winkel"
+  }
+ ]
+}

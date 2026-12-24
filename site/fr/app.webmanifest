@@ -1,0 +1,42 @@
+{
+ "id": "/",
+ "name": "thefoodie.nl",
+ "short_name": "thefoodie",
+ "description": "Combien coûte votre dîner cette semaine chez Albert Heijn, Jumbo, Lidl et Aldi aux Pays-Bas ? Prix par portion et surcoût du bio.",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#F7F3EA",
+ "theme_color": "#2F5D3A",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon-512-round.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Ma semaine",
+   "url": "./#week"
+  },
+  {
+   "name": "Direction le magasin",
+   "url": "./#winkel"
+  }
+ ]
+}

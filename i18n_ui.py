@@ -861,6 +861,23 @@ UI.update({
 "badge_find50":_t("Speurneus","Spürnase","Shelf detective","Fin limier"),
 "badge_find50_how":_t("Vind 50 producten in de winkel","Finde 50 Produkte im Laden","Find 50 products in the shop","Trouvez 50 produits en magasin"),
 })
+# shortcut on the home screen. The words in <b> are the exact labels on an iPhone (support.apple.com, guide iphea86e5236) and in Chrome.
+UI.update({
+"hs_h":_t("Zet me op je beginscherm","Leg mich auf deinen Startbildschirm","Put me on your home screen","Mettez-moi sur votre écran d'accueil"),
+"hs_h_pc":_t("Zet me op je computer","Leg mich auf deinen Computer","Put me on your computer","Mettez-moi sur votre ordinateur"),
+"hs_p":_t("Eén tik en je kookt verder. Je week, je favorieten en je lijstje staan er nog. Ik neem minder plek in dan je airfryer.","Ein Tipp und du kochst weiter. Deine Woche, deine Favoriten und deine Liste sind noch da. Ich brauche weniger Platz als deine Heißluftfritteuse.","One tap and you carry on cooking. Your week, your favourites and your list are still there. I take up less room than your air fryer.","Un geste et vous reprenez la cuisine. Votre semaine, vos favoris et votre liste sont toujours là. Je prends moins de place que votre friteuse à air."),
+"hs_go":_t("Zet me erop","Leg mich ab","Put me there","Allez-y"),
+"hs_how":_t("Laat zien hoe","Zeig mir, wie","Show me how","Montrez-moi"),
+"hs_no":_t("Nee, dank je","Nein, danke","No, thanks","Non, merci"),
+"hs_i1":_t("Tik op <b>Deel</b>. Zie je die knop niet? Tik dan eerst op de knop naast het adres.","Tippe auf <b>Teilen</b>. Siehst du die Taste nicht? Tippe erst auf die Taste neben der Adresse.","Tap <b>Share</b>. Can't see it? Tap the button next to the address first.","Touchez <b>Partager</b>. Vous ne le voyez pas ? Touchez d'abord le bouton à côté de l'adresse."),
+"hs_i2":_t("Scrol omlaag en tik op <b>Zet op beginscherm</b>.","Scrolle nach unten und tippe auf <b>Zu Home-Bildschirm hinzufügen</b>.","Scroll down and tap <b>Add to Home Screen</b>.","Faites défiler et touchez <b>Sur l'écran d'accueil</b>."),
+"hs_i3":_t("Zie je <b>Open als webapp</b>? Zet dat uit. Anders begin je met een lege week.","Siehst du <b>Als Web-App öffnen</b>? Schalte es aus. Sonst fängst du mit einer leeren Woche an.","See <b>Open as Web App</b>? Switch it off. Otherwise you start with an empty week.","Vous voyez <b>Ouvrir comme app web</b> ? Désactivez-le. Sinon, vous repartez avec une semaine vide."),
+"hs_i4":_t("Tik op <b>Voeg toe</b>.","Tippe auf <b>Hinzufügen</b>.","Tap <b>Add</b>.","Touchez <b>Ajouter</b>."),
+"hs_a1":_t("Open het menu van je browser, meestal drie puntjes.","Öffne das Menü deines Browsers, meistens drei Punkte.","Open your browser's menu, usually three dots.","Ouvrez le menu de votre navigateur, souvent trois points."),
+"hs_a2":_t("Kies <b>Installeren</b> of <b>Toevoegen aan startscherm</b>.","Wähle <b>Installieren</b> oder <b>Zum Startbildschirm hinzufügen</b>.","Choose <b>Install</b> or <b>Add to home screen</b>.","Choisissez <b>Installer</b> ou <b>Ajouter à l'écran d'accueil</b>."),
+"hs_pc":_t("Druk op <b>Ctrl + D</b>, of <b>Cmd + D</b> op een Mac. Dan sta ik bij je bladwijzers.","Drücke <b>Strg + D</b>, oder <b>Cmd + D</b> auf einem Mac. Dann stehe ich bei deinen Lesezeichen.","Press <b>Ctrl + D</b>, or <b>Cmd + D</b> on a Mac. Then I'm in your bookmarks.","Appuyez sur <b>Ctrl + D</b>, ou <b>Cmd + D</b> sur un Mac. Je serai dans vos favoris."),
+"hs_lost":_t("Had je al een week gemaakt? Die staat nog in Safari. Haal dit icoon weg en zet me er opnieuw op, met <b>Open als webapp</b> uit.","Hattest du schon eine Woche geplant? Die ist noch in Safari. Entferne dieses Symbol und füge mich neu hinzu, mit <b>Als Web-App öffnen</b> ausgeschaltet.","Had you already made a week? It's still in Safari. Remove this icon and add me again, with <b>Open as Web App</b> switched off.","Vous aviez déjà une semaine ? Elle est encore dans Safari. Supprimez cette icône et ajoutez-moi de nouveau, avec <b>Ouvrir comme app web</b> désactivé."),
+})
 # Only for the page itself: "min" after a cooking time, and two-letter day names where the first two letters are not unique.
 UI["min"]=_t("min","min","min","min")
 UI["days2"]={l:"|".join(d[:2] for d in v.split("|")) for l,v in UI["days"].items()}
