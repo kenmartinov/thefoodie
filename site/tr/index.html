@@ -717,6 +717,9 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 .wdays{font-style:normal;display:block;color:var(--leaf);font-weight:700}.lo-t{color:var(--leaf);font-weight:700}
 @media(max-width:820px){.dlo:not([hidden]){grid-template-columns:minmax(0,1fr)}}
 .box[hidden]{display:none}.syl{display:flex;gap:12px;align-items:flex-start;font-weight:700;cursor:pointer;padding:8px 0}.syl input{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:var(--leaf)}
+/* the account menu: a drop-down under the button that opened it, never a window over the page */
+#dlg{z-index:4;margin:0;width:min(400px,calc(100vw - 24px));max-width:none;padding:20px;border:1px solid var(--line);border-radius:6px;background:var(--card);box-shadow:0 14px 34px rgba(0,0,0,.24);scroll-margin:12px}
+#dlg h2{margin-bottom:14px}#dlg p{margin:0 0 10px}#dlg .gor{margin:12px 0 8px}#dlg .stack2{margin-top:0}#dlg #lmsg:empty{display:none}#dlg-mine{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none}body.v-mine #dlg .dlg-p{display:none}#dlg[open]~.ck{visibility:hidden}.mdd{display:inline-flex;align-items:center;justify-content:center}.mdd::after{content:"";width:8px;height:8px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.mdd[aria-expanded=true]::after{margin-top:4px;transform:rotate(225deg)}
 /* sign in with Google (shows only when it is switched on in Supabase) and the cookie note */
 .gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:48px;border:1px solid #747775;border-radius:10px;background:#fff;color:#1f1f1f;font:700 17px Atkinson,system-ui,sans-serif;cursor:pointer}.gbtn:hover{background:#f3f4f3}
 .gor{display:flex;align-items:center;gap:12px;margin:14px 0 10px;color:var(--soft);font-size:15px}.gor::before,.gor::after{content:"";flex:1;border-top:1px solid var(--line)}
@@ -736,7 +739,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="#">thefoodie<span>.nl</span></a>
-<nav><a href="#gerechten">Yemekler</a><a href="#dieten">Beslenme</a><a href="#goedkoper" class="navdrop" hidden>Ucuzlayanlar</a><a href="#mijn-dag">Günüm</a><a href="#week">Haftam</a><a href="#mail" class="x">Bülten</a><a href="#hoe" class="x">Nasıl çalışıyor</a><button id="acct" class="acct" hidden aria-label="Hesap" title="Hesap"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5.2 19c.7-3.4 3.4-5.2 6.8-5.2s6.1 1.8 6.8 5.2"/><path class="rp" d="M4.2 21.3c4.6-.9 10.3-1 15.6-.3"/></svg></button><select id="lang" class="lang" aria-label="Dil"><option value="nl">NL</option><option value="de">DE</option><option value="en">EN</option><option value="fr">FR</option><option value="tr" selected>TR</option></select></nav></div><nav class="ptabs" aria-label="Bölümler"><a href="#gerechten">Yemekler</a><a href="#dieten">Beslenme</a><a href="#goedkoper" class="navdrop" hidden>Ucuzlayanlar</a><a href="#mijn-dag">Günüm</a><a href="#week">Haftam</a><a href="#winkel">Markette</a><a href="#mail">Bülten</a><a href="#hoe">Nasıl çalışıyor</a></nav></header>
+<nav><a href="#gerechten">Yemekler</a><a href="#dieten">Beslenme</a><a href="#goedkoper" class="navdrop" hidden>Ucuzlayanlar</a><a href="#mijn-dag">Günüm</a><a href="#week">Haftam</a><a href="#mail" class="x">Bülten</a><a href="#hoe" class="x">Nasıl çalışıyor</a><button id="acct" class="acct" hidden aria-haspopup="dialog" aria-expanded="false" aria-label="Hesap" title="Hesap"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5.2 19c.7-3.4 3.4-5.2 6.8-5.2s6.1 1.8 6.8 5.2"/><path class="rp" d="M4.2 21.3c4.6-.9 10.3-1 15.6-.3"/></svg></button><select id="lang" class="lang" aria-label="Dil"><option value="nl">NL</option><option value="de">DE</option><option value="en">EN</option><option value="fr">FR</option><option value="tr" selected>TR</option></select></nav></div><nav class="ptabs" aria-label="Bölümler"><a href="#gerechten">Yemekler</a><a href="#dieten">Beslenme</a><a href="#goedkoper" class="navdrop" hidden>Ucuzlayanlar</a><a href="#mijn-dag">Günüm</a><a href="#week">Haftam</a><a href="#winkel">Markette</a><a href="#mail">Bülten</a><a href="#hoe">Nasıl çalışıyor</a></nav></header>
 
 <main id="home">
 <section class="band hero"><div class="wrap">
@@ -960,12 +963,12 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 
 <dialog id="dlg" aria-labelledby="dlg-h">
 <button class="xbtn" id="dlg-x" type="button" aria-label="Kapat">✕</button>
-<div id="dlg-out"><h2 id="dlg-h">Giriş yap</h2><p>Unutacak şifre yok. Hesabınla favorilerin, haftan ve seçimlerin tüm cihazlarında olur, kendi tariflerini de yazabilirsin.</p><p><a href="#mijn" style="color:inherit;font-weight:700">Profilini, puanlarını ve rozetlerini gör (giriş gerekmez) →</a></p>
+<div id="dlg-out"><h2 id="dlg-h">Giriş yap</h2><p class="dlg-p">Unutacak şifre yok. Hesabınla favorilerin, haftan ve seçimlerin tüm cihazlarında olur, kendi tariflerini de yazabilirsin.</p><p class="dlg-p"><a href="#mijn" style="color:inherit;font-weight:700">Profilini, puanlarını ve rozetlerini gör (giriş gerekmez) →</a></p>
 <div id="lgoo" hidden><button type="button" class="gbtn" id="lgoo-b"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>Google ile giriş yap</button><p class="gor">veya e-postanla</p></div>
 <form id="lform" class="stack2" novalidate><label class="meta" for="lemail">E-posta adresi</label><input class="inp" id="lemail" type="email" autocomplete="email" placeholder="ad@ornek.com"><button class="pri" type="submit">Giriş bağlantısı gönder</button><p class="meta" id="lmsg" aria-live="polite"></p></form>
 <p class="meta">Verilerine ne oluyor: <a href="#privacy">Gizlilik</a></p></div>
 <div id="dlg-in" hidden><h2>Hesap</h2><p id="dlg-who"></p>
-<div class="stack2"><a class="pri sbtn" href="#mijn" id="dlg-mine" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none;color:#fff">Profilim</a><button class="ghost" id="dlg-out-btn" type="button">Çıkış yap</button><button class="danger" id="dlg-del" type="button">Hesabı sil</button><p class="meta" id="dlg-msg" aria-live="polite"></p></div></div>
+<div class="stack2"><a class="pri dlg-p" href="#mijn" id="dlg-mine">Profilim</a><button class="ghost" id="dlg-out-btn" type="button">Çıkış yap</button><button class="danger" id="dlg-del" type="button">Hesabı sil</button><p class="meta" id="dlg-msg" aria-live="polite"></p></div></div>
 </dialog>
 
 <div class="bl" id="bl"><button type="button" class="bl-pill" id="bl-pill" aria-expanded="false" aria-controls="bl-panel" title="Daha ucuz mu, daha organik mi?"></button>
@@ -2341,14 +2344,14 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&SBu&&Date
 /* the account box on the profile page; the tick box is only for people who are signed in, off until they tick it */
 function syncUI(){const b=document.getElementById('psync');b.hidden=!(D.supa&&D.supa.url);if(b.hidden)return;
   /* not signed in: say what an account is good for, with the sign-in button */
-  if(!SBu){b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.login_p}</p><div><button type="button" class="btn" id="sy-in">${T.login_h}</button></div>`;document.getElementById('sy-in').addEventListener('click',()=>document.getElementById('acct').click());return}
+  if(!SBu){b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.login_p}</p><div><button type="button" class="btn mdd" id="sy-in" aria-haspopup="dialog" aria-expanded="false">${T.login_h}</button></div>`;document.getElementById('sy-in').addEventListener('click',()=>acctMenu('sy-in'));return}
   b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.sy_p}</p><label class="syl"><input type="checkbox" id="sy-on"${st.sync?' checked':''}><span>${T.sy_box}</span></label><p class="meta" aria-live="polite">${st.sync?T.sy_on:T.sy_off}</p>`;
   document.getElementById('sy-on').addEventListener('change',e=>{st.sync=e.target.checked;save();syncUI();document.getElementById('sy-on').focus()})}
 if(D.supa&&D.supa.url&&D.supa.key){
   document.getElementById('acct').hidden=false;
   const authErr=new URLSearchParams(location.search);
   if(authErr.has('error')){history.replaceState(null,'',location.pathname);
-    if(authErr.get('error')!=='access_denied'||authErr.get('error_code')==='otp_expired')setTimeout(()=>{document.getElementById('acct').click();document.getElementById('lmsg').textContent=T.login_err},0)}
+    if(authErr.get('error')!=='access_denied'||authErr.get('error_code')==='otp_expired')setTimeout(()=>{acctMenu('acct');document.getElementById('lmsg').textContent=T.login_err},0)}
   sbReady=new Promise((ok,no)=>{const s=document.createElement('script');s.src=(D.lang==='nl'?'':'../')+'vendor/supabase-2.120.1.js';s.onload=ok;s.onerror=no;document.head.append(s)}).then(()=>{
     SBc=window.supabase.createClient(D.supa.url,D.supa.key,{auth:{flowType:'pkce',detectSessionInUrl:true,persistSession:true}});
     SBc.auth.onAuthStateChange((ev,session)=>{const u=session?session.user:null,was=SBu;SBu=u;
@@ -2357,13 +2360,27 @@ if(D.supa&&D.supa.url&&D.supa.key){
     return SBc;
   }).catch(()=>null);
 }
-document.getElementById('acct').addEventListener('click',()=>{document.getElementById('lmsg').textContent='';document.getElementById('dlg-msg').textContent='';delArm=false;document.getElementById('dlg-del').textContent=T.delete_acct;dlg.showModal()});
+/* opens as a drop-down under the button with this id; the same button, Escape, or a tap next to it closes it */
+let menuBy='';
+function menuPlace(){const b=document.getElementById(menuBy);if(!b||!b.offsetWidth)return;const r=b.getBoundingClientRect(),w=dlg.offsetWidth,W=document.documentElement.clientWidth;
+  /* the person icon sits in the sticky header, so start below the whole header */
+  dlg.style.top=Math.round((menuBy==='acct'?document.querySelector('header').getBoundingClientRect().bottom:r.bottom)+scrollY+8)+'px';dlg.style.left=Math.round(Math.max(12,Math.min(menuBy==='acct'?r.right-w:r.left,W-w-12)))+'px'}
+function menuClose(focus){if(!dlg.open)return;dlg.close();for(const b of document.querySelectorAll('[aria-expanded=true][aria-haspopup=dialog]'))b.setAttribute('aria-expanded',false);
+  if(focus)(document.getElementById(menuBy)||document.getElementById('acct')).focus({preventScroll:true})}
+function acctMenu(id){
+  if(dlg.open){const same=menuBy===id;menuClose(same);if(same)return}
+  document.getElementById('lmsg').textContent='';document.getElementById('dlg-msg').textContent='';delArm=false;document.getElementById('dlg-del').textContent=T.delete_acct;
+  menuBy=id;document.getElementById(id).setAttribute('aria-expanded',true);dlg.style.top=scrollY+'px';dlg.show();menuPlace();dlg.scrollIntoView({block:'nearest'});gooAsk()}
+document.getElementById('acct').addEventListener('click',()=>acctMenu('acct'));
+document.addEventListener('pointerdown',e=>{if(dlg.open&&!dlg.contains(e.target)&&!e.target.closest('#acct,#sy-in,#m-login'))menuClose()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.open)menuClose(true)});
+addEventListener('hashchange',()=>menuClose());addEventListener('resize',()=>{if(dlg.open)menuPlace()});
 /* the Google button shows once Google is switched on in Supabase (Authentication, Sign In / Providers) */
 let gooAsked=false;
-document.getElementById('acct').addEventListener('click',async()=>{
+async function gooAsk(){
   if(gooAsked||SBu||!(D.supa&&D.supa.url))return;gooAsked=true;
-  try{const r=await fetch(D.supa.url+'/auth/v1/settings',{headers:{apikey:D.supa.key}});if(!r.ok)throw 0;const j=await r.json();document.getElementById('lgoo').hidden=!(j.external&&j.external.google)}catch(e){gooAsked=false}
-});
+  try{const r=await fetch(D.supa.url+'/auth/v1/settings',{headers:{apikey:D.supa.key}});if(!r.ok)throw 0;const j=await r.json();document.getElementById('lgoo').hidden=!(j.external&&j.external.google);if(dlg.open)dlg.scrollIntoView({block:'nearest'})}catch(e){gooAsked=false}
+}
 document.getElementById('lgoo-b').addEventListener('click',async()=>{
   const m=document.getElementById('lmsg'),c=await sbReady;if(!c){m.textContent=T.login_err;return}
   const {error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
@@ -2373,9 +2390,8 @@ document.getElementById('lgoo-b').addEventListener('click',async()=>{
 {const ck=document.getElementById('ck');let seen=null;try{seen=localStorage.getItem('foodie-ck')}catch(e){}
   if(!seen)ck.hidden=false;
   document.getElementById('ck-ok').addEventListener('click',()=>{try{localStorage.setItem('foodie-ck','1')}catch(e){}ck.classList.add('eat');setTimeout(()=>{ck.hidden=true},matchMedia('(prefers-reduced-motion:reduce)').matches?0:1000)})}
-document.getElementById('dlg-x').addEventListener('click',()=>dlg.close());
-dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-for(const a of dlg.querySelectorAll('a[href^="#"]'))a.addEventListener('click',()=>dlg.close());
+document.getElementById('dlg-x').addEventListener('click',()=>menuClose(true));
+for(const a of dlg.querySelectorAll('a[href^="#"]'))a.addEventListener('click',()=>menuClose());
 document.getElementById('lform').addEventListener('submit',async e=>{
   e.preventDefault();const v=document.getElementById('lemail').value.trim(),m=document.getElementById('lmsg');
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent=T.mail_bad;return}
@@ -2383,7 +2399,7 @@ document.getElementById('lform').addEventListener('submit',async e=>{
   const {error}=await c.auth.signInWithOtp({email:v,options:{emailRedirectTo:location.origin+location.pathname}});
   m.textContent=error?T.login_err:T.login_sent;
 });
-document.getElementById('dlg-out-btn').addEventListener('click',async()=>{await SBc.auth.signOut();dlg.close()});
+document.getElementById('dlg-out-btn').addEventListener('click',async()=>{await SBc.auth.signOut();menuClose(true)});
 let delArm=false;
 document.getElementById('dlg-del').addEventListener('click',async()=>{
   const b=document.getElementById('dlg-del');
@@ -2391,9 +2407,7 @@ document.getElementById('dlg-del').addEventListener('click',async()=>{
   const {error}=await SBc.rpc('delete_my_account');
   if(error){document.getElementById('dlg-msg').textContent=T.save_err;return}
   clearTimeout(pushT);st.sync=false;st.acc='';st.at={};store();await SBc.auth.signOut({scope:'local'});delArm=false;b.textContent=T.delete_acct;
-  document.getElementById('dlg-out').hidden=true;document.getElementById('dlg-msg').textContent='';
-  document.getElementById('dlg-in').hidden=false;document.getElementById('dlg-who').textContent=T.deleted;
-  for(const id of ['dlg-mine','dlg-out-btn','dlg-del'])document.getElementById(id).hidden=true;
+  document.getElementById('lmsg').textContent=T.deleted;
 });
 /* ---------- my recipes ---------- */
 const ingSorted=Object.entries(D.ing).sort((a,b)=>a[1].name.localeCompare(b[1].name,T.locale));
@@ -2445,7 +2459,7 @@ async function renderMine(msg){
   const b=document.getElementById('mbody');if(!document.getElementById('rform').hidden)return;
   if(!(D.supa&&D.supa.url)){b.innerHTML='';return}
   await sbReady;
-  if(!SBu){b.innerHTML=`<p>${T.my_login}</p><button class="pri" id="m-login">${T.login_h}</button>`;document.getElementById('m-login').addEventListener('click',()=>document.getElementById('acct').click());return}
+  if(!SBu){b.innerHTML=`<p>${T.my_login}</p><button type="button" class="pri mdd" id="m-login" aria-haspopup="dialog" aria-expanded="false">${T.login_h}</button>`;document.getElementById('m-login').addEventListener('click',()=>acctMenu('m-login'));return}
   b.innerHTML=`<p>${T.loading}</p>`;
   const {data,error}=await SBc.from('recipes').select('*').eq('owner',SBu.id).order('updated_at',{ascending:false});
   if(!document.getElementById('rform').hidden)return;
