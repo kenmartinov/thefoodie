@@ -2,6 +2,7 @@
 Each meal: id, type (b=breakfast, l=lunch, s=snack), minutes, lines [(ingredient id, grams per person)],
 names in nl/de/en/fr and a short how-to in nl/de/en/fr (snacks need none). Own words, not copied from other sites.
 Photos: see DAY_IMG at the end."""
+import i18n_tr
 LG=("nl","de","en","fr")
 def _m(id,t,mins,lines,names,how=None):
     return {"id":"m-"+id,"t":t,"min":mins,"lines":[list(l) for l in lines],"name":dict(zip(LG,names)),"how":dict(zip(LG,how or ("",)*4))}
@@ -83,6 +84,7 @@ _m("snoeptomaatjes","s",0,[("cherrytomaten",125)],("Snoeptomaatjes","Kirschtomat
 _m("wortel-hummus","s",3,[("winterpeen",100),("hummus",30)],("Wortel met hummus","Karotte mit Hummus","Carrot with hummus","Carotte et houmous")),
 _m("schaaltje-yoghurt","s",0,[("yoghurt",150)],("Schaaltje yoghurt","Schälchen Joghurt","Small bowl of yoghurt","Petit bol de yaourt")),
 ]
+for _m2 in MEALS: _m2["name"]["tr"],_m2["how"]["tr"]=i18n_tr.pick(i18n_tr.MEALS,_m2["id"][2:],(_m2["name"]["en"],_m2["how"]["en"]))
 assert len({m["id"] for m in MEALS})==len(MEALS)
 
 # Photos (Wikimedia Commons, free licences), restyled as site/img/m-<id>.jpg. The build stops if a meal has no photo (Ken: a photo on every card).

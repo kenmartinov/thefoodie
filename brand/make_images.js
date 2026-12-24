@@ -19,12 +19,12 @@ const font = (name, f) => `@font-face{font-family:${name};font-weight:100 900;sr
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 
 const card = (lang, [h1]) => `<!DOCTYPE html><html lang="${lang}"><meta charset="utf-8"><style>
-${font('Hand', 'caveat-700.woff2')}${font('Fraunces', 'fraunces.woff2')}${font('Atkinson', 'atkinson-700.woff2')}
+${font('Hand', 'caveat-700.woff2')}${font('Fraunces', 'fraunces.woff2')}${font('Fraunces2', 'fraunces-ext.woff2')}${font('Atkinson', 'atkinson-700.woff2')}
 *{box-sizing:border-box;margin:0}
 body{width:1200px;height:630px;background:#F7F3EA;color:#2B2A26;position:relative;overflow:hidden}
 .t{position:absolute;left:64px;top:0;bottom:0;width:570px;display:flex;flex-direction:column;justify-content:center}
 .logo{font:700 66px/1 Hand;color:#2F5D3A}.logo span{color:#D9A441}
-h1{font:600 60px/1.1 Fraunces;letter-spacing:-.01em;margin:30px 0 28px;text-wrap:balance}
+h1{font:600 60px/1.1 Fraunces,Fraunces2;letter-spacing:-.01em;margin:30px 0 28px;text-wrap:balance}
 p{font:700 24px/1.4 Atkinson;color:#2F5D3A}
 .arch{position:absolute;right:0;top:0;bottom:0;width:530px;background:#E9DEC9;border-radius:265px 0 0 265px}
 .plate{position:absolute;right:36px;top:75px;width:480px;height:480px;border-radius:50%;
