@@ -303,7 +303,7 @@ UI.update({
 "prof_favn":_t("Favorieten: {n}","Favoriten: {n}","Favourites: {n}","Favoris : {n}"),
 "prof_recn":_t("Eigen recepten: {n}","Eigene Rezepte: {n}","Own recipes: {n}","Recettes perso : {n}"),
 "prof_cookn":_t("{n}× gekookt","{n}× gekocht","cooked {n}×","{n}× cuisiné"),
-"prof_how":_t("Punten: gekookt +10 (één keer per gerecht per dag), week gepland +20, bio-, groente- of vegaweek +25, eigen recept +15, gedeeld +10, favoriet +2. Alleen voor jezelf, er is geen ranglijst.","Punkte: gekocht +10 (einmal pro Gericht und Tag), Woche geplant +20, Bio-, Gemüse- oder Veggie-Woche +25, eigenes Rezept +15, geteilt +10, Favorit +2. Nur für dich, es gibt keine Rangliste.","Points: cooked +10 (once per dinner per day), week planned +20, organic, veg or veggie week +25, own recipe +15, shared +10, favourite +2. Just for you, there is no leaderboard.","Points : cuisiné +10 (une fois par plat et par jour), semaine planifiée +20, semaine bio, légumes ou végé +25, recette perso +15, partagée +10, favori +2. Rien que pour vous, pas de classement."),
+"prof_how":_t("Punten: gekookt +10 (één keer per gerecht per dag), week gepland +20, bio-, groente- of vegaweek +25, eigen recept +15, gedeeld +10, favoriet +2, boodschappen met de lijst +10. Alleen voor jezelf, er is geen ranglijst.","Punkte: gekocht +10 (einmal pro Gericht und Tag), Woche geplant +20, Bio-, Gemüse- oder Veggie-Woche +25, eigenes Rezept +15, geteilt +10, Favorit +2, Einkauf mit der Liste +10. Nur für dich, es gibt keine Rangliste.","Points: cooked +10 (once per dinner per day), week planned +20, organic, veg or veggie week +25, own recipe +15, shared +10, favourite +2, shopping with the list +10. Just for you, there is no leaderboard.","Points : cuisiné +10 (une fois par plat et par jour), semaine planifiée +20, semaine bio, légumes ou végé +25, recette perso +15, partagée +10, favori +2, courses avec la liste +10. Rien que pour vous, pas de classement."),
 "prof_earned":_t("Behaald!","Erreicht!","Earned!","Obtenu !"),
 "prof_nofav":_t("Nog geen favorieten. Tik op ♡ bij een gerecht, dan heb ik ook wat te doen.","Noch keine Favoriten. Tippe bei einem Gericht auf ♡, dann habe ich auch was zu tun.","No favourites yet. Tap ♡ on a dinner and give me something to do.","Pas encore de favoris. Touchez ♡ sur un plat, que je serve à quelque chose."),
 "badge_fav1":_t("Eerste favoriet","Erster Favorit","First favourite","Premier favori"),
@@ -805,7 +805,6 @@ UI.update({
 "sc_btn":_t("Scan","Scannen","Scan","Scanner"),
 "sc_close":_t("Sluit","Schließen","Close","Fermer"),
 "sc_wait":_t("Camera aan...","Kamera startet...","Starting the camera...","Démarrage de la caméra..."),
-"sc_aim":_t("Houd de streepjescode in het vak.","Halte den Strichcode in den Rahmen.","Hold the barcode inside the frame.","Placez le code-barres dans le cadre."),
 "sc_look":_t("Even opzoeken...","Ich schaue nach...","Looking it up...","Je cherche..."),
 "sc_which":_t("{name}. Welke is dat op je lijst?","{name}. Was ist das auf deiner Liste?","{name}. Which one is that on your list?","{name}. C'est lequel sur votre liste ?"),
 "sc_not":_t("{name} staat niet op je lijst.","{name} steht nicht auf deiner Liste.","{name} isn't on your list.","{name} n'est pas sur votre liste."),
@@ -816,7 +815,6 @@ UI.update({
 "sc_skip":_t("Overslaan","Überspringen","Skip","Passer"),
 "sc_of":_t("{a} van {b}","{a} von {b}","{a} of {b}","{a} sur {b}"),
 "sc_all":_t("Ik heb ze alle {n}","Ich habe alle {n}","I have all {n}","J'ai les {n}"),
-"sc_next":_t("Scan de volgende.","Scanne das nächste.","Scan the next one.","Scannez le suivant."),
 "sc_have":_t("{name} heb je al.","{name} hast du schon.","You already have {name}.","Vous avez déjà : {name}."),
 "sc_wrong":_t("Klopt niet","Stimmt nicht","That's wrong","C'est faux"),
 "sc_what":_t("Wat is het dan wel?","Was ist es dann?","What is it, then?","C'est quoi, alors ?"),
@@ -832,6 +830,37 @@ for _l,_x in {
  "en": "<p>When you scan a barcode, the camera picture stays on your phone. If we don't know the code yet, your phone asks Open Food Facts, a free product list from France, for the product name. They see the code and your IP address, not your list.</p>",
  "fr": "<p>Quand vous scannez un code-barres, l'image de la caméra reste sur votre téléphone. Si nous ne connaissons pas encore le code, votre téléphone demande le nom du produit à Open Food Facts, une liste de produits libre basée en France. Ils voient le code et votre adresse IP, pas votre liste.</p>"
 }.items(): UI["privacy_body"][_l]+=_x
+# the hunt with the scanner, and swaps for what is not on the shelf
+UI.update({
+"sc_find_now":_t("Zoek nu bij:","Such jetzt bei:","Now find, in:","À trouver, rayon :"),
+"sc_words":_t("Gevonden!|Hebbes.|Ja, dat is 'm.|Die is binnen.|Goed gezien.","Gefunden!|Hab ich.|Ja, genau das.|Ist im Wagen.|Gut gesehen.","Found it!|Got it.|Yes, that's the one.|In the trolley.|Good eye.","Trouvé !|C'est bon.|Oui, c'est celui-là.|Dans le chariot.|Bon œil."),
+"sc_also":_t("Stond ook op je lijst.","Stand auch auf der Liste.","That was on your list too.","C'était aussi sur la liste."),
+"sc_got":_t("Heb 'm","Hab ich","Got it","Je l'ai"),
+"sc_later":_t("Later","Später","Later","Plus tard"),
+"sc_aisle":_t("{x}: klaar. Door naar de volgende.","{x}: fertig. Weiter zum nächsten Regal.","{x}: done. On to the next aisle.","{x} : terminé. Rayon suivant."),
+"sc_run":_t("Al {n} gescand. Ze gaan nog denken dat je hier werkt.","Schon {n} gescannt. Gleich fragt dich jemand, wo die Milch steht.","{n} scanned already. Someone's going to ask you where the milk is.","Déjà {n} scannés. On va finir par vous demander où est le lait."),
+"sc_beep":_t("Piepje bij het scannen","Piepton beim Scannen","Beep when scanning","Bip au scan"),
+"sc_bio":_t("bio, klopt","Bio, stimmt","organic, correct","bio, c'est bon"),
+"sc_nobio":_t("Op je lijst staat bio. Bij deze zie ik geen biokeurmerk, kijk even op het pak.","Auf deiner Liste steht Bio. Hier sehe ich kein Bio-Siegel, schau kurz auf die Packung.","Your list says organic. I don't see an organic label for this one, so check the pack.","Votre liste dit bio. Je ne vois pas de label bio pour ce produit, vérifiez l'emballage."),
+"al_btn":_t("Niet te vinden?","Nicht zu finden?","Can't find it?","Introuvable ?"),
+"al_hint":_t("Niet te vinden? Tik op ⇄.","Nicht zu finden? Tippe auf ⇄.","Can't find it? Tap ⇄.","Introuvable ? Touchez ⇄."),
+"al_h":_t("Geen {name}? Dit kan ook.","{name} nicht da? Das geht auch.","No {name}? This works too.","{name} : introuvable ? Ceci va aussi."),
+"al_reg":_t("niet bio","nicht Bio","not organic","pas bio"),
+"al_p":_t("Een ander merk mag altijd. Of neem een van deze, dan pas ik je lijst aan.","Eine andere Marke geht immer. Oder nimm eins davon, dann ändere ich deine Liste.","Another brand is always fine. Or take one of these and I'll change your list.","Une autre marque convient toujours. Ou prenez l'un de ceux-ci, j'adapte la liste."),
+"al_none":_t("Voor {name} weet ik hier niets beters. Een ander merk mag altijd.","Für {name} weiß ich hier nichts Besseres. Eine andere Marke geht immer.","I have nothing better for {name} here. Another brand is always fine.","Je n'ai pas mieux ici pour : {name}. Une autre marque convient toujours."),
+"al_warn":_t("Let op, bevat: {list}","Achtung, enthält: {list}","Note, contains: {list}","Attention, contient : {list}"),
+"al_no":_t("Ik zoek nog even","Ich suche noch","I'll keep looking","Je cherche encore"),
+"al_for":_t("in plaats van: {name}","statt: {name}","instead of: {name}","à la place de : {name}"),
+"al_pair":_t("{a} in plaats van {b}","{a} statt {b}","{a} instead of {b}","{a} au lieu de {b}"),
+"al_swaps":_t("Geruild: {list}. Gebruik evenveel als in het recept.","Getauscht: {list}. Nimm so viel wie im Rezept.","Swapped: {list}. Use the same amount as in the recipe.","Échangé : {list}. Gardez la quantité de la recette."),
+"sm_rec":_t("{n} van je lijst gevonden.","{n} von deiner Liste gefunden.","{n} found from your list.","{n} trouvés sur votre liste."),
+"sm_rec_s":_t("{n} van je lijst gevonden, {s} keer raak gescand.","{n} von deiner Liste gefunden, {s} Mal richtig gescannt.","{n} found from your list, {s} good scans.","{n} trouvés sur votre liste, {s} bons scans."),
+"sm_pts":_t("+{n} punten in je profiel.","+{n} Punkte in deinem Profil.","+{n} points on your profile.","+{n} points sur votre profil."),
+"badge_shop1":_t("Lijstje af","Liste geschafft","List done","Liste bouclée"),
+"badge_shop1_how":_t("Doe een keer boodschappen met de lijst","Kaufe einmal mit der Liste ein","Do one shop with the list","Faites des courses avec la liste"),
+"badge_find50":_t("Speurneus","Spürnase","Shelf detective","Fin limier"),
+"badge_find50_how":_t("Vind 50 producten in de winkel","Finde 50 Produkte im Laden","Find 50 products in the shop","Trouvez 50 produits en magasin"),
+})
 # Only for the page itself: "min" after a cooking time, and two-letter day names where the first two letters are not unique.
 UI["min"]=_t("min","min","min","min")
 UI["days2"]={l:"|".join(d[:2] for d in v.split("|")) for l,v in UI["days"].items()}

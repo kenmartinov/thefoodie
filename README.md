@@ -32,6 +32,8 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 
 - Barcode scanner (button "Scan" in that list): reads EAN codes on the phone with `site/vendor/zxing-reader-*` (npm `zxing-wasm`; iPhones have no scanner built into the browser). A new code is looked up at Open Food Facts (free, ODbL, 15 lookups a minute per visitor), the person confirms which line it is, and the phone remembers it in `foodie-ean`. One scan = one pack. After an update of the reader, change the version in its file names, because phones keep `site/vendor/` for good.
 
+- The hunt: the scanner names the next product in walking order (`scGo`), a scan confirms it (`scFound`: tick, beep, a line of text). "Can't find it?" offers swaps from the same shop (`altsOf`): the organic or regular version, then `ALT` in `foodie_data.py`. Swaps that clash with diet or allergies are left out, a new allergen is mentioned, and the build stops when `ALT` offers pork, meat or fish for something without it. Points: +10 for a shop with 5 or more products, once a day (`st.stats.shop`); `st.stats.found` counts products for the badge.
+
 - Leftovers: `basket()` adds up each ingredient over all meals and counts whole packs, once per ingredient (`joinPacks`). "Make me a week" and "Fewer leftovers" run `tuneWeek()`: change one meal at a time while the week gets cheaper at the checkout and leaves less, without losing the calorie goal, veg or variety. Chosen, kept and eaten meals stay. `EAT_SOON` and `FREEZE` in `foodie_data.py` say how long an open pack keeps (the rest keeps for weeks); a new fresh ingredient belongs in one of them. The dish page shows the checkout total, what is left and up to three meals that use it up (`dishLeft`).
 
 ## Sources
