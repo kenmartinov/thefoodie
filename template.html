@@ -1009,7 +1009,7 @@ const famOk=a=>(Array.isArray(a)?a:[]).filter(p=>p&&['m','v','x'].includes(p.sex
 const need=()=>needOf(st.me.b),kid=()=>!!st.me.b&&st.me.b.age<18;
 let st={bio:10,tm:false,goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',need:[],name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0},sw:{yes:[],no:[],old:[]},me:{f:'',few:false,off:false,b:null,fam:[],made:false}};
 try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;st.tm=s.tm===true;if(Number.isInteger(s.bio)&&s.bio>=0&&s.bio<=10)st.bio=s.bio;if(s.goal>=GMIN&&s.goal<=GMAX)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.me&&typeof s.me==='object')st.me={f:['prot','carb'].includes(s.me.f)?s.me.f:'',few:s.me.few===true,off:s.me.off===true,b:bodyOk(s.me.b),fam:famOk(s.me.fam),made:s.me.made===true};if(s.sw&&typeof s.sw==='object')for(const k of ['yes','no','old'])if(Array.isArray(s.sw[k]))st.sw[k]=s.sw[k].filter(i=>D.dinners.some(x=>x.id===i));if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
-const ALG=['gluten','melk','ei','vis','schaaldieren','pinda','noten','sesam','soja','selderij','mosterd'];
+const ALG=['gluten','melk','ei','vis','schaaldieren','weekdieren','pinda','noten','sesam','soja','selderij','mosterd'];
 const algOf=x=>[...new Set([...x.lines.flatMap(([id])=>D.ing[id].al||[]),...(x.al||[])])];
 const ok=x=>!st.no.some(a=>algOf(x).includes(a));
 const isFav=x=>st.fav.includes(x.id);
@@ -1151,12 +1151,14 @@ function tip(){
   q('tipact').innerHTML=full?b('go',T.tip_go)+b('new',T.tip_new,1):(got?b('fill',tr(open===1?'tip_fill1':'tip_fill',{n:open})):'')+(!x&&fit.some(z=>isNope(z.id))?b('again',T.tip_again,1):'');
   if(!q('tipmsg').innerHTML&&!got)q('tipmsg').textContent=T.tip_start;
 }
+/* rounds down to whole hundreds, so "100+" and "1.000+" are always true */
+const about=n=>{const f=Math.floor(n/100)*100;return f?f.toLocaleString(T.locale)+(n>f?'+':''):n.toLocaleString(T.locale)};
 function nums(){
   const prod=new Set();for(const i of Object.values(D.ing))for(const k of SK)for(const t of ['r','b']){const p=i[k]&&i[k][t];if(p&&!p.est)prod.add(p.u||p.n)}
   const all=[...D.dinners,...D.meals],nb=all.filter(x=>bioBest(x).share>=0.9).length;
-  const items=[[all.length,T.nums_dinners],[SK.length,T.nums_shops],[prod.size,T.nums_products],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),T.nums_date]];
+  const items=[[all.length,T.nums_dinners,1],[SK.length,T.nums_shops],[prod.size,T.nums_products,1],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),T.nums_date]];
   const IC=['<path d="M4 13h16M6 13a6 6 0 0 0 12 0"/><path d="M12 4v5M9 6l3-2 3 2"/>','<path d="M4 8h16l-1.5 11h-13z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>','<path d="M4 7h16M4 12h16M4 17h10"/>','<path d="M12 21c-5-3-8-7-8-11a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 4-3 8-8 11z"/>','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'];
-  document.getElementById('nums').innerHTML=items.map(([n,l])=>`<li><b>${typeof n==='number'?n.toLocaleString(T.locale):esc(n)}</b> ${esc(l)}</li>`).join('');
+  document.getElementById('nums').innerHTML=items.map(([n,l,r])=>`<li><b>${typeof n==='number'?r?about(n):n.toLocaleString(T.locale):esc(n)}</b> ${esc(l)}</li>`).join('');
 }
 function gapLine(d){
   if(d.gap_now==null)return '';

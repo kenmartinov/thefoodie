@@ -18,6 +18,7 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 - Dinners, grams per portion, chosen products, cooking steps, affiliate links: `foodie_data.py`
 - Vegetable sides on the dish page (names, steps, which side goes with which dinner): `sides.py`
 - Thermomix steps ("I have a Thermomix" on the dish page, 21 dinners, four languages): `thermomix.py`. The build stops if the languages do not match.
+- Numbers line on the homepage: counted live by `nums()` in `template.html` (all recipes, all real products with a price) and rounded down to whole hundreds with a plus, so "100+" and "1.000+" are always true.
 - Look and text of the site: `template.html`
 - Tone of voice: the site is one character, an honest cook with dry Dutch humour who says "I" ("ik", "ich", "je"). One joke at most per text, never about the reader's body, diet, money or children. Allergy, health, privacy and delete texts stay plain. It never claims to have tasted or cooked a dish. Every dinner line (`BLURB` and the `DISH` lists) first says what is on the plate, then the joke.
 - Tab logo: `site/favicon.svg`. Preview card for shared links: `site/share-<lang>.jpg`. After changing the logo or the headline, run `node brand/make_images.js` (needs Playwright), then build.

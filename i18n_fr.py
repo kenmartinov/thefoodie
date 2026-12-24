@@ -1,5 +1,74 @@
 # Français : nom, courte description, étapes (même nombre d'étapes qu'en néerlandais).
 DISH={
+"Quiche met spinazie en feta":("Quiche aux épinards et à la feta","Épinards, œuf et feta sur une pâte maison. Pressez bien les épinards, sinon c'est une soupe.",[
+"Préchauffez le four à 200 °C. Pétrissez la farine, le beurre froid, une pincée de sel et un peu d'eau froide. Étalez la pâte, garnissez-en un moule graissé et piquez le fond.",
+"Émincez finement l'oignon et faites-le revenir 5 minutes dans l'huile. Faites tomber les épinards en plusieurs fois et pressez-les bien.",
+"Battez les œufs avec la crème et un peu de poivre. Ajoutez les épinards, l'oignon et la feta émiettée.",
+"Versez la garniture dans le moule et faites cuire 35 minutes, jusqu'à ce que l'œuf soit pris et le bord doré. Laissez reposer 5 minutes avant de couper."]),
+"Pompoensoep met kokosmelk":("Soupe de potiron au lait de coco","Potiron, carotte et lait de coco, avec du pain. Couper le potiron, c'est déjà du sport.",[
+"Coupez le potiron, la carotte et l'oignon en morceaux. Le butternut s'épluche, le potimarron non.",
+"Faites revenir l'oignon avec l'ail et le gingembre hachés 3 minutes dans l'huile.",
+"Ajoutez le potiron et la carotte avec 250 ml d'eau par personne et le cube de bouillon. Faites cuire 20 minutes.",
+"Mixez la soupe avec le lait de coco. Faites griller les graines de courge à sec, parsemez-en la soupe et servez avec du pain."]),
+"Moussaka":("Moussaka","Aubergine, pomme de terre et viande hachée sous une couche de yaourt. Beaucoup de vaisselle, peu de regrets.",[
+"Préchauffez le four à 200 °C. Coupez l'aubergine et les pommes de terre en tranches d'un demi-centimètre. Précuisez les pommes de terre 5 minutes.",
+"Badigeonnez l'aubergine avec la moitié de l'huile et faites-la rôtir 20 minutes au four.",
+"Faites revenir l'oignon, l'ail et la viande dans le reste d'huile. Ajoutez les tomates et la cannelle et laissez réduire 15 minutes.",
+"Disposez en couches les pommes de terre, la viande et l'aubergine dans un plat à four.",
+"Battez le yaourt avec l'œuf et la feta émiettée, versez sur le plat et faites cuire 30 minutes jusqu'à ce que le dessus soit doré."]),
+"Ratatouille met brood":("Ratatouille et pain","Aubergine, courgette, poivron et tomate, avec du pain. Le rat du film n'est pas fourni.",[
+"Coupez l'aubergine, la courgette, le poivron et l'oignon en dés de 2 centimètres.",
+"Faites revenir l'aubergine 6 minutes à feu vif dans les deux tiers de l'huile. Retirez-la de la poêle.",
+"Faites revenir l'oignon, le poivron et l'ail 5 minutes dans le reste d'huile. Ajoutez la courgette et poursuivez 3 minutes.",
+"Remettez l'aubergine, ajoutez les tomates et les herbes et laissez mijoter 20 minutes à feu doux. Salez, poivrez et servez avec du pain."]),
+"Mosselen met friet":("Moules frites","Moules, poireau et carotte, avec des frites. La première coquille vide sert de fourchette.",[
+"Faites cuire les frites au four selon l'emballage.",
+"Rincez les moules à l'eau froide. Jetez celles qui sont cassées, et les moules ouvertes qui ne se referment pas quand on les tapote.",
+"Coupez le poireau, la carotte, l'oignon et le céleri en petits morceaux et faites-les revenir 4 minutes au beurre dans une grande casserole. Ajoutez un peu d'eau et du poivre.",
+"Ajoutez les moules, couvrez et faites cuire 6 à 8 minutes à feu vif. Secouez la casserole à mi-cuisson.",
+"Ne mangez pas les moules restées fermées. Servez avec les frites et la mayonnaise."]),
+"Pad thai met garnalen":("Pad thaï aux crevettes","Nouilles de riz, crevettes, œuf, soja et citron vert. Préparez tout avant, le wok n'attend pas.",[
+"Faites tremper les nouilles dans l'eau chaude selon l'emballage, puis égouttez.",
+"Mélangez la sauce soja, le sucre, le beurre de cacahuète, le jus d'un demi-citron vert et un peu d'eau chaude.",
+"Faites sauter les crevettes et l'ail 3 minutes à feu vif dans l'huile. Poussez-les sur le côté, cassez l'œuf dans la poêle et remuez jusqu'à ce qu'il prenne.",
+"Ajoutez la carotte en lanières, les nouilles et la sauce et faites sauter 2 minutes. Incorporez rapidement les germes de soja et la ciboule.",
+"Servez avec le reste du citron vert en quartiers."]),
+"Goulash met aardappel":("Goulasch aux pommes de terre","Bœuf, poivron et pomme de terre, longuement mijotés. Une demi-heure pour vous, le reste pour la cocotte.",[
+"Coupez la viande en dés et faites-la dorer de tous côtés dans l'huile, dans une cocotte.",
+"Ajoutez l'oignon et l'ail émincés et faites revenir 5 minutes. Incorporez rapidement le paprika en poudre.",
+"Ajoutez les tomates, le cube de bouillon et 150 ml d'eau par personne. Couvrez et laissez mijoter 1 h 30 à feu doux.",
+"Ajoutez les pommes de terre et le poivron en dés et poursuivez 30 minutes, jusqu'à ce que tout soit tendre.",
+"Servez avec une cuillerée de crème fraîche."]),
+"Hamburger met friet":("Hamburger frites","Burger au fromage, salade et tomate, avec des frites. Impossible à manger proprement, alors n'essayez pas.",[
+"Faites cuire les frites au four selon l'emballage.",
+"Coupez la tomate, l'oignon et le cornichon en rondelles et déchirez la salade.",
+"Faites cuire les steaks dans l'huile 8 à 10 minutes, bien à cœur. Posez le fromage dessus la dernière minute.",
+"Toastez les pains rapidement. Garnissez de salade, tomate, steak, oignon, cornichon et ketchup."]),
+"Groene curry met kip":("Curry vert au poulet","Poulet, haricots verts et poivron en sauce coco verte. Goûtez la pâte de curry d'abord, elle ne plaisante pas.",[
+"Faites cuire le riz selon l'emballage.",
+"Faites revenir la pâte de curry 1 minute dans l'huile. Ajoutez le poulet en lanières et poursuivez 4 minutes.",
+"Versez le lait de coco et un peu d'eau. Ajoutez les haricots et laissez mijoter 8 minutes.",
+"Ajoutez le poivron en lanières et poursuivez 4 minutes, jusqu'à ce que le poulet soit cuit. Terminez avec le jus de citron vert et servez avec le riz."]),
+"Gnocchi met tomaat en mozzarella":("Gnocchis à la tomate et mozzarella","Gnocchis à la sauce tomate et mozzarella fondue. S'ils flottent, c'est prêt. Difficile de faire plus simple.",[
+"Hachez l'oignon et l'ail et faites-les revenir 4 minutes dans l'huile. Ajoutez les tomates coupées en deux et poursuivez 3 minutes.",
+"Versez la passata et laissez mijoter 8 minutes avec du sel et du poivre.",
+"Faites cuire les gnocchis selon l'emballage, en général jusqu'à ce qu'ils remontent. Égouttez et mélangez à la sauce.",
+"Répartissez la mozzarella en morceaux, couvrez et laissez fondre 2 minutes. Parsemez d'herbes."]),
+"Salade met gebakken halloumi":("Salade au halloumi grillé","Halloumi poêlé sur roquette, concombre et tomate. Le fromage couine sous la dent, c'est normal.",[
+"Coupez le concombre, les tomates et l'oignon et râpez la carotte. Mélangez avec la roquette et les olives dans un saladier.",
+"Fouettez les deux tiers de l'huile avec le jus de citron et du poivre. Mélangez à la salade.",
+"Coupez le halloumi en tranches et faites-le dorer 2 minutes par face dans le reste d'huile.",
+"Posez le fromage chaud sur la salade et parsemez de graines de courge. Servez aussitôt, tant que le fromage est tendre."]),
+"Aubergine uit de oven met mozzarella":("Aubergines au four à la mozzarella","Aubergine, sauce tomate et mozzarella en couches. Une lasagne qui a oublié les pâtes.",[
+"Préchauffez le four à 200 °C. Coupez l'aubergine en tranches d'un centimètre, badigeonnez-les avec les deux tiers de l'huile et faites-les rôtir 25 minutes.",
+"Faites revenir l'oignon et l'ail hachés dans le reste d'huile. Ajoutez la passata et les herbes et laissez mijoter 10 minutes.",
+"Alternez aubergine, sauce et mozzarella dans un plat à four. Terminez par la sauce et la mozzarella.",
+"Faites cuire 20 minutes, jusqu'à ce que le fromage soit doré et la sauce bouillonne. Laissez reposer 5 minutes."]),
+"Broccolisoep met roomkaas":("Soupe de brocoli au fromage frais","Brocoli, pomme de terre et fromage frais, avec du pain. Votre mardi ne sera pas plus vert.",[
+"Coupez l'oignon, la pomme de terre et le brocoli en petits morceaux. Utilisez aussi la tige du brocoli.",
+"Faites revenir l'oignon et l'ail 3 minutes dans l'huile. Ajoutez la pomme de terre, 250 ml d'eau par personne et le cube de bouillon et faites cuire 5 minutes.",
+"Ajoutez le brocoli et poursuivez 8 minutes, jusqu'à ce que tout soit tendre.",
+"Mixez la soupe avec le fromage frais et poivrez. Servez avec du pain."]),
 "Hutspot met klapstuk":("Hutspot au bœuf braisé","Carottes, oignons et pommes de terre écrasés, avec du bœuf mijoté. Pas beau, mais bon.",[
 "Faites dorer la viande de tous côtés dans une noix de beurre dans une cocotte. Ajoutez une pincée de sel et de poivre.",
 "Couvrez juste la viande d'eau et laissez mijoter doucement à couvert 2 h à 2 h 30, jusqu'à ce qu'elle s'effiloche.",
@@ -285,3 +354,5 @@ ING={"aardappelen":"Pommes de terre","krieltjes":"Grenailles","winterpeen":"Caro
 ING.update({"tomaten": "Tomates", "cherrytomaten": "Tomates cerises", "komkommer": "Concombre", "rucola": "Roquette", "verse spinazie": "Épinards frais", "rode ui": "Oignons rouges", "sjalotten": "Échalotes", "aubergine": "Aubergine", "pompoen": "Courge", "zoete aardappel": "Patates douces", "bleekselderij": "Céleri branche", "venkel": "Fenouil", "spruitjes": "Choux de Bruxelles", "rode bieten": "Betteraves (cuites)", "peultjes": "Pois gourmands", "tauge": "Pousses de soja", "paksoi": "Pak-choï", "spitskool": "Chou pointu", "avocado": "Avocat", "lente-ui": "Oignons nouveaux", "gember": "Gingembre frais", "rode peper": "Piments rouges", "citroen": "Citrons", "limoen": "Citrons verts", "verse kruiden": "Herbes fraîches (persil/coriandre)", "appels": "Pommes", "diepvries groente": "Petits pois-carottes surgelés", "fusilli": "Fusilli", "tagliatelle": "Tagliatelles", "volkoren pasta": "Pâtes complètes", "zilvervliesrijst": "Riz complet", "basmatirijst": "Riz basmati", "bulgur": "Boulgour", "quinoa": "Quinoa", "havermout": "Flocons d'avoine", "rijstnoedels": "Nouilles de riz", "gnocchi": "Gnocchis", "tortellini": "Tortellini", "bladerdeeg": "Pâte feuilletée", "paneermeel": "Chapelure", "maizena": "Maïzena", "suiker": "Sucre", "pita": "Pains pita", "naan": "Pain naan", "hamburgerbroodjes": "Pains à burger", "tortillachips": "Chips tortilla", "taco schelpen": "Coquilles à tacos", "kookroom": "Crème de cuisson", "slagroom": "Crème fraîche liquide", "griekse yoghurt": "Yaourt grec", "kwark": "Fromage blanc (quark)", "roomkaas": "Fromage frais (à tartiner)", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Fromage gouda", "yoghurt": "Yaourt", "kippendijen": "Haut de cuisse de poulet", "kipshoarma": "Poulet shawarma", "kipgehakt": "Haché de poulet", "speklappen": "Tranches de poitrine de porc", "varkenshaas": "Filet mignon de porc", "karbonade": "Côtes de porc", "braadworst": "Saucisse fraîche", "hamplakjes": "Jambon (tranches)", "chorizo": "Chorizo", "hamburgers": "Burgers de bœuf", "biefstuk": "Bifteck", "kalkoenfilet": "Filet de dinde", "kabeljauw": "Filet de cabillaud", "witvis": "Filet de poisson blanc", "tonijn blik": "Thon (boîte)", "garnalen": "Crevettes (décortiquées)", "gerookte zalm": "Saumon fumé", "bacon": "Bacon", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Pois chiches", "zwarte bonen": "Haricots noirs", "witte bonen": "Haricots blancs", "bonen in tomatensaus": "Haricots à la sauce tomate", "vegagehakt": "Haché végétarien", "groene linzen": "Lentilles (vertes/brunes)", "olijfolie": "Huile d'olive", "zonnebloemolie": "Huile de tournesol", "sojasaus": "Sauce soja", "sambal": "Sambal (pâte de piment)", "mosterd": "Moutarde", "mayonaise": "Mayonnaise", "ketchup": "Ketchup", "honing": "Miel", "passata": "Passata", "pastasaus": "Sauce pour pâtes", "currypasta": "Pâte de curry (rouge/verte)", "pindakaas": "Beurre de cacahuète", "pijnboompitten": "Pignons de pin", "cashewnoten": "Noix de cajou", "walnoten": "Noix", "kippenbouillon": "Bouillon de poule (cubes)", "runderbouillon": "Bouillon de bœuf (cubes)", "paprikapoeder": "Paprika en poudre", "komijn": "Cumin moulu", "italiaanse kruiden": "Herbes italiennes", "kaneel": "Cannelle", "tacokruiden": "Épices tacos / fajitas", "olijven": "Olives", "augurken": "Cornichons", "azijn": "Vinaigre", "tomatensoep": "Soupe à la tomate", "sesamzaad": "Graines de sésame"})
 # breakfast and lunch products (day planner)
 ING.update({"volkorenbrood": "Pain complet", "muesli": "Muesli (complet)", "banaan": "Bananes", "blauwe bessen": "Myrtilles", "mandarijn": "Mandarines", "peer": "Poires", "cottage cheese": "Cottage cheese", "knackebrod": "Pain croustillant complet", "hummus": "Houmous"})
+# 100+ recipes round
+ING.update({"sinaasappel": "Oranges", "kiwi": "Kiwis", "druiven": "Raisin frais", "aardbeien": "Fraises", "frambozen": "Framboises", "dadels": "Dattes (séchées)", "rozijnen": "Raisins secs", "amandelen": "Amandes", "chiazaad": "Graines de chia", "sojadrink": "Boisson au soja (non sucrée)", "sojayoghurt": "Yaourt au soja", "edamame": "Edamame (fèves de soja)", "roggebrood": "Pain de seigle", "rijstwafels": "Galettes de riz", "witte bollen": "Petits pains blancs moelleux", "haring": "Hareng salé", "mosselen": "Moules", "geitenkaas": "Fromage de chèvre frais", "radijs": "Radis", "pompoenpitten": "Graines de courge", "kappertjes": "Câpres"})
