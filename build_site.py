@@ -50,6 +50,7 @@ for lang in LANGS:
     d['sides']={k:{'parts':v['parts'],'min':v['min'],'name':v[lang][0],'step':v[lang][1]} for k,v in SIDES.items()}; d['fit']=FIT; d['fit0']=DEFAULT
     d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))
     if PREVP: d['prev']=dict(PREVP,txt=date_txt(lang,PREVP['date']))
+    d['date_txt']=date_txt(lang,base['date']); d['old_txt']={k:date_txt(lang,v['frozen']) for k,v in HIST['shops'].items() if v['frozen']}
     d['hist']=dict(HIST,base=PREV['date'] if PREV else None)
     d['feedback']=FEEDBACK
     if SUPA.get('url') and SUPA.get('key') and CONTACT: d['supa']=SUPA
@@ -66,14 +67,20 @@ for lang in LANGS:
     names=[SHOPS[k] for k in own]
     shops=names[0] if len(names)==1 else ', '.join(names[:-1])+u['and']+names[-1]
     date=date_txt(lang,d['date'])
-    prices=u['prices_of'].replace('{date}',date)
+    # one date when every shop is fresh, else a date per group; same rule as priceTxt() on the page
+    join=lambda ks:', '.join(ks[:-1])+u['and']+ks[-1] if len(ks)>1 else ks[0]
+    old={}
+    for k in own:
+        if HIST['shops'][k]['frozen']: old.setdefault(HIST['shops'][k]['frozen'],[]).append(SHOPS[k])
+    new=[SHOPS[k] for k in own if not HIST['shops'][k]['frozen']]
+    prices='; '.join(([u['pd_new'].replace('{shops}',join(new)).replace('{date}',date)] if new else [])+[u['pd_old'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(old.items())]) if old else u['prices_of'].replace('{date}',date)
     fill={k:html.escape(v,quote=True) for k,v in u.items()}
     for k in u:
         if k.startswith('hs_'): fill[k]=u[k] # these have <b> around button names
     fill['hs_i1']=u['hs_i1'].replace('</b>','</b> <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9.5H5.5v11h13v-11H16"/><path class="rp" d="M12 14.5V3.2M8.4 6.6L12 3l3.6 3.6"/></svg>',1) # the share icon, next to its name
     fill['hero_p']=html.escape(u['hero_p']).replace('{shops}',shops)
     fill['prices_of']=html.escape(prices)
-    fill['all_lead']=html.escape(u['all_lead']).replace('{prices}',prices[0].lower()+prices[1:] if lang in('nl','en','fr') else prices)
+    fill['all_lead']=html.escape(u['all_lead']).replace('{prices}',prices[0].lower()+prices[1:] if lang in('nl','en','fr') and prices.startswith(u['prices_of'].split(' ')[0]) else prices)
     fill['sources']=html.escape(u['sources']).replace('{link}','<a href="https://github.com/supermarkt/checkjebon">checkjebon</a>').replace('{date}',date)
     fill['lang']=lang
     fill['root']='' if lang=='nl' else '../'

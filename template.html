@@ -944,7 +944,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <select id="pers2"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></span>
 <div id="dnop" hidden><h3>{{nop_h}}</h3><p id="dnopp"></p></div>
 <div id="dpwrap">
-<div class="meta">{{ppp}} · {{prices_of}}</div>
+<div class="meta">{{ppp}} · <span id="dpof"></span></div>
 <div class="big" id="dprice"></div>
 <div id="dtot" class="meta"></div>
 <p class="trend" id="dtrend" hidden></p>
@@ -1198,8 +1198,13 @@ function plan(dish,shop){
   return {L,steps,prem:sw.map(prem),kcal:L.reduce((a,l)=>a+l.kcal,0)};
 }
 const P={};for(const x of D.dinners){P[x.id]={};for(const k of SK)P[x.id][k]=plan(x,k)}
-/* uncertain price: guessed pack weight, last week's price, borrowed from another shop, or Lidl (second-hand source) */
-const shaky=(pr,shop)=>!!pr&&(shop==='lidl'||!!pr.est||!!pr.stale||/geschat/.test(pr.note||''));
+/* uncertain price: guessed pack weight, an old price, borrowed from another shop, or Lidl (second-hand source) */
+/* OLD = shops whose price source stands still, with the last date we know */
+const OLD=D.old_txt||{};
+const priceTxt=k=>OLD[k]?tr('pd_old1',{date:OLD[k]}):tr('prices_of',{date:D.date_txt});
+/* the same for several shops, one sentence per date */
+const priceMix=ks=>{const g={};for(const k of ks)(g[OLD[k]||'']||=[]).push(SH[k]);return Object.entries(g).sort((p,q)=>!!p[0]-!!q[0]).map(([o,a])=>tr(o?'pd_old':'pd_new',{shops:a.length>1?a.slice(0,-1).join(', ')+T.and+a[a.length-1]:a[0],date:o||D.date_txt})+'. ').join('')};
+const shaky=(pr,shop)=>!!pr&&(shop==='lidl'||!!OLD[shop]||!!pr.est||!!pr.stale||/geschat/.test(pr.note||''));
 const unsure=(x,shop,on)=>P[x.id][shop].L.some(l=>shaky((on&&on.has(l.id))||l.base?l.bio:l.reg,shop));
 const ap=(u,v)=>u?`<span class="approx" title="${T.approx_title}">≈</span>${v}`:v;
 /* the slider for the whole site, st.bio: 0 = cheapest, 10 = as organic as possible. Each position allows organic up to a certain extra per kilo,
@@ -1324,7 +1329,7 @@ const about=n=>{const f=Math.floor(n/100)*100;return f?f.toLocaleString(T.locale
 function nums(){
   const prod=new Set();for(const i of Object.values(D.ing))for(const k of SK)for(const t of ['r','b']){const p=i[k]&&i[k][t];if(p&&!p.est)prod.add(p.u||p.n)}
   const all=[...D.dinners,...D.meals],nb=all.filter(x=>bioBest(x).share>=0.9).length;
-  const items=[[all.length,T.nums_dinners,1],[SK.length,T.nums_shops],[prod.size,T.nums_products,1],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),T.nums_date]];
+  const items=[[all.length,T.nums_dinners,1],[SK.length,T.nums_shops],[prod.size,T.nums_products,1],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),Object.keys(OLD).length?tr('nums_date1',{shops:SK.filter(k=>!OLD[k]).map(k=>SHORT[k]).join(', ')}):T.nums_date]];
   const IC=['<path d="M4 13h16M6 13a6 6 0 0 0 12 0"/><path d="M12 4v5M9 6l3-2 3 2"/>','<path d="M4 8h16l-1.5 11h-13z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>','<path d="M4 7h16M4 12h16M4 17h10"/>','<path d="M12 21c-5-3-8-7-8-11a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 4-3 8-8 11z"/>','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'];
   document.getElementById('nums').innerHTML=items.map(([n,l,r])=>`<li><b>${typeof n==='number'?r?about(n):n.toLocaleString(T.locale):esc(n)}</b> ${esc(l)}</li>`).join('');
 }
@@ -1927,6 +1932,7 @@ function dish(){
   const bioOn=k>0,on=sidesFor(x).filter(z=>picked.has(z)),SL=sideL(x,on,st.shop,bioOn),add=sum(SL,l=>l.cost);
   const un=unsure(x,st.shop,s.on)||SL.some(l=>shaky(l.useB?l.bio:l.reg,st.shop));
   document.getElementById('dprice').innerHTML=ap(un,eur(s.cost+add))+(on.length?`<p class="incl">${tr('rp_incl',{x:eur(add)})}</p>`:'');
+  document.getElementById('dpof').textContent=priceTxt(st.shop);
   document.getElementById('dsure').textContent=un?T.guessed:T.sure;
   document.getElementById('dtot').textContent=tr('dtot',{total:eur((s.cost+add)*n),persons:per(st.pers),shop:SH[st.shop]});
   {const t=document.getElementById('dtrend'),pc=prevCost(x,st.shop,s.on);t.hidden=pc==null;if(pc!=null){const df=s.cost-pc,o={x:eur(Math.abs(df)),date:PV.txt};t.className='trend'+(df<=-0.005?' dn':df>=0.005?' up':'');t.textContent=df<=-0.005?tr('trend_down',o):df>=0.005?tr('trend_up',o):tr('trend_same',o)}}
@@ -2217,7 +2223,7 @@ ${B.items.length?`<div class="sm-opt"><label><input type="checkbox" id="sm-hide"
 ${rest.length?`<details class="sm-st"${smOpen?' open':''}><summary>${T.sm_stock_h} (${rest.length})</summary><p class="meta" style="margin:0 0 6px">${T.sm_stock_p}</p><div class="sm-chips">${rest.map(e=>`<button type="button" class="chip" data-need="${esc(e.id)}">+ ${esc(e.name)}</button>`).join('')}</div></details>`:''}
 <div id="sm-list" class="${sm.hide&&B.items.length?'sm-hide':''}">${list}</div>
 <div class="sm-opt">${'wakeLock' in navigator?`<label><input type="checkbox" id="sm-awake"${sm.awake?' checked':''}>${T.sm_awake}</label>`:''}${navigator.mediaDevices?`<label><input type="checkbox" id="sm-beep"${sm.beep?' checked':''}>${T.sc_beep}</label>`:''}</div>
-<p class="meta">${B.items.length?tr('sm_price',{date:new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'long'}).format(new Date(D.date))}):''} <span id="sm-off"></span></p>
+<p class="meta">${B.items.length?priceMix(SK.filter(k=>smL.some(e=>e.shop===k)))+T.sm_price:''} <span id="sm-off"></span></p>
 <div class="sm-bar" id="sm-bar"${smL.length||sm.own.length?'':' hidden'}><i></i><div><p aria-live="polite"><b></b><span class="meta"></span></p><button type="button" class="btn" id="sm-scan"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path class="rp" d="M3.2 12.3c3-.6 6.4-.5 9.4-.2 2.8.3 5.4.2 8.2-.4"/></svg>${T.sc_btn}</button><button type="button" class="btn o" id="sm-fin">${T.sm_fin}</button></div></div>`;
   smCount();smAwake(sm.awake);smOffline();
 }
