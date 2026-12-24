@@ -627,6 +627,24 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 .bl-msg{margin:10px 0 0;font-size:15px;line-height:1.4;min-height:2.8em}#bl-sh>.meta{margin:10px 0 4px}.bl-shops{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}.bl-shops .chip{white-space:nowrap;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 10px;font-size:15px}.bl-shops b{font-variant-numeric:tabular-nums}.bl-shops .lo{color:var(--leaf)}
 .bl-shops [data-sh=mix]{grid-column:1/-1}.tots .small[data-bl]{display:block;margin-top:10px}.bl-shops .chip>*{flex:none}.biob[hidden]{display:none}
 @media(max-width:600px){.bl{right:12px;left:12px;bottom:calc(12px + env(safe-area-inset-bottom))}.bl-pill{margin:0 auto}.bl-panel{width:100%}}
+/* hero motion: the tip card hints a swipe, flies off on X / tick, and can be dragged */
+.stack3::before,.stack3::after{transform-origin:50% 100%}
+.stack3::before{animation:stkA 7s ease-in-out infinite}.stack3::after{animation:stkB 7s ease-in-out infinite}
+@keyframes stkA{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(-6deg) translateX(-5px)}}
+@keyframes stkB{0%,100%{transform:rotate(3deg)}50%{transform:rotate(5deg) translateX(5px)}}
+.tipcard{transform-origin:50% 120%;transition:transform .38s cubic-bezier(.2,.8,.3,1),opacity .38s,box-shadow .2s;animation:tnudge 9s ease-in-out 2.5s infinite;touch-action:pan-y;user-select:none;-webkit-user-drag:none}
+.tipcard img{-webkit-user-drag:none;pointer-events:none}
+@keyframes tnudge{0%,78%,100%{transform:none}83%{transform:translateX(-16px) rotate(-3deg)}90%{transform:translateX(16px) rotate(3deg)}95%{transform:none}}
+.tipcard:hover{animation-play-state:paused;transform:translateY(-5px) rotate(-1deg);box-shadow:0 26px 48px rgba(60,40,10,.2)}
+.tipcard.drag{animation:none;transition:none}
+.tipcard.out-l,.tipcard.out-r{animation:none;opacity:0;pointer-events:none}
+.tipcard.out-l{transform:translateX(-130%) rotate(-20deg)}.tipcard.out-r{transform:translateX(130%) rotate(20deg)}
+.tipcard.tin{animation:tin .42s cubic-bezier(.2,.8,.3,1)}
+@keyframes tin{from{transform:translateY(18px) scale(.93);opacity:.3}}
+.round{transition:transform .15s,box-shadow .15s}.round:hover{transform:scale(1.08)}.round:active{transform:scale(.9)}
+.round.yes{animation:tpulse 2.6s ease-out 3s infinite}
+@keyframes tpulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--leaf) 45%,transparent)}70%,100%{box-shadow:0 0 0 16px color-mix(in srgb,var(--leaf) 0%,transparent)}}
+@media(prefers-reduced-motion:reduce){.stack3::before,.stack3::after,.tipcard,.round.yes{animation:none!important}.tipcard.out-l,.tipcard.out-r{transform:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1735,8 +1753,18 @@ wl.addEventListener('click',e=>{const r=e.target.closest('.wrow');if(r)tk(r)});
 wl.addEventListener('keydown',e=>{const r=e.target.closest('.wrow');if(r&&(e.key===' '||e.key==='Enter')){e.preventDefault();tk(r)}})}
 document.querySelector('#ingt tbody').addEventListener('click',e=>{if(e.target.closest('a'))return;const r=e.target.closest('tr');if(r)r.classList.toggle('tk')});
 for(const r of document.querySelectorAll('.ptabs,.quick,.seg2,#algs')){const f=()=>r.classList.toggle('end',r.scrollLeft+r.clientWidth>=r.scrollWidth-4);r.addEventListener('scroll',f,{passive:true});addEventListener('resize',f);setTimeout(f,300)}
-document.getElementById('tipno').addEventListener('click',()=>{tipI++;document.getElementById('tipmsg').textContent='';tip()});
-document.getElementById('tipyes').addEventListener('click',()=>{const id=document.getElementById('tipcard').dataset.id,x=id&&byId(id);if(!x||!weekAdd(id))return;document.getElementById('tipmsg').textContent=tr('tip_added',{name:x.name});tipI++;tip();week()});
+const tipEl=document.getElementById('tipcard'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+function tipGo(dir,then){tipEl.style.transform='';if(calm.matches){then();tip();return}tipEl.classList.remove('tin','drag');tipEl.classList.add(dir<0?'out-l':'out-r');
+  setTimeout(()=>{then();tip();tipEl.classList.remove('out-l','out-r');void tipEl.offsetWidth;tipEl.classList.add('tin')},300)}
+function tipNo(){tipGo(-1,()=>{tipI++;document.getElementById('tipmsg').textContent=''})}
+function tipYes(){const id=tipEl.dataset.id,x=id&&byId(id);if(!x||!weekAdd(id)){tipEl.style.transform='';return}tipGo(1,()=>{document.getElementById('tipmsg').textContent=tr('tip_added',{name:x.name});tipI++;week()})}
+document.getElementById('tipno').addEventListener('click',tipNo);
+document.getElementById('tipyes').addEventListener('click',tipYes);
+{let x0=null,dx=0,moved=false;
+tipEl.addEventListener('pointerdown',e=>{if(e.button)return;x0=e.clientX;dx=0;moved=false});
+addEventListener('pointermove',e=>{if(x0==null)return;dx=e.clientX-x0;if(!moved&&Math.abs(dx)>8){moved=true;tipEl.classList.add('drag')}if(moved)tipEl.style.transform=`translateX(${dx}px) rotate(${dx/18}deg)`});
+addEventListener('pointerup',()=>{if(x0==null)return;x0=null;if(!moved)return;tipEl.classList.remove('drag');if(dx<-90)tipNo();else if(dx>90)tipYes();else tipEl.style.transform=''});
+tipEl.addEventListener('click',e=>{if(moved){e.preventDefault();moved=false}},true)}
 document.getElementById('wauto').addEventListener('click',autoWeek);
 document.getElementById('wshop').addEventListener('change',e=>{st.wshop=e.target.value;save();week()});
 document.getElementById('wclear').addEventListener('click',()=>{st.dy.days=[...Array(7)].map(dyBlank);save();week();drops()});
