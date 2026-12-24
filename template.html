@@ -362,7 +362,7 @@ h1{font-size:34px}
 --tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.5c2 1.6 3.4 3.4 4.6 6 2.4-5.6 5.6-10 11-14.5' fill='none' stroke='%232F5D3A' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");--tick-l:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.5c2 1.6 3.4 3.4 4.6 6 2.4-5.6 5.6-10 11-14.5' fill='none' stroke='%232F5D3A' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 :root[data-theme=dark]{--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.5c2 1.6 3.4 3.4 4.6 6 2.4-5.6 5.6-10 11-14.5' fill='none' stroke='%238fd0a0' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.5c2 1.6 3.4 3.4 4.6 6 2.4-5.6 5.6-10 11-14.5' fill='none' stroke='%238fd0a0' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}}
 body{background:var(--bg) var(--grain)}
-:root[data-theme=dark] body{background-image:none}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body{background-image:none}}
+:root[data-theme=dark] :is(body,.sm-own){background-image:none}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) :is(body,.sm-own){background-image:none}}
 h1,h2,.logo{font-family:Hand,"Segoe Print",cursive;font-weight:700;letter-spacing:0}
 h1{font-size:clamp(40px,4.4vw,58px);line-height:1.05}
 h2{font-size:clamp(32px,3vw,42px)}
@@ -655,7 +655,7 @@ body.v-shop>header,body.v-shop>footer,body.v-shop .bl,body.v-shop .ck{display:no
 .sm-i[aria-checked=true]>b{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;font-weight:400;color:var(--soft)}.sm-i[aria-checked=true] em{color:inherit}.sm-i[aria-checked=true]>span{color:var(--soft)}.sm-i[aria-checked=true]>small{display:none}
 .sm-hide .sm-ul li.got{display:none}.sm-hide .sm-grp.got{display:none}
 .sm-x{flex:none;width:52px;border:0;background:none;color:var(--soft);font-size:17px;border-radius:0}
-.sm-own{display:flex;gap:8px;margin:10px 0 6px}.sm-own .inp{flex:1;min-height:52px;font-size:17px}
+.sm-own{position:sticky;top:0;z-index:2;display:flex;gap:8px;margin:6px calc(-1*max(5vw,16px)) 0;padding:calc(8px + env(safe-area-inset-top)) max(5vw,16px) 8px;background:var(--bg) var(--grain)}.sm-own .inp{min-width:0}#sm-mine .sm-ai{margin-top:12px}#sm-mine .meta{margin:6px 0 0}.sm-own .inp{flex:1;min-height:52px;font-size:17px}
 .sm-st{margin:28px 0 0}.sm-st summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:8px}.sm-st summary::before{content:"+";font-size:22px;color:var(--leaf)}.sm-st[open] summary::before{content:"−"}
 .sm-bar{position:fixed;left:0;right:0;bottom:0;z-index:4;background:var(--card);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(0,0,0,.12);padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom))}
 .sm-bar>div{max-width:720px;margin:0 auto;display:flex;align-items:center;gap:14px}.sm-bar p{margin:0;flex:1;line-height:1.35}.sm-bar p b{display:block}.sm-bar .btn{min-height:50px;padding:0 16px;font-size:16px;flex:none}
@@ -2081,7 +2081,7 @@ const AIS=Object.keys(D.aisle),AIOF=Object.fromEntries(AIS.flatMap(a=>D.aisle[a]
 const aisleOf=e=>/diepvries|vriesvers|bevroren/i.test(e.pr.n)?'frozen':AIOF[e.id];
 const smPlan=()=>st.dy.days.map((d,i)=>i).filter(i=>isPlan(st.dy.days[i])),smDays=()=>{const a=smPlan(),b=sm.days?a.filter(i=>sm.days.includes(i)):a;return b.length?b:a};
 const smMeals=()=>smDays().flatMap(i=>dyList(st.dy.days[i]));
-let smL=[],smOpen=false;
+let smL=[],smOpen=false,smAdded='';
 /* a swap keeps the line (and its ticks), only what is bought changes; no swap when this shop has no price for it */
 const altPr=(id,shop,b)=>{const p=D.ing[id]&&D.ing[id][shop]&&D.ing[id][shop][b?'b':'r'];return p&&p.g&&!p.est?p:null};
 const smAlt=e=>{const a=sm.alt[e.key],pr=a&&!(halOn&&NOHAL.has(a.id))&&altPr(a.id,e.shop,a.b);if(!pr)return e;const n=packs(e.g,pr);return {...e,id:a.id,name:D.ing[a.id].name,pr,bio:!!a.b,packs:n,cost:n*pr.p,was:e}};
@@ -2118,13 +2118,13 @@ function shopView(){
   el.innerHTML=`<div class="sm-top"><a class="back" href="#${sm.src==='dish'?esc(sm.dish.id):'week'}">← ${sm.src==='dish'?esc(sm.dish.name):T.sm_week}</a><span class="meta">${per(st.pers)}</span></div>
 <h1 tabindex="-1">${T.sm_h}</h1><p class="lead">${B.items.length?T.sm_p+' '+T.al_hint:T.sm_empty}</p>
 ${B.items.length?'':`<p><a class="btn" href="#week">${T.sm_towk}</a></p>`}
+<form class="sm-own" id="sm-form"><input class="inp" id="sm-own" maxlength="200" autocomplete="off" enterkeyhint="done" aria-label="${T.sm_own_l}" placeholder="${esc(smAdded?tr('sm_added',{name:smAdded}):T.sm_own_l)}"><button class="btn" type="submit">${T.sm_add}</button></form>
+<div id="sm-mine" class="${sm.hide&&B.items.length?'sm-hide':''}">${sm.own.length?grp(T.sm_own_h,sm.own.map((o,i)=>`<li class="${o.ok?'got':''}"><button type="button" class="sm-i" role="checkbox" aria-checked="${!!o.ok}" data-o="${i}"><b>${esc(o.n)}</b></button><button type="button" class="sm-x" data-x="${i}" aria-label="${T.remove}: ${esc(o.n)}">✕</button></li>`).join(''))+`<p class="meta">${T.sm_own_p}</p>`:''}</div>
 ${B.shops?`<div class="sm-set" role="group" aria-label="${T.sm_where}"><b>${T.sm_where}</b><div class="sm-chips">${[...SK,'mix'].map(k=>`<button type="button" class="chip" data-shop="${k}" aria-pressed="${k===B.s}">${k==='mix'?T.bl_mix+(nm>1?` <small>${tr('sm_nshops',{n:nm})}</small>`:''):SHORT[k]} <b${B.shops[k].tot<=lo+.004?' style="color:var(--leaf)"':''}>${eur(B.shops[k].tot)}</b></button>`).join('')}</div></div>`:''}
 ${B.shops&&plan.length>1?`<div class="sm-set" role="group" aria-label="${T.sm_days}"><b>${T.sm_days}</b><div class="sm-chips">${plan.map(i=>`<button type="button" class="chip" data-day="${i}" aria-pressed="${on.includes(i)}" aria-label="${days[i]}">${T.days2.split('|')[i]}</button>`).join('')}</div></div>`:''}
 ${B.items.length?`<div class="sm-opt"><label><input type="checkbox" id="sm-hide"${sm.hide?' checked':''}>${T.sm_hide}</label></div>`:''}
 ${rest.length?`<details class="sm-st"${smOpen?' open':''}><summary>${T.sm_stock_h} (${rest.length})</summary><p class="meta" style="margin:0 0 6px">${T.sm_stock_p}</p><div class="sm-chips">${rest.map(e=>`<button type="button" class="chip" data-need="${esc(e.id)}">+ ${esc(e.name)}</button>`).join('')}</div></details>`:''}
-<div id="sm-list" class="${sm.hide&&B.items.length?'sm-hide':''}">${list}
-${sm.own.length?grp(T.sm_own_h,sm.own.map((o,i)=>`<li class="${o.ok?'got':''}"><button type="button" class="sm-i" role="checkbox" aria-checked="${!!o.ok}" data-o="${i}"><b>${esc(o.n)}</b></button><button type="button" class="sm-x" data-x="${i}" aria-label="${T.remove}: ${esc(o.n)}">✕</button></li>`).join('')):''}</div>
-<form class="sm-set" id="sm-form"><b><label for="sm-own">${T.sm_own_l}</label></b><div class="sm-own"><input class="inp" id="sm-own" maxlength="60" autocomplete="off" enterkeyhint="done" placeholder="${T.sm_own_ph}"><button class="btn o" type="submit">${T.sm_add}</button></div><p class="meta" style="margin:0">${T.sm_own_p}</p></form>
+<div id="sm-list" class="${sm.hide&&B.items.length?'sm-hide':''}">${list}</div>
 <div class="sm-opt">${'wakeLock' in navigator?`<label><input type="checkbox" id="sm-awake"${sm.awake?' checked':''}>${T.sm_awake}</label>`:''}${navigator.mediaDevices?`<label><input type="checkbox" id="sm-beep"${sm.beep?' checked':''}>${T.sc_beep}</label>`:''}</div>
 <p class="meta">${B.items.length?tr('sm_price',{date:new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'long'}).format(new Date(D.date))}):''} <span id="sm-off"></span></p>
 <div class="sm-bar" id="sm-bar"${smL.length||sm.own.length?'':' hidden'}><i></i><div><p aria-live="polite"><b></b><span class="meta"></span></p><button type="button" class="btn" id="sm-scan"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path class="rp" d="M3.2 12.3c3-.6 6.4-.5 9.4-.2 2.8.3 5.4.2 8.2-.4"/></svg>${T.sc_btn}</button><button type="button" class="btn o" id="sm-fin">${T.sm_fin}</button></div></div>`;
@@ -2136,7 +2136,7 @@ function smCount(){
   bar.querySelector('i').style.setProperty('--w',(b?a/b*100:0)+'%');bar.querySelector('p b').textContent=all?T.sm_all:tr('sm_bar',{a,b});
   bar.querySelector('p span').innerHTML=smL.length?tr('sm_money',{x:eur(smL.filter(smGot).reduce((q,e)=>q+e.cost,0)),y:ap(smL.some(e=>shaky(e.pr,e.shop)),eur(smL.reduce((q,e)=>q+e.cost,0)))}):'';
   document.getElementById('sm-fin').classList.toggle('o',!all);document.getElementById('sm-scan').hidden=all;
-  for(const g of document.querySelectorAll('#sm-list [data-grp]')){const r=[...g.querySelectorAll('.sm-i')],k=r.filter(x=>x.getAttribute('aria-checked')==='true').length;g.classList.toggle('got',k===r.length);const c=g.querySelector(':scope>.sm-ai span');if(c)c.textContent=k===r.length?'✓':k+'/'+r.length}
+  for(const g of document.querySelectorAll('#sm [data-grp]')){const r=[...g.querySelectorAll('.sm-i')],k=r.filter(x=>x.getAttribute('aria-checked')==='true').length;g.classList.toggle('got',k===r.length);const c=g.querySelector(':scope>.sm-ai span');if(c)c.textContent=k===r.length?'✓':k+'/'+r.length}
 }
 function smDone(){
   const M=sm.src==='dish'?[byId(sm.dish.id)].filter(Boolean):[...new Map(smMeals().filter(m=>m.t!=='s').map(m=>[m.base,byId(m.base)])).values()].sort((a,b)=>(a.t?1:0)-(b.t?1:0));
@@ -2165,9 +2165,14 @@ root.addEventListener('click',e=>{
   else if(b.id==='sm-back'){sm.done=false;smSave();top()}
   else if(b.id==='sm-new'){smNew();sm.src='week';sm.dish=null;sm.days=null;smSave();top()}
 });
-root.addEventListener('change',e=>{if(e.target.id==='sm-hide'){sm.hide=e.target.checked;document.getElementById('sm-list').classList.toggle('sm-hide',sm.hide)}else if(e.target.id==='sm-beep')sm.beep=e.target.checked;else if(e.target.id==='sm-awake'){sm.awake=e.target.checked;smAwake(sm.awake)}else return;smSave()});
+root.addEventListener('change',e=>{if(e.target.id==='sm-hide'){sm.hide=e.target.checked;for(const i of ['sm-list','sm-mine'])document.getElementById(i).classList.toggle('sm-hide',sm.hide)}else if(e.target.id==='sm-beep')sm.beep=e.target.checked;else if(e.target.id==='sm-awake'){sm.awake=e.target.checked;smAwake(sm.awake)}else return;smSave()});
 root.addEventListener('toggle',e=>{if(e.target.matches('.sm-st'))smOpen=e.target.open},true);
-root.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('sm-own').value.trim().slice(0,60);if(!n||sm.own.length>=50)return;sm.own.push({n,ok:false});smSave();again('#sm-own')})}
+root.addEventListener('submit',e=>{e.preventDefault();
+  /* "coffee, bin bags" is two things, "1,5 l melk" is one; the newest is on top, and the list below stays where it was on the screen */
+  const N=document.getElementById('sm-own').value.split(/,(?!\d)/).map(x=>x.trim().slice(0,60)).filter((x,i,a)=>x&&a.indexOf(x)===i);if(!N.length)return;
+  for(const n of [...N].reverse()){const o=sm.own.find(x=>x.n.toLowerCase()===n.toLowerCase());if(o)o.ok=false;else if(sm.own.length<50)sm.own.unshift({n,ok:false})}
+  const L=()=>document.getElementById('sm-list').getBoundingClientRect().top,was=L(),far=document.getElementById('sm-mine').getBoundingClientRect().bottom<60;
+  smAdded=N.join(', ');smSave();again('#sm-own');smAdded='';if(far)scrollBy(0,L()-was)})}
 /* ---------- barcode scanner: a scan puts one pack in the trolley ----------
    The picture is read on the phone itself (site/vendor/zxing-reader). A code that is new here is looked up at Open Food Facts for its name,
    the person confirms once which line it is, and this phone remembers it ('foodie-ean': code -> ingredient id, or '+name' for an own item). */
