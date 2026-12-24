@@ -643,6 +643,14 @@ body.v-shop>header,body.v-shop>footer,body.v-shop .bl{display:none}
 .sm-bar>div{max-width:720px;margin:0 auto;display:flex;align-items:center;gap:14px}.sm-bar p{margin:0;flex:1;line-height:1.35}.sm-bar p b{display:block}.sm-bar .btn{min-height:50px;padding:0 16px;font-size:16px;flex:none}
 .sm-bar i{display:block;max-width:720px;margin:0 auto 9px;height:7px;border-radius:9px;background:var(--line);overflow:hidden}.sm-bar i::before{content:"";display:block;height:100%;width:var(--w);background:var(--leaf);transition:width .2s}
 .sm-cook{list-style:none;margin:18px 0;padding:0;display:grid;gap:10px}.sm-cook a{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:4px;text-decoration:none;padding:10px;min-height:84px}.sm-cook .im{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none;overflow:hidden}.sm-cook b{display:block;font-size:18px;line-height:1.3}
+/* barcode scanner over the list */
+#scan{width:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;background:#111;color:#fff}#scan[open]{display:flex;flex-direction:column}
+.sc-cam{position:relative;flex:1;min-height:0;overflow:hidden}.sc-cam video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sc-cam::after{content:"";position:absolute;left:50%;top:50%;width:min(80%,420px);height:150px;transform:translate(-50%,-50%);border:3px solid #fff;border-radius:14px;box-shadow:0 0 0 2000px rgba(0,0,0,.35);transition:border-color .15s}.sc-cam.hit::after{border-color:#8fd0a0}.sc-cam.off::after{display:none}
+#sc-x{position:absolute;right:14px;top:calc(12px + env(safe-area-inset-top));z-index:1;min-height:48px;padding:0 18px;border:0;border-radius:6px;background:rgba(0,0,0,.6);color:#fff;font-size:17px;font-weight:700}
+.sc-pan{flex:none;max-height:62dvh;overflow:auto;background:var(--card);color:var(--ink);padding:16px max(5vw,16px) calc(16px + env(safe-area-inset-bottom))}.sc-pan>*{max-width:720px;margin-left:auto;margin-right:auto}
+.sc-pan p{margin-top:0;margin-bottom:10px}.sc-pan .big{font:700 20px/1.35 Atkinson,system-ui,sans-serif;letter-spacing:0}.sc-pan .meta{font-size:14px}.sc-b{display:grid;gap:8px;margin-bottom:10px}.sc-b .btn{min-height:52px;padding:6px 16px;width:100%}.sc-b .inp{width:100%;min-height:52px;font-size:17px}
+.sm-bar .btn[hidden]{display:none}.sm-bar .btn svg{margin-right:7px;flex:none}@media(max-width:600px){.sm-bar .btn{padding:0 13px}.sm-bar>div{gap:8px}}
 /* floating slider for every price on the site */
 .bl{display:none;position:fixed;z-index:4;right:max(20px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}
 body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer,body.v-day footer,body.v-diets footer{padding-bottom:96px}
@@ -910,6 +918,8 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <dialog id="dy-dlg" aria-labelledby="dy-dt"><div class="dy-dh"><h2 id="dy-dt"></h2><button type="button" id="dy-close">{{dy_close}}</button></div><div id="dy-opts"></div></dialog>
 
 <main id="shopv"><div class="wrap" id="sm"></div></main>
+
+<dialog id="scan" aria-label="{{sc_btn}}"><div class="sc-cam off" id="sc-cam"><video id="sc-v" playsinline muted></video><button type="button" id="sc-x">{{sc_close}}</button></div><div class="sc-pan"><div id="sc-out" aria-live="polite"></div><p class="meta">{{sc_src}} <a href="https://world.openfoodfacts.org" rel="noopener" style="color:inherit">Open Food Facts</a>. <a href="#privacy" style="color:inherit">{{privacy}}</a></p></div></dialog>
 
 <main id="priv" class="band"><div class="wrap prose">
 <a class="back" href="#gerechten">{{back}}</a>
@@ -1860,7 +1870,7 @@ ${sm.own.length?grp(T.sm_own_h,sm.own.map((o,i)=>`<li class="${o.ok?'got':''}"><
 <form class="sm-set" id="sm-form"><b><label for="sm-own">${T.sm_own_l}</label></b><div class="sm-own"><input class="inp" id="sm-own" maxlength="60" autocomplete="off" enterkeyhint="done" placeholder="${T.sm_own_ph}"><button class="btn o" type="submit">${T.sm_add}</button></div><p class="meta" style="margin:0">${T.sm_own_p}</p></form>
 <div class="sm-opt">${'wakeLock' in navigator?`<label><input type="checkbox" id="sm-awake"${sm.awake?' checked':''}>${T.sm_awake}</label>`:''}</div>
 <p class="meta">${B.items.length?tr('sm_price',{date:new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'long'}).format(new Date(D.date))}):''} <span id="sm-off"></span></p>
-<div class="sm-bar" id="sm-bar"${smL.length||sm.own.length?'':' hidden'}><i></i><div><p aria-live="polite"><b></b><span class="meta"></span></p><button type="button" class="btn" id="sm-fin">${T.sm_fin}</button></div></div>`;
+<div class="sm-bar" id="sm-bar"${smL.length||sm.own.length?'':' hidden'}><i></i><div><p aria-live="polite"><b></b><span class="meta"></span></p><button type="button" class="btn" id="sm-scan"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7V4h4M17 4h4v3M21 17v3h-4M7 20H3v-3M7 8v8M10.5 8v8M13.5 8v8M17 8v8"/></svg>${T.sc_btn}</button><button type="button" class="btn o" id="sm-fin">${T.sm_fin}</button></div></div>`;
   smCount();smAwake(sm.awake);smOffline();
 }
 /* only the counters change on a tick, so the list never jumps under a thumb */
@@ -1868,7 +1878,7 @@ function smCount(){
   const a=smL.filter(smGot).length+sm.own.filter(o=>o.ok).length,b=smL.length+sm.own.length,bar=document.getElementById('sm-bar'),all=b>0&&a===b;
   bar.querySelector('i').style.setProperty('--w',(b?a/b*100:0)+'%');bar.querySelector('p b').textContent=all?T.sm_all:tr('sm_bar',{a,b});
   bar.querySelector('p span').innerHTML=smL.length?tr('sm_money',{x:eur(smL.filter(smGot).reduce((q,e)=>q+e.cost,0)),y:ap(smL.some(e=>shaky(e.pr,e.shop)),eur(smL.reduce((q,e)=>q+e.cost,0)))}):'';
-  document.getElementById('sm-fin').classList.toggle('o',!all);
+  document.getElementById('sm-fin').classList.toggle('o',!all);document.getElementById('sm-scan').hidden=all;
   for(const g of document.querySelectorAll('#sm-list [data-grp]')){const r=[...g.querySelectorAll('.sm-i')],k=r.filter(x=>x.getAttribute('aria-checked')==='true').length;g.classList.toggle('got',k===r.length);const c=g.querySelector(':scope>.sm-ai span');if(c)c.textContent=k+'/'+r.length}
 }
 function smDone(){
@@ -1891,12 +1901,92 @@ root.addEventListener('click',e=>{
   else if(d.need){smOpen=true;st.need=[...st.need,d.need];save();again('.sm-st summary')}
   /* basics that were bought are in the cupboard again */
   else if(b.id==='sm-fin'){st.need=st.need.filter(i=>!smL.some(x=>x.stock&&x.id===i&&smGot(x)));save();sm.done=true;smSave();top()}
+  else if(b.id==='sm-scan')scOpen();
   else if(b.id==='sm-back'){sm.done=false;smSave();top()}
   else if(b.id==='sm-new'){smNew();sm.src='week';sm.dish=null;sm.days=null;smSave();top()}
 });
 root.addEventListener('change',e=>{if(e.target.id==='sm-hide'){sm.hide=e.target.checked;document.getElementById('sm-list').classList.toggle('sm-hide',sm.hide)}else if(e.target.id==='sm-awake'){sm.awake=e.target.checked;smAwake(sm.awake)}else return;smSave()});
 root.addEventListener('toggle',e=>{if(e.target.matches('.sm-st'))smOpen=e.target.open},true);
 root.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('sm-own').value.trim().slice(0,60);if(!n||sm.own.length>=50)return;sm.own.push({n,ok:false});smSave();again('#sm-own')})}
+/* ---------- barcode scanner: a scan puts one pack in the trolley ----------
+   The picture is read on the phone itself (site/vendor/zxing-reader). A code that is new here is looked up at Open Food Facts for its name,
+   the person confirms once which line it is, and this phone remembers it ('foodie-ean': code -> ingredient id, or '+name' for an own item). */
+const ZX=['js','wasm'].map(x=>new URL('{{root}}vendor/zxing-reader-3.1.9.'+x,location.href).href);
+let EAN={},scOn=0,scCam=null,scAsk=false,scLast='',scUndo=null;
+try{const s=JSON.parse(localStorage.getItem('foodie-ean')||'{}');if(s&&typeof s==='object')EAN=s}catch(e){}
+const eanSave=()=>{try{localStorage.setItem('foodie-ean',JSON.stringify(EAN))}catch(e){}};
+/* codes that start with 2 are made in the shop (weighed cheese, meat): the last digits hold weight or price, so they do not count */
+const eanInt=c=>c.length===13&&c[0]==='2',eanKey=c=>eanInt(c)?c.slice(0,7):c;
+const eanOk=c=>/^(\d{8}|\d{12,13})$/.test(c)&&[...c].reverse().reduce((a,d,i)=>a+d*(i%2?3:1),0)%10===0;
+const scWords=s=>[...new Set(String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z]+/).filter(w=>w.length>2&&!/^(albert|heijn|jumbo|lidl|aldi|biologische?|bio|organic|naturel|verse?|van|het|met|een|voor|stuks?|gram|terra)$/.test(w)).map(w=>w.length>4?w.replace(/(tjes|jes|en|s|e)$/,''):w))];
+const scHit=(a,b)=>a===b||Math.min(a.length,b.length)>3&&(a.includes(b)||b.includes(a));
+/* how well a product name fits a line: part of the words of the ingredient or of our product that are in it */
+function scFit(e,W){const f=s=>{const r=scWords(s);return r.length?r.filter(a=>W.some(b=>scHit(a,b))).length/r.length:0};return Math.max(f(e.id),f(e.pr.n))-.04*W.filter(b=>![...scWords(e.id),...scWords(e.pr.n)].some(a=>scHit(a,b))).length}
+const scTodo=()=>smL.filter(e=>!smGot(e)),scOut=h=>{document.getElementById('sc-out').innerHTML=h};
+const scReady=(m='')=>{if(!scCam)return scType(m);scAsk=false;scOut(m||`<p class="big">${T.sc_aim}</p>`)};
+function scTake(code,to){
+  const own=to[0]==='+',nm=own?to.slice(1):D.ing[to]?D.ing[to].name:'',ls=own?[]:smL.filter(e=>e.id===to),e=ls.find(x=>!smGot(x))||ls[0],o=own&&sm.own.find(x=>x.n===nm);
+  if(!e&&!o)return scNot(code,nm);
+  EAN[eanKey(code)]=to;eanSave();
+  if(o){const was=!!o.ok;o.ok=true;scUndo=()=>{o.ok=was}}
+  else{const was=sm.got[e.key]||0;if(was>=e.packs){scUndo=null;smSave();return scReady(`<p class="big">${esc(tr('sc_have',{name:nm}))}</p>`)}sm.got[e.key]=was+1;scUndo=()=>{if(was)sm.got[e.key]=was;else delete sm.got[e.key]}}
+  smSave();shopView();if(navigator.vibrate)navigator.vibrate(60);
+  const n=e?sm.got[e.key]:1,all=!scTodo().length&&sm.own.every(x=>x.ok);
+  scReady(`<p class="big">✓ ${esc(nm)}${e&&e.packs>1?` <span class="meta">${tr('sc_of',{a:n,b:e.packs})}</span>`:''}</p><p>${all?T.sm_all:T.sc_next}</p><div class="sc-b">${e&&n<e.packs?`<button type="button" class="btn" data-all="${esc(e.key)}">${tr('sc_all',{n:e.packs})}</button>`:''}<button type="button" class="btn o" data-wrong="${code}">${T.sc_wrong}</button></div>`);
+}
+const scSel=code=>{const a=scTodo().sort((p,q)=>p.name.localeCompare(q.name,T.locale)),o=sm.own.filter(x=>!x.ok);return a.length||o.length?`<select class="inp" data-pick="${code}" aria-label="${T.sc_pick}"><option value="">${T.sc_pick}</option>${[...new Map(a.map(e=>[e.id,e.name]))].map(([i,n])=>`<option value="${esc(i)}">${esc(n)}</option>`).join('')}${o.map(x=>`<option value="${esc('+'+x.n)}">${esc(x.n)}</option>`).join('')}</select>`:''};
+const scNo=(code,name)=>`<button type="button" class="btn o" data-extra="${esc(name)}" data-code="${code}">${T.sc_extra}</button><button type="button" class="btn o" data-skip>${T.sc_skip}</button>`;
+function scNot(code,name){scAsk=true;scOut(`<p class="big">${esc(tr('sc_not',{name}))}</p><div class="sc-b">${scNo(code,name)}${scSel(code)}</div>`)}
+async function scCode(code){
+  if(scAsk)return;scAsk=true;const run=scOn,k=EAN[eanKey(code)],cam=document.getElementById('sc-cam');cam.classList.add('hit');setTimeout(()=>cam.classList.remove('hit'),500);
+  if(k&&(k[0]==='+'||D.ing[k]))return scTake(code,k);
+  scOut(`<p class="big">${T.sc_look}</p>`);let name='',words=[];
+  if(!eanInt(code))try{const c=new AbortController(),t=setTimeout(()=>c.abort(),5000);
+    const r=await fetch(`https://world.openfoodfacts.org/api/v3/product/${code}?fields=product_name,product_name_nl,generic_name,generic_name_nl,brands`,{signal:c.signal,credentials:'omit',referrerPolicy:'no-referrer'});
+    const p=r.ok&&((await r.json()).product);clearTimeout(t);
+    if(p){name=String(p.product_name_nl||p.product_name||p.generic_name_nl||p.generic_name||'').slice(0,60);words=scWords([p.product_name_nl,p.product_name,p.generic_name_nl,p.generic_name].join(' '))}}catch(e){}
+  if(run!==scOn)return;
+  const best=words.length?[...new Map(scTodo().map(e=>[e,scFit(e,words)]).filter(z=>z[1]>=.45).sort((a,b)=>b[1]-a[1]).map(([e])=>[e.id,e])).values()].slice(0,3):[];
+  scOut(`<p class="big">${name?esc(tr(best.length?'sc_which':'sc_not',{name})):T.sc_unknown}</p>${name?'':`<p>${T.sc_unknown_p}</p>`}<div class="sc-b">${best.map((e,i)=>`<button type="button" class="btn${i?' o':''}" data-is="${esc(e.id)}" data-code="${code}">${esc(e.name)}</button>`).join('')}${scSel(code)}${name?scNo(code,name):`<button type="button" class="btn o" data-skip>${T.sc_skip}</button>`}</div>`);
+}
+let zxLoad=null;
+const scLib=()=>zxLoad=zxLoad||new Promise((ok,no)=>{const s=document.createElement('script');s.src=ZX[0];s.onload=()=>{ZXingWASM.prepareZXingModule({overrides:{locateFile:p=>p.endsWith('.wasm')?ZX[1]:p}});ok()};s.onerror=()=>{s.remove();zxLoad=null;no(new Error('scanner'))};document.head.append(s)});
+/* no camera: the digits under the bars do the same */
+const scType=(m='')=>{scAsk=false;scOut(`${m||`<p class="big">${T.sc_nocam}</p>`}<form id="sc-form" class="sc-b"><input class="inp" id="sc-in" inputmode="numeric" autocomplete="off" maxlength="16" aria-label="${T.sc_digits}" placeholder="${T.sc_digits}"><button class="btn" type="submit">${T.sc_find}</button></form>`)};
+async function scOpen(){
+  const dlg=document.getElementById('scan'),v=document.getElementById('sc-v'),run=++scOn;scLast='';dlg.showModal();scOut(`<p class="big">${T.sc_wait}</p>`);scAsk=true;
+  let cam=null;
+  try{cam=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:1280},height:{ideal:720}}});
+    if(run!==scOn){cam.getTracks().forEach(t=>t.stop());return}
+    scCam=cam;v.srcObject=cam;await v.play();document.getElementById('sc-cam').classList.remove('off');await scLib()}
+  catch(e){if(run===scOn){scStop();scType()}return}
+  if(run!==scOn)return;scReady();
+  /* only the middle of the picture is read: faster, and not the code of the product next to it */
+  const c=document.createElement('canvas'),x=c.getContext('2d',{willReadFrequently:true});let prev='',seen=0;
+  while(run===scOn){
+    if(!scAsk&&v.videoWidth){const w=v.videoWidth*.9,h=v.videoHeight*.6,k=Math.min(1,1100/w);c.width=w*k;c.height=h*k;x.drawImage(v,(v.videoWidth-w)/2,(v.videoHeight-h)/2,w,h,0,0,c.width,c.height);
+      let r=[];try{r=await ZXingWASM.readBarcodes(x.getImageData(0,0,c.width,c.height),{formats:['EAN13','EAN8','UPCA'],tryHarder:true,maxNumberOfSymbols:1})}catch(e){if(run===scOn){scStop();scType()}return}
+      const t=r[0]&&r[0].isValid!==false?r[0].text:'';
+      if(t&&eanOk(t)){seen=Date.now();if(t===prev&&t!==scLast&&run===scOn){scLast=t;scCode(t.length===12?'0'+t:t)}prev=t} /* twice the same = sure */
+      else if(Date.now()-seen>1200)scLast=prev=''} /* the same product counts again once it has been out of view */
+    await new Promise(q=>setTimeout(q,120));
+  }
+}
+function scStop(){if(scCam)scCam.getTracks().forEach(t=>t.stop());scCam=null;document.getElementById('sc-v').srcObject=null;document.getElementById('sc-cam').classList.add('off')}
+function scClose(){scOn++;scStop();const d=document.getElementById('scan');if(d.open)d.close()}
+{const d=document.getElementById('scan');
+d.addEventListener('close',()=>{scOn++;scStop()});document.getElementById('sc-x').addEventListener('click',scClose);
+addEventListener('hashchange',scClose);document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&d.open&&scCam)scClose()});
+const next=()=>scReady();
+d.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.dataset;
+  if(q.is)scTake(q.code,q.is);
+  else if('skip' in q)next();
+  else if(q.extra!=null){if(sm.own.length<50&&!sm.own.some(o=>o.n===q.extra))sm.own.push({n:q.extra,ok:false});scTake(q.code,'+'+q.extra)}
+  else if(q.all){const x=smL.find(z=>z.key===q.all);if(x){sm.got[x.key]=x.packs;smSave();shopView();scReady(`<p class="big">✓ ${esc(x.name)} <span class="meta">${tr('sc_of',{a:x.packs,b:x.packs})}</span></p><p>${T.sc_next}</p>`)}}
+  else if(q.wrong){if(scUndo)scUndo();scUndo=null;delete EAN[eanKey(q.wrong)];eanSave();smSave();shopView();scAsk=true;scOut(`<p class="big">${T.sc_what}</p><div class="sc-b">${scSel(q.wrong)}<button type="button" class="btn o" data-skip>${T.sc_skip}</button></div>`)}
+});
+d.addEventListener('change',e=>{if(e.target.dataset.pick&&e.target.value)scTake(e.target.dataset.pick,e.target.value)});
+d.addEventListener('submit',e=>{e.preventDefault();const c=document.getElementById('sc-in').value.replace(/\D/g,'');if(eanOk(c))scCode(c.length===12?'0'+c:c);else{const i=document.getElementById('sc-in');i.value='';i.placeholder=T.sc_bad}})}
 /* the buttons that lead here say which list it is */
 document.addEventListener('click',e=>{const a=e.target.closest('[data-sm]');if(!a)return;const k=a.dataset.sm;
   if(k==='dish'){if(!dishB)return e.preventDefault();const same=sm.src==='dish'&&sm.dish.id===cur.id;smUse('dish');if(!same)smNew();
@@ -1913,6 +2003,7 @@ async function smOffline(){
   try{await navigator.serviceWorker.register('{{root}}sw.js');await navigator.serviceWorker.ready;const c=await caches.open('foodie-1');
     if(!await c.match(location.pathname))await c.add(location.pathname);
     await Promise.all(['atkinson-400','atkinson-700','fraunces','caveat-700'].map(async f=>{const u='{{root}}fonts/'+f+'.woff2';if(!await c.match(u))await c.add(u)}));
+    if(navigator.maxTouchPoints&&navigator.mediaDevices)for(const u of ZX)if(!await c.match(u))await c.add(u);
     const n=document.getElementById('sm-off');if(n)n.textContent=T.sm_offline}catch(e){}
 }
 /* fill only what is still open on a day */

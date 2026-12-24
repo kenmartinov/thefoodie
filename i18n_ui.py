@@ -782,3 +782,35 @@ UI.update({
 "ai_jar":_t("Kruiden, sauzen en ontbijt","Gewürze, Soßen und Frühstück","Spices, sauces and breakfast","Épices, sauces et petit déjeuner"),
 "ai_frozen":_t("Diepvries","Tiefkühl","Frozen","Surgelés"),
 })
+# barcode scanner in the shop list
+UI.update({
+"sc_btn":_t("Scan","Scannen","Scan","Scanner"),
+"sc_close":_t("Sluit","Schließen","Close","Fermer"),
+"sc_wait":_t("Camera aan...","Kamera startet...","Starting the camera...","Démarrage de la caméra..."),
+"sc_aim":_t("Houd de streepjescode in het vak.","Halte den Strichcode in den Rahmen.","Hold the barcode inside the frame.","Placez le code-barres dans le cadre."),
+"sc_look":_t("Even opzoeken...","Ich schaue nach...","Looking it up...","Je cherche..."),
+"sc_which":_t("{name}. Welke is dat op je lijst?","{name}. Was ist das auf deiner Liste?","{name}. Which one is that on your list?","{name}. C'est lequel sur votre liste ?"),
+"sc_not":_t("{name} staat niet op je lijst.","{name} steht nicht auf deiner Liste.","{name} isn't on your list.","{name} n'est pas sur votre liste."),
+"sc_unknown":_t("Deze ken ik nog niet.","Das kenne ich noch nicht.","I don't know this one yet.","Je ne connais pas encore ce produit."),
+"sc_unknown_p":_t("Zeg één keer wat het is, dan weet ik het de volgende keer.","Sag mir einmal, was es ist, dann weiß ich es beim nächsten Mal.","Tell me once what it is and I'll know next time.","Dites-le-moi une fois, je saurai la prochaine fois."),
+"sc_pick":_t("Kies van je lijst","Von deiner Liste wählen","Pick from your list","Choisir dans la liste"),
+"sc_extra":_t("Toch meenemen","Trotzdem mitnehmen","Take it anyway","Le prendre quand même"),
+"sc_skip":_t("Overslaan","Überspringen","Skip","Passer"),
+"sc_of":_t("{a} van {b}","{a} von {b}","{a} of {b}","{a} sur {b}"),
+"sc_all":_t("Ik heb ze alle {n}","Ich habe alle {n}","I have all {n}","J'ai les {n}"),
+"sc_next":_t("Scan de volgende.","Scanne das nächste.","Scan the next one.","Scannez le suivant."),
+"sc_have":_t("{name} heb je al.","{name} hast du schon.","You already have {name}.","Vous avez déjà : {name}."),
+"sc_wrong":_t("Klopt niet","Stimmt nicht","That's wrong","C'est faux"),
+"sc_what":_t("Wat is het dan wel?","Was ist es dann?","What is it, then?","C'est quoi, alors ?"),
+"sc_nocam":_t("Ik kan niet bij de camera. De cijfers onder de streepjes werken ook.","Ich komme nicht an die Kamera. Die Ziffern unter den Strichen gehen auch.","I can't use the camera. The digits under the bars work too.","Je n'ai pas accès à la caméra. Les chiffres sous les barres marchent aussi."),
+"sc_digits":_t("Cijfers onder de streepjescode","Ziffern unter dem Strichcode","Digits under the barcode","Chiffres sous le code-barres"),
+"sc_find":_t("Zoek op","Nachschlagen","Look it up","Chercher"),
+"sc_bad":_t("Dat klopt niet, probeer nog eens","Das stimmt nicht, noch einmal","Not a valid code, try again","Code incorrect, réessayez"),
+"sc_src":_t("Productnamen van","Produktnamen von","Product names from","Noms de produits :"),
+})
+for _l,_x in {
+ "nl": "<p>Scan je een streepjescode, dan blijft het camerabeeld op je telefoon. Kennen we de code nog niet, dan vraagt je telefoon de productnaam op bij Open Food Facts, een vrije productlijst uit Frankrijk. Zij zien dan de code en je IP-adres, niet je lijst.</p>",
+ "de": "<p>Wenn du einen Strichcode scannst, bleibt das Kamerabild auf deinem Handy. Kennen wir den Code noch nicht, fragt dein Handy den Produktnamen bei Open Food Facts ab, einer freien Produktliste aus Frankreich. Dort sieht man den Code und deine IP-Adresse, nicht deine Liste.</p>",
+ "en": "<p>When you scan a barcode, the camera picture stays on your phone. If we don't know the code yet, your phone asks Open Food Facts, a free product list from France, for the product name. They see the code and your IP address, not your list.</p>",
+ "fr": "<p>Quand vous scannez un code-barres, l'image de la caméra reste sur votre téléphone. Si nous ne connaissons pas encore le code, votre téléphone demande le nom du produit à Open Food Facts, une liste de produits libre basée en France. Ils voient le code et votre adresse IP, pas votre liste.</p>"
+}.items(): UI["privacy_body"][_l]+=_x

@@ -20,7 +20,7 @@ async function page(e, path) {
     new Promise(ok => setTimeout(ok, WAIT, kept)),
   ]);
 }
-async function font(e, path) {
+async function keep(e, path) {
   const c = await caches.open(C), kept = await c.match(path);
   if (kept) return kept;
   const r = await fetch(e.request);
@@ -31,5 +31,5 @@ self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
   if (e.request.method !== 'GET' || u.origin !== location.origin) return;
   if (e.request.mode === 'navigate') e.respondWith(page(e, u.pathname));
-  else if (u.pathname.startsWith('/fonts/')) e.respondWith(font(e, u.pathname));
+  else if (/^\/(fonts|vendor)\//.test(u.pathname)) e.respondWith(keep(e, u.pathname)); // these never change under the same name
 });
