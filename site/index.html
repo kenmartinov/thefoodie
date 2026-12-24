@@ -788,8 +788,8 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 .hs-f{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}.hs-f:not([hidden])::after{content:" · ";white-space:pre;display:inline-block;text-decoration:none}
 @media(max-width:820px){.hs .yours{flex-wrap:wrap;gap:14px 16px;padding:20px}.hs img{width:56px;height:56px;border-radius:13px}.hs-t{flex:1 1 200px}.hs-b{width:100%}.hs-b .btn{flex:1;padding:0 12px}}
 /* own icons: thin ink lines with one red-pen mark (.rp) */
-.ic{flex:none}.ic .rp{stroke:var(--red);stroke-width:1.7}
-.bl-pill .ic .rp,.round.yes .ic .rp,.btn:not(.o) .ic .rp{stroke:#f09a85}
+.ic{flex:none;--pen:light-dark(#B4462F,#F0604C)}.ic .rp{stroke:var(--pen);stroke-width:1.7}
+.bl-pill .ic,.round.yes .ic,.btn:not(.o) .ic{--pen:#FF7A66}
 .heart{display:inline-flex;align-items:center;justify-content:center}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
