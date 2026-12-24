@@ -32,6 +32,8 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 
 - Barcode scanner (button "Scan" in that list): reads EAN codes on the phone with `site/vendor/zxing-reader-*` (npm `zxing-wasm`; iPhones have no scanner built into the browser). A new code is looked up at Open Food Facts (free, ODbL, 15 lookups a minute per visitor), the person confirms which line it is, and the phone remembers it in `foodie-ean`. One scan = one pack. After an update of the reader, change the version in its file names, because phones keep `site/vendor/` for good.
 
+- The hunt: the scanner names the next product in walking order (`scGo`), a scan confirms it (`scFound`: tick, beep, a line of text). "Can't find it?" offers swaps from the same shop (`altsOf`): the organic or regular version, then `ALT` in `foodie_data.py`. Swaps that clash with diet or allergies are left out, a new allergen is mentioned, and the build stops when `ALT` offers pork, meat or fish for something without it. Points: +10 for a shop with 5 or more products, once a day (`st.stats.shop`); `st.stats.found` counts products for the badge.
+
 - Leftovers: `basket()` adds up each ingredient over all meals and counts whole packs, once per ingredient (`joinPacks`). "Make me a week" and "Fewer leftovers" run `tuneWeek()`: change one meal at a time while the week gets cheaper at the checkout and leaves less, without losing the calorie goal, veg or variety. Chosen, kept and eaten meals stay. `EAT_SOON` and `FREEZE` in `foodie_data.py` say how long an open pack keeps (the rest keeps for weeks); a new fresh ingredient belongs in one of them. The dish page shows the checkout total, what is left and up to three meals that use it up (`dishLeft`).
 
 ## Sources
@@ -43,6 +45,7 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 
 - `supabase/setup.sql`: paste once into Supabase (SQL Editor → New query → Run). Creates `profiles` (favourites, persons, shop) and `recipes` (own recipes, private or shared by link). Row level security: everyone can only change their own rows; shared recipes can be read by anyone with the link. Includes `delete_my_account()`.
 - Login shows on the site only when `SUPA` (Project URL + publishable key), `OWNER` and `CONTACT` in `foodie_data.py` are all filled in. Never put the secret key in this repo.
+- The account menu (`#dlg`, `acctMenu()`) is a drop-down under the button that opened it: person icon, or a sign-in button on the profile page. No windows over the page.
 - Sign in with Google: switch it on in Supabase (Authentication → Sign In / Providers → Google) with a client ID and secret from Google Cloud. The button appears on the site by itself once it is on; the secret stays in Supabase, never in this repo.
 - `site/vendor/supabase-2.120.1.js` is the unchanged browser build of `@supabase/supabase-js` (MIT), served from our own site so visitors do not contact another company.
 - Cookie note (`#ck`, texts `ck_*` in `i18n_ui.py`): information only, no consent. If the site ever sets cookies or adds ads or affiliate tracking, change the note and the privacy page first; those may need real consent.

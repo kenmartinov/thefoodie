@@ -361,7 +361,7 @@ h1{font-size:34px}
 --shadow:0 1px 1px rgba(60,45,20,.08),0 10px 22px -6px rgba(60,45,20,.16);
 --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
 --oval:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 40' preserveAspectRatio='none'%3E%3Cpath d='M8 9C26 2 74 1 91 8c9 5 8 19-6 25C64 40 26 40 10 33-2 27 0 14 16 6 30 1 52 2 60 3' fill='none' stroke='%23B4462F' stroke-width='2.2' stroke-linecap='round' vector-effect='non-scaling-stroke'/%3E%3C/svg%3E");
---tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.5c2 1.6 3.4 3.4 4.6 6 2.4-5.6 5.6-10 11-14.5' fill='none' stroke='%232F5D3A' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.5c2 1.6 3.4 3.4 4.6 6 2.4-5.6 5.6-10 11-14.5' fill='none' stroke='%232F5D3A' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");--tick-l:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.5c2 1.6 3.4 3.4 4.6 6 2.4-5.6 5.6-10 11-14.5' fill='none' stroke='%232F5D3A' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 :root[data-theme=dark]{--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.5c2 1.6 3.4 3.4 4.6 6 2.4-5.6 5.6-10 11-14.5' fill='none' stroke='%238fd0a0' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--tick:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M4.5 12.5c2 1.6 3.4 3.4 4.6 6 2.4-5.6 5.6-10 11-14.5' fill='none' stroke='%238fd0a0' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}}
 body{background:var(--bg) var(--grain)}
 :root[data-theme=dark] body{background-image:none}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body{background-image:none}}
@@ -660,6 +660,21 @@ body.v-shop>header,body.v-shop>footer,body.v-shop .bl,body.v-shop .ck{display:no
 .sc-pan{flex:none;max-height:62dvh;overflow:auto;background:var(--card);color:var(--ink);padding:16px max(5vw,16px) calc(16px + env(safe-area-inset-bottom))}.sc-pan>*{max-width:720px;margin-left:auto;margin-right:auto}
 .sc-pan p{margin-top:0;margin-bottom:10px}.sc-pan .big{font:700 20px/1.35 Atkinson,system-ui,sans-serif;letter-spacing:0}.sc-pan .meta{font-size:14px}.sc-b{display:grid;gap:8px;margin-bottom:10px}.sc-b .btn{min-height:52px;padding:6px 16px;width:100%}.sc-b .inp{width:100%;min-height:52px;font-size:17px}
 .sm-bar .btn[hidden]{display:none}.sm-bar .btn svg{margin-right:7px;flex:none}@media(max-width:600px){.sm-bar .btn{padding:0 13px}.sm-bar>div{gap:8px}}
+/* the hunt: which product to find now, and the tick when it is found */
+.sc-go{border-top:1px solid var(--line);padding-top:12px}.sc-go:first-child{border-top:0;padding-top:0}.sc-go .big{font-size:24px;margin-bottom:4px}.sc-go .big em{font-style:normal;color:var(--red)}
+.sc-go>.meta{display:flex;justify-content:space-between;gap:12px;font-size:15px!important;margin-bottom:4px}.sc-pr{font-size:16px;line-height:1.4;margin-bottom:12px!important}.sc-2{grid-template-columns:1fr 1fr}
+.sc-hit{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.sc-hit p{margin:0}.sc-hit .btn{width:auto;min-height:44px;flex:none;padding:0 12px;font-size:15px}
+.sc-hit .big{color:var(--leaf)}.sc-mile{background:var(--mustard-bg);border-radius:4px;padding:8px 12px;margin-bottom:12px!important}
+.sc-pop{position:absolute;inset:0;z-index:1;pointer-events:none;display:grid;place-items:center}
+.sc-pop b{width:132px;height:132px;border-radius:50%;background:#FFFDF7;display:grid;place-items:center;animation:scpop 1.1s cubic-bezier(.2,1.5,.4,1) both}.sc-pop b::before{content:"";width:96px;height:96px;background:var(--tick-l) center/contain no-repeat}
+.sc-pop i{position:absolute;left:50%;top:50%;width:11px;height:15px;background:var(--c);animation:scbit .95s ease-out both}
+@keyframes scpop{0%{transform:scale(.2) rotate(-25deg);opacity:0}30%,75%{transform:none;opacity:1}100%{transform:scale(.9);opacity:0}}
+@keyframes scbit{from{transform:translate(-50%,-50%)}to{transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(var(--r));opacity:0}}
+@media(prefers-reduced-motion:reduce){.sc-pop i{display:none}.sc-pop b{animation:none}}
+.sm-alt{flex:none;width:46px;border:0;border-left:1px solid var(--line);border-radius:0;background:none;color:var(--soft);font-size:20px}.sm-ul li.got .sm-alt{visibility:hidden}
+#altd{width:min(480px,calc(100vw - 24px));border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);padding:18px}#altd .big{font:700 20px/1.35 Atkinson,system-ui,sans-serif;letter-spacing:0;margin:0 0 8px}#altd p{margin:0 0 12px}
+.sc-alt{justify-content:space-between!important;gap:12px;text-align:left;line-height:1.3}.sc-alt small{display:block;font-weight:400;font-size:14px}.sc-alt>b{flex:none}
+.sm-rec{background:var(--mustard-bg);border-radius:4px;padding:14px 16px;margin:14px 0}.sm-rec p{margin:0}.sm-rec p+p{margin-top:4px}
 /* floating slider for every price on the site */
 .bl{display:none;position:fixed;z-index:4;right:max(20px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}
 body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer,body.v-day footer,body.v-diets footer{padding-bottom:96px}
@@ -712,6 +727,9 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 .wdays{font-style:normal;display:block;color:var(--leaf);font-weight:700}.lo-t{color:var(--leaf);font-weight:700}
 @media(max-width:820px){.dlo:not([hidden]){grid-template-columns:minmax(0,1fr)}}
 .box[hidden]{display:none}.syl{display:flex;gap:12px;align-items:flex-start;font-weight:700;cursor:pointer;padding:8px 0}.syl input{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:var(--leaf)}
+/* the account menu: a drop-down under the button that opened it, never a window over the page */
+#dlg{z-index:4;margin:0;width:min(400px,calc(100vw - 24px));max-width:none;padding:20px;border:1px solid var(--line);border-radius:6px;background:var(--card);box-shadow:0 14px 34px rgba(0,0,0,.24);scroll-margin:12px}
+#dlg h2{margin-bottom:14px}#dlg p{margin:0 0 10px}#dlg .gor{margin:12px 0 8px}#dlg .stack2{margin-top:0}#dlg #lmsg:empty{display:none}#dlg-mine{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none}body.v-mine #dlg .dlg-p{display:none}#dlg[open]~.ck{visibility:hidden}.mdd{display:inline-flex;align-items:center;justify-content:center}.mdd::after{content:"";width:8px;height:8px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.mdd[aria-expanded=true]::after{margin-top:4px;transform:rotate(225deg)}
 /* sign in with Google (shows only when it is switched on in Supabase) and the cookie note */
 .gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:48px;border:1px solid #747775;border-radius:10px;background:#fff;color:#1f1f1f;font:700 17px Atkinson,system-ui,sans-serif;cursor:pointer}.gbtn:hover{background:#f3f4f3}
 .gor{display:flex;align-items:center;gap:12px;margin:14px 0 10px;color:var(--soft);font-size:15px}.gor::before,.gor::after{content:"";flex:1;border-top:1px solid var(--line)}
@@ -731,7 +749,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="#">thefoodie<span>.nl</span></a>
-<nav><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#goedkoper" class="navdrop" hidden>{{nav_cheaper}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-label="{{acct}}" title="{{acct}}"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5.2 19c.7-3.4 3.4-5.2 6.8-5.2s6.1 1.8 6.8 5.2"/><path class="rp" d="M4.2 21.3c4.6-.9 10.3-1 15.6-.3"/></svg></button><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div><nav class="ptabs" aria-label="{{nav_sections}}"><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#goedkoper" class="navdrop" hidden>{{nav_cheaper}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#winkel">{{sm_nav}}</a><a href="#mail">{{nav_news}}</a><a href="#hoe">{{nav_how}}</a></nav></header>
+<nav><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#goedkoper" class="navdrop" hidden>{{nav_cheaper}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-haspopup="dialog" aria-expanded="false" aria-label="{{acct}}" title="{{acct}}"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5.2 19c.7-3.4 3.4-5.2 6.8-5.2s6.1 1.8 6.8 5.2"/><path class="rp" d="M4.2 21.3c4.6-.9 10.3-1 15.6-.3"/></svg></button><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div><nav class="ptabs" aria-label="{{nav_sections}}"><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#goedkoper" class="navdrop" hidden>{{nav_cheaper}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#winkel">{{sm_nav}}</a><a href="#mail">{{nav_news}}</a><a href="#hoe">{{nav_how}}</a></nav></header>
 
 <main id="home">
 <section class="band hero"><div class="wrap">
@@ -946,7 +964,8 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 
 <main id="shopv"><div class="wrap" id="sm"></div></main>
 
-<dialog id="scan" aria-label="{{sc_btn}}"><div class="sc-cam off" id="sc-cam"><video id="sc-v" playsinline muted></video><button type="button" id="sc-x">{{sc_close}}</button></div><div class="sc-pan"><div id="sc-out" aria-live="polite"></div><p class="meta">{{sc_src}} <a href="https://world.openfoodfacts.org" rel="noopener" style="color:inherit">Open Food Facts</a>. <a href="#privacy" style="color:inherit">{{privacy}}</a></p></div></dialog>
+<dialog id="altd" aria-label="{{al_btn}}"></dialog>
+<dialog id="scan" aria-label="{{sc_btn}}"><div class="sc-cam off" id="sc-cam"><video id="sc-v" playsinline muted></video><button type="button" id="sc-x">{{sc_close}}</button><div class="sc-pop" id="sc-pop" aria-hidden="true"></div></div><div class="sc-pan"><div id="sc-out" aria-live="polite"></div><p class="meta">{{sc_src}} <a href="https://world.openfoodfacts.org" rel="noopener" style="color:inherit">Open Food Facts</a>. <a href="#privacy" style="color:inherit">{{privacy}}</a></p></div></dialog>
 
 <main id="priv" class="band"><div class="wrap prose">
 <a class="back" href="#gerechten">{{back}}</a>
@@ -956,12 +975,12 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 
 <dialog id="dlg" aria-labelledby="dlg-h">
 <button class="xbtn" id="dlg-x" type="button" aria-label="{{close}}">✕</button>
-<div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p>{{login_p}}</p><p><a href="#mijn" style="color:inherit;font-weight:700">{{prof_open}}</a></p>
+<div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p class="dlg-p">{{login_p}}</p><p class="dlg-p"><a href="#mijn" style="color:inherit;font-weight:700">{{prof_open}}</a></p>
 <div id="lgoo" hidden><button type="button" class="gbtn" id="lgoo-b"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>{{login_google}}</button><p class="gor">{{login_or}}</p></div>
 <form id="lform" class="stack2" novalidate><label class="meta" for="lemail">{{email_label}}</label><input class="inp" id="lemail" type="email" autocomplete="email" placeholder="{{email_ph}}"><button class="pri" type="submit">{{login_btn}}</button><p class="meta" id="lmsg" aria-live="polite"></p></form>
 <p class="meta">{{login_priv}} <a href="#privacy">{{privacy}}</a></p></div>
 <div id="dlg-in" hidden><h2>{{acct}}</h2><p id="dlg-who"></p>
-<div class="stack2"><a class="pri sbtn" href="#mijn" id="dlg-mine" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none;color:#fff">{{my_h}}</a><button class="ghost" id="dlg-out-btn" type="button">{{logout}}</button><button class="danger" id="dlg-del" type="button">{{delete_acct}}</button><p class="meta" id="dlg-msg" aria-live="polite"></p></div></div>
+<div class="stack2"><a class="pri dlg-p" href="#mijn" id="dlg-mine">{{my_h}}</a><button class="ghost" id="dlg-out-btn" type="button">{{logout}}</button><button class="danger" id="dlg-del" type="button">{{delete_acct}}</button><p class="meta" id="dlg-msg" aria-live="polite"></p></div></div>
 </dialog>
 
 <div class="bl" id="bl"><button type="button" class="bl-pill" id="bl-pill" aria-expanded="false" aria-controls="bl-panel" title="{{bl_h}}"></button>
@@ -1421,9 +1440,9 @@ function logWeek(plan){
 }
 function cooked(x){const S=st.stats,c=S.cook[x.id]||[0,''];if(c[1]===today())return false;S.cook[x.id]=[c[0]+1,today()];save();return true}
 function score(){
-  const S=st.stats,cookN=Object.values(S.cook).reduce((a,c)=>a+c[0],0),cookD=Object.keys(S.cook).length,favN=st.fav.length,weekN=S.weeks.length;
-  const pts=cookN*10+weekN*20+favN*2+(S.rc||0)*15+(S.rs||0)*10+(S.bioN||0)*25+(S.vegN||0)*25+(S.vegaN||0)*25;
-  const B=[['fav1','🧡',favN>=1],['fav10','⭐',favN>=10],['cook1','🍳',cookN>=1],['cook10','🥘',cookN>=10],['explore','🧭',cookD>=5],['week1','📅',weekN>=1],['week4','🗓️',weekN>=4],['bio','🌱',(S.bioN||0)>=1],['veg','🥦',(S.vegN||0)>=1],['vega','🥕',(S.vegaN||0)>=1],['rec1','✍️',(S.rc||0)>=1],['share1','🔗',(S.rs||0)>=1]];
+  const S=st.stats,cookN=Object.values(S.cook).reduce((a,c)=>a+c[0],0),cookD=Object.keys(S.cook).length,favN=st.fav.length,weekN=S.weeks.length,shopN=(S.shop||[0])[0];
+  const pts=cookN*10+weekN*20+favN*2+(S.rc||0)*15+(S.rs||0)*10+(S.bioN||0)*25+(S.vegN||0)*25+(S.vegaN||0)*25+shopN*10;
+  const B=[['fav1','🧡',favN>=1],['fav10','⭐',favN>=10],['cook1','🍳',cookN>=1],['cook10','🥘',cookN>=10],['explore','🧭',cookD>=5],['week1','📅',weekN>=1],['week4','🗓️',weekN>=4],['bio','🌱',(S.bioN||0)>=1],['veg','🥦',(S.vegN||0)>=1],['vega','🥕',(S.vegaN||0)>=1],['shop1','🛒',shopN>=1],['find50','🔎',(S.found||0)>=50],['rec1','✍️',(S.rc||0)>=1],['share1','🔗',(S.rs||0)>=1]];
   return {pts,cookN,favN,weekN,B};
 }
 const LEV=[0,100,300,700,1500];
@@ -1908,15 +1927,15 @@ function dyInit(){
 }
 /* ---------- in the shop (#winkel): the list in walking order, with ticks that stay ----------
    sm is kept on this device only ('foodie-winkel'). src = 'week' (follows the plan; days = null for all planned days) or 'dish' (a copy of that dish's list);
-   got = packs in the trolley per line, own = lines typed by the person, at = last change. Old ticks are dropped so a new week starts clean. */
-let sm={src:'week',days:null,dish:null,got:{},own:[],hide:false,awake:true,done:false,at:0};
+   got = packs in the trolley per line, alt = swaps for what could not be found (line -> other ingredient or organic/regular), scan = found with the scanner, own = lines typed by the person, at = last change. Old ticks are dropped so a new week starts clean. */
+let sm={src:'week',days:null,dish:null,got:{},own:[],alt:{},scan:0,pts:0,hide:false,awake:true,beep:true,done:false,at:0};
 try{const s=JSON.parse(localStorage.getItem('foodie-winkel')||'null');if(s&&typeof s==='object'){
   if(s.dish&&Array.isArray(s.dish.items)&&s.src==='dish'){sm.src='dish';sm.dish={...s.dish,items:s.dish.items.filter(e=>e&&D.ing[e.id]&&e.pr&&SH[e.shop])}}
   if(Array.isArray(s.days))sm.days=s.days.filter(i=>i>=0&&i<7);if(s.got&&typeof s.got==='object')sm.got=s.got;
-  if(Array.isArray(s.own))sm.own=s.own.filter(o=>o&&typeof o.n==='string').slice(0,50);sm.hide=s.hide===true;sm.awake=s.awake!==false;sm.done=s.done===true;sm.at=+s.at||0;
+  if(Array.isArray(s.own))sm.own=s.own.filter(o=>o&&typeof o.n==='string').slice(0,50);if(s.alt&&typeof s.alt==='object')sm.alt=s.alt;sm.scan=+s.scan||0;sm.pts=+s.pts||0;sm.beep=s.beep!==false;sm.hide=s.hide===true;sm.awake=s.awake!==false;sm.done=s.done===true;sm.at=+s.at||0;
   if(Date.now()-sm.at>(sm.done?7:3)*864e5)smNew()}}catch(e){}
 function smSave(){sm.at=Date.now();try{localStorage.setItem('foodie-winkel',JSON.stringify(sm))}catch(e){}}
-function smNew(){sm.got={};sm.own=sm.own.filter(o=>!o.ok);sm.done=false}
+function smNew(){sm.got={};sm.alt={};sm.scan=sm.pts=0;sm.own=sm.own.filter(o=>!o.ok);sm.done=false}
 function smUse(src){if(sm.src!==src||sm.done)smNew();sm.src=src;if(src==='week')sm.dish=null}
 const smGot=e=>(sm.got[e.key]||0)>=e.packs;
 function smTick(k,n){if((sm.got[k]||0)>=n)delete sm.got[k];else sm.got[k]=n;smSave();return !!sm.got[k]}
@@ -1925,21 +1944,41 @@ const aisleOf=e=>/diepvries|vriesvers|bevroren/i.test(e.pr.n)?'frozen':AIOF[e.id
 const smPlan=()=>st.dy.days.map((d,i)=>i).filter(i=>isPlan(st.dy.days[i])),smDays=()=>{const a=smPlan(),b=sm.days?a.filter(i=>sm.days.includes(i)):a;return b.length?b:a};
 const smMeals=()=>smDays().flatMap(i=>dyList(st.dy.days[i]));
 let smL=[],smOpen=false;
-function smBasket(){
-  if(sm.src==='dish')return {items:sm.dish.items.map(e=>({...e,name:D.ing[e.id].name,buy:!e.stock||st.need.includes(e.id)})),shops:null};
+/* a swap keeps the line (and its ticks), only what is bought changes; no swap when this shop has no price for it */
+const altPr=(id,shop,b)=>{const p=D.ing[id]&&D.ing[id][shop]&&D.ing[id][shop][b?'b':'r'];return p&&p.g&&!p.est?p:null};
+const smAlt=e=>{const a=sm.alt[e.key],pr=a&&!(halOn&&NOHAL.has(a.id))&&altPr(a.id,e.shop,a.b);if(!pr)return e;const n=packs(e.g,pr);return {...e,id:a.id,name:D.ing[a.id].name,pr,bio:!!a.b,packs:n,cost:n*pr.p,was:e}};
+/* what else works: the same thing organic or regular, then the ALT list, without what clashes with allergies or diet */
+function altsOf(e){
+  const o=e.was||e,shop=e.shop,out=[],al=i=>D.ing[i].al||[],add=(id,b)=>{const pr=altPr(id,shop,b);if(pr&&!(id===e.id&&b===!!e.bio))out.push({id,b,pr,n:packs(o.g,pr),warn:al(id).filter(a=>!al(o.id).includes(a))})};
+  if(o!==e)add(o.id,!!o.bio);add(o.id,!o.bio);
+  for(const id of D.alt[o.id]||[]){const x={lines:[[id,1]]};if(!D.ing[id]||halOn&&NOHAL.has(id)||al(id).some(a=>st.no.includes(a))||dyHas('vegan')&&!isVegan(x)||dyHas('vega')&&!isVega(x)||dyHas('pesc')&&!isPesc(x)||dyHas('meat')&&!MEAT.has(id)&&!WITHMEAT.has(id))continue;const b=altPr(id,shop,o.bio)?!!o.bio:!o.bio;add(id,b)}
+  return out.slice(0,4);
+}
+const altHtml=e=>{const A=altsOf(e);const hm=!!((e.was||e).pr.hal),none=hm?'al_none_hal':'al_none';return `<p class="big">${esc(tr(A.length?'al_h':none,{name:T[A.length?'al_h':none][0]==='{'?e.name:inText(e.name)}))}</p>${A.length?`<p class="meta">${hm?T.al_p_hal:T.al_p}</p>`:''}<div class="sc-b">${A.map(a=>`<button type="button" class="btn o sc-alt" data-alt="${esc(e.key)}" data-id="${esc(a.id)}" data-b="${a.b?1:''}"><span>${a.n>1?a.n+'× ':''}${esc(D.ing[a.id].name)}${a.b?' · '+T.bio:a.id===(e.was||e).id?' · '+T.al_reg:''}<small>${esc(a.pr.n)}</small>${a.warn.length?`<small><b>${esc(tr('al_warn',{list:a.warn.map(w=>T['alg_'+w]||w).join(', ')}))}</b></small>`:''}</span><b>${eur(a.n*a.pr.p)}</b></button>`).join('')}<button type="button" class="btn o" data-altno>${T.al_no}</button></div>`};
+function altSet(b){const o=smL.find(x=>x.key===b.dataset.alt);if(!o)return;const w=o.was||o,id=b.dataset.id,bb=!!b.dataset.b;if(id===w.id&&bb===!!w.bio)delete sm.alt[o.key];else sm.alt[o.key]={id,b:bb};delete sm.got[o.key];smSave();shopView()}
+function smBasket(){const B=smBasket0();return {...B,items:B.items.map(smAlt)}}
+/* a list kept from before halal was switched on or off gets the right meat */
+function halItem(e){
+  if(!HALI.some(h=>h[0]===e.id)||!!e.pr.hal===halOn)return e;
+  const I=D.ing[e.id][e.shop],pr=I.r||I.b,n=packs(e.g,pr);return {...e,pr,bio:!I.r,packs:n,cost:n*pr.p};
+}
+function smBasket0(){
+  if(sm.src==='dish')return {items:sm.dish.items.map(halItem).map(e=>({...e,name:D.ing[e.id].name,buy:!e.stock||st.need.includes(e.id)})),shops:null};
   const ws=smMeals(),o=mixC;if(!ws.length)return {items:[],shops:null};
   try{mixSet(ws);const all={mix:basket(ws,'mix')};for(const k of SK)all[k]=basket(ws,k);const s=SK.includes(st.wshop)?st.wshop:'mix';return {items:all[s].items,shops:all,s}}finally{mixC=o}
 }
+/* not in this shop's price list, or no halal product found there: where to get it */
+const estT=e=>e.pr.hal===3?T.sm_halb:tr(e.pr.hal?'sm_hal':'sm_est',{shop:SH[e.shop],other:SH[e.pr.est]});
 function shopView(){
   dyInit();if(sm.done)return smDone();
   const B=smBasket(),el=document.getElementById('sm'),days=T.days.split('|'),plan=smPlan(),on=smDays();
   smL=B.items.filter(e=>e.buy||sm.got[e.key]);const rest=B.items.filter(e=>!smL.includes(e)),shops=SK.filter(s=>smL.some(e=>e.shop===s));
-  const row=e=>{const q=sm.got[e.key]||0;return `<li class="${smGot(e)?'got':''}"><button type="button" class="sm-i" role="checkbox" aria-checked="${smGot(e)}" data-k="${esc(e.key)}"><b>${e.packs>1?`<em>${e.packs}×</em>`:''}${esc(e.name)}</b><span>${ap(shaky(e.pr,e.shop),eur(e.cost))}</span><small>${e.pr.est?`<span class="sm-n">${e.pr.hal===3?T.sm_halb:tr(e.pr.hal?'sm_hal':'sm_est',{shop:SH[e.shop],other:SH[e.pr.est]})}</span>`:`<span class="sm-n">${esc(e.pr.n)}${e.bio?` <span class="pill g">${T.bio}</span>`:''}</span>`}${tr('w_need',{need:gtxt(e.g),pack:gtxt(e.pr.g)})}${q&&q<e.packs?` · <b>${tr('sm_have',{n:q})}</b>`:''}</small></button></li>`};
+  const row=e=>{const q=sm.got[e.key]||0;return `<li class="${smGot(e)?'got':''}"><button type="button" class="sm-i" role="checkbox" aria-checked="${smGot(e)}" data-k="${esc(e.key)}"><b>${e.packs>1?`<em>${e.packs}×</em>`:''}${esc(e.name)}</b><span>${ap(shaky(e.pr,e.shop),eur(e.cost))}</span><small>${e.pr.est?`<span class="sm-n">${estT(e)}</span>`:`<span class="sm-n">${esc(e.pr.n)}${e.bio?` <span class="pill g">${T.bio}</span>`:''}</span>`}${tr('w_need',{need:gtxt(e.g),pack:gtxt(e.pr.g)})}${q&&q<e.packs?` · <b>${tr('sm_have',{n:q})}</b>`:''}${e.was?`<span class="sm-n">${esc(tr('al_for',{name:e.was.name}))}</span>`:''}</small></button><button type="button" class="sm-alt" data-lost="${esc(e.key)}" aria-label="${esc(T.al_btn+' '+e.name)}" title="${T.al_btn}">⇄</button></li>`};
   const grp=(h,a)=>`<section class="sm-grp" data-grp><h3 class="sm-ai">${h}<span></span></h3><ul class="sm-ul">${a}</ul></section>`;
   const list=shops.map(s=>`<section class="sm-grp" data-grp>${shops.length>1||sm.src==='dish'?`<h2 class="sm-shop"><span>${SH[s]}</span><span>${eur(smL.filter(e=>e.shop===s).reduce((q,e)=>q+e.cost,0))}</span></h2>`:''}${AIS.map(a=>{const i=smL.filter(e=>e.shop===s&&aisleOf(e)===a).sort((p,q)=>p.name.localeCompare(q.name,T.locale));return i.length?grp(T['ai_'+a],i.map(row).join('')):''}).join('')}</section>`).join('');
   const lo=B.shops&&Math.min(...Object.values(B.shops).map(b=>b.tot)),nm=B.shops?new Set(B.shops.mix.items.filter(e=>e.buy).map(e=>e.shop)).size:0;
   el.innerHTML=`<div class="sm-top"><a class="back" href="#${sm.src==='dish'?esc(sm.dish.id):'week'}">← ${sm.src==='dish'?esc(sm.dish.name):T.sm_week}</a><span class="meta">${per(st.pers)}</span></div>
-<h1 tabindex="-1">${T.sm_h}</h1><p class="lead">${B.items.length?T.sm_p:T.sm_empty}</p>
+<h1 tabindex="-1">${T.sm_h}</h1><p class="lead">${B.items.length?T.sm_p+' '+T.al_hint:T.sm_empty}</p>
 ${B.items.length?'':`<p><a class="btn" href="#week">${T.sm_towk}</a></p>`}
 ${B.shops?`<div class="sm-set" role="group" aria-label="${T.sm_where}"><b>${T.sm_where}</b><div class="sm-chips">${[...SK,'mix'].map(k=>`<button type="button" class="chip" data-shop="${k}" aria-pressed="${k===B.s}">${k==='mix'?T.bl_mix+(nm>1?` <small>${tr('sm_nshops',{n:nm})}</small>`:''):SHORT[k]} <b${B.shops[k].tot<=lo+.004?' style="color:var(--leaf)"':''}>${eur(B.shops[k].tot)}</b></button>`).join('')}</div></div>`:''}
 ${B.shops&&plan.length>1?`<div class="sm-set" role="group" aria-label="${T.sm_days}"><b>${T.sm_days}</b><div class="sm-chips">${plan.map(i=>`<button type="button" class="chip" data-day="${i}" aria-pressed="${on.includes(i)}" aria-label="${days[i]}">${T.days2.split('|')[i]}</button>`).join('')}</div></div>`:''}
@@ -1948,7 +1987,7 @@ ${rest.length?`<details class="sm-st"${smOpen?' open':''}><summary>${T.sm_stock_
 <div id="sm-list" class="${sm.hide&&B.items.length?'sm-hide':''}">${list}
 ${sm.own.length?grp(T.sm_own_h,sm.own.map((o,i)=>`<li class="${o.ok?'got':''}"><button type="button" class="sm-i" role="checkbox" aria-checked="${!!o.ok}" data-o="${i}"><b>${esc(o.n)}</b></button><button type="button" class="sm-x" data-x="${i}" aria-label="${T.remove}: ${esc(o.n)}">✕</button></li>`).join('')):''}</div>
 <form class="sm-set" id="sm-form"><b><label for="sm-own">${T.sm_own_l}</label></b><div class="sm-own"><input class="inp" id="sm-own" maxlength="60" autocomplete="off" enterkeyhint="done" placeholder="${T.sm_own_ph}"><button class="btn o" type="submit">${T.sm_add}</button></div><p class="meta" style="margin:0">${T.sm_own_p}</p></form>
-<div class="sm-opt">${'wakeLock' in navigator?`<label><input type="checkbox" id="sm-awake"${sm.awake?' checked':''}>${T.sm_awake}</label>`:''}</div>
+<div class="sm-opt">${'wakeLock' in navigator?`<label><input type="checkbox" id="sm-awake"${sm.awake?' checked':''}>${T.sm_awake}</label>`:''}${navigator.mediaDevices?`<label><input type="checkbox" id="sm-beep"${sm.beep?' checked':''}>${T.sc_beep}</label>`:''}</div>
 <p class="meta">${B.items.length?tr('sm_price',{date:new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'long'}).format(new Date(D.date))}):''} <span id="sm-off"></span></p>
 <div class="sm-bar" id="sm-bar"${smL.length||sm.own.length?'':' hidden'}><i></i><div><p aria-live="polite"><b></b><span class="meta"></span></p><button type="button" class="btn" id="sm-scan"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path class="rp" d="M3.2 12.3c3-.6 6.4-.5 9.4-.2 2.8.3 5.4.2 8.2-.4"/></svg>${T.sc_btn}</button><button type="button" class="btn o" id="sm-fin">${T.sm_fin}</button></div></div>`;
   smCount();smAwake(sm.awake);smOffline();
@@ -1959,13 +1998,15 @@ function smCount(){
   bar.querySelector('i').style.setProperty('--w',(b?a/b*100:0)+'%');bar.querySelector('p b').textContent=all?T.sm_all:tr('sm_bar',{a,b});
   bar.querySelector('p span').innerHTML=smL.length?tr('sm_money',{x:eur(smL.filter(smGot).reduce((q,e)=>q+e.cost,0)),y:ap(smL.some(e=>shaky(e.pr,e.shop)),eur(smL.reduce((q,e)=>q+e.cost,0)))}):'';
   document.getElementById('sm-fin').classList.toggle('o',!all);document.getElementById('sm-scan').hidden=all;
-  for(const g of document.querySelectorAll('#sm-list [data-grp]')){const r=[...g.querySelectorAll('.sm-i')],k=r.filter(x=>x.getAttribute('aria-checked')==='true').length;g.classList.toggle('got',k===r.length);const c=g.querySelector(':scope>.sm-ai span');if(c)c.textContent=k+'/'+r.length}
+  for(const g of document.querySelectorAll('#sm-list [data-grp]')){const r=[...g.querySelectorAll('.sm-i')],k=r.filter(x=>x.getAttribute('aria-checked')==='true').length;g.classList.toggle('got',k===r.length);const c=g.querySelector(':scope>.sm-ai span');if(c)c.textContent=k===r.length?'✓':k+'/'+r.length}
 }
 function smDone(){
   const M=sm.src==='dish'?[byId(sm.dish.id)].filter(Boolean):[...new Map(smMeals().filter(m=>m.t!=='s').map(m=>[m.base,byId(m.base)])).values()].sort((a,b)=>(a.t?1:0)-(b.t?1:0));
   const left=[...smBasket().items.filter(e=>(e.buy||sm.got[e.key])&&!smGot(e)).map(e=>inText(e.name)),...sm.own.filter(o=>!o.ok).map(o=>o.n)];
   const D1=sm.src==='dish'&&!M.length?`<li><a href="#${esc(sm.dish.id)}"><b>${esc(sm.dish.name)}</b></a></li>`:'';
+  const I=smBasket().items.filter(e=>e.buy||sm.got[e.key]),nG=I.filter(smGot).length+sm.own.filter(o=>o.ok).length,sw=I.filter(e=>e.was&&smGot(e)&&e.id!==e.was.id).map(e=>tr('al_pair',{a:inText(e.name),b:inText(e.was.name)}));
   document.getElementById('sm').innerHTML=`<h1 tabindex="-1">${T.sm_done_h}</h1><p class="lead">${left.length?esc(tr('sm_miss',{list:left.slice(0,8).join(', ')+(left.length>8?' '+tr('bl_more',{n:left.length-8}):'')}))+' '+T.sm_miss_p:T.sm_done_p}</p>
+${nG?`<div class="sm-rec"><p><b>${tr(sm.scan?'sm_rec_s':'sm_rec',{n:nG,s:sm.scan})}</b>${sm.pts?' '+tr('sm_pts',{n:sm.pts}):''}</p>${sw.length?`<p>${esc(tr('al_swaps',{list:sw.join(', ')}))}</p>`:''}</div>`:''}
 <ul class="sm-cook">${D1}${M.map(m=>`<li><a href="#${m.id}">${img(m,'im')}<span><b>${esc(m.name)}</b><small class="meta">${m.min?m.min+' '+T.min:''}</small></span></a></li>`).join('')}</ul>
 <div class="row"><button type="button" class="btn o" id="sm-back">${T.sm_back}</button><button type="button" class="btn o" id="sm-new">${T.sm_new}</button></div>`;
   smAwake(false);
@@ -1974,18 +2015,19 @@ function smDone(){
 root.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const d=b.dataset,mark=on=>{b.setAttribute('aria-checked',on);b.parentNode.classList.toggle('got',on);smCount()};
   if(d.k){const x=smL.find(q=>q.key===d.k);mark(smTick(x.key,x.packs))}
+  else if(d.lost){const x=smL.find(q=>q.key===d.lost),a=document.getElementById('altd');a.innerHTML=altHtml(x);a.showModal()}
   else if(d.o){const o=sm.own[+d.o];o.ok=!o.ok;smSave();mark(o.ok)}
   else if(d.x){sm.own.splice(+d.x,1);smSave();again('#sm-own')}
   else if(d.shop){st.wshop=d.shop;save();again(`[data-shop="${d.shop}"]`)}
   else if(d.day){const i=+d.day,a=smDays(),n=a.includes(i)?a.filter(q=>q!==i):[...a,i];if(n.length){sm.days=n.length===smPlan().length?null:n;smSave();again(`[data-day="${i}"]`)}}
   else if(d.need){smOpen=true;st.need=[...st.need,d.need];save();again('.sm-st summary')}
   /* basics that were bought are in the cupboard again */
-  else if(b.id==='sm-fin'){st.need=st.need.filter(i=>!smL.some(x=>x.stock&&x.id===i&&smGot(x)));save();sm.done=true;smSave();top()}
+  else if(b.id==='sm-fin'){st.need=st.need.filter(i=>!smL.some(x=>x.stock&&x.id===i&&smGot(x)));save();{const S=st.stats,n=smL.filter(smGot).length+sm.own.filter(o=>o.ok).length,c=S.shop||[0,''];sm.pts=0;if(n>=5&&c[1]!==today()){S.shop=[c[0]+1,today()];sm.pts=10;save()}}sm.done=true;smSave();top()}
   else if(b.id==='sm-scan')scOpen();
   else if(b.id==='sm-back'){sm.done=false;smSave();top()}
   else if(b.id==='sm-new'){smNew();sm.src='week';sm.dish=null;sm.days=null;smSave();top()}
 });
-root.addEventListener('change',e=>{if(e.target.id==='sm-hide'){sm.hide=e.target.checked;document.getElementById('sm-list').classList.toggle('sm-hide',sm.hide)}else if(e.target.id==='sm-awake'){sm.awake=e.target.checked;smAwake(sm.awake)}else return;smSave()});
+root.addEventListener('change',e=>{if(e.target.id==='sm-hide'){sm.hide=e.target.checked;document.getElementById('sm-list').classList.toggle('sm-hide',sm.hide)}else if(e.target.id==='sm-beep')sm.beep=e.target.checked;else if(e.target.id==='sm-awake'){sm.awake=e.target.checked;smAwake(sm.awake)}else return;smSave()});
 root.addEventListener('toggle',e=>{if(e.target.matches('.sm-st'))smOpen=e.target.open},true);
 root.addEventListener('submit',e=>{e.preventDefault();const n=document.getElementById('sm-own').value.trim().slice(0,60);if(!n||sm.own.length>=50)return;sm.own.push({n,ok:false});smSave();again('#sm-own')})}
 /* ---------- barcode scanner: a scan puts one pack in the trolley ----------
@@ -2003,16 +2045,39 @@ const scHit=(a,b)=>a===b||Math.min(a.length,b.length)>3&&(a.includes(b)||b.inclu
 /* how well a product name fits a line: part of the words of the ingredient or of our product that are in it; in Dutch the end of a word says what it is (bloemenhoning = honing) */
 function scFit(e,W){const f=s=>{const r=scWords(s);return r.length?r.filter(a=>W.some(b=>scHit(a,b))).length/r.length:0};return Math.max(f(e.id),f(e.pr.n))-.04*W.filter(b=>![...scWords(e.id),...scWords(e.pr.n)].some(a=>scHit(a,b))).length+(scWords(e.id).some(a=>W.some(b=>b.endsWith(a)))?.1:0)}
 const scTodo=()=>smL.filter(e=>!smGot(e)),scOut=h=>{document.getElementById('sc-out').innerHTML=h};
-const scReady=(m='')=>{if(!scCam)return scType(m);scAsk=false;scOut(m||`<p class="big">${T.sc_aim}</p>`)};
+/* the hunt: one product at a time, in walking order; "later" puts it at the end, scanning another line from the list is fine too */
+let scT='',scLater=[],scWord=0,scAC=null;
+const scOrder=()=>[...scTodo().sort((p,q)=>SK.indexOf(p.shop)-SK.indexOf(q.shop)||AIS.indexOf(aisleOf(p))-AIS.indexOf(aisleOf(q))||p.name.localeCompare(q.name,T.locale)).map(e=>e.key),...sm.own.filter(o=>!o.ok).map(o=>'+'+o.n)];
+function scGo(){
+  const q=scOrder(),all=smL.length+sm.own.length;if(!q.length)return `<div class="sc-go"><p class="big">${T.sm_all}</p><div class="sc-b"><button type="button" class="btn" data-fin>${T.sm_fin}</button></div></div>`;
+  scLater=scLater.filter(k=>q.includes(k));if(!q.includes(scT)||scLater.includes(scT))scT=q.find(k=>!scLater.includes(k))||(scLater=scLater.slice(1),q.find(k=>!scLater.includes(k)));
+  const e=smL.find(x=>x.key===scT),n=e?e.packs-(sm.got[e.key]||0):1,mix=new Set(smL.map(x=>x.shop)).size>1;
+  return `<div class="sc-go"><p class="meta"><span>${T.sc_find_now} ${e?(mix?SHORT[e.shop]+', ':'')+T['ai_'+aisleOf(e)]:T.sm_own_h}</span><span>${all-q.length}/${all}</span></p><p class="big">${n>1?`<em>${n}×</em> `:''}${esc(e?e.name:scT.slice(1))}</p>${e?`<p class="sc-pr">${esc(e.pr.est?estT(e):e.pr.n)}</p>`:''}<div class="sc-b sc-2"><button type="button" class="btn o" data-got="${esc(scT)}">${T.sc_got}</button><button type="button" class="btn o" data-later>${T.sc_later}</button></div>${e?`<div class="sc-b"><button type="button" class="btn o" data-lost="${esc(e.key)}">${T.al_btn}</button></div>`:''}</div>`;
+}
+const scReady=(m='')=>{if(!scCam)return scType(m);scAsk=false;scOut(m+scGo())};
+/* found: a tick, some paper and a beep */
+function scPop(big){
+  const p=document.getElementById('sc-pop'),C=['#D9A441','#B4462F','#8fd0a0','#FFFDF7'];p.innerHTML='<b></b>'+[...Array(big?34:16)].map((_,i)=>{const a=Math.random()*6.28,d=110+Math.random()*(big?200:110);return `<i style="--c:${C[i%4]};--x:${Math.round(Math.cos(a)*d)}px;--y:${Math.round(Math.sin(a)*d)}px;--r:${Math.round(Math.random()*500-250)}deg"></i>`}).join('');
+  clearTimeout(scPop.t);scPop.t=setTimeout(()=>{p.innerHTML=''},1100);if(navigator.vibrate)navigator.vibrate(big?[50,50,90]:60);
+  if(sm.beep&&scAC)try{(big?[660,880,1320]:[880,1320]).forEach((f,i)=>{const o=scAC.createOscillator(),g=scAC.createGain(),t0=scAC.currentTime+i*.09;o.frequency.value=f;g.gain.setValueAtTime(.0001,t0);g.gain.exponentialRampToValueAtTime(.16,t0+.012);g.gain.exponentialRampToValueAtTime(.0001,t0+.16);o.connect(g).connect(scAC.destination);o.start(t0);o.stop(t0+.18)})}catch(e){}
+}
+/* put it in the trolley and say so; code = scanned, without one it was found by eye */
+function scFound(e,o,code){
+  const S=st.stats,key=e?e.key:'+'+o.n,name=e?e.name:o.n,hit=key===scT,was=e?sm.got[e.key]||0:!!o.ok;
+  if(e)sm.got[e.key]=code?was+1:e.packs;else o.ok=true;
+  S.found=(S.found||0)+1;if(code)sm.scan++;
+  scUndo=()=>{if(!e)o.ok=was;else if(was)sm.got[e.key]=was;else delete sm.got[e.key];S.found--;if(code)sm.scan--;save()};
+  save();smSave();shopView();
+  const n=e?sm.got[e.key]:1,part=e&&n<e.packs,w=T.sc_words.split('|'),left=scOrder().length,ais=e&&!part&&left&&!scTodo().some(x=>x.shop===e.shop&&aisleOf(x)===aisleOf(e)),run=code&&[5,10,20,30].includes(sm.scan),bio=code&&e&&e.bio?EAN['~'+eanKey(code)]:null;
+  scPop(!left||ais||run);
+  scReady(`<div class="sc-hit"><p class="big">${hit||!code?w[scWord++%w.length]:T.sc_also}<br><span class="meta">${esc(name)}${e&&e.packs>1?' · '+tr('sc_of',{a:n,b:e.packs}):''}${bio===1?' · '+T.sc_bio:''}</span></p><button type="button" class="btn o" data-wrong="${code||''}">${T.sc_wrong}</button></div>${bio===0?`<p class="sc-mile">${T.sc_nobio}</p>`:''}${part?`<div class="sc-b"><button type="button" class="btn" data-all="${esc(e.key)}">${tr('sc_all',{n:e.packs})}</button></div>`:''}${ais?`<p class="sc-mile">${tr('sc_aisle',{x:T['ai_'+aisleOf(e)]})}</p>`:run?`<p class="sc-mile">${tr('sc_run',{n:sm.scan})}</p>`:''}`);
+}
 function scTake(code,to){
   const own=to[0]==='+',nm=own?to.slice(1):D.ing[to]?D.ing[to].name:'',ls=own?[]:smL.filter(e=>e.id===to),e=ls.find(x=>!smGot(x))||ls[0],o=own&&sm.own.find(x=>x.n===nm);
   if(!e&&!o)return scNot(code,nm);
   EAN[eanKey(code)]=to;eanSave();
-  if(o){const was=!!o.ok;o.ok=true;scUndo=()=>{o.ok=was}}
-  else{const was=sm.got[e.key]||0;if(was>=e.packs){scUndo=null;smSave();return scReady(`<p class="big">${esc(tr('sc_have',{name:nm}))}</p>`)}sm.got[e.key]=was+1;scUndo=()=>{if(was)sm.got[e.key]=was;else delete sm.got[e.key]}}
-  smSave();shopView();if(navigator.vibrate)navigator.vibrate(60);
-  const n=e?sm.got[e.key]:1,all=!scTodo().length&&sm.own.every(x=>x.ok);
-  scReady(`<p class="big">✓ ${esc(nm)}${e&&e.packs>1?` <span class="meta">${tr('sc_of',{a:n,b:e.packs})}</span>`:''}</p><p>${all?T.sm_all:T.sc_next}</p><div class="sc-b">${e&&n<e.packs?`<button type="button" class="btn" data-all="${esc(e.key)}">${tr('sc_all',{n:e.packs})}</button>`:''}<button type="button" class="btn o" data-wrong="${code}">${T.sc_wrong}</button></div>`);
+  if(o?o.ok:smGot(e)){scUndo=null;return scReady(`<div class="sc-hit"><p class="big">${esc(tr('sc_have',{name:nm}))}</p></div>`)}
+  scFound(e,o,code);
 }
 const scSel=code=>{const a=scTodo().sort((p,q)=>p.name.localeCompare(q.name,T.locale)),o=sm.own.filter(x=>!x.ok);return a.length||o.length?`<select class="inp" data-pick="${code}" aria-label="${T.sc_pick}"><option value="">${T.sc_pick}</option>${[...new Map(a.map(e=>[e.id,e.name]))].map(([i,n])=>`<option value="${esc(i)}">${esc(n)}</option>`).join('')}${o.map(x=>`<option value="${esc('+'+x.n)}">${esc(x.n)}</option>`).join('')}</select>`:''};
 const scNo=(code,name)=>`<button type="button" class="btn o" data-extra="${esc(name)}" data-code="${code}">${T.sc_extra}</button><button type="button" class="btn o" data-skip>${T.sc_skip}</button>`;
@@ -2020,21 +2085,24 @@ function scNot(code,name){scAsk=true;scOut(`<p class="big">${esc(tr('sc_not',{na
 async function scCode(code){
   if(scAsk)return;scAsk=true;const run=scOn,k=EAN[eanKey(code)],cam=document.getElementById('sc-cam');cam.classList.add('hit');setTimeout(()=>cam.classList.remove('hit'),500);
   if(k&&(k[0]==='+'||D.ing[k]))return scTake(code,k);
-  scOut(`<p class="big">${T.sc_look}</p>`);let name='',words=[];
+  scOut(`<p class="big">${T.sc_look}</p>`);let name='',words=[],main=[];
   if(!eanInt(code))try{const c=new AbortController(),t=setTimeout(()=>c.abort(),5000);
-    const r=await fetch(`https://world.openfoodfacts.org/api/v3/product/${code}?fields=product_name,product_name_nl,generic_name,generic_name_nl,brands`,{signal:c.signal,credentials:'omit',referrerPolicy:'no-referrer'});
+    const r=await fetch(`https://world.openfoodfacts.org/api/v3/product/${code}?fields=product_name,product_name_nl,generic_name,generic_name_nl,labels_tags`,{signal:c.signal,credentials:'omit',referrerPolicy:'no-referrer'});
     const p=r.ok&&((await r.json()).product);clearTimeout(t);
-    if(p){name=String(p.product_name_nl||p.product_name||p.generic_name_nl||p.generic_name||'').slice(0,60);words=scWords([p.product_name_nl,p.product_name,p.generic_name_nl,p.generic_name].join(' '))}}catch(e){}
+    if(p){name=String(p.product_name_nl||p.product_name||p.generic_name_nl||p.generic_name||'').slice(0,60);main=scWords(p.product_name_nl||p.product_name);{const L=p.labels_tags||[],b=L.includes('en:organic')||/\bbio|organic/i.test(name);if(b||L.length)EAN['~'+eanKey(code)]=b?1:0}words=scWords([p.product_name_nl,p.product_name,p.generic_name_nl,p.generic_name].join(' '))}}catch(e){}
   if(run!==scOn)return;
+  /* every word fits exactly one line: no need to ask */
+  const sure=words.length?scTodo().filter(e=>{const i=scWords(e.id),l=[...i,...scWords(e.pr.n)];return i.length&&i.every(w=>main.includes(w))&&main.every(w=>l.includes(w))}):[];
+  if(sure.length===1)return scTake(code,sure[0].id);
   const best=words.length?[...new Map(scTodo().map(e=>[e,scFit(e,words)]).filter(z=>z[1]>=.45).sort((a,b)=>b[1]-a[1]).map(([e])=>[e.id,e])).values()].slice(0,3):[];
   scOut(`<p class="big">${name?esc(tr(best.length?'sc_which':'sc_not',{name})):T.sc_unknown}</p>${name?'':`<p>${T.sc_unknown_p}</p>`}<div class="sc-b">${best.map((e,i)=>`<button type="button" class="btn${i?' o':''}" data-is="${esc(e.id)}" data-code="${code}">${esc(e.name)}</button>`).join('')}${scSel(code)}${name?scNo(code,name):`<button type="button" class="btn o" data-skip>${T.sc_skip}</button>`}</div>`);
 }
 let zxLoad=null;
 const scLib=()=>zxLoad=zxLoad||new Promise((ok,no)=>{const s=document.createElement('script');s.src=ZX[0];s.onload=()=>{ZXingWASM.prepareZXingModule({overrides:{locateFile:p=>p.endsWith('.wasm')?ZX[1]:p}});ok()};s.onerror=()=>{s.remove();zxLoad=null;no(new Error('scanner'))};document.head.append(s)});
 /* no camera: the digits under the bars do the same */
-const scType=(m='')=>{scAsk=false;scOut(`${m||`<p class="big">${T.sc_nocam}</p>`}<form id="sc-form" class="sc-b"><input class="inp" id="sc-in" inputmode="numeric" autocomplete="off" maxlength="16" aria-label="${T.sc_digits}" placeholder="${T.sc_digits}"><button class="btn" type="submit">${T.sc_find}</button></form>`)};
+const scType=(m='')=>{scAsk=false;scOut(`${m||`<p class="meta">${T.sc_nocam}</p>`}${scGo()}<form id="sc-form" class="sc-b"><input class="inp" id="sc-in" inputmode="numeric" autocomplete="off" maxlength="16" aria-label="${T.sc_digits}" placeholder="${T.sc_digits}"><button class="btn" type="submit">${T.sc_find}</button></form>`)};
 async function scOpen(){
-  const dlg=document.getElementById('scan'),v=document.getElementById('sc-v'),run=++scOn;scLast='';dlg.showModal();scOut(`<p class="big">${T.sc_wait}</p>`);scAsk=true;
+  const dlg=document.getElementById('scan'),v=document.getElementById('sc-v'),run=++scOn;scLast='';scT='';scLater=[];dlg.showModal();try{scAC=scAC||new (window.AudioContext||window.webkitAudioContext)();scAC.resume()}catch(e){}scOut(`<p class="big">${T.sc_wait}</p>`);scAsk=true;
   let cam=null;
   try{cam=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:1280},height:{ideal:720}}});
     if(run!==scOn){cam.getTracks().forEach(t=>t.stop());return}
@@ -2062,11 +2130,18 @@ d.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;c
   if(q.is)scTake(q.code,q.is);
   else if('skip' in q)next();
   else if(q.extra!=null){if(sm.own.length<50&&!sm.own.some(o=>o.n===q.extra))sm.own.push({n:q.extra,ok:false});scTake(q.code,'+'+q.extra)}
-  else if(q.all){const x=smL.find(z=>z.key===q.all);if(x){sm.got[x.key]=x.packs;smSave();shopView();scReady(`<p class="big">✓ ${esc(x.name)} <span class="meta">${tr('sc_of',{a:x.packs,b:x.packs})}</span></p><p>${T.sc_next}</p>`)}}
-  else if(q.wrong){if(scUndo)scUndo();scUndo=null;delete EAN[eanKey(q.wrong)];eanSave();smSave();shopView();scAsk=true;scOut(`<p class="big">${T.sc_what}</p><div class="sc-b">${scSel(q.wrong)}<button type="button" class="btn o" data-skip>${T.sc_skip}</button></div>`)}
+  else if(q.all){const x=smL.find(z=>z.key===q.all);if(x)scFound(x)}
+  else if(q.got){const x=smL.find(z=>z.key===q.got),o=!x&&sm.own.find(z=>'+'+z.n===q.got);if(x||o)scFound(x,o)}
+  else if('later' in q){scLater=[...scLater.filter(k=>k!==scT),scT];scReady()}
+  else if(q.lost){const x=smL.find(z=>z.key===q.lost);if(x){scAsk=true;scOut(altHtml(x))}}
+  else if(q.alt){altSet(b);scReady()}
+  else if('altno' in q)scReady()
+  else if('fin' in q){scClose();document.getElementById('sm-fin').click()}
+  else if(q.wrong!=null){if(scUndo)scUndo();scUndo=null;smSave();shopView();if(!q.wrong)return scReady();delete EAN[eanKey(q.wrong)];eanSave();scAsk=true;scOut(`<p class="big">${T.sc_what}</p><div class="sc-b">${scSel(q.wrong)}<button type="button" class="btn o" data-skip>${T.sc_skip}</button></div>`)}
 });
 d.addEventListener('change',e=>{if(e.target.dataset.pick&&e.target.value)scTake(e.target.dataset.pick,e.target.value)});
 d.addEventListener('submit',e=>{e.preventDefault();const c=document.getElementById('sc-in').value.replace(/\D/g,'');if(eanOk(c))scCode(c.length===12?'0'+c:c);else{const i=document.getElementById('sc-in');i.value='';i.placeholder=T.sc_bad}})}
+{const a=document.getElementById('altd');a.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===a)return a.close();if(!b)return;if(b.dataset.alt)altSet(b);a.close()});addEventListener('hashchange',()=>{if(a.open)a.close()})}
 /* the buttons that lead here say which list it is */
 document.addEventListener('click',e=>{const a=e.target.closest('[data-sm]');if(!a)return;const k=a.dataset.sm;
   if(k==='dish'){if(!dishB)return e.preventDefault();const same=sm.src==='dish'&&sm.dish.id===cur.id;smUse('dish');if(!same)smNew();
@@ -2339,7 +2414,7 @@ async function syncAcct(){
     st.fav=st.fav.filter(i=>D.dinners.some(z=>z.id===i));if(!(st.pers>=1&&st.pers<=6))st.pers=2;if(!SK.includes(st.shop))st.shop=SK[0];if(st.wshop!=='mix'&&!SK.includes(st.wshop))st.wshop='mix';
     if(!Array.isArray(st.need))st.need=[];st.no=st.no.filter(a=>ALG.includes(a));
     if(pr.stats&&typeof pr.stats==='object'){const a=st.stats,b=pr.stats;for(const [id,c] of Object.entries(b.cook||{})){const m=a.cook[id]||[0,''];a.cook[id]=[Math.max(m[0],c[0]||0),m[1]>(c[1]||'')?m[1]:(c[1]||'')]}
-      a.weeks=[...new Set([...(b.weeks||[]),...a.weeks])].sort().slice(-60);for(const k of ['bioN','vegN','vegaN','rc','rs'])a[k]=Math.max(a[k]||0,b[k]||0);for(const k of ['bioW','vegW','vegaW'])if((b[k]||'')>(a[k]||''))a[k]=b[k]}
+      a.weeks=[...new Set([...(b.weeks||[]),...a.weeks])].sort().slice(-60);for(const k of ['bioN','vegN','vegaN','rc','rs','found'])a[k]=Math.max(a[k]||0,b[k]||0);if(Array.isArray(b.shop)){const m=a.shop||[0,''];a.shop=[Math.max(m[0],+b.shop[0]||0),m[1]>(b.shop[1]||'')?m[1]:(b.shop[1]||'')]}for(const k of ['bioW','vegW','vegaW'])if((b[k]||'')>(a[k]||''))a[k]=b[k]}
     for(const k of [...SYA,...SYB]){if(k in take)st.at[k]=canon(take[k])===canon(srv[k])?far[k]||now:now;else if(syEarly.has(k)||((first||(join&&SYB.includes(k)))&&!syEmpty(k,syGet(k))))st.at[k]=now;else if(first)delete st.at[k]}
     syEarly.clear();syLast=now;
     if(Object.keys(take).length){dyInit();syncMe();document.getElementById('pers').value=st.pers;document.getElementById('pers2').value=st.pers;syBase();store();
@@ -2361,14 +2436,14 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&SBu&&Date
 /* the account box on the profile page; the tick box is only for people who are signed in, off until they tick it */
 function syncUI(){const b=document.getElementById('psync');b.hidden=!(D.supa&&D.supa.url);if(b.hidden)return;
   /* not signed in: say what an account is good for, with the sign-in button */
-  if(!SBu){b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.login_p}</p><div><button type="button" class="btn" id="sy-in">${T.login_h}</button></div>`;document.getElementById('sy-in').addEventListener('click',()=>document.getElementById('acct').click());return}
+  if(!SBu){b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.login_p}</p><div><button type="button" class="btn mdd" id="sy-in" aria-haspopup="dialog" aria-expanded="false">${T.login_h}</button></div>`;document.getElementById('sy-in').addEventListener('click',()=>acctMenu('sy-in'));return}
   b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.sy_p}</p><label class="syl"><input type="checkbox" id="sy-on"${st.sync?' checked':''}><span>${T.sy_box}</span></label><p class="meta" aria-live="polite">${st.sync?T.sy_on:T.sy_off}</p>`;
   document.getElementById('sy-on').addEventListener('change',e=>{st.sync=e.target.checked;save();syncUI();document.getElementById('sy-on').focus()})}
 if(D.supa&&D.supa.url&&D.supa.key){
   document.getElementById('acct').hidden=false;
   const authErr=new URLSearchParams(location.search);
   if(authErr.has('error')){history.replaceState(null,'',location.pathname);
-    if(authErr.get('error')!=='access_denied'||authErr.get('error_code')==='otp_expired')setTimeout(()=>{document.getElementById('acct').click();document.getElementById('lmsg').textContent=T.login_err},0)}
+    if(authErr.get('error')!=='access_denied'||authErr.get('error_code')==='otp_expired')setTimeout(()=>{acctMenu('acct');document.getElementById('lmsg').textContent=T.login_err},0)}
   sbReady=new Promise((ok,no)=>{const s=document.createElement('script');s.src=(D.lang==='nl'?'':'../')+'vendor/supabase-2.120.1.js';s.onload=ok;s.onerror=no;document.head.append(s)}).then(()=>{
     SBc=window.supabase.createClient(D.supa.url,D.supa.key,{auth:{flowType:'pkce',detectSessionInUrl:true,persistSession:true}});
     SBc.auth.onAuthStateChange((ev,session)=>{const u=session?session.user:null,was=SBu;SBu=u;
@@ -2377,13 +2452,27 @@ if(D.supa&&D.supa.url&&D.supa.key){
     return SBc;
   }).catch(()=>null);
 }
-document.getElementById('acct').addEventListener('click',()=>{document.getElementById('lmsg').textContent='';document.getElementById('dlg-msg').textContent='';delArm=false;document.getElementById('dlg-del').textContent=T.delete_acct;dlg.showModal()});
+/* opens as a drop-down under the button with this id; the same button, Escape, or a tap next to it closes it */
+let menuBy='';
+function menuPlace(){const b=document.getElementById(menuBy);if(!b||!b.offsetWidth)return;const r=b.getBoundingClientRect(),w=dlg.offsetWidth,W=document.documentElement.clientWidth;
+  /* the person icon sits in the sticky header, so start below the whole header */
+  dlg.style.top=Math.round((menuBy==='acct'?document.querySelector('header').getBoundingClientRect().bottom:r.bottom)+scrollY+8)+'px';dlg.style.left=Math.round(Math.max(12,Math.min(menuBy==='acct'?r.right-w:r.left,W-w-12)))+'px'}
+function menuClose(focus){if(!dlg.open)return;dlg.close();for(const b of document.querySelectorAll('[aria-expanded=true][aria-haspopup=dialog]'))b.setAttribute('aria-expanded',false);
+  if(focus)(document.getElementById(menuBy)||document.getElementById('acct')).focus({preventScroll:true})}
+function acctMenu(id){
+  if(dlg.open){const same=menuBy===id;menuClose(same);if(same)return}
+  document.getElementById('lmsg').textContent='';document.getElementById('dlg-msg').textContent='';delArm=false;document.getElementById('dlg-del').textContent=T.delete_acct;
+  menuBy=id;document.getElementById(id).setAttribute('aria-expanded',true);dlg.style.top=scrollY+'px';dlg.show();menuPlace();dlg.scrollIntoView({block:'nearest'});gooAsk()}
+document.getElementById('acct').addEventListener('click',()=>acctMenu('acct'));
+document.addEventListener('pointerdown',e=>{if(dlg.open&&!dlg.contains(e.target)&&!e.target.closest('#acct,#sy-in,#m-login'))menuClose()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.open)menuClose(true)});
+addEventListener('hashchange',()=>menuClose());addEventListener('resize',()=>{if(dlg.open)menuPlace()});
 /* the Google button shows once Google is switched on in Supabase (Authentication, Sign In / Providers) */
 let gooAsked=false;
-document.getElementById('acct').addEventListener('click',async()=>{
+async function gooAsk(){
   if(gooAsked||SBu||!(D.supa&&D.supa.url))return;gooAsked=true;
-  try{const r=await fetch(D.supa.url+'/auth/v1/settings',{headers:{apikey:D.supa.key}});if(!r.ok)throw 0;const j=await r.json();document.getElementById('lgoo').hidden=!(j.external&&j.external.google)}catch(e){gooAsked=false}
-});
+  try{const r=await fetch(D.supa.url+'/auth/v1/settings',{headers:{apikey:D.supa.key}});if(!r.ok)throw 0;const j=await r.json();document.getElementById('lgoo').hidden=!(j.external&&j.external.google);if(dlg.open)dlg.scrollIntoView({block:'nearest'})}catch(e){gooAsked=false}
+}
 document.getElementById('lgoo-b').addEventListener('click',async()=>{
   const m=document.getElementById('lmsg'),c=await sbReady;if(!c){m.textContent=T.login_err;return}
   const {error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
@@ -2393,9 +2482,8 @@ document.getElementById('lgoo-b').addEventListener('click',async()=>{
 {const ck=document.getElementById('ck');let seen=null;try{seen=localStorage.getItem('foodie-ck')}catch(e){}
   if(!seen)ck.hidden=false;
   document.getElementById('ck-ok').addEventListener('click',()=>{try{localStorage.setItem('foodie-ck','1')}catch(e){}ck.classList.add('eat');setTimeout(()=>{ck.hidden=true},matchMedia('(prefers-reduced-motion:reduce)').matches?0:1000)})}
-document.getElementById('dlg-x').addEventListener('click',()=>dlg.close());
-dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-for(const a of dlg.querySelectorAll('a[href^="#"]'))a.addEventListener('click',()=>dlg.close());
+document.getElementById('dlg-x').addEventListener('click',()=>menuClose(true));
+for(const a of dlg.querySelectorAll('a[href^="#"]'))a.addEventListener('click',()=>menuClose());
 document.getElementById('lform').addEventListener('submit',async e=>{
   e.preventDefault();const v=document.getElementById('lemail').value.trim(),m=document.getElementById('lmsg');
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent=T.mail_bad;return}
@@ -2403,7 +2491,7 @@ document.getElementById('lform').addEventListener('submit',async e=>{
   const {error}=await c.auth.signInWithOtp({email:v,options:{emailRedirectTo:location.origin+location.pathname}});
   m.textContent=error?T.login_err:T.login_sent;
 });
-document.getElementById('dlg-out-btn').addEventListener('click',async()=>{await SBc.auth.signOut();dlg.close()});
+document.getElementById('dlg-out-btn').addEventListener('click',async()=>{await SBc.auth.signOut();menuClose(true)});
 let delArm=false;
 document.getElementById('dlg-del').addEventListener('click',async()=>{
   const b=document.getElementById('dlg-del');
@@ -2411,9 +2499,7 @@ document.getElementById('dlg-del').addEventListener('click',async()=>{
   const {error}=await SBc.rpc('delete_my_account');
   if(error){document.getElementById('dlg-msg').textContent=T.save_err;return}
   clearTimeout(pushT);st.sync=false;st.acc='';st.at={};store();await SBc.auth.signOut({scope:'local'});delArm=false;b.textContent=T.delete_acct;
-  document.getElementById('dlg-out').hidden=true;document.getElementById('dlg-msg').textContent='';
-  document.getElementById('dlg-in').hidden=false;document.getElementById('dlg-who').textContent=T.deleted;
-  for(const id of ['dlg-mine','dlg-out-btn','dlg-del'])document.getElementById(id).hidden=true;
+  document.getElementById('lmsg').textContent=T.deleted;
 });
 /* ---------- my recipes ---------- */
 const ingSorted=Object.entries(D.ing).sort((a,b)=>a[1].name.localeCompare(b[1].name,T.locale));
@@ -2465,7 +2551,7 @@ async function renderMine(msg){
   const b=document.getElementById('mbody');if(!document.getElementById('rform').hidden)return;
   if(!(D.supa&&D.supa.url)){b.innerHTML='';return}
   await sbReady;
-  if(!SBu){b.innerHTML=`<p>${T.my_login}</p><button class="pri" id="m-login">${T.login_h}</button>`;document.getElementById('m-login').addEventListener('click',()=>document.getElementById('acct').click());return}
+  if(!SBu){b.innerHTML=`<p>${T.my_login}</p><button type="button" class="pri mdd" id="m-login" aria-haspopup="dialog" aria-expanded="false">${T.login_h}</button>`;document.getElementById('m-login').addEventListener('click',()=>acctMenu('m-login'));return}
   b.innerHTML=`<p>${T.loading}</p>`;
   const {data,error}=await SBc.from('recipes').select('*').eq('owner',SBu.id).order('updated_at',{ascending:false});
   if(!document.getElementById('rform').hidden)return;
