@@ -257,7 +257,7 @@ UI.update({
 "for_n":_t("voor {n}","für {n}","for {n}","pour {n}"),
 "w_total":_t("Deze week, {persons}, biologisch","Diese Woche, {persons}, bio","This week, {persons}, organic","Cette semaine, {persons}, bio"),
 "week_shop":_t("Winkel","Laden","Shop","Magasin"),
-"week_mix":_t("Beste bio-mix (alle winkels)","Beste Bio-Mischung (alle Läden)","Best organic mix (all shops)","Meilleur mix bio (tous magasins)"),
+"week_mix":_t("Beste mix (alle winkels)","Beste Mischung (alle Läden)","Best mix (all shops)","Meilleur mix (tous magasins)"),
 "w_checkout":_t("Aan de kassa","An der Kasse","At the checkout","À la caisse"),
 "w_checkout_p":_t("hele verpakkingen, {persons}. Op je bord: {plate}.","ganze Packungen, {persons}. Auf dem Teller: {plate}.","whole packs, {persons}. On your plate: {plate}.","emballages entiers, {persons}. Dans l'assiette : {plate}."),
 "w_list_h":_t("Boodschappenlijst per winkel","Einkaufsliste pro Laden","Shopping list per shop","Liste de courses par magasin"),
@@ -664,4 +664,23 @@ UI.update({
 "fa_edit":_t("Gezin aanpassen","Familie ändern","Change family","Modifier la famille"),
 "fa_other":_t("De site rekent nu met {persons}, omdat je dat zelf koos.","Die Seite rechnet gerade mit {persons}, weil du das gewählt hast.","The site now uses {persons}, because you chose that yourself.","Le site compte maintenant {persons}, car vous l'avez choisi."),
 "fa_use":_t("Reken met mijn gezin","Mit meiner Familie rechnen","Use my family","Compter ma famille"),
+})
+# floating slider that changes every price on the site
+UI.update({
+"org_from":_t("bio {price}","bio {price}","organic {price}","bio {price}"),
+"bl_h":_t("Goedkoper of meer bio?","Günstiger oder mehr Bio?","Cheaper or more organic?","Moins cher ou plus bio ?"),
+"bl_btn":_t("Maak goedkoper","Günstiger machen","Make it cheaper","Payer moins"),
+"bl_pw":_t("je week","deine Woche","your week","la semaine"),
+"bl_pp":_t("per portie","pro Portion","per portion","par portion"),
+"bl_week":_t("je week aan de kassa ({n} van 7 dagen), {persons}","deine Woche an der Kasse ({n} von 7 Tagen), {persons}","your week at the checkout ({n} of 7 days), {persons}","votre semaine en caisse ({n} jours sur 7), {persons}"),
+"bl_avg":_t("gemiddeld avondeten, per portie","Abendessen im Schnitt, pro Portion","average dinner, per portion","dîner moyen, par portion"),
+"bl_can":_t("Schuif naar links: tot {x} goedkoper.","Schiebe nach links: bis zu {x} günstiger.","Slide left: up to {x} cheaper.","Glissez à gauche : jusqu'à {x} de moins."),
+"bl_canp":_t("Schuif naar links: tot {x} per portie goedkoper. Alle prijzen op de site schuiven mee.","Schiebe nach links: bis zu {x} pro Portion günstiger. Alle Preise auf der Seite ändern sich mit.","Slide left: up to {x} cheaper per portion. Every price on the site moves along.","Glissez à gauche : jusqu'à {x} de moins par portion. Tous les prix du site suivent."),
+"bl_save":_t("{x} goedkoper dan zo bio mogelijk.","{x} günstiger als mit so viel Bio wie möglich.","{x} cheaper than as organic as possible.","{x} de moins que le plus bio possible."),
+"bl_savep":_t("{x} per portie goedkoper dan zo bio mogelijk. Alle prijzen op de site schuiven mee.","{x} pro Portion günstiger als mit so viel Bio wie möglich. Alle Preise auf der Seite ändern sich mit.","{x} per portion cheaper than as organic as possible. Every price on the site moves along.","{x} de moins par portion que le plus bio possible. Tous les prix du site suivent."),
+"bl_reg":_t("Nu gewoon in plaats van bio: {list}.","Jetzt normal statt bio: {list}.","Now regular instead of organic: {list}.","Maintenant classique au lieu de bio : {list}."),
+"bl_more":_t("en nog {n}","und {n} weitere","and {n} more","et {n} de plus"),
+"bl_shops":_t("Dezelfde week per winkel","Dieselbe Woche pro Laden","The same week per shop","La même semaine par magasin"),
+"bl_mix":_t("Beste mix","Beste Mischung","Best mix","Meilleur mix"),
+"bl_pers":_t("Per persoon","Pro Person","Per person","Par personne"),
 })
