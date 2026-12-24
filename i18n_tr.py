@@ -241,7 +241,7 @@ UI={
 "cook_btn":"🍳 Bunu pişirdim",
 "cook_done":"Eline sağlık. Bulaşık kimde, ona ben karışmam. Profiline +{n} puan.",
 "cook_today":"Bunu bugün zaten saydım. Gözümden kaçmaz. Yarın yine beklerim.",
-"prof_open":"Profilini, puanlarını ve rozetlerini gör (giriş gerekmez) →",
+"prof_go":"Profilime git",
 "prof_badges_h":"Rozetler",
 "prof_favs_h":"Favorilerim",
 "prof_guest":"Ev aşçısı",

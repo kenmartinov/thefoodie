@@ -286,7 +286,7 @@ UI.update({
 "cook_btn":_t("🍳 Ik heb dit gekookt","🍳 Hab ich gekocht","🍳 I cooked this","🍳 Je l'ai cuisiné"),
 "cook_done":_t("Goed gedaan. De afwas is nog wel voor jou. +{n} punten in je profiel.","Gut gemacht. Der Abwasch gehört trotzdem dir. +{n} Punkte in deinem Profil.","Well done. The washing-up is still yours. +{n} points on your profile.","Bien joué. La vaisselle reste pour vous. +{n} points sur votre profil."),
 "cook_today":_t("Die had ik vandaag al geteld. Leuk geprobeerd. Morgen weer!","Das habe ich heute schon gezählt. Netter Versuch. Morgen wieder!","I already counted that one today. Nice try. Again tomorrow!","Je l'ai déjà compté aujourd'hui. Bien tenté. À demain !"),
-"prof_open":_t("Bekijk je profiel, punten en badges (ook zonder inloggen) →","Profil, Punkte und Abzeichen ansehen (auch ohne Anmeldung) →","See your profile, points and badges (no sign-in needed) →","Voir votre profil, points et badges (sans connexion) →"),
+"prof_go":_t("Naar mijn profiel","Zu meinem Profil","Go to my profile","Voir mon profil"),
 "prof_badges_h":_t("Badges","Abzeichen","Badges","Badges"),
 "prof_favs_h":_t("Mijn favorieten","Meine Favoriten","My favourites","Mes favoris"),
 "prof_guest":_t("Thuiskok","Hobbykoch","Home cook","Cuisinier"),
