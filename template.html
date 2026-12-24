@@ -617,6 +617,16 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 @media(max-width:600px){.wz-o{flex-direction:row;align-items:center}.wz-o img{width:104px;height:104px;aspect-ratio:auto;flex:none}.wz-o b{font-size:19px}.wz-p{grid-template-columns:minmax(0,1fr) 5.5em auto}.wz-p label:first-child{grid-column:1/-1}.wz-nav .btn{flex:1}.wz-3 a{display:flex;align-items:center}.wz-3 img{width:96px;flex:none}}
 .tbl{list-style:none;margin:8px 0 0;padding:0}.tbl li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:6px 0;font-size:15px}.tbl b{white-space:nowrap}
 .credx{margin:28px 0 0;font-size:12px;line-height:1.5;color:var(--soft)}.credx summary{cursor:pointer;display:inline-block;opacity:.75}.credx summary:hover{opacity:1}.credx p{margin:8px 0 0;opacity:.8}.credx a{color:inherit}
+/* floating slider for every price on the site */
+.bl{display:none;position:fixed;z-index:4;right:max(20px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}
+body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer,body.v-day footer,body.v-diets footer{padding-bottom:96px}
+.bl [hidden]{display:none}.bl-pill{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;border-radius:999px;border:1px solid light-dark(transparent,#4a6a54);background:var(--kale);color:#fff;font-size:16px;box-shadow:0 8px 24px rgba(0,0,0,.28);white-space:nowrap}.bl-pill b{font-size:18px;font-variant-numeric:tabular-nums}.bl-pill svg{flex:none}
+.bl-panel{width:min(400px,calc(100vw - 24px));max-height:calc(100dvh - 90px);overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:6px solid var(--mustard);border-radius:6px;box-shadow:0 14px 40px rgba(0,0,0,.32);padding:14px 18px 16px}
+.bl-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.bl-top h2{margin:0;font-size:20px}#bl-x{width:44px;height:44px;margin-right:-10px;border:0;background:none;color:var(--ink);font-size:18px}
+.bl-sum{display:flex;align-items:center;gap:14px}.bl-sum b{flex:none;font-size:30px;font-variant-numeric:tabular-nums;white-space:nowrap}.bl-sum .meta{font-size:14px;line-height:1.35}#bl-r{accent-color:var(--leaf);margin:4px 0 0}
+.bl-msg{margin:10px 0 0;font-size:15px;line-height:1.4;min-height:2.8em}#bl-sh>.meta{margin:10px 0 4px}.bl-shops{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}.bl-shops .chip{white-space:nowrap;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 10px;font-size:15px}.bl-shops b{font-variant-numeric:tabular-nums}.bl-shops .lo{color:var(--leaf)}
+.bl-shops [data-sh=mix]{grid-column:1/-1}.tots .small[data-bl]{display:block;margin-top:10px}.bl-shops .chip>*{flex:none}.biob[hidden]{display:none}
+@media(max-width:600px){.bl{right:12px;left:12px;bottom:calc(12px + env(safe-area-inset-bottom))}.bl-pill{margin:0 auto}.bl-panel{width:100%}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -841,6 +851,13 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 <div class="stack2"><a class="pri sbtn" href="#mijn" id="dlg-mine" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none;color:#fff">{{my_h}}</a><button class="ghost" id="dlg-out-btn" type="button">{{logout}}</button><button class="danger" id="dlg-del" type="button">{{delete_acct}}</button><p class="meta" id="dlg-msg" aria-live="polite"></p></div></div>
 </dialog>
 
+<div class="bl" id="bl"><button type="button" class="bl-pill" id="bl-pill" aria-expanded="false" aria-controls="bl-panel" title="{{bl_h}}"></button>
+<section class="bl-panel" id="bl-panel" aria-labelledby="bl-h" hidden><div class="bl-top"><h2 id="bl-h">{{bl_h}}</h2><button type="button" id="bl-x" aria-label="{{close}}">✕</button></div>
+<div class="bl-sum" id="bl-sum"></div>
+<input type="range" id="bl-r" min="0" max="10" step="1" aria-label="{{slider}}"><div class="ends"><span>{{cheapest}}</span><span>{{mostbio}}</span></div>
+<p class="bl-msg" id="bl-msg" aria-live="polite"></p>
+<div id="bl-sh" hidden><p class="meta">{{bl_shops}}</p><div class="bl-shops" id="bl-shops" role="group" aria-label="{{bl_shops}}"></div></div></section></div>
+
 <footer class="band"><div class="wrap">
 <p><b>thefoodie.nl</b>. {{footer1}}</p>
 <p>{{prices_of}}. {{footer2}}</p>
@@ -890,15 +907,15 @@ function avgNeed(sex,age){
 }
 const famOk=a=>(Array.isArray(a)?a:[]).filter(p=>p&&['m','v','x'].includes(p.sex)&&p.age>=1&&p.age<=110).slice(0,5).map(p=>({n:String(p.n||'').slice(0,20),sex:p.sex,age:Math.floor(p.age)}));
 const need=()=>needOf(st.me.b),kid=()=>!!st.me.b&&st.me.b.age<18;
-let st={tm:false,goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',need:[],name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0},me:{f:'',few:false,off:false,b:null,fam:[],made:false}};
-try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;st.tm=s.tm===true;if(s.goal>=GMIN&&s.goal<=GMAX)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.me&&typeof s.me==='object')st.me={f:['prot','carb'].includes(s.me.f)?s.me.f:'',few:s.me.few===true,off:s.me.off===true,b:bodyOk(s.me.b),fam:famOk(s.me.fam),made:s.me.made===true};if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
+let st={bio:10,tm:false,goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',need:[],name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0},me:{f:'',few:false,off:false,b:null,fam:[],made:false}};
+try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;st.tm=s.tm===true;if(Number.isInteger(s.bio)&&s.bio>=0&&s.bio<=10)st.bio=s.bio;if(s.goal>=GMIN&&s.goal<=GMAX)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.me&&typeof s.me==='object')st.me={f:['prot','carb'].includes(s.me.f)?s.me.f:'',few:s.me.few===true,off:s.me.off===true,b:bodyOk(s.me.b),fam:famOk(s.me.fam),made:s.me.made===true};if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
 const ALG=['gluten','melk','ei','vis','schaaldieren','pinda','noten','sesam','soja','selderij','mosterd'];
 const algOf=x=>[...new Set([...x.lines.flatMap(([id])=>D.ing[id].al||[]),...(x.al||[])])];
 const ok=x=>!st.no.some(a=>algOf(x).includes(a));
 const isFav=x=>st.fav.includes(x.id);
 const toggleFav=x=>{st.fav=isFav(x)?st.fav.filter(i=>i!==x.id):[...st.fav,x.id];save()};
 let SBc=null,SBu=null,pushT=0;
-const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({tm:st.tm,goal:st.goal,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,wshop:st.wshop,need:st.need,name:st.name,stats:st.stats,me:st.me}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
+const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({bio:st.bio,tm:st.tm,goal:st.goal,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,wshop:st.wshop,need:st.need,name:st.name,stats:st.stats,me:st.me}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
 
 /* cost model: per line, regular and organic cost for one portion at one shop */
 function lines(dish,shop){
@@ -908,21 +925,29 @@ function lines(dish,shop){
     return {id,g,name:I.name,kcal:I.kcal*g/100,reg:r,bio:b,rc:cost(r),bc:b?cost(b):null,base:!s.r&&!!s.b};
   });
 }
-/* plan: order of swaps, cheapest extra first; returns steps 0..n with cost and organic share */
+/* extra euros per gram for organic */
+const prem=l=>(l.bc-l.rc)/l.g;
+/* plan: order of swaps, least extra per kilo first (the same order the slider for the whole site uses); returns steps 0..n with cost and organic share */
 function plan(dish,shop){
   const L=lines(dish,shop),tot=L.reduce((a,l)=>a+l.g,0);
-  const sw=L.filter(l=>l.bio&&!l.base).sort((a,b)=>(a.bc-a.rc)-(b.bc-b.rc));
+  const sw=L.filter(l=>l.bio&&!l.base).sort((a,b)=>prem(a)-prem(b));
   const steps=[];let cost=L.reduce((a,l)=>a+l.rc,0),bio=L.filter(l=>l.base).reduce((a,l)=>a+l.g,0);
   const on=new Set();
   steps.push({cost,share:bio/tot,on:new Set(on)});
   for(const l of sw){cost+=l.bc-l.rc;bio+=l.g;on.add(l.id);steps.push({cost,share:bio/tot,on:new Set(on)})}
-  return {L,steps,kcal:L.reduce((a,l)=>a+l.kcal,0)};
+  return {L,steps,prem:sw.map(prem),kcal:L.reduce((a,l)=>a+l.kcal,0)};
 }
 const P={};for(const x of D.dinners){P[x.id]={};for(const k of SK)P[x.id][k]=plan(x,k)}
 /* uncertain price: guessed pack weight, last week's price, borrowed from another shop, or Lidl (second-hand source) */
 const shaky=(pr,shop)=>!!pr&&(shop==='lidl'||!!pr.est||!!pr.stale||/geschat/.test(pr.note||''));
 const unsure=(x,shop,on)=>P[x.id][shop].L.some(l=>shaky((on&&on.has(l.id))||l.base?l.bio:l.reg,shop));
 const ap=(u,v)=>u?`<span class="approx" title="${T.approx_title}">≈</span>${v}`:v;
+/* the slider for the whole site, st.bio: 0 = cheapest, 10 = as organic as possible. Each position allows organic up to a certain extra per kilo,
+   so one product is organic (or not) in every dish alike. The positions are spread so that each step saves about the same over all dinners. */
+const CUT=(()=>{const a=D.dinners.flatMap(x=>SK.flatMap(k=>P[x.id][k].L.filter(l=>l.bio&&!l.base&&l.bc>l.rc).map(l=>[prem(l),l.bc-l.rc]))).sort((p,q)=>p[0]-q[0]),all=a.reduce((q,z)=>q+z[1],0);
+  return [...Array(11)].map((_,i)=>{if(!i)return 0;if(i===10)return Infinity;let c=0;for(const [v,w] of a){c+=w;if(c>=all*i/10)return v}return Infinity})})();
+const stepN=(x,shop)=>P[x.id][shop].prem.filter(v=>v<=CUT[st.bio]+1e-12).length;
+const atBio=(n,f)=>{const o=st.bio;st.bio=n;try{return f()}finally{st.bio=o}};
 const base=x=>SK.map(k=>[k,P[x.id][k].steps[0].cost]).sort((a,b)=>a[1]-b[1]);
 const cheapest=x=>base(x)[0][1];
 const last=a=>a[a.length-1];
@@ -953,12 +978,19 @@ const focTxt=g=>tr({prot:'me_gprot',carb:'me_gcarb'}[foc()]||'dy_gveg',{n:Math.r
 /* the same number on a planner meal or a sum of meals */
 const focOf=m=>foc()==='prot'?m.p:foc()==='carb'?m.c:m.v;
 /* protein for one euro at the organic price on the card */
-const protEur=x=>{const m=macOf(x);return m.miss?0:m.p/bioBest(x).cost};
+const protEur=x=>{const m=macOf(x);return m.miss?0:m.p/shown(x).cost};
 const kcalOf=x=>Math.round(P[x.id][SK[0]].kcal/10)*10;
 /* best organic option over all shops: highest organic share first, then lowest price */
 const BB={};
 function bioBest(x){if(BB[x.id])return BB[x.id];const [k,p]=SK.map(k=>[k,P[x.id][k]]).sort((a,b)=>last(b[1].steps).share-last(a[1].steps).share||last(a[1].steps).cost-last(b[1].steps).cost)[0];const s=last(p.steps);return BB[x.id]={shop:k,cost:s.cost,share:s.share,on:s.on,extra:s.cost-cheapest(x)}}
-const bioPrice=x=>{const b=bioBest(x);return ap(unsure(x,b.shop,b.on),eur(b.cost))};
+/* what the site shows for a dish at the slider's position: the cheapest shop among those that are organic enough for that position */
+const SB={};
+function shown(x){
+  if(st.bio===10)return bioBest(x);const key=x.id+'|'+st.bio;if(SB[key])return SB[key];
+  const a=SK.map(k=>({shop:k,...P[x.id][k].steps[stepN(x,k)]})),m=Math.max(...a.map(s=>s.share))*st.bio/10,s=a.filter(s=>s.share>=m-1e-9).sort((p,q)=>p.cost-q.cost||q.share-p.share)[0];
+  return SB[key]={shop:s.shop,cost:s.cost,share:s.share,on:s.on,extra:s.cost-cheapest(x)};
+}
+const bioPrice=x=>{const b=shown(x);return ap(unsure(x,b.shop,b.on),eur(b.cost))};
 const img=(x,cls)=>x.img?`<img class="${cls}" src="${esc(x.img.file)}" alt="${esc(x.name)}" loading="lazy" width="800" height="800">`:`<div class="${cls} ph" role="img" aria-label="${T.photo_soon}"><i class="plate" aria-hidden="true"></i><small>${T.photo_soon}</small></div>`;
 let qf=new Set(),sortBy='veg',query='',tipI=0;
 const words=x=>(x.name+' '+x.lines.map(([id])=>D.ing[id].name).join(' ')).toLowerCase();
@@ -966,23 +998,27 @@ function pick(pool=coursePool()){
   const terms=query.toLowerCase().split(/[,\s]+/).filter(w=>w.length>=3);
   let a=pool.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('pesc')||isPesc(x))&&(!qf.has('prot')||hiProt(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('few')||isFew(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
   const fg=new Map(foc()?a.map(x=>[x,focG(x)]):[]),dir=foc()==='prot'?-1:1;
-  const by={veg:foc()?(a,b)=>(fg.get(a)==null)-(fg.get(b)==null)||dir*(fg.get(a)-fg.get(b))||bioBest(a).cost-bioBest(b).cost:(a,b)=>vegG(b)-vegG(a)||bioBest(a).cost-bioBest(b).cost,
+  const by={veg:foc()?(a,b)=>(fg.get(a)==null)-(fg.get(b)==null)||dir*(fg.get(a)-fg.get(b))||shown(a).cost-shown(b).cost:(a,b)=>vegG(b)-vegG(a)||shown(a).cost-shown(b).cost,
     /* high-protein dishes first: pancakes are cheap protein per euro, but hold little of it */
-    ppe:(a,b)=>hiProt(b)-hiProt(a)||protEur(b)-protEur(a),bio:(a,b)=>bioBest(b).share-bioBest(a).share||bioBest(a).cost-bioBest(b).cost,price:(a,b)=>bioBest(a).cost-bioBest(b).cost,time:(a,b)=>(a.min||999)-(b.min||999)};
+    ppe:(a,b)=>hiProt(b)-hiProt(a)||protEur(b)-protEur(a),bio:(a,b)=>bioBest(b).share-bioBest(a).share||shown(a).cost-shown(b).cost,price:(a,b)=>shown(a).cost-shown(b).cost,time:(a,b)=>(a.min||999)-(b.min||999)};
   return a.sort((p,q)=>(p.img?0:1)-(q.img?0:1)||by[sortBy](p,q));
 }
 function cardTrend(x,b){const pc=prevCost(x,b.shop,b.on);if(pc==null)return'';const df=b.cost-pc;if(Math.abs(df)<0.05)return'';const o={x:eur(Math.abs(df))};return `<span class="ctr ${df<0?'dn':'up'}" title="${esc(tr(df<0?'trend_down':'trend_up',{x:eur(Math.abs(df)),date:PV.txt}))}">${tr(df<0?'ct_down':'ct_up',o)}</span>`}
+const cardBadge=b=>`<span class="biob"${b.share>0.004?'':' hidden'}>${Math.round(b.share*100)}% ${T.bio}</span>`;
+/* beside the price: the regular price, or the organic one when the slider is not at "most organic" */
+const besides=x=>st.bio===10?tr('reg_from',{price:eur(cheapest(x))}):tr('org_from',{price:eur(bioBest(x).cost)});
+const cardPrice=(x,b)=>`<b>${bioPrice(x)}</b><small>${besides(x)}</small>${cardTrend(x,b)}${b.extra>=0.2&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}`;
 function card(x){
-  const b=bioBest(x),v=vegG(x),fo=foc(),mp=qf.has('prot')&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?protEur(x):0;
-  return `<div class="cw"><a class="card" href="#${x.id}">${b.share>0.004?`<span class="biob">${Math.round(b.share*100)}% ${T.bio}</span>`:''}${img(x,'cimg')}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
-<div class="bp"><b>${bioPrice(x)}</b><small>${tr('reg_from',{price:eur(cheapest(x))})}</small>${cardTrend(x,b)}${b.extra>=0.2&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}</div>
+  const b=shown(x),v=vegG(x),fo=foc(),mp=qf.has('prot')&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?protEur(x):0;
+  return `<div class="cw"><a class="card" href="#${x.id}">${cardBadge(b)}${img(x,'cimg')}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
+<div class="bp">${cardPrice(x,b)}</div>
 <div class="vg"><b>${focLab(x)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' min':''}</span></div>${fo?(pe?`<span class="redn ppe">${ap(unsure(x,b.shop,b.on),tr('me_ppe',{n:Math.round(pe)}))}</span>`:''):`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?'♥':'♡'}</button></div>`;
 }
 function tip(){
   const all=pick(D.dinners),withPic=all.filter(x=>x.img),list=withPic.length?withPic:all,el=document.getElementById('tipcard');
   if(!list.length){el.removeAttribute('href');el.innerHTML=`<div class="b"><p>${T.tip_none}</p></div>`;return}
-  const x=list[tipI%list.length],b=bioBest(x);el.href='#'+x.id;el.dataset.id=x.id;
-  el.innerHTML=`${img(x,'')}<div class="b"><span class="k">${tr('tip_k',{pct:Math.round(b.share*100)})}</span><h3 style="font-size:28px">${esc(x.name)}</h3><div class="r"><span class="meta">${tr('reg_from',{price:eur(cheapest(x))})}</span><b>${bioPrice(x)}</b></div><div class="pills"><span class="pill g">${foc()?focLab(x):`${vegG(x)} g ${T.veg_word.toLowerCase()}`}</span><span class="pill">≈ ${kcalOf(x)} kcal</span>${x.min?`<span class="pill">${x.min} min</span>`:''}</div></div>`;
+  const x=list[tipI%list.length],b=shown(x);el.href='#'+x.id;el.dataset.id=x.id;
+  el.innerHTML=`${img(x,'')}<div class="b"><span class="k">${tr('tip_k',{pct:Math.round(b.share*100)})}</span><h3 style="font-size:28px">${esc(x.name)}</h3><div class="r"><span class="meta">${besides(x)}</span><b>${bioPrice(x)}</b></div><div class="pills"><span class="pill g">${foc()?focLab(x):`${vegG(x)} g ${T.veg_word.toLowerCase()}`}</span><span class="pill">≈ ${kcalOf(x)} kcal</span>${x.min?`<span class="pill">${x.min} min</span>`:''}</div></div>`;
 }
 function nums(){
   const prod=new Set();for(const i of Object.values(D.ing))for(const k of SK)for(const t of ['r','b']){const p=i[k]&&i[k][t];if(p&&!p.est)prod.add(p.u||p.n)}
@@ -1019,17 +1055,36 @@ function extras(){
 }
 /* my week */
 const byId=id=>D.dinners.find(z=>z.id===id)||MX.get(id);
-/* which shop and which organic swaps a dinner uses in my week: best organic mix over all shops, or one shop (as organic as that shop allows) */
-function wc(x,shop=st.wshop){if(!SK.includes(shop))return bioBest(x);const s=last(P[x.id][shop].steps);return {shop,cost:s.cost,share:s.share,on:s.on}}
+/* "best mix" for a whole week. The best shop per dish can mean many half-used packs from four shops, so whole weeks are compared at the checkout:
+   the best shop per dish and everything from one shop, at every position from the slider's up. The cheapest one that is organic enough wins,
+   so sliding to "cheaper" never makes the week dearer. mixC = the winner (s = one shop or '', j = position); null = no week yet. */
+let mixC=null,mixT={k:'',a:[]};
+function mixPick(ws,l){
+  const k=[planN(),st.need.join(),...ws.map(x=>x.id)].join('|');
+  if(mixT.k!==k){const o=mixC,a=[];for(const s of ['',...SK])for(let j=0;j<=10;j++){mixC={s,j};const B=basket(ws,'mix');a.push({s,j,tot:B.tot,share:bioShare(B)})}mixC=o;mixT={k,a}}
+  const a=mixT.a,m=a.find(c=>!c.s&&c.j===10).share*l/10;
+  return a.filter(c=>c.j>=l&&c.share>=m-1e-9).sort((p,q)=>p.tot-q.tot||q.share-p.share)[0];
+}
+/* the shopping list of a week at another position */
+const atWeek=(ws,l)=>atBio(l,()=>{const o=mixC;mixC=mixPick(ws,l);try{return basket(ws)}finally{mixC=o}});
+const mixSet=ws=>{mixC=ws.length?mixPick(ws,st.bio):null};
+/* organic part of a shopping list, by weight used */
+const bioShare=B=>B.items.reduce((a,e)=>a+(e.bio?e.g:0),0)/(B.items.reduce((a,e)=>a+e.g,0)||1);
+/* which shop and which organic swaps a dinner uses in my week: best mix over all shops, or one shop; as organic as the slider says */
+function wc(x,shop=st.wshop){if(!SK.includes(shop))return mixC?atBio(mixC.j,()=>mixC.s?wc(x,mixC.s):shown(x)):shown(x);const s=P[x.id][shop].steps[stepN(x,shop)];return {shop,cost:s.cost,share:s.share,on:s.on}}
 /* staples most kitchens already have; shown apart and not counted unless the user asks */
 const STOCK=new Set(['olijfolie','zonnebloemolie','bloem','suiker','kerrie','paprikapoeder','komijn','italiaanse kruiden','kaneel','tacokruiden','ketjap','sojasaus','sambal','mosterd','mayonaise','ketchup','azijn','bouillon','kippenbouillon','runderbouillon','maizena','paneermeel','honing','stroop','sesamzaad']);if(!st.need)st.need=[...STOCK]; /* old setting: count all basics */
 /* basket: whole packs to buy for a list of dinners, per shop; leftovers = what is left of the last pack */
 function basket(ids,shop=st.wshop){
   const n=planN(),m=new Map();
   for(const x of ids.map(z=>typeof z==='string'?byId(z):z).filter(Boolean)){const c=wc(x,shop);for(const l of P[x.id][c.shop].L){const useB=c.on.has(l.id)||l.base,pr=useB?l.bio:l.reg;if(!pr||!pr.g)continue;const sk=STOCK.has(l.id),k=sk?l.id:l.id+'|'+c.shop+'|'+useB; /* a basic is bought once, organic if any dish wants it */
-    let e=m.get(k);if(e&&sk&&useB&&!e.bio)Object.assign(e,{shop:c.shop,pr,bio:true});e=e||{id:l.id,name:l.name,g:0,shop:c.shop,pr,bio:useB,stock:sk,uses:[]};e.g+=l.g*n;if(!e.uses.includes(x.id))e.uses.push(x.id);m.set(k,e)}}
+    let e=m.get(k);if(e&&sk&&useB&&!e.bio)Object.assign(e,{shop:c.shop,pr,alt:null,bio:true});e=e||{id:l.id,name:l.name,g:0,shop:c.shop,pr,alt:useB?null:l.bio,bio:useB,stock:sk,uses:[]};e.g+=l.g*n;if(!e.uses.includes(x.id))e.uses.push(x.id);m.set(k,e)}}
   let tot=0,left=0,stock=0;
-  for(const e of m.values()){e.packs=Math.max(1,Math.ceil(e.g/e.pr.g-0.05));e.cost=e.packs*e.pr.p;e.left=Math.max(0,e.packs*e.pr.g-e.g);e.leftV=e.left/e.pr.g*e.pr.p;e.buy=!e.stock||st.need.includes(e.id);if(e.buy){if(e.stock)stock+=e.cost;tot+=e.cost;left+=e.leftV}}
+  const packs=(e,pr)=>Math.max(1,Math.ceil(e.g/pr.g-0.05));
+  for(const e of m.values()){
+    /* the organic pack costs no more at the checkout: take that one */
+    if(e.alt&&e.alt.g&&packs(e,e.alt)*e.alt.p<=packs(e,e.pr)*e.pr.p){e.pr=e.alt;e.bio=true;e.alt=null}
+    e.packs=packs(e,e.pr);e.cost=e.packs*e.pr.p;e.left=Math.max(0,e.packs*e.pr.g-e.g);e.leftV=e.left/e.pr.g*e.pr.p;e.buy=!e.stock||st.need.includes(e.id);if(e.buy){if(e.stock)stock+=e.cost;tot+=e.cost;left+=e.leftV}}
   return {items:[...m.values()],tot,left,stock};
 }
 /* dinners that got cheaper since last week get a bonus: twice the drop per portion */
@@ -1042,7 +1097,7 @@ const wscore=x=>wc(x).cost*planN()-focB(x)*planN()-dropB(x);
    then the other meals of each day are filled in around the dinner, up to the daily goal. Kept and eaten meals stay. */
 const wHist={};
 function autoWeek(){
-  dyInit();const days=st.dy.days,stay=d=>d.d&&(d.lock.d||d.ate.d);
+  mixC=null;dyInit();const days=st.dy.days,stay=d=>d.d&&(d.lock.d||d.ate.d);
   for(const d of days){const m=!stay(d)&&dyBy.get(d.d);if(m)wHist[m.base]=(wHist[m.base]||0)+1}
   const N=planN(),sc=x=>(wHist[x.id]||0)*2.5*N-focB(x)*N-dropB(x);
   const c=D.dinners.filter(x=>dyOf('d').some(m=>m.id===x.id)).sort((a,b)=>wc(a).cost*N+sc(a)-wc(b).cost*N-sc(b)).slice(0,30);
@@ -1076,6 +1131,7 @@ function shopHtml(B){
     +(st0.length?`<div class="wshop"><h4><span>${T.w_stock_h}</span><span>${B.stock?eur(B.stock):''}</span></h4><p class="meta" style="margin:0 0 4px">${T.w_stock_p}</p>${st0.map(row).join('')}</div>`:'');
 }
 function week(){
+  bioBar();
   dyInit();const n=st.pers,days=T.days.split('|'),plan=st.dy.days.filter(isPlan),ws=plan.flatMap(dyList);
   const sel=document.getElementById('wshop');sel.innerHTML=`<option value="mix">${T.week_mix}</option>`+SK.map(k=>`<option value="${k}"${st.wshop===k?' selected':''}>${SH[k]}</option>`).join('');
   eatUI();document.getElementById('weekp').textContent=T[{prot:'me_week_prot',carb:'me_week_carb'}[foc()]||'week_p'];
@@ -1094,7 +1150,7 @@ function week(){
   logWeek(plan);
   const B=basket(ws),zz=dySum(ws),vg=Math.round(focOf(zz)/plan.length),kc=dyR(zz.k/plan.length);
   const plate=ws.reduce((a,x)=>a+wc(x).cost*planN(),0);
-  t.innerHTML=`<div><span class="meta">${T.w_checkout}</span><b>${eur(B.tot)}</b><span class="meta">${tr('w_checkout_p',{persons:per(n),plate:eur(plate)})}</span></div><div><span class="meta">${T[{prot:'me_w_prot',carb:'me_w_carb'}[foc()]||'w_veg']}</span><b class="g">${vg} g</b></div><div><span class="meta">${T.w_kcal}</span><b>≈ ${kc} kcal</b></div><div class="stack2" style="margin:0"><button class="btn" id="wcopy" type="button">${T.w_list}</button>${AFF.picnic?`<a class="btn o" href="${esc(AFF.picnic)}" rel="sponsored noopener">${T.order_picnic}</a>`:`<button class="btn o" disabled>${T.order_picnic} · ${T.soon}</button>`}</div>`;
+  t.innerHTML=`<div><span class="meta">${T.w_checkout}</span><b>${eur(B.tot)}</b><span class="meta">${tr('w_checkout_p',{persons:per(n),plate:eur(plate)})}</span><button class="small" type="button" data-bl>${T.bl_btn}</button></div><div><span class="meta">${T[{prot:'me_w_prot',carb:'me_w_carb'}[foc()]||'w_veg']}</span><b class="g">${vg} g</b></div><div><span class="meta">${T.w_kcal}</span><b>≈ ${kc} kcal</b></div><div class="stack2" style="margin:0"><button class="btn" id="wcopy" type="button">${T.w_list}</button>${AFF.picnic?`<a class="btn o" href="${esc(AFF.picnic)}" rel="sponsored noopener">${T.order_picnic}</a>`:`<button class="btn o" disabled>${T.order_picnic} · ${T.soon}</button>`}</div>`;
   tp.innerHTML=wtips(B).map(({e,x})=>`<div class="wtip"><span>${tr('w_tip',{amount:gtxt(e.left),name:esc(e.name.toLowerCase()),dish:`<a href="#${x.id}">${esc(x.name)}</a>`})}</span><button class="small" data-w="add" data-id="${x.id}">${T.w_add}</button></div>`).join('');
   document.getElementById('wlist').innerHTML=shopHtml(B)
     +`<p class="wleft">${T.w_left_note}</p><p class="meta">${T.w_list_note}</p>`;
@@ -1164,7 +1220,7 @@ const className=()=>T['cl_'+(st.me.f||'veg')];
 const fitting=()=>D.dinners.filter(x=>x.img&&ok(x)&&dyDiet(x));
 /* best dinners for these choices; the three shown at the end use different kinds of protein where possible */
 function bestFor(n){
-  const f=st.me.f,v=x=>{const g=focG(x);return g==null?-1e9:f==='carb'?-g:g},a=fitting().sort((p,q)=>v(q)-v(p)||bioBest(p).cost-bioBest(q).cost),o=[];
+  const f=st.me.f,v=x=>{const g=focG(x);return g==null?-1e9:f==='carb'?-g:g},a=fitting().sort((p,q)=>v(q)-v(p)||shown(p).cost-shown(q).cost),o=[];
   for(const x of a)if(o.length<n&&!o.some(y=>protOf(y)===protOf(x)))o.push(x);
   for(const x of a)if(o.length<n&&!o.includes(x))o.push(x);
   return o;
@@ -1339,11 +1395,13 @@ function stepsUI(){
   el('dsteps').innerHTML=tm?tm.steps.map(s=>`<li><span>${esc(s).replace(/\{(\d+)\}/g,(m,g)=>Number.isInteger(n)?g*n:Math.round(g*n/5)*5).replace(/\[\[(.+?)\]\]/g,'<b class="tms">$1</b>')}</span></li>`).join(''):(x.steps||[]).map(s=>`<li>${esc(x.user?s.replace(/^\d+\s*[.)]\s*/,''):s)}</li>`).join('');
 }
 document.getElementById('dtm').addEventListener('change',e=>{st.tm=e.target.checked;save();dish()});
+/* a dish opens at the position of the slider for the whole site; its own slider only changes this dish */
+let slOwn=false;
 function dish(){
   stepsUI();
   const x=cur,n=portN(),p=P[x.id][st.shop],sl=document.getElementById('slide');
   for(const k of SK)document.getElementById('s-'+k).setAttribute('aria-pressed',st.shop===k);
-  sl.max=p.steps.length-1;if(+sl.value>+sl.max)sl.value=sl.max;
+  sl.max=p.steps.length-1;if(!slOwn)sl.value=stepN(x,st.shop);else if(+sl.value>+sl.max)sl.value=sl.max;
   const k=+sl.value,s=p.steps[k],b=p.steps[0];
   const bioOn=k>0,on=sidesFor(x).filter(z=>picked.has(z)),SL=sideL(x,on,st.shop,bioOn),add=sum(SL,l=>l.cost);
   const un=unsure(x,st.shop,s.on)||SL.some(l=>shaky(l.useB?l.bio:l.reg,st.shop));
@@ -1405,7 +1463,7 @@ for(const f of document.querySelectorAll('.mform'))f.addEventListener('submit',e
 {const c=[...D.dinners,...D.meals].filter(x=>x.img);if(c.length){document.getElementById('credw').hidden=false;document.getElementById('credsum').textContent=tr('credits_sum',{n:c.length})}if(c.length)document.getElementById('credits').innerHTML=T.credits+c.map(x=>`${esc(x.name)} ${T.by} ${esc(x.img.author)} (<a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>)`).join(' · ')+'. '+T.edited[0].toUpperCase()+T.edited.slice(1)+': '+T.edited_how+'.';}
 function setView(v){document.body.className='v-'+v+(v==='dish'?' dish':'')}
 function showDish(x){
-  cur=x;orderUI();document.getElementById('copied').textContent='';setView('dish');
+  cur=x;slOwn=false;orderUI();document.getElementById('copied').textContent='';setView('dish');
   document.getElementById('dname').textContent=x.name;
   document.getElementById('dfav').hidden=document.getElementById('dcook').hidden=!!x.user;if(!x.user)favUI();document.getElementById('dcookmsg').textContent='';
   const nop=!!(x.user&&x.miss&&x.miss.length);
@@ -1590,7 +1648,7 @@ function dyMeal(t,d){
   return `<article class="dy-meal" style="--c:var(--dy${t})">${img(m,'dy-pic')}<div class="dy-b"><div class="dy-k">${T['dy_'+t]}${dyBtn('ate',t,T.dy_ate,!!d.ate[t])}<b>${dyPr(m)}</b></div><h3>${esc(m.name)}</h3><p class="dy-f">${dyFacts(m)}</p><div class="dy-act">${dyBtn('swap',t,T.dy_swap)}${dyBtn('pick',t,T.dy_pick)}${dyBtn('size',t,dySize(m),m.big)}${dyBtn('lock',t,d.lock[t]?T.dy_locked:T.dy_lock,!!d.lock[t])}</div>${more}</div></article>`;
 }
 function dayView(){
-  dyInit();if(DYT.some(t=>dyOn(st.dy.days[dyI],t)&&!st.dy.days[dyI][t]&&dyOf(t).length))dyFill(dyI);save();eatUI();
+  dyInit();if(DYT.some(t=>dyOn(st.dy.days[dyI],t)&&!st.dy.days[dyI][t]&&dyOf(t).length))dyFill(dyI);bioBar();save();eatUI();
   const d=st.dy.days[dyI],eat=DYT.filter(t=>st.dy.eat.includes(t)),a=dyList(d),z=dySum(a),G=goal(),names=T.days.split('|'),el=i=>document.getElementById(i),sh=dyShop();
   el('dy-goal').textContent=G+' kcal';el('dy-less').disabled=G<=gLo();el('dy-more').disabled=G>=gHi();
   {const q=need();el('dy-need').innerHTML=!q?`<a href="#mijn">${T.bd_ask}</a>`:G===q?`${T.bd_from} <a href="#mijn">${T.me_change}</a>`:`<button type="button" class="small" id="dy-back">${tr('bd_back',{n:q})}</button>`;el('dy-note').textContent=q?T.bd_note+(kid()?' '+T.bd_kid:''):T.dy_note}
@@ -1604,9 +1662,9 @@ function dayView(){
   const bar=(n,v,g,lo)=>`<div class="dy-bar"><p><b>${n}</b><span>${tr('dy_gof',{a:Math.round(v),b:g})}</span></p><div><i class="${lo&&v<g*.9?'lo':''}" style="width:${pct(v/g*100)}%"></i></div></div>`;
   const wv=!foc()&&z.v<vegDay()*.95,wf=z.fr<fruitDay()*.95,add=(wv||wf)&&dyOn(d,'s')?dyRank('s').filter(m=>z.k+m.k<G+130&&(wv?m.v:m.fr)).sort((p,q)=>wv?q.v-p.v:q.fr-p.fr)[0]:null;
   const cost=a.reduce((q,m)=>q+dyCost(m),0),reg=a.reduce((q,m)=>q+dyReg(m),0),rough=a.some(dyRough);
-  el('dy-sum').innerHTML=`<h2>${tr('dy_sum',{day:names[dyI]})}</h2><div class="dy-kc"><b>≈ ${dyR(z.k)}</b><span>${tr('dy_of',{goal:G})}, ${Math.abs(df)<=50?T.dy_on:tr(df>0?'dy_over':'dy_under',{n:Math.abs(df)})}</span></div><div class="dy-stk">${Object.entries(part).map(([t,v])=>`<i style="--c:var(--dy${t});width:${v*100/Math.max(G,z.k)}%"></i>`).join('')}</div><div class="dy-key">${Object.entries(part).map(([t,v])=>`<div style="--c:var(--dy${t})">${T['dy_'+t]}<b>${dyR(v)}</b></div>`).join('')}</div>${ate?`<p class="meta" style="margin:0"><b>${tr('dy_eaten',{a:dyR(ate),b:dyR(z.k-ate)})}</b></p>`:''}${foc()==='prot'?`<div class="dy-bar"><p><b>${T.rp_prot}</b><span>${tr('me_day_prot',{n:Math.round(z.p),pct:PCT.format(z.k?z.p*4/z.k:0)})}</span></p></div>`:foc()?'':bar(T.dy_veg,z.v,vegDay(),1)}${bar(T.dy_fruit,z.fr,fruitDay(),1)}${bar(T.dy_carb,z.c,Math.round(260*G/2000))}<p class="meta">${tr('dy_mac',{p:Math.round(z.p),f:Math.round(z.f),b:Math.round(z.fi)})}</p>${add?`<div class="dy-tip"><span>${tr('dy_tip',{x:wv?tr('dy_gveg',{n:Math.round(vegDay()-z.v)}):tr('dy_gfruit',{n:Math.round(fruitDay()-z.fr)}),name:esc(add.name)})} ${dyPr(add)}</span>${dyBtn('add',add.id,T.dy_add)}</div>`:''}<div class="dy-tot"><div><small>${T.dy_pp}</small><b>${ap(rough,eur(cost))}</b></div><small>${tr('dy_reg',{x:eur(reg)})}${st.pers>1?`<br>${tr('for_n',{n:st.pers})}: ${eur(cost*planN())}`:''}</small></div>`;
+  el('dy-sum').innerHTML=`<h2>${tr('dy_sum',{day:names[dyI]})}</h2><div class="dy-kc"><b>≈ ${dyR(z.k)}</b><span>${tr('dy_of',{goal:G})}, ${Math.abs(df)<=50?T.dy_on:tr(df>0?'dy_over':'dy_under',{n:Math.abs(df)})}</span></div><div class="dy-stk">${Object.entries(part).map(([t,v])=>`<i style="--c:var(--dy${t});width:${v*100/Math.max(G,z.k)}%"></i>`).join('')}</div><div class="dy-key">${Object.entries(part).map(([t,v])=>`<div style="--c:var(--dy${t})">${T['dy_'+t]}<b>${dyR(v)}</b></div>`).join('')}</div>${ate?`<p class="meta" style="margin:0"><b>${tr('dy_eaten',{a:dyR(ate),b:dyR(z.k-ate)})}</b></p>`:''}${foc()==='prot'?`<div class="dy-bar"><p><b>${T.rp_prot}</b><span>${tr('me_day_prot',{n:Math.round(z.p),pct:PCT.format(z.k?z.p*4/z.k:0)})}</span></p></div>`:foc()?'':bar(T.dy_veg,z.v,vegDay(),1)}${bar(T.dy_fruit,z.fr,fruitDay(),1)}${bar(T.dy_carb,z.c,Math.round(260*G/2000))}<p class="meta">${tr('dy_mac',{p:Math.round(z.p),f:Math.round(z.f),b:Math.round(z.fi)})}</p>${add?`<div class="dy-tip"><span>${tr('dy_tip',{x:wv?tr('dy_gveg',{n:Math.round(vegDay()-z.v)}):tr('dy_gfruit',{n:Math.round(fruitDay()-z.fr)}),name:esc(add.name)})} ${dyPr(add)}</span>${dyBtn('add',add.id,T.dy_add)}</div>`:''}<div class="dy-tot"><div><small>${st.bio===10?T.dy_pp:T.bl_pers}</small><b>${ap(rough,eur(cost))}</b></div><small>${tr('dy_reg',{x:eur(reg)})}${st.pers>1?`<br>${tr('for_n',{n:st.pers})}: ${eur(cost*planN())}`:''}</small></div>`;
   for(const b of document.querySelectorAll('#dy-range button'))b.setAttribute('aria-pressed',b.dataset.r===dyRange);
-  const Bk=dyBasket();el('dy-tot').innerHTML=`${T.w_checkout} <b>${ap(Bk.items.some(e=>shaky(e.pr,e.shop)),eur(Bk.tot))}</b> <span class="meta">${tr('dy_packs',{persons:per(st.pers)})}</span>`;
+  const Bk=dyBasket();el('dy-tot').innerHTML=`${T.w_checkout} <b>${ap(Bk.items.some(e=>shaky(e.pr,e.shop)),eur(Bk.tot))}</b> <span class="meta">${tr('dy_packs',{persons:per(st.pers)})}</span> <button class="small" type="button" data-bl>${T.bl_btn}</button>`;
   el('dy-list').innerHTML=shopHtml(Bk);el('dy-msg').textContent='';
 }
 const dyBasket=()=>basket((dyRange==='day'?[st.dy.days[dyI]]:st.dy.days).flatMap(dyList),dyShop());
@@ -1669,7 +1727,7 @@ document.getElementById('algs').addEventListener('click',e=>{const b=e.target.cl
 document.getElementById('onlyfav').addEventListener('click',()=>{st.onlyfav=!st.onlyfav;home()});
 document.getElementById('q').addEventListener('input',e=>{query=e.target.value;tipI=0;home()});
 document.getElementById('course').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;course=b.dataset.c;tipI=0;home()});
-document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);tipI=0;home()});
+document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);if(q==='bio'&&qf.has(q)&&st.bio<10){st.bio=10;save()} /* this filter is about the most organic version */tipI=0;home()});
 document.querySelector('.seg2').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sortBy=b.dataset.s;home()});
 document.getElementById('drops').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const id=b.dataset.add;if(weekHas(id))weekDrop(id);else weekAdd(id);drops();week()});
 for(const wl of [document.getElementById('wlist'),document.getElementById('dy-list')]){const tk=r=>{const q=r.dataset.need;if(q){st.need=st.need.includes(q)?st.need.filter(z=>z!==q):[...st.need,q];save();wl.id==='wlist'?week():dayView();const f=wl.querySelector(`[data-need="${CSS.escape(q)}"]`);if(f)f.focus({preventScroll:true});return}const n=r.dataset.t;TICK.has(n)?TICK.delete(n):TICK.add(n);r.setAttribute('aria-checked',TICK.has(n))};
@@ -1696,7 +1754,39 @@ document.getElementById('week').addEventListener('click',async e=>{const b=e.tar
 const setP=v=>{st.pers=+v;document.getElementById('pers').value=v;document.getElementById('pers2').value=v;save();home();if(cur&&document.body.classList.contains('dish'))dish();if(document.body.classList.contains('v-day'))dayView()};
 document.getElementById('pers').addEventListener('change',e=>setP(e.target.value));
 document.getElementById('pers2').addEventListener('change',e=>setP(e.target.value));
-document.getElementById('slide').addEventListener('input',dish);
+document.getElementById('slide').addEventListener('input',()=>{slOwn=true;dish()});
+/* ---------- floating slider: one position for every price on the site ---------- */
+const blEl=i=>document.getElementById('bl-'+i);
+function bioBar(){
+  dyInit();const plan=st.dy.days.filter(isPlan),ws=plan.flatMap(dyList),has=ws.length>0;mixSet(ws);const rough=B=>B.items.some(e=>e.buy&&shaky(e.pr,e.shop));
+  const tot=(l,shop=st.wshop)=>SK.includes(shop)?atBio(l,()=>basket(ws,shop).tot):mixPick(ws,l).tot,avg=l=>atBio(l,()=>D.dinners.reduce((a,x)=>a+shown(x).cost,0)/D.dinners.length);
+  const B=has?basket(ws):null,now=has?B.tot:avg(st.bio),val=l=>has?tot(l):avg(l);
+  const share=has?bioShare(B):D.dinners.reduce((a,x)=>a+shown(x).share,0)/D.dinners.length;
+  const price=has?ap(rough(B),eur(now)):'≈ '+eur(now),pct=PCT.format(share);
+  blEl('pill').innerHTML=`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 8h8M17 8h4M3 16h3M12 16h9"/><circle cx="14" cy="8" r="3"/><circle cx="9" cy="16" r="3"/></svg><span><b>${price}</b> ${has?T.bl_pw:T.bl_pp} · ${pct} ${T.bio}</span>`;
+  blEl('r').value=st.bio;blEl('r').setAttribute('aria-valuetext',`${eur(now)}, ${pct} ${T.bio}`);
+  blEl('sum').innerHTML=`<b>${price}</b><span class="meta">${has?tr('bl_week',{n:plan.length,persons:per(st.pers)}):T.bl_avg}<br>${pct} ${T.bio}</span>`;
+  const save=val(10)-now,more=now-val(0),was=has&&save>=0.01?atWeek(ws,10).items.filter(e=>e.buy&&e.bio):[],bioNow=new Set(has?B.items.filter(e=>e.bio).map(e=>e.id):[]),reg=[...new Map(was.filter(e=>!bioNow.has(e.id)).sort((a,b)=>b.cost-a.cost).map(e=>[e.id,inText(e.name)])).values()];
+  blEl('msg').textContent=[save>=0.01?tr(has?'bl_save':'bl_savep',{x:eur(save)}):'',st.bio===10&&more>=0.01?tr(has?'bl_can':'bl_canp',{x:eur(more)}):'',reg.length?tr('bl_reg',{list:reg.slice(0,3).join(', ')+(reg.length>3?' '+tr('bl_more',{n:reg.length-3}):'')}):''].filter(Boolean).join(' ');
+  const S=has?['mix',...SK].map(k=>[k,tot(st.bio,k)]):[],lo=Math.min(...S.map(z=>z[1]));blEl('sh').hidden=!has;
+  blEl('shops').innerHTML=S.map(([k,v])=>`<button type="button" class="chip" data-sh="${k}" aria-pressed="${k===(SK.includes(st.wshop)?st.wshop:'mix')}"><span>${k==='mix'?T.bl_mix:SHORT[k]}</span> <b${v<=lo+0.004?' class="lo"':''}>${eur(v)}</b></button>`).join('');
+}
+/* draw the prices of the page in view again, without the page jumping */
+function bioView(){
+  const c=document.body.classList;if(c.contains('v-day'))return dayView();if(c.contains('v-diets')){diets();return bioBar()}
+  const a=[...document.querySelectorAll('#home>section')].find(q=>q.getBoundingClientRect().bottom>innerHeight/2),y=a&&a.getBoundingClientRect().top;home();if(a)scrollBy({top:a.getBoundingClientRect().top-y,behavior:'instant'});
+}
+function bioOpen(on){blEl('panel').hidden=!on;blEl('pill').hidden=on;blEl('pill').setAttribute('aria-expanded',on);(on?blEl('r'):blEl('pill')).focus({preventScroll:true})}
+blEl('pill').addEventListener('click',()=>bioOpen(true));blEl('x').addEventListener('click',()=>bioOpen(false));
+document.getElementById('bl').addEventListener('keydown',e=>{if(e.key==='Escape'&&!blEl('panel').hidden)bioOpen(false)});
+document.addEventListener('click',e=>{if(e.target.closest('[data-bl]'))bioOpen(true)});
+/* while sliding only the prices change; the lists are sorted again when the slider is let go */
+blEl('r').addEventListener('input',e=>{
+  st.bio=+e.target.value;if(st.bio<10)qf.delete('bio');bioBar();
+  if(document.body.classList.contains('v-home'))for(const a of document.querySelectorAll('#cards .card')){const x=byId(a.getAttribute('href').slice(1)),b=shown(x);a.querySelector('.biob').outerHTML=cardBadge(b);a.querySelector('.bp').innerHTML=cardPrice(x,b)}
+});
+blEl('r').addEventListener('change',()=>{save();bioView()});
+blEl('shops').addEventListener('click',e=>{const b=e.target.closest('[data-sh]');if(!b)return;const k=b.dataset.sh;st.wshop=k;save();bioView();const n=blEl('shops').querySelector(`[data-sh="${k}"]`);if(n)n.focus({preventScroll:true})});
 for(const s of SK)document.getElementById('s-'+s).hidden=false;
 if(!SK.includes(st.shop))st.shop=SK[0];
 for(const s of SK)document.getElementById('s-'+s).addEventListener('click',()=>{st.shop=s;save();dish()});
