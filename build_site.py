@@ -8,6 +8,7 @@ from i18n_ui import UI,LANGS,LABEL,date_txt
 import i18n_de,i18n_en,i18n_fr
 from sides import SIDES,FIT,DEFAULT
 import price_drop
+import thermomix
 TR={"de":i18n_de,"en":i18n_en,"fr":i18n_fr}
 SITE="https://thefoodie.nl/"
 base=json.load(open(sys.argv[1]))
@@ -31,6 +32,7 @@ try:
         v=_nv.get(_r['nevo_code'])
         if v and None not in v and _r['ingredient_id'] in base['ing']: base['ing'][_r['ingredient_id']]['nv']=[round(x,1) for x in v]
 except FileNotFoundError: pass
+thermomix.check(base['dinners'])
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
     d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['fruit']=FRUIT
@@ -43,6 +45,8 @@ for lang in LANGS:
     for iid,i in d['ing'].items():
         i['name']=TR[lang].ING[iid] if lang!='nl' else i['name'].split(' (')[0]
     for x in d['dinners']:
+        tm=thermomix.build(x['id'],lang)
+        if tm: x['tm']=tm
         if x['id'] in STEP_ALLERGENS: x['al']=STEP_ALLERGENS[x['id']]
         if lang!='nl':
             n,b,s=TR[lang].DISH[x['name']]
