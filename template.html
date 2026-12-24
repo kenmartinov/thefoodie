@@ -796,6 +796,14 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl,body.v-mine:not(:has(#rform:not(
 :root{--hand:HandNL}html[lang=de]{--hand:HandDE}html[lang=fr]{--hand:HandFR}html[lang=tr]{--hand:HandTR}
 .logo{font-family:HandNL,Georgia,serif!important;font-style:italic;font-variation-settings:"SOFT" 100,"WONK" 1;letter-spacing:-.01em}
 html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
+/* red-pen circles draw themselves, like a pen going round (Ken 2026-12-24) */
+@property --pd{syntax:"<angle>";inherits:false;initial-value:360deg}
+.chip[aria-pressed=true],.seg2 button[aria-pressed=true],.seg button[aria-pressed=true],.ptabs a[aria-current=true],#day .dy-days [aria-pressed=true]{position:relative;isolation:isolate;background:none!important}
+.chip[aria-pressed=true]::after,.seg2 button[aria-pressed=true]::after,.seg button[aria-pressed=true]::after,.ptabs a[aria-current=true]::after,#day .dy-days [aria-pressed=true]::after{content:"";position:absolute;inset:-3px -2px;z-index:-1;pointer-events:none;background:var(--oval) center/100% 100% no-repeat;-webkit-mask:conic-gradient(from 285deg,#000 var(--pd),transparent 0);mask:conic-gradient(from 285deg,#000 var(--pd),transparent 0);animation:pendraw .6s cubic-bezier(.45,.05,.25,1) both}
+.ptabs a[aria-current=true]::after,#day .dy-days [aria-pressed=true]::after{inset:0}
+@keyframes pendraw{from{--pd:0deg}to{--pd:360deg}}
+.twk .nx i{animation:penspin 14s linear infinite}@keyframes penspin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.chip[aria-pressed=true]::after,.seg2 button[aria-pressed=true]::after,.seg button[aria-pressed=true]::after,.ptabs a[aria-current=true]::after,#day .dy-days [aria-pressed=true]::after,.twk .nx i{animation:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
