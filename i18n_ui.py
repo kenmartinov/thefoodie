@@ -360,7 +360,7 @@ UI.update({
 "drop_h":_t("Goedkoper dan vorige week","Günstiger als letzte Woche","Cheaper than last week","Moins cher que la semaine dernière"),
 "drop_p":_t("Biologische prijs per persoon, vergeleken met de prijzen van {date}, en hoeveel bio nog meer kost dan gewoon.","Bio-Preis pro Person, verglichen mit den Preisen vom {date}, und wie viel Bio noch mehr kostet als normal.","Organic price per person, compared with the prices of {date}, and how much more organic still costs than regular.","Prix bio par personne, comparé aux prix du {date}, et combien le bio coûte encore de plus que le normal."),
 "drop_wait":_t("Elke zaterdag haal ik nieuwe prijzen op. Vanaf {date} zie je hier wat goedkoper is geworden.","Jeden Samstag hole ich neue Preise. Ab dem {date} siehst du hier, was günstiger geworden ist.","I fetch new prices every Saturday. From {date} you'll see here what got cheaper.","Chaque samedi, je relève les nouveaux prix. À partir du {date}, vous verrez ici ce qui a baissé."),
-"drop_none":_t("Deze week is niets goedkoper geworden. Ik had ook liever beter nieuws. Volgende poging: {date}.","Diese Woche ist nichts günstiger geworden. Ich hätte auch lieber bessere Nachrichten. Nächster Versuch: {date}.","Nothing got cheaper this week. I'd have liked better news too. Next try: {date}.","Rien n'a baissé cette semaine. J'aurais aimé mieux, moi aussi. Prochain essai : {date}."),
+"drop_none":_t("Geen biologisch gerecht werd deze week duidelijk goedkoper. Ik had ook liever beter nieuws. Volgende poging: {date}.","Kein Bio-Gericht wurde diese Woche deutlich günstiger. Ich hätte auch lieber bessere Nachrichten. Nächster Versuch: {date}.","No organic dinner got clearly cheaper this week. I'd have liked better news too. Next try: {date}.","Aucun plat bio n'a nettement baissé cette semaine. J'aurais aimé mieux, moi aussi. Prochain essai : {date}."),
 "drop_add":_t("+ Mijn week","+ Meine Woche","+ My week","+ Ma semaine"),
 "drop_in":_t("✓ In mijn week","✓ In meiner Woche","✓ In my week","✓ Dans ma semaine"),
 "gap_extra":_t("Bio kost {x} meer dan gewoon","Bio kostet {x} mehr als normal","Organic costs {x} more than regular","Le bio coûte {x} de plus"),
@@ -372,7 +372,26 @@ UI.update({
 
 UI.update({"mac_p":_t("Eiwit","Eiweiß","Protein","Protéines"),"mac_f":_t("Vet","Fett","Fat","Lipides"),"mac_c":_t("Koolh.","KH","Carbs","Glucides")})
 
-UI.update({"nav_sections":_t("Onderdelen","Bereiche","Sections","Rubriques"),"nav_cheaper":_t("Goedkoper","Günstiger","Cheaper","Moins cher")})
+UI.update({"nav_sections":_t("Onderdelen","Bereiche","Sections","Rubriques"),"nav_prices":_t("Prijzen","Preise","Prices","Prix")})
+
+# prices page (#prijzen): a line per shop, and the products that got cheaper or dearer
+UI.update({
+"pr_h":_t("Wat doen de prijzen?","Was machen die Preise?","What are prices doing?","Que font les prix ?"),
+"pr_lead":_t("Elke week zet ik dezelfde producten naast elkaar. Zo zie je wat goedkoper werd, wat duurder werd, ook als niemand dat omroept.","Jede Woche stelle ich dieselben Produkte nebeneinander. So siehst du, was günstiger und was teurer wurde, auch wenn es keiner laut sagt.","Every week I put the same products side by side. So you see what got cheaper, and what got dearer, even when nobody announces it.","Chaque semaine, je compare les mêmes produits. Vous voyez ce qui a baissé, et ce qui a augmenté sans faire de bruit."),
+"pr_shops":_t("Per winkel","Pro Laden","Per shop","Par magasin"),
+"pr_shops_p":_t("Wat je op {date} voor € 100 kocht, kost nu:","Was am {date} noch 100 € kostete, kostet jetzt:","What cost €100 on {date} now costs:","Ce qui coûtait 100 € le {date} coûte maintenant :"),
+"pr_n":_t("{n} dezelfde producten","{n} gleiche Produkte","{n} identical products","{n} produits identiques"),
+"pr_frozen":_t("Geen lijn. Sinds {date} kreeg ik hier geen enkele nieuwe prijs door. Geen winkel staat zo lang stil, dus dat ligt aan mijn bron. Deze prijzen kunnen dus verouderd zijn.","Keine Linie. Seit dem {date} kam hier kein einziger neuer Preis an. Kein Laden steht so lange still, also liegt es an meiner Quelle. Diese Preise können also veraltet sein.","No line. Since {date} not a single new price has reached me here. No shop stands still that long, so it's my source. These prices may be out of date.","Pas de courbe. Depuis le {date}, aucun nouveau prix ne m'est parvenu ici. Aucun magasin ne reste figé si longtemps : c'est ma source. Ces prix peuvent donc être dépassés."),
+"pr_wait":_t("Nog te weinig prijzen voor een lijn.","Noch zu wenige Preise für eine Linie.","Not enough prices for a line yet.","Pas encore assez de prix pour une courbe."),
+"pr_dn":_t("Goedkoper","Günstiger","Cheaper","Moins cher"),
+"pr_up":_t("Duurder","Teurer","More expensive","Plus cher"),
+"pr_since":_t("Prijs per pak, vergeleken met {date}.","Preis pro Packung, verglichen mit dem {date}.","Price per pack, compared with {date}.","Prix par paquet, comparé au {date}."),
+"pr_none":_t("Niets. Ook dat is nieuws.","Nichts. Auch das ist eine Nachricht.","Nothing. That's news too.","Rien. C'est une nouvelle aussi."),
+"pr_more":_t("Toon alle {n}","Alle {n} zeigen","Show all {n}","Afficher les {n}"),
+"pr_table":_t("Alle cijfers in een tabel","Alle Zahlen als Tabelle","All figures in a table","Tous les chiffres en tableau"),
+"pr_date":_t("Datum","Datum","Date","Date"),
+"pr_link":_t("Bekijk alle prijzen die veranderden","Alle geänderten Preise ansehen","See every price that changed","Voir tous les prix qui ont changé"),
+})
 
 # 2026-12-19 feedback round: price back in the headline, a real organic threshold,
 # honest prices on own recipes, week-on-week trend per dinner, feedback address

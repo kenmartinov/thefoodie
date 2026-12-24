@@ -18,7 +18,9 @@ out_nl=sys.argv[3]; root=os.path.dirname(out_nl)
 own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get('est')) or i[k].get('b')) for i in base['ing'].values())]
 PREV=price_drop.same_weights(price_drop.previous(base['date']),base)
 DROP=price_drop.drops(base,own,prev=PREV)
-PREVP=price_drop.prices(PREV,own)
+HIST=price_drop.history(base,own)
+# a shop whose source stands still gets no "same price as last week": we do not know
+PREVP=price_drop.prices(PREV,[k for k in own if not HIST['shops'][k]['frozen']])
 # protein, fat, carbs, sugar, fibre per 100 g from NEVO-online 2025/9.0 (RIVM, CC BY 4.0), via nevo/map.csv
 import csv
 def _num(v):
@@ -48,6 +50,7 @@ for lang in LANGS:
     d['sides']={k:{'parts':v['parts'],'min':v['min'],'name':v[lang][0],'step':v[lang][1]} for k,v in SIDES.items()}; d['fit']=FIT; d['fit0']=DEFAULT
     d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))
     if PREVP: d['prev']=dict(PREVP,txt=date_txt(lang,PREVP['date']))
+    d['hist']=dict(HIST,base=PREV['date'] if PREV else None)
     d['feedback']=FEEDBACK
     if SUPA.get('url') and SUPA.get('key') and CONTACT: d['supa']=SUPA
     for iid,i in d['ing'].items():
