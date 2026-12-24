@@ -1,15 +1,15 @@
-"""Build the site in four languages.
+"""Build the site in five languages.
 Usage: python3 build_site.py data.json template.html site/index.html
-Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/ index.html next to it."""
-import sys,json,os,copy,html,hashlib
-from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,STEP_ALLERGENS,FRUIT,EAT_SOON,FREEZE
+Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/, site/tr/ index.html next to it."""
+import sys,json,os,copy,html,hashlib,subprocess
+from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,STEP_ALLERGENS,FRUIT,EAT_SOON,FREEZE,AISLE
 from day_data import MEALS
 from i18n_ui import UI,LANGS,LABEL,date_txt
-import i18n_de,i18n_en,i18n_fr
+import i18n_de,i18n_en,i18n_fr,i18n_tr
 from sides import SIDES,FIT,DEFAULT
 import price_drop
 import thermomix
-TR={"de":i18n_de,"en":i18n_en,"fr":i18n_fr}
+TR={"de":i18n_de,"en":i18n_en,"fr":i18n_fr,"tr":i18n_tr}
 SITE="https://thefoodie.nl/"
 base=json.load(open(sys.argv[1]))
 tpl=open(sys.argv[2]).read()
@@ -34,9 +34,11 @@ try:
 except FileNotFoundError: pass
 thermomix.check(base['dinners'])
 assert not set(EAT_SOON)&set(FREEZE) and set(EAT_SOON)|set(FREEZE)<=set(base['ing']),'EAT_SOON and FREEZE: unknown or double ingredient'
+_ai=[i for a in AISLE.values() for i in a]
+assert sorted(_ai)==sorted(base['ing']),('AISLE: missing, unknown or double',set(base['ing'])^set(_ai),{i for i in _ai if _ai.count(i)>1})
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
-    d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE}
+    d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE};d['aisle']=AISLE
     d['meals']=[dict(m,name=m['name'][lang],how=m['how'][lang],img=dict(m['img'],file=('' if lang=='nl' else '../')+m['img']['file']) if m['img'] and os.path.exists(os.path.join('site',m['img']['file'])) else None) for m in MEALS]
     d['sides']={k:{'parts':v['parts'],'min':v['min'],'name':v[lang][0],'step':v[lang][1]} for k,v in SIDES.items()}; d['fit']=FIT; d['fit0']=DEFAULT
     d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))
@@ -44,13 +46,13 @@ for lang in LANGS:
     d['feedback']=FEEDBACK
     if SUPA.get('url') and SUPA.get('key') and CONTACT: d['supa']=SUPA
     for iid,i in d['ing'].items():
-        i['name']=TR[lang].ING[iid] if lang!='nl' else i['name'].split(' (')[0]
+        i['name']=(i18n_tr.pick(i18n_tr.ING,iid,i18n_en.ING[iid]) if lang=='tr' else TR[lang].ING[iid]) if lang!='nl' else i['name'].split(' (')[0]
     for x in d['dinners']:
         tm=thermomix.build(x['id'],lang)
         if tm: x['tm']=tm
         if x['id'] in STEP_ALLERGENS: x['al']=STEP_ALLERGENS[x['id']]
         if lang!='nl':
-            n,b,s=TR[lang].DISH[x['name']]
+            n,b,s=i18n_tr.pick(i18n_tr.DISH,x['name'],i18n_en.DISH[x['name']]) if lang=='tr' else TR[lang].DISH[x['name']]
             x['name'],x['blurb'],x['steps']=n,b,s
             if x.get('img'): x['img']['file']='../'+x['img']['file']
     names=[SHOPS[k] for k in own]
@@ -86,3 +88,7 @@ for lang in LANGS:
     os.makedirs(os.path.dirname(out),exist_ok=True)
     open(out,'w').write(page)
     print('built',out,date,shops)
+if i18n_tr.MISSING: print('Turkish missing, English shown (add to i18n_tr.py):',', '.join(i18n_tr.MISSING))
+# The weekly run that first pulls Turkish still has the old update.sh in memory, which does not add site/tr.
+# Left unstaged, that page would block the next week's git pull. Can go once update.sh has run once with site/tr in it.
+if os.path.exists('supermarkets.json'): subprocess.run(['git','add',os.path.join(root,'tr','index.html')],check=False)

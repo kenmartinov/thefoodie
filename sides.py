@@ -2,6 +2,7 @@
 SIDES: id -> parts (ingredient id, share by weight), minutes, and name + cooking step per language.
 FIT: dinner id -> which sides go with it, best match first. Dinners not listed get DEFAULT.
 The page works out the grams (what is missing up to 250 g veg, 75 to 150 g per person) and the price."""
+import i18n_tr
 SIDES={
 "komkommersalade":{"parts":[["komkommer",.95],["azijn",.05]],"min":5,
  "nl":("Komkommersalade","Snijd de komkommer in dunne plakjes. Hussel met een scheutje azijn, zout en peper."),
@@ -59,6 +60,7 @@ SIDES={
  "en":("Raw veg to snack on","Cut the cucumber and pepper into sticks and put them on the table before dinner is ready."),
  "fr":("Crudités à grignoter","Coupez le concombre et le poivron en bâtonnets et servez-les avant que le repas soit prêt.")},
 }
+for _k,_v in SIDES.items(): _v["tr"]=i18n_tr.pick(i18n_tr.SIDES,_k,_v["en"])
 DEFAULT=["groene-salade","wortelsalade","tomatensalade"]
 _STEW=["wortelsalade","witlofsalade","komkommersalade"]
 _ASIA=["komkommersalade","spitskool","broccoli"]
