@@ -729,10 +729,13 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 .box[hidden]{display:none}.syl{display:flex;gap:12px;align-items:flex-start;font-weight:700;cursor:pointer;padding:8px 0}.syl input{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:var(--leaf)}
 /* the account menu: a drop-down under the button that opened it, never a window over the page */
 #dlg{z-index:4;margin:0;width:min(400px,calc(100vw - 24px));max-width:none;padding:20px;border:1px solid var(--line);border-radius:6px;background:var(--card);box-shadow:0 14px 34px rgba(0,0,0,.24);scroll-margin:12px}
-#dlg h2{margin-bottom:14px}#dlg p{margin:0 0 10px}#dlg .gor{margin:12px 0 8px}#dlg .stack2{margin-top:0}#dlg #lmsg:empty{display:none}#dlg-mine{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none}body.v-mine #dlg .dlg-p{display:none}#dlg[open]~.ck{visibility:hidden}.mdd{display:inline-flex;align-items:center;justify-content:center}.mdd::after{content:"";width:8px;height:8px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.mdd[aria-expanded=true]::after{margin-top:4px;transform:rotate(225deg)}
+#dlg h2{margin-bottom:14px}#dlg p{margin:0 0 10px}#dlg .stack2{margin-top:0}#dlg p:empty,#dlg p:last-child{margin:0}#lmsg:not(:empty){font-weight:700;padding-top:6px}#dlg.only-in .dlg-p,#dlg.only-in .mcard{display:none}
+/* the profile card on top of the account menu */
+#dlg .xbtn{position:absolute;top:14px;right:14px;float:none}.mcard{padding-bottom:16px;margin-bottom:16px;border-bottom:1.5px dashed var(--line)}.mc-t{display:flex;align-items:center;gap:14px;padding-right:44px;min-height:56px}.mc-t .pav{width:56px;height:56px;font-size:24px}.mc-t b{display:block;font-size:20px;line-height:1.25;overflow-wrap:anywhere}.mc-t span{display:block;color:var(--soft);font-size:16px}.mc-p{display:flex;justify-content:space-between;gap:12px;font-size:16px;margin-top:12px}.mc-p b{flex:none}.mcard .pbar{background:var(--line)}.mcard .btn{display:flex;min-height:46px;margin-top:12px;font-size:17px}.mcard .btn.o{background:transparent!important;color:var(--leaf)!important;border-color:var(--leaf)!important}
+.dlg-del{min-height:44px;background:none;border:0;color:var(--red);text-decoration:underline;font-size:16px;cursor:pointer}#dlg[open]~.ck{visibility:hidden}.mdd{display:inline-flex;align-items:center;justify-content:center}.mdd::after{content:"";width:8px;height:8px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.mdd[aria-expanded=true]::after{margin-top:4px;transform:rotate(225deg)}
 /* sign in with Google (shows only when it is switched on in Supabase) and the cookie note */
 .gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:48px;border:1px solid #747775;border-radius:10px;background:#fff;color:#1f1f1f;font:700 17px Atkinson,system-ui,sans-serif;cursor:pointer}.gbtn:hover{background:#f3f4f3}
-.gor{display:flex;align-items:center;gap:12px;margin:14px 0 10px;color:var(--soft);font-size:15px}.gor::before,.gor::after{content:"";flex:1;border-top:1px solid var(--line)}
+.lmail{display:block;width:100%;min-height:44px;margin-top:4px;background:none;border:0;color:var(--ink);text-decoration:underline;font-size:16px;cursor:pointer}/* with Google on, the e-mail form opens on request */#lgoo:not([hidden]):has([aria-expanded=false])~#lform{display:none}
 .ck{position:fixed;z-index:3;left:max(20px,env(safe-area-inset-left));bottom:calc(18px + env(safe-area-inset-bottom));width:min(400px,calc(100vw - 24px));display:flex;gap:14px;align-items:flex-start;padding:14px 16px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.24);transition:opacity .25s,transform .25s}
 .ck[hidden]{display:none}.ck h2{font-size:19px;margin:0 0 4px}.ck p{margin:0;font-size:15px;line-height:1.4}.ck-c{flex:none;margin-top:2px}.ck-a{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:10px}.ck-a .pri{min-height:44px;padding:0 18px;border:0;border-radius:6px;font-size:16px;cursor:pointer}.ck-a a{font-size:15px;padding:10px 0}
 .ck .b2,.ck .b3{opacity:0}.ck.eat .b2{animation:ckb 0s .15s forwards}.ck.eat .b3{animation:ckb 0s .45s forwards}.ck.eat{opacity:0;transform:translateY(8px);transition-delay:.7s}@keyframes ckb{to{opacity:1}}
@@ -985,14 +988,16 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 {{privacy_body}}
 </div></main>
 
-<dialog id="dlg" aria-labelledby="dlg-h">
+<dialog id="dlg" aria-label="{{my_h}}">
 <button class="xbtn" id="dlg-x" type="button" aria-label="{{close}}">✕</button>
-<div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p class="dlg-p">{{login_p}}</p><p class="dlg-p"><a href="#mijn" style="color:inherit;font-weight:700">{{prof_open}}</a></p>
-<div id="lgoo" hidden><button type="button" class="gbtn" id="lgoo-b"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>{{login_google}}</button><p class="gor">{{login_or}}</p></div>
-<form id="lform" class="stack2" novalidate><label class="meta" for="lemail">{{email_label}}</label><input class="inp" id="lemail" type="email" autocomplete="email" placeholder="{{email_ph}}"><button class="pri" type="submit">{{login_btn}}</button><p class="meta" id="lmsg" aria-live="polite"></p></form>
+<div id="dlg-card" class="mcard"></div>
+<div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p class="meta dlg-p">{{prof_device}}</p>
+<div id="lgoo"><button type="button" class="gbtn" id="lgoo-b"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>{{login_google}}</button><button type="button" class="lmail" id="lmail" aria-expanded="false" aria-controls="lform">{{login_or}}</button></div>
+<form id="lform" class="stack2" novalidate><label class="meta" for="lemail">{{email_label}}</label><input class="inp" id="lemail" type="email" autocomplete="email" placeholder="{{email_ph}}"><button class="pri" type="submit">{{login_btn}}</button></form>
+<p class="meta" id="lmsg" aria-live="polite"></p>
 <p class="meta">{{login_priv}} <a href="#privacy">{{privacy}}</a></p></div>
-<div id="dlg-in" hidden><h2>{{acct}}</h2><p id="dlg-who"></p>
-<div class="stack2"><a class="pri dlg-p" href="#mijn" id="dlg-mine">{{my_h}}</a><button class="ghost" id="dlg-out-btn" type="button">{{logout}}</button><button class="danger" id="dlg-del" type="button">{{delete_acct}}</button><p class="meta" id="dlg-msg" aria-live="polite"></p></div></div>
+<div id="dlg-in" hidden><p class="meta" id="dlg-who"></p>
+<div class="stack2"><button class="ghost" id="dlg-out-btn" type="button">{{logout}}</button><button class="dlg-del" id="dlg-del" type="button">{{delete_acct}}</button><p class="meta" id="dlg-msg" aria-live="polite"></p></div></div>
 </dialog>
 
 <div class="bl" id="bl"><button type="button" class="bl-pill" id="bl-pill" aria-expanded="false" aria-controls="bl-panel" title="{{bl_h}}"></button>
@@ -1458,9 +1463,17 @@ function score(){
   return {pts,cookN,favN,weekN,B};
 }
 const LEV=[0,100,300,700,1500];
+const myName=()=>st.name||(SBu&&SBu.email?SBu.email.split('@')[0]:'')||T.prof_guest;
+/* the small profile card in the menu under the person icon; the link to the full page is always there */
+function acctCard(){
+  const s=score(),li=LEV.filter(v=>s.pts>=v).length-1,lo=LEV[li],hi=LEV[li+1],who=myName(),made=st.me.made||meSet();
+  document.getElementById('dlg-card').innerHTML=`<div class="mc-t"><div class="pav" aria-hidden="true">${esc((who[0]||'?').toUpperCase())}</div><div><b>${esc(who)}</b>${made?`<span>${className()}</span>`:''}</div></div>
+<div class="mc-p"><span>${tr('prof_level',{n:li+1,name:T.prof_levels.split('|')[li]||''})}</span><b>${s.pts} ${T.prof_pts}</b></div><div class="pbar"><i style="width:${hi?Math.round((s.pts-lo)/(hi-lo)*100):100}%"></i></div>
+<a class="btn o" href="#mijn">${T.prof_go}</a>`;
+}
 function profile(){
   const s=score(),li=LEV.filter(v=>s.pts>=v).length-1,lo=LEV[li],hi=LEV[li+1],names=T.prof_levels.split('|');
-  const who=st.name||(SBu&&SBu.email?SBu.email.split('@')[0]:'')||T.prof_guest;
+  const who=myName();
   document.getElementById('phead').innerHTML=`<div class="pav" aria-hidden="true">${esc((who[0]||'?').toUpperCase())}</div>
 <div class="pwho"><b>${esc(who)}</b><span class="meta">${st.me.made||meSet()?className()+' · ':''}${SBu?esc(tr('signed_in',{email:SBu.email||''})):T.prof_device}</span>
 <form id="pname" class="row" style="gap:6px;margin-top:6px"><input class="inp" id="pname-i" maxlength="40" value="${esc(st.name)}" placeholder="${esc(T.prof_name_ph)}" aria-label="${esc(T.prof_name_ph)}" style="max-width:14em"><button class="small" type="submit">${T.prof_name_save}</button></form></div>
@@ -2400,6 +2413,7 @@ function acctUI(){
   const b=document.getElementById('acct');b.classList.toggle('on',!!SBu);
   document.getElementById('dlg-out').hidden=!!SBu;document.getElementById('dlg-in').hidden=!SBu;
   if(SBu)document.getElementById('dlg-who').textContent=tr('signed_in',{email:SBu.email||''});
+  if(dlg.open)acctCard();
   if(document.body.classList.contains('v-mine')&&!location.hash.startsWith('#r=')){profile();renderMine()}
 }
 /* take what is newer in the account, then send what is newer here */
@@ -2474,7 +2488,11 @@ function menuClose(focus){if(!dlg.open)return;dlg.close();for(const b of documen
 function acctMenu(id){
   if(dlg.open){const same=menuBy===id;menuClose(same);if(same)return}
   document.getElementById('lmsg').textContent='';document.getElementById('dlg-msg').textContent='';delArm=false;document.getElementById('dlg-del').textContent=T.delete_acct;
-  menuBy=id;document.getElementById(id).setAttribute('aria-expanded',true);dlg.style.top=scrollY+'px';dlg.show();menuPlace();dlg.scrollIntoView({block:'nearest'});gooAsk()}
+  menuBy=id;document.getElementById(id).setAttribute('aria-expanded',true);
+  /* from a sign-in button on the profile page: only the sign-in part, the rest is on the page already */
+  dlg.classList.toggle('only-in',id!=='acct');document.getElementById('lmail').setAttribute('aria-expanded',false);acctCard();dlg.style.top=scrollY+'px';dlg.show();menuPlace();menuShow();gooAsk()}
+/* a menu under a button low on the page scrolls into view; under the person icon the page stays put */
+function menuShow(){if(dlg.open&&menuBy!=='acct')dlg.scrollIntoView({block:'nearest'})}
 document.getElementById('acct').addEventListener('click',()=>acctMenu('acct'));
 document.addEventListener('pointerdown',e=>{if(dlg.open&&!dlg.contains(e.target)&&!e.target.closest('#acct,#sy-in,#m-login'))menuClose()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.open)menuClose(true)});
@@ -2483,8 +2501,9 @@ addEventListener('hashchange',()=>menuClose());addEventListener('resize',()=>{if
 let gooAsked=false;
 async function gooAsk(){
   if(gooAsked||SBu||!(D.supa&&D.supa.url))return;gooAsked=true;
-  try{const r=await fetch(D.supa.url+'/auth/v1/settings',{headers:{apikey:D.supa.key}});if(!r.ok)throw 0;const j=await r.json();document.getElementById('lgoo').hidden=!(j.external&&j.external.google);if(dlg.open)dlg.scrollIntoView({block:'nearest'})}catch(e){gooAsked=false}
+  try{const r=await fetch(D.supa.url+'/auth/v1/settings',{headers:{apikey:D.supa.key}});if(!r.ok)throw 0;const j=await r.json();document.getElementById('lgoo').hidden=!(j.external&&j.external.google);menuShow()}catch(e){gooAsked=false}
 }
+document.getElementById('lmail').addEventListener('click',e=>{const o=e.target.getAttribute('aria-expanded')!=='true';e.target.setAttribute('aria-expanded',o);if(o){document.getElementById('lemail').focus({preventScroll:true});menuShow()}});
 document.getElementById('lgoo-b').addEventListener('click',async()=>{
   const m=document.getElementById('lmsg'),c=await sbReady;if(!c){m.textContent=T.login_err;return}
   const {error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
@@ -2518,7 +2537,7 @@ document.getElementById('lgoo-b').addEventListener('click',async()=>{
   if(!seen)ck.hidden=false;
   document.getElementById('ck-ok').addEventListener('click',()=>{try{localStorage.setItem('foodie-ck','1')}catch(e){}ck.classList.add('eat');setTimeout(()=>{ck.hidden=true},matchMedia('(prefers-reduced-motion:reduce)').matches?0:1000)})}
 document.getElementById('dlg-x').addEventListener('click',()=>menuClose(true));
-for(const a of dlg.querySelectorAll('a[href^="#"]'))a.addEventListener('click',()=>menuClose());
+dlg.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;menuClose();if(a.hash===location.hash)scrollTo(0,0)});
 document.getElementById('lform').addEventListener('submit',async e=>{
   e.preventDefault();const v=document.getElementById('lemail').value.trim(),m=document.getElementById('lmsg');
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent=T.mail_bad;return}
