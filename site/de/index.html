@@ -1832,7 +1832,7 @@ function tipVote(k){
   });
 }
 const tipNo=()=>tipVote('no'),tipYes=()=>tipVote('yes');
-function goWeek(){const el=document.getElementById('week'),h=el.querySelector('h2');if(location.hash!=='#week')history.pushState(null,'','#week');el.scrollIntoView({behavior:calm.matches?'auto':'smooth'});h.tabIndex=-1;h.focus({preventScroll:true})}
+function goWeek(){const el=document.getElementById('week'),h=el.querySelector('h2');if(location.hash!=='#week')location.hash='week';else el.scrollIntoView();h.tabIndex=-1;h.focus({preventScroll:true})}
 document.querySelector('.tip').addEventListener('click',e=>{
   const b=e.target.closest('[data-tip]');if(!b||tipBusy)return;const a=b.dataset.tip;
   if(a==='undo'){const u=tipUndo;tipSay('',null);if(u)u();week();drops();tip();return}
