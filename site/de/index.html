@@ -1924,8 +1924,8 @@ const eanInt=c=>c.length===13&&c[0]==='2',eanKey=c=>eanInt(c)?c.slice(0,7):c;
 const eanOk=c=>/^(\d{8}|\d{12,13})$/.test(c)&&[...c].reverse().reduce((a,d,i)=>a+d*(i%2?3:1),0)%10===0;
 const scWords=s=>[...new Set(String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z]+/).filter(w=>w.length>2&&!/^(albert|heijn|jumbo|lidl|aldi|biologische?|bio|organic|naturel|verse?|van|het|met|een|voor|stuks?|gram|terra)$/.test(w)).map(w=>w.length>4?w.replace(/(tjes|jes|en|s|e)$/,''):w))];
 const scHit=(a,b)=>a===b||Math.min(a.length,b.length)>3&&(a.includes(b)||b.includes(a));
-/* how well a product name fits a line: part of the words of the ingredient or of our product that are in it */
-function scFit(e,W){const f=s=>{const r=scWords(s);return r.length?r.filter(a=>W.some(b=>scHit(a,b))).length/r.length:0};return Math.max(f(e.id),f(e.pr.n))-.04*W.filter(b=>![...scWords(e.id),...scWords(e.pr.n)].some(a=>scHit(a,b))).length}
+/* how well a product name fits a line: part of the words of the ingredient or of our product that are in it; in Dutch the end of a word says what it is (bloemenhoning = honing) */
+function scFit(e,W){const f=s=>{const r=scWords(s);return r.length?r.filter(a=>W.some(b=>scHit(a,b))).length/r.length:0};return Math.max(f(e.id),f(e.pr.n))-.04*W.filter(b=>![...scWords(e.id),...scWords(e.pr.n)].some(a=>scHit(a,b))).length+(scWords(e.id).some(a=>W.some(b=>b.endsWith(a)))?.1:0)}
 const scTodo=()=>smL.filter(e=>!smGot(e)),scOut=h=>{document.getElementById('sc-out').innerHTML=h};
 const scReady=(m='')=>{if(!scCam)return scType(m);scAsk=false;scOut(m||`<p class="big">${T.sc_aim}</p>`)};
 function scTake(code,to){
