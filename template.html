@@ -473,7 +473,7 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 .ipad tbody tr.tk td:first-child>b{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;color:var(--soft)}
 .ipad td.num{font-variant-numeric:tabular-nums}
 @media(max-width:600px){.ipad{padding:18px 10px 8px 46px;background-image:linear-gradient(90deg,transparent 34px,rgba(180,70,47,.45) 34px 36px,transparent 36px)}.ipad tbody td:first-child::before{left:-38px;width:20px;height:20px}}
-@media(min-width:601px){.quick{display:grid;grid-template-columns:repeat(3,1fr);width:max-content;max-width:100%}}
+@media(min-width:601px){.quick{display:grid;grid-template-columns:repeat(3,1fr);width:max-content;max-width:100%}.quick a.chip{grid-column:1/-1}}
 .navdrop[hidden]{display:none!important}
 /* Vonk fixes: plate placeholder, one-line cheaper section, fade on swipe rows, card trend */
 .ph .plate{display:block;width:58%;max-width:150px;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,light-dark(#FBF7EF,#2a332b) 0 52%,light-dark(#F1EADB,#232b24) 53% 64%,light-dark(#FBF7EF,#2a332b) 65%);box-shadow:0 6px 14px rgba(60,45,20,.15)}
@@ -737,7 +737,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <p class="sub">{{hero_p}} <b>{{prices_of}}.</b></p>
 <div class="heroMe" id="heroMe"></div>
 <label class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="{{search_ph}}" data-short="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off"></label>
-<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
+<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
 <div class="pp"><label for="pers">{{persons_label}}</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
 </div>
@@ -779,6 +779,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <div class="filters"><button class="chip fav" id="onlyfav" aria-pressed="false">{{onlyfav}}</button><span class="meta" id="count" aria-live="polite"></span></div>
 <p class="meta" id="carbnote" hidden>{{carb_def}}</p>
 <p class="meta" id="protnote" hidden>{{prot_def}}</p>
+<p class="meta" id="meatnote" hidden>{{meat_def}}</p>
 <p class="meta">{{alg_note}}</p>
 <div class="grid" id="cards"></div>
 <p class="meta" id="vegnote">{{veg_note}}</p>
@@ -1081,7 +1082,7 @@ const base=x=>SK.map(k=>[k,P[x.id][k].steps[0].cost]).sort((a,b)=>a[1]-b[1]);
 const cheapest=x=>base(x)[0][1];
 const last=a=>a[a.length-1];
 
-const VEG=new Set(D.veg||[]),FISH=new Set(D.fish||[]),MEAT=new Set(D.meat||[]),PLANT=new Set(D.plant||[]),NOTVEGA=new Set(D.notvega||[]);
+const VEG=new Set(D.veg||[]),FISH=new Set(D.fish||[]),MEAT=new Set(D.meat||[]),PLANT=new Set(D.plant||[]),NOTVEGA=new Set(D.notvega||[]),WITHMEAT=new Set(D.withmeat||[]);
 const vegG=x=>Math.round(x.lines.reduce((a,[id,g])=>a+(VEG.has(id)?g:0),0));
 const noMeat=x=>!x.lines.some(([id])=>MEAT.has(id)||FISH.has(id));
 const isVegan=x=>isVega(x)&&!x.lines.some(([id])=>id==='honing')&&!algOf(x).some(a=>a==='melk'||a==='ei');
@@ -1091,6 +1092,8 @@ const isPesc=x=>!x.lines.some(([id])=>MEAT.has(id)||NOTVEGA.has(id));
 function protOf(x){const s={fish:0,plant:0,egg:0,meat:0};for(const [id,g] of x.lines){if(FISH.has(id))s.fish+=g;else if(MEAT.has(id))s.meat+=g;else if(PLANT.has(id))s.plant+=g;else if(id==='eieren')s.egg+=g}const k=Object.entries(s).sort((a,b)=>b[1]-a[1])[0];return k[1]>0?k[0]:''}
 const macOf=x=>{let p=0,f=0,c=0,s=0,b=0,miss=false;for(const [id,g] of x.lines){const n=D.ing[id].nv;if(!n){miss=true;continue}p+=n[0]*g/100;f+=n[1]*g/100;c+=n[2]*g/100;s+=n[3]*g/100;b+=n[4]*g/100}return {s:Math.round(s),b:Math.round(b),p:Math.round(p),f:Math.round(f),c:Math.round(c),miss}};
 /* carbs per portion at most CARB_MAX g; dinners with an ingredient without nutrition data never match */
+/* meat only: meat (or egg, for breakfasts and snacks) with nothing else than fat, herbs and seasoning */
+const isMeat=x=>x.lines.some(([id])=>MEAT.has(id)||id==='eieren')&&x.lines.every(([id])=>MEAT.has(id)||WITHMEAT.has(id));
 /* 'high protein' as the EU defines it (Regulation 1924/2006, annex): at least 20% of the calories come from protein */
 const hiProt=x=>{let p=0,k=0;for(const [id,g] of x.lines){const n=D.ing[id].nv;if(!n)return false;p+=n[0]*g/100;k+=D.ing[id].kcal*g/100}return k>0&&p*4/k>=0.2};
 const CARB_MAX=50,lowCarb=x=>{const m=macOf(x);return !m.miss&&m.c<=CARB_MAX};
@@ -1125,7 +1128,7 @@ let qf=new Set(),sortBy='veg',query='';
 const words=x=>sfold(x.name+' '+x.lines.map(([id])=>D.ing[id].name).join(' '));
 function pick(pool=coursePool()){
   const terms=sfold(query).split(/[,\s]+/).filter(w=>w.length>=3);
-  let a=pool.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('pesc')||isPesc(x))&&(!qf.has('prot')||hiProt(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('few')||isFew(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
+  let a=pool.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('pesc')||isPesc(x))&&(!qf.has('meat')||isMeat(x))&&(!qf.has('prot')||hiProt(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('few')||isFew(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
   const fg=new Map(foc()?a.map(x=>[x,focG(x)]):[]),dir=foc()==='prot'?-1:1;
   const by={veg:foc()?(a,b)=>(fg.get(a)==null)-(fg.get(b)==null)||dir*(fg.get(a)-fg.get(b))||shown(a).cost-shown(b).cost:(a,b)=>vegG(b)-vegG(a)||shown(a).cost-shown(b).cost,
     /* high-protein dishes first: pancakes are cheap protein per euro, but hold little of it */
@@ -1138,7 +1141,7 @@ const cardBadge=b=>`<span class="biob"${b.share>0.004?'':' hidden'}>${pcs(Math.r
 const besides=x=>st.bio===10?tr('reg_from',{price:eur(cheapest(x))}):tr('org_from',{price:eur(bioBest(x).cost)});
 const cardPrice=(x,b)=>`<b>${bioPrice(x)}</b><small>${besides(x)}</small>${cardTrend(x,b)}${b.extra>=0.2&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}`;
 function card(x){
-  const b=shown(x),v=vegG(x),fo=foc(),mp=qf.has('prot')&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?protEur(x):0;
+  const b=shown(x),v=vegG(x),fo=foc(),mp=(qf.has('prot')||qf.has('meat'))&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?protEur(x):0;
   return `<div class="cw"><a class="card" href="#${x.id}">${cardBadge(b)}${img(x,'cimg')}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
 <div class="bp">${cardPrice(x,b)}</div>
 <div class="vg"><b>${focLab(x)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}</span></div>${fo?(pe?`<span class="redn ppe">${ap(unsure(x,b.shop,b.on),tr('me_ppe',{n:Math.round(pe)}))}</span>`:''):`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?'♥':'♡'}</button></div>`;
@@ -1436,7 +1439,9 @@ function swUI(){
 }
 document.getElementById('pswipe').addEventListener('click',e=>{const b=e.target.closest('[data-sw]');if(b){swSet(b.dataset.sw);swUI()}});
 /* ---------- "what matters to you": the site follows these choices. Kept on this device; sent to the account only when the person ticked the box (st.sync). ---------- */
-const MEQ=['vega','vegan','pesc','prot','carb'];
+/* of these four a person has at most one */
+const ONEOF=['vega','vegan','pesc','meat'];
+const MEQ=['vega','vegan','pesc','meat','prot','carb'];
 /* put the saved diet into the filters of the dish list; a filter tapped there itself is not saved */
 function syncMe(){for(const k of MEQ)!st.me.off&&dyHas(k)?qf.add(k):qf.delete(k);few()?qf.add('few'):qf.delete('few');if(sortBy==='ppe'&&foc()!=='prot')sortBy='veg'}
 const meSet=()=>!!st.me.f||MEQ.some(dyHas);
@@ -1480,8 +1485,8 @@ function wizard(n){
   else if(n===2){h=T.wz_2;
     body=`<p class="lead">${T.wz_2p}</p><div id="wz-f">${st.me.fam.map((p,i)=>`<div class="wz-p" data-i="${i}"><label>${T.fa_name}<input class="inp" data-k="n" maxlength="20" value="${esc(p.n)}"></label><label>${T.bd_sex}<select class="inp" data-k="sex">${opt(sexes,p.sex)}</select></label><label>${T.bd_age}<input class="inp" data-k="age" type="number" inputmode="numeric" min="1" max="110" value="${p.age}"></label><button type="button" class="small" data-rm="${i}" aria-label="${T.remove}: ${esc(famName(p))}">✕</button><small data-s>${tr('fa_eats',{n:nTxt(portOf(avgNeed(p.sex,p.age)))})}</small></div>`).join('')||`<p class="meta">${T.fa_alone}</p>`}</div>
 <div class="chips">${st.me.fam.length<5?`<button type="button" class="btn o" data-add="kid">${T.fa_addkid}</button><button type="button" class="btn o" data-add="adu">${T.fa_addadu}</button>`:''}</div><p class="meta">${T.fa_why}</p>`}
-  else if(n===3){h=T.wz_3;const d=k=>dyHas(k),any=!['vega','vegan','pesc'].some(d);
-    body=`<p class="lead">${st.me.fam.length?T.wz_3fam:T.wz_3p}</p><div class="wz-os">${card('eat','',any,pic(x=>MEAT.size&&protOf(x)==='meat'),T.wz_all,T.wz_allp)}${card('eat','pesc',d('pesc'),pic(x=>protOf(x)==='fish'&&isPesc(x)),T.di_pesc_h,T.wz_pesc)}${card('eat','vega',d('vega'),pic(x=>isVega(x)&&!isVegan(x)),T.di_vega_h,T.wz_vega)}${card('eat','vegan',d('vegan'),pic(isVegan),T.di_vegan_h,T.wz_vegan)}</div><h2>${T.wz_no}</h2><div class="chips" role="group" aria-label="${T.wz_no}">${ALG.map(a=>chip('no',a,st.no.includes(a),T['alg_'+a])).join('')}</div><p class="meta">${T.wz_alg}</p>`}
+  else if(n===3){h=T.wz_3;const d=k=>dyHas(k),any=!ONEOF.some(d);
+    body=`<p class="lead">${st.me.fam.length?T.wz_3fam:T.wz_3p}</p><div class="wz-os">${card('eat','',any,pic(x=>MEAT.size&&protOf(x)==='meat'),T.wz_all,T.wz_allp)}${card('eat','pesc',d('pesc'),pic(x=>protOf(x)==='fish'&&isPesc(x)),T.di_pesc_h,T.wz_pesc)}${card('eat','vega',d('vega'),pic(x=>isVega(x)&&!isVegan(x)),T.di_vega_h,T.wz_vega)}${card('eat','vegan',d('vegan'),pic(isVegan),T.di_vegan_h,T.wz_vegan)}${card('eat','meat',d('meat'),pic(isMeat),T.di_meat_h,T.wz_meat)}</div><h2>${T.wz_no}</h2><div class="chips" role="group" aria-label="${T.wz_no}">${ALG.map(a=>chip('no',a,st.no.includes(a),T['alg_'+a])).join('')}</div><p class="meta">${T.wz_alg}</p>`}
   else if(n===4){h=T.wz_4;const v=k=>b[k]!=null?b[k]:'',num=(k,t,lo,hi)=>`<label${k==='age'?'':' data-ad'}>${t}<input class="inp" type="number" inputmode="numeric" id="wz-${k}" min="${lo}" max="${hi}" step="${k==='kg'?'any':1}" value="${v(k)}"></label>`;
     body=`<p class="lead">${T.wz_4p}</p><div class="bodyf"><label class="wide">${T.prof_name_ph}<input class="inp" id="wz-name" maxlength="40" value="${esc(st.name)}" autocomplete="off"></label><label>${T.bd_sex}<select class="inp" id="wz-sex">${opt([['',T.bd_pick],...sexes],v('sex'))}</select></label>${num('age',T.bd_age,4,110)}${num('cm',T.bd_cm,130,220)}${num('kg',T.bd_kg,35,250)}<p class="meta wide" id="wz-young" hidden>${T.bd_young}</p></div>
 <h2>${T.bd_act}</h2><div class="chips" role="group" aria-label="${T.bd_act}">${ACT.map((a,i)=>chip('act',a,(wzAct||b.act||1.6)===a,T.bd_acts.split('|')[i])).join('')}</div><p class="need" id="wz-need" aria-live="polite"></p><p class="meta" id="wz-res" hidden>${T.bd_res}</p><p class="meta">${T.bd_src}</p>`}
@@ -1508,7 +1513,7 @@ document.getElementById('wz').addEventListener('click',e=>{
   const t=e.target.closest('button');if(!t)return;const d=t.dataset,n=+e.currentTarget.dataset.n;
   if('f' in d){st.me.f=d.f;st.me.off=false;sortBy='veg';syncMe();dyInit();save();wzStay(`[data-f="${d.f}"]`)}
   else if('few' in d){st.me.few=!st.me.few;st.me.off=false;syncMe();dyInit();save();wzStay('[data-few]')}
-  else if('eat' in d){const had=['vega','vegan','pesc'].find(dyHas),k=d.eat||had;if(k&&d.eat!==had)setDiet(k);st.me.off=false;syncMe();save();wzStay(`[data-eat="${d.eat}"]`)}
+  else if('eat' in d){const had=ONEOF.find(dyHas),k=d.eat||had;if(k&&d.eat!==had)setDiet(k);st.me.off=false;syncMe();save();wzStay(`[data-eat="${d.eat}"]`)}
   else if('no' in d){st.no=st.no.includes(d.no)?st.no.filter(a=>a!==d.no):[...st.no,d.no];dyInit();save();wzStay(`[data-no="${d.no}"]`)}
   else if('add' in d){st.me.fam.push({n:'',sex:'x',age:d.add==='kid'?8:35});famSync();save();wzStay(`[data-i="${st.me.fam.length-1}"] input`)}
   else if('rm' in d){st.me.fam.splice(+d.rm,1);famSync();save();wzStay('[data-add]')}
@@ -1566,7 +1571,7 @@ function home(){
   document.getElementById('onlyfav').setAttribute('aria-pressed',st.onlyfav);
   for(const b of document.querySelectorAll('[data-q]'))b.setAttribute('aria-pressed',qf.has(b.dataset.q));
   heroMe();meLine();{const f=foc(),n=document.getElementById('vegnote');n.textContent=T[{prot:'me_note_prot',carb:'me_note_carb'}[f]||'veg_note'];if(!f)n.textContent=v250(T.veg_note);document.querySelector('[data-s=veg]').textContent=T[{prot:'me_s_prot',carb:'me_s_carb'}[f]||'sort_veg'];document.querySelector('[data-s=ppe]').hidden=f!=='prot'}
-  document.getElementById('carbnote').hidden=!qf.has('carb');document.getElementById('protnote').hidden=!qf.has('prot');
+  document.getElementById('carbnote').hidden=!qf.has('carb');document.getElementById('protnote').hidden=!qf.has('prot');document.getElementById('meatnote').hidden=!qf.has('meat');
   for(const b of document.querySelectorAll('[data-s]'))b.setAttribute('aria-pressed',b.dataset.s===sortBy);
   document.getElementById('count').textContent=tr('count',{a:sorted.length,b:coursePool().length});
   document.getElementById('course').innerHTML=COURSES.map(c=>`<button class="chip" data-c="${c}" aria-pressed="${c===course}">${T['dy_'+c]} <small>${c==='d'?D.dinners.length:D.meals.filter(m=>m.t===c).length}</small></button>`).join('');
@@ -1758,7 +1763,7 @@ async function showShared(id){
   showDish(x);
 }
 /* diets page: every group uses the same rules as the filters on the home page */
-const DIETS=[['vega',isVega,()=>qf.add('vega')],['vegan',isVegan,()=>qf.add('vegan')],['pesc',isPesc,()=>qf.add('pesc')],['prot',hiProt,()=>qf.add('prot')],['carb',lowCarb,()=>qf.add('carb')],['glu',x=>!algOf(x).includes('gluten'),()=>addNo('gluten')],['milk',x=>!algOf(x).includes('melk'),()=>addNo('melk')]];
+const DIETS=[['vega',isVega,()=>qf.add('vega')],['vegan',isVegan,()=>qf.add('vegan')],['pesc',isPesc,()=>qf.add('pesc')],['meat',isMeat,()=>qf.add('meat')],['prot',hiProt,()=>qf.add('prot')],['carb',lowCarb,()=>qf.add('carb')],['glu',x=>!algOf(x).includes('gluten'),()=>addNo('gluten')],['milk',x=>!algOf(x).includes('melk'),()=>addNo('melk')]];
 const addNo=a=>{if(!st.no.includes(a))st.no=[...st.no,a];save()};
 let diSort='c';
 function diets(){
@@ -1801,9 +1806,9 @@ const dyOn=(d,t)=>st.dy.eat.includes(t)&&!d.off[t];
 const dyFew=d=>DYT.filter(t=>dyOn(d,t)).length<3;
 const isPlan=d=>DYT.some(t=>d[t]);
 const weekHas=id=>st.dy.days.some(d=>(dyBy.get(d.d)||{}).base===id);
-/* st.dy.diet = chosen diets (vega, vegan, pesc, prot, carb) with spaces between; "no gluten" and "no milk" are the allergen choices in st.no */
+/* st.dy.diet = chosen diets (vega, vegan, pesc, meat, prot, carb) with spaces between; "no gluten" and "no milk" are the allergen choices in st.no */
 const DYNO={glu:'gluten',milk:'melk'},dyHas=k=>DYNO[k]?st.no.includes(DYNO[k]):st.dy.diet.split(' ').includes(k);
-const dyDiet=m=>(!dyHas('vegan')||isVegan(m))&&(!dyHas('vega')||isVega(m))&&(!dyHas('pesc')||isPesc(m))&&(!dyHas('prot')||m.t==='s'||hiProt(m))&&(!dyHas('carb')||lowCarb(m))&&(!few()||isFew(m));
+const dyDiet=m=>(!dyHas('vegan')||isVegan(m))&&(!dyHas('vega')||isVega(m))&&(!dyHas('pesc')||isPesc(m))&&(!dyHas('meat')||isMeat(m))&&(!dyHas('prot')||m.t==='s'||hiProt(m))&&(!dyHas('carb')||lowCarb(m))&&(!few()||isFew(m));
 const dyFits=m=>ok(m)&&dyDiet(m);
 const dyAll=t=>DM.filter(m=>m.t===t&&!m.miss&&m.img&&dyFits(m)); /* a meal without a photo or without all nutrition values can only be added by hand */
 /* the same without the dinners swiped away, unless nothing else is left */
@@ -1863,7 +1868,7 @@ const dyBlank=()=>({b:'',l:'',d:'',s:[],lock:{},ate:{},off:{}});
 function dyInit(){
   const wk=isoWeek(new Date()),o=st.dy;
   if(!o||!Array.isArray(o.days)||o.days.length!==7)st.dy={diet:'',wk,days:[...Array(7)].map(dyBlank)};
-  const y=st.dy;y.diet=String(y.diet||'').split(' ').filter(k=>['vega','vegan','pesc','prot','carb'].includes(k)).join(' ');
+  const y=st.dy;y.diet=String(y.diet||'').split(' ').filter(k=>MEQ.includes(k)).join(' ');
   y.eat=typeof y.eat==='string'?[...DYT,'s'].filter(t=>y.eat.includes(t)).join(''):'blds';if(!DYT.some(t=>y.eat.includes(t)))y.eat='blds';
   y.days=y.days.map(d=>{d=Object.assign(dyBlank(),d&&typeof d==='object'?d:{});if(!Array.isArray(d.s))d.s=[];d.lock=d.lock||{};d.off=d.off||{};d.ate=y.wk===wk&&d.ate||{};return d});y.wk=wk;
   /* dinners from the older "Mijn week" (dinners only) move to their day */
@@ -2069,7 +2074,6 @@ function eatUI(){
   const e=st.dy.eat,one=DYT.filter(t=>e.includes(t)).length===1;
   for(const q of document.querySelectorAll('[data-eats]'))q.innerHTML=[...DYT,'s'].map(t=>`<button type="button" class="chip" style="--c:var(--dy${t})" data-eat="${t}" aria-pressed="${e.includes(t)}"${one&&t!=='s'&&e.includes(t)?' disabled':''}>${T['dy_'+t]}</button>`).join('');
 }
-const ONEOF=['vega','vegan','pesc'];
 /* another diet: anything that no longer fits is let go, then the planned days are filled again */
 function setDiet(k){
   const on=st.dy.days.map(isPlan),had=dyHas(k);

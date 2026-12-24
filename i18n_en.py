@@ -349,6 +349,50 @@ DISH={
 "Hummus: blend the drained chickpeas with the garlic, lemon juice, the rest of the oil, salt and 2 to 3 tablespoons of water until smooth.",
 "Warm the drained black beans for 5 minutes in a pan with the taco spices and a splash of water. Dice the tomatoes.",
 "Warm the wraps briefly in a dry frying pan. Spread with hummus and top with the beans, sweet potato, spinach and tomato. Roll up and serve."]),
+"Biefstuk uit de grillpan":("Griddled steak","Pink steak with stripes from the griddle pan. Rest it for five minutes, and yes, those are long minutes.",[
+"Take the steak out of the fridge half an hour ahead and pat it dry.",
+"Melt the butter with the crushed garlic and brush it over the meat.",
+"Get a griddle pan very hot. Cook the steak for 2 to 3 minutes per side for pink.",
+"Rest the meat under foil for 5 minutes. Sprinkle with salt and pepper."]),
+"Karbonade uit de pan":("Pan-fried pork chop","Shoulder chop browned in butter, with mustard gravy. That is all there is on the plate, and that's correct.",[
+"Pat the chop dry and season with pepper and salt.",
+"Heat the butter and brown the chop for 3 minutes per side.",
+"Turn the heat down and cook the meat through in 10 to 12 minutes. Turn it halfway.",
+"Stir the mustard and a splash of water into the pan juices and spoon them over the meat."]),
+"Krokante speklappen uit de oven":("Crispy pork belly from the oven","Pork belly slices with salt and paprika, crisp from the oven. You can hear yourself chew.",[
+"Heat the oven to 200 degrees. Pat the pork belly slices well dry.",
+"Rub them with salt, pepper and paprika and lay them on a rack over a baking tray.",
+"Bake for 35 to 40 minutes until crisp. Turn them halfway.",
+"Drain the slices briefly on kitchen paper."]),
+"Kippendijen uit de oven":("Oven-baked chicken thighs","Chicken thighs with paprika and garlic, from the oven. The chicken breast is jealous.",[
+"Heat the oven to 200 degrees.",
+"Mix the oil with the paprika, crushed garlic, pepper and salt. Rub it into the chicken.",
+"Put the chicken in an oven dish and bake for 25 to 30 minutes until done. The meat must no longer be pink inside.",
+"Spoon the juices from the dish over the chicken."]),
+"Drumsticks uit de oven":("Oven-baked drumsticks","Chicken drumsticks with paprika and crisp skin. The handle is included.",[
+"Heat the oven to 200 degrees. Pat the drumsticks dry.",
+"Mix the oil with the paprika, crushed garlic, pepper and salt and rub it into the drumsticks.",
+"Lay them on a baking tray and bake for 40 to 45 minutes until brown and done. Turn them halfway.",
+"Prick the thickest part: the juices must run clear."]),
+"Varkenshaas met mosterdboter":("Pork tenderloin with mustard butter","Sliced pork tenderloin with butter and mustard. Sounds like Sunday, works on a Tuesday.",[
+"Pat the tenderloin dry and season with pepper and salt.",
+"Heat the butter in a pan and brown the meat all over in 5 minutes.",
+"Turn the heat down, put the lid on at an angle and cook the meat through in 10 to 12 minutes. Turn it now and then.",
+"Rest the meat for 5 minutes and slice it. Stir the mustard and a splash of water into the butter and spoon it over."]),
+"Hamburgers zonder broodje":("Burgers without the bun","Two burgers from the pan, with mustard. I didn't forget the bun, it wasn't invited.",[
+"Heat the butter in a pan.",
+"Fry the burgers for 4 to 5 minutes per side until brown and cooked all the way through. Don't press them flat, so they stay juicy.",
+"Sprinkle with pepper and serve with the mustard."]),
+"Braadworst uit de pan":("Pan-fried sausage","Pork sausage from the pan, with mustard. Keep the lid on and you may save your stove too.",[
+"Heat the butter in a pan and brown the sausage all over.",
+"Add a splash of water, put the lid on and cook gently for 15 minutes. Turn it now and then.",
+"Take the lid off and let the water boil away until the sausage is nicely brown again.",
+"Serve with the mustard."]),
+"Gehaktballetjes met mosterd":("Little meatballs with mustard","Small meatballs without breadcrumbs, fried in butter. Count them first, or the numbers won't add up later.",[
+"Knead the mince with the beaten egg, half the mustard, pepper and salt. Roll it into small balls.",
+"Heat the butter and brown the meatballs all over in 5 minutes.",
+"Turn the heat down and cook for 8 to 10 minutes until done all the way through. Shake the pan now and then.",
+"Serve with the rest of the mustard."]),
 }
 ING={"aardappelen":"Potatoes","krieltjes":"Baby potatoes","winterpeen":"Carrots","uien":"Onions","runderlappen":"Braising beef","boter":"Butter","boerenkool":"Kale","rookworst":"Smoked sausage","melk":"Semi-skimmed milk","spekjes":"Bacon bits","spaghetti":"Spaghetti","rundergehakt":"Minced beef","tomatenblokjes":"Chopped tomatoes","knoflook":"Garlic","parmigiano":"Parmigiano Reggiano","rijst":"White rice","kipfilet":"Chicken breast","eieren":"Eggs","wokgroente":"Stir-fry vegetables","ketjap":"Ketjap (sweet soy sauce)","macaroni":"Macaroni","hamblokjes":"Diced ham","geraspte kaas":"Grated cheese","tomatenpuree":"Tomato paste","paprika":"Red pepper","spliterwten":"Split peas","prei":"Leek","knolselderij":"Celeriac","kokosmelk":"Coconut milk","kerrie":"Curry powder","bloem":"Plain flour","stroop":"Syrup","kidneybonen":"Kidney beans","mais":"Sweetcorn","zalmfilet":"Salmon fillet","broccoli":"Broccoli","zuurkool":"Sauerkraut","andijvie":"Endive","hoh gehakt":"Mixed mince (beef/pork)","sperziebonen":"Green beans","slavink":"Slavink (mince wrapped in bacon)","mie":"Egg noodles","bamigroente":"Stir-fry vegetables","soepgroente":"Soup vegetables","soepballetjes":"Soup meatballs","bouillon":"Vegetable stock cubes","stokbrood":"Baguette","creme fraiche":"Crème fraîche","kibbeling":"Kibbeling (battered fish)","friet":"Oven chips","ijsbergsla":"Iceberg lettuce","rode linzen":"Red lentils","spinazie":"Spinach","wraps":"Tortilla wraps","lasagne":"Lasagne sheets","rode kool":"Red cabbage with apple","witlof":"Chicory","doperwten":"Peas","drumsticks":"Chicken drumsticks","appelmoes":"Apple sauce","risottorijst":"Risotto rice","champignons":"Mushrooms","satesaus":"Satay sauce","penne":"Penne","couscous":"Couscous","courgette":"Courgette","bloemkool":"Cauliflower","vissticks":"Fish fingers","pesto":"Green pesto","kapucijners":"Marrowfat peas"}
 ING.update({"tomaten": "Tomatoes", "cherrytomaten": "Cherry tomatoes", "komkommer": "Cucumber", "rucola": "Rocket", "verse spinazie": "Fresh spinach", "rode ui": "Red onions", "sjalotten": "Shallots", "aubergine": "Aubergine", "pompoen": "Pumpkin / squash", "zoete aardappel": "Sweet potatoes", "bleekselderij": "Celery", "venkel": "Fennel", "spruitjes": "Brussels sprouts", "rode bieten": "Beetroot (cooked)", "peultjes": "Mangetout / sugar snaps", "tauge": "Bean sprouts", "paksoi": "Pak choi", "spitskool": "Pointed cabbage", "avocado": "Avocado", "lente-ui": "Spring onions", "gember": "Fresh ginger", "rode peper": "Red chillies", "citroen": "Lemons", "limoen": "Limes", "verse kruiden": "Fresh herbs (parsley/coriander)", "appels": "Apples", "diepvries groente": "Frozen peas & carrots", "fusilli": "Fusilli", "tagliatelle": "Tagliatelle", "volkoren pasta": "Wholewheat pasta", "zilvervliesrijst": "Brown rice", "basmatirijst": "Basmati rice", "bulgur": "Bulgur", "quinoa": "Quinoa", "havermout": "Rolled oats", "rijstnoedels": "Rice noodles", "gnocchi": "Gnocchi", "tortellini": "Tortellini (filled pasta)", "bladerdeeg": "Puff pastry", "paneermeel": "Breadcrumbs", "maizena": "Cornflour", "suiker": "Sugar", "pita": "Pitta breads", "naan": "Naan bread", "hamburgerbroodjes": "Burger buns", "tortillachips": "Tortilla chips", "taco schelpen": "Taco shells", "kookroom": "Cooking cream", "slagroom": "Whipping cream", "griekse yoghurt": "Greek yoghurt", "kwark": "Quark", "roomkaas": "Cream cheese", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Gouda cheese", "yoghurt": "Yoghurt", "kippendijen": "Chicken thigh fillet", "kipshoarma": "Chicken shawarma strips", "kipgehakt": "Minced chicken", "speklappen": "Pork belly slices", "varkenshaas": "Pork tenderloin", "karbonade": "Pork chops", "braadworst": "Fresh sausage", "hamplakjes": "Sliced ham", "chorizo": "Chorizo", "hamburgers": "Beef burgers", "biefstuk": "Beef steak", "kalkoenfilet": "Turkey breast", "kabeljauw": "Cod fillet", "witvis": "White fish fillet", "tonijn blik": "Tuna (tin)", "garnalen": "Prawns (peeled)", "gerookte zalm": "Smoked salmon", "bacon": "Bacon", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Chickpeas", "zwarte bonen": "Black beans", "witte bonen": "White beans", "bonen in tomatensaus": "Baked beans", "vegagehakt": "Vegetarian mince", "groene linzen": "Lentils (green/brown)", "olijfolie": "Olive oil", "zonnebloemolie": "Sunflower / cooking oil", "sojasaus": "Soy sauce", "sambal": "Sambal (chilli paste)", "mosterd": "Mustard", "mayonaise": "Mayonnaise", "ketchup": "Tomato ketchup", "honing": "Honey", "passata": "Passata", "pastasaus": "Pasta sauce (jar)", "currypasta": "Curry paste (red/green)", "pindakaas": "Peanut butter", "pijnboompitten": "Pine nuts", "cashewnoten": "Cashew nuts", "walnoten": "Walnuts", "kippenbouillon": "Chicken stock cubes", "runderbouillon": "Beef stock cubes", "paprikapoeder": "Paprika powder", "komijn": "Ground cumin", "italiaanse kruiden": "Italian herbs", "kaneel": "Cinnamon", "tacokruiden": "Taco / fajita spice mix", "olijven": "Olives", "augurken": "Gherkins", "azijn": "Vinegar", "tomatensoep": "Tomato soup (ready-made)", "sesamzaad": "Sesame seeds"})

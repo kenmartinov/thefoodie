@@ -12818,6 +12818,301 @@
     "license": "CC BY-SA 3.0",
     "url": "https://commons.wikimedia.org/wiki/File:Broccoli_Soup.JPG"
    }
+  },
+  {
+   "id": "biefstuk-uit-de-grillpan",
+   "name": "Biefstuk uit de grillpan",
+   "blurb": "Rosé biefstuk met strepen van de grillpan. Vijf minuten laten rusten, en ja, dat duurt lang.",
+   "lines": [
+    [
+     "biefstuk",
+     200
+    ],
+    [
+     "boter",
+     10
+    ],
+    [
+     "knoflook",
+     2
+    ]
+   ],
+   "min": 15,
+   "steps": [
+    "Haal de biefstuk een half uur van tevoren uit de koelkast en dep hem droog.",
+    "Smelt de boter met de geperste knoflook en bestrijk het vlees ermee.",
+    "Maak een grillpan goed heet. Bak de biefstuk 2 tot 3 minuten per kant voor rosé.",
+    "Laat het vlees 5 minuten rusten onder folie. Bestrooi met zout en peper."
+   ],
+   "img": {
+    "file": "img/biefstuk-uit-de-grillpan.jpg",
+    "author": "jules / stonesoup",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:BBQ_steak_-_stonesoup.jpg"
+   }
+  },
+  {
+   "id": "karbonade-uit-de-pan",
+   "name": "Karbonade uit de pan",
+   "blurb": "Schouderkarbonade, bruin gebakken in boter, met mosterdjus. Meer staat er niet op het bord, en dat klopt.",
+   "lines": [
+    [
+     "karbonade",
+     200
+    ],
+    [
+     "boter",
+     15
+    ],
+    [
+     "mosterd",
+     5
+    ]
+   ],
+   "min": 25,
+   "steps": [
+    "Dep de karbonade droog en bestrooi met peper en zout.",
+    "Verhit de boter en bak de karbonade in 3 minuten per kant bruin.",
+    "Zet het vuur laag en bak het vlees in 10 tot 12 minuten gaar. Keer halverwege.",
+    "Roer de mosterd met een scheutje water door het bakvet en schep de jus over het vlees."
+   ],
+   "img": {
+    "file": "img/karbonade-uit-de-pan.jpg",
+    "author": "penny from Oakland, California, USA",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pork_chops_167541218.jpg"
+   }
+  },
+  {
+   "id": "krokante-speklappen-uit-de-oven",
+   "name": "Krokante speklappen uit de oven",
+   "blurb": "Speklappen met zout en paprikapoeder, krokant uit de oven. Je hoort jezelf kauwen.",
+   "lines": [
+    [
+     "speklappen",
+     150
+    ],
+    [
+     "paprikapoeder",
+     1
+    ]
+   ],
+   "min": 45,
+   "steps": [
+    "Verwarm de oven voor op 200 graden. Dep de speklappen goed droog.",
+    "Wrijf ze in met zout, peper en paprikapoeder en leg ze op een rooster boven een bakplaat.",
+    "Bak ze in 35 tot 40 minuten krokant. Keer ze halverwege.",
+    "Laat de speklappen kort uitlekken op keukenpapier."
+   ],
+   "img": {
+    "file": "img/krokante-speklappen-uit-de-oven.jpg",
+    "author": "Thogru",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Schweinebauch_gegrillt.jpg"
+   }
+  },
+  {
+   "id": "kippendijen-uit-de-oven",
+   "name": "Kippendijen uit de oven",
+   "blurb": "Kippendijen met paprikapoeder en knoflook, uit de oven. De kipfilet is jaloers.",
+   "lines": [
+    [
+     "kippendijen",
+     200
+    ],
+    [
+     "olijfolie",
+     5
+    ],
+    [
+     "paprikapoeder",
+     2
+    ],
+    [
+     "knoflook",
+     3
+    ]
+   ],
+   "min": 35,
+   "steps": [
+    "Verwarm de oven voor op 200 graden.",
+    "Meng de olie met het paprikapoeder, de geperste knoflook, peper en zout. Wrijf de kip ermee in.",
+    "Leg de kip in een ovenschaal en bak in 25 tot 30 minuten gaar. Het vlees mag vanbinnen niet meer roze zijn.",
+    "Schep het bakvocht uit de schaal over de kip."
+   ],
+   "img": {
+    "file": "img/kippendijen-uit-de-oven.jpg",
+    "author": "gran",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Teriyaki_chicken_thighs.jpg"
+   }
+  },
+  {
+   "id": "drumsticks-uit-de-oven",
+   "name": "Drumsticks uit de oven",
+   "blurb": "Kippenpootjes met paprikapoeder en een krokant velletje. Het handvat zit er al aan.",
+   "lines": [
+    [
+     "drumsticks",
+     300
+    ],
+    [
+     "olijfolie",
+     5
+    ],
+    [
+     "paprikapoeder",
+     2
+    ],
+    [
+     "knoflook",
+     3
+    ]
+   ],
+   "min": 50,
+   "steps": [
+    "Verwarm de oven voor op 200 graden. Dep de drumsticks droog.",
+    "Meng de olie met het paprikapoeder, de geperste knoflook, peper en zout en wrijf de drumsticks ermee in.",
+    "Leg ze op een bakplaat en bak ze in 40 tot 45 minuten bruin en gaar. Keer ze halverwege.",
+    "Prik in het dikste deel: het vocht moet helder zijn."
+   ],
+   "img": {
+    "file": "img/drumsticks-uit-de-oven.jpg",
+    "author": "Mousa Alhaddad",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:6_cooked_chicken_legs.jpg"
+   }
+  },
+  {
+   "id": "varkenshaas-met-mosterdboter",
+   "name": "Varkenshaas met mosterdboter",
+   "blurb": "Varkenshaas in plakken, met boter en mosterd. Klinkt als zondag, kan op dinsdag.",
+   "lines": [
+    [
+     "varkenshaas",
+     200
+    ],
+    [
+     "boter",
+     15
+    ],
+    [
+     "mosterd",
+     10
+    ]
+   ],
+   "min": 30,
+   "steps": [
+    "Dep de varkenshaas droog en bestrooi met peper en zout.",
+    "Verhit de boter in een pan en bak het vlees in 5 minuten rondom bruin.",
+    "Zet het vuur laag, doe de deksel schuin op de pan en bak het vlees in 10 tot 12 minuten gaar. Keer af en toe.",
+    "Laat het vlees 5 minuten rusten en snijd het in plakken. Roer de mosterd met een scheutje water door de boter en schep dat erover."
+   ],
+   "img": {
+    "file": "img/varkenshaas-met-mosterdboter.jpg",
+    "author": "Taylorderek",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Pork_Tenderloin_on_cutting_board.jpg"
+   }
+  },
+  {
+   "id": "hamburgers-zonder-broodje",
+   "name": "Hamburgers zonder broodje",
+   "blurb": "Twee hamburgers uit de pan, met mosterd. Het broodje is niet vergeten, het was niet uitgenodigd.",
+   "lines": [
+    [
+     "hamburgers",
+     200
+    ],
+    [
+     "boter",
+     5
+    ],
+    [
+     "mosterd",
+     10
+    ]
+   ],
+   "min": 15,
+   "steps": [
+    "Verhit de boter in een pan.",
+    "Bak de hamburgers in 4 tot 5 minuten per kant bruin en door en door gaar. Druk ze niet plat, dan blijven ze sappig.",
+    "Bestrooi met peper en serveer met de mosterd."
+   ],
+   "img": {
+    "file": "img/hamburgers-zonder-broodje.jpg",
+    "author": "Horacio Cambeiro",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Cuatro_hamburguesas_argentinas_cocin%C3%A1ndose_en_una_sart%C3%A9n.jpg"
+   }
+  },
+  {
+   "id": "braadworst-uit-de-pan",
+   "name": "Braadworst uit de pan",
+   "blurb": "Braadworst uit de pan, met mosterd. Doe de deksel erop, dan blijft je fornuis ook te redden.",
+   "lines": [
+    [
+     "braadworst",
+     200
+    ],
+    [
+     "boter",
+     10
+    ],
+    [
+     "mosterd",
+     10
+    ]
+   ],
+   "min": 25,
+   "steps": [
+    "Verhit de boter in een pan en bak de braadworst rondom bruin.",
+    "Voeg een scheutje water toe, doe de deksel op de pan en laat 15 minuten zachtjes garen. Keer af en toe.",
+    "Haal de deksel eraf en laat het vocht verdampen, tot de worst weer mooi bruin is.",
+    "Serveer met de mosterd."
+   ],
+   "img": {
+    "file": "img/braadworst-uit-de-pan.jpg",
+    "author": "IgorCalzone1",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Bratw%C3%BCrste_in_Pfanne.jpg"
+   }
+  },
+  {
+   "id": "gehaktballetjes-met-mosterd",
+   "name": "Gehaktballetjes met mosterd",
+   "blurb": "Kleine gehaktballetjes zonder paneermeel, gebakken in boter. Tel ze vooraf, anders klopt het straks niet.",
+   "lines": [
+    [
+     "hoh gehakt",
+     150
+    ],
+    [
+     "eieren",
+     15
+    ],
+    [
+     "mosterd",
+     10
+    ],
+    [
+     "boter",
+     15
+    ]
+   ],
+   "min": 25,
+   "steps": [
+    "Kneed het gehakt met het losgeklopte ei, de helft van de mosterd, peper en zout. Draai er kleine balletjes van.",
+    "Verhit de boter en bak de balletjes in 5 minuten rondom bruin.",
+    "Zet het vuur lager en bak ze in 8 tot 10 minuten door en door gaar. Schud de pan af en toe.",
+    "Serveer met de rest van de mosterd."
+   ],
+   "img": {
+    "file": "img/gehaktballetjes-met-mosterd.jpg",
+    "author": "EUGASTRONOMES",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:KEFTEDES.jpg"
+   }
   }
  ]
 }

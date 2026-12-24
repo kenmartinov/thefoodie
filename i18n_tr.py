@@ -354,11 +354,15 @@ UI={
 "di_vega_h":"Vejetaryen",
 "di_vega_p":"Et ve balık yok. Parmesan da yok, çünkü hayvansal peynir mayasıyla yapılır.",
 "di_vegan_h":"Vegan",
-"di_vegan_p":"Süt, yumurta ve bal da yok. Markalar farklı olabilir, bu yüzden her zaman etiketi oku.",
+"di_vegan_p":"Süt, yumurta ve bal da yok. Markalar farklı olabilir, bu yüzden her zaman etiketi oku. Bilgi: Hollanda Beslenme Merkezi (Voedingscentrum) veganlara ek B12 vitamini almayı öneriyor.",
 "di_pesc_h":"Pesketaryen",
 "di_pesc_p":"Balık ve karides var, et yok. Parmesan ve et suyu da yok.",
 "di_prot_h":"Yüksek protein",
 "di_prot_p":"Kalorinin en az %20'si proteinden gelir. Avrupa'nın yüksek protein kuralı budur. Haftam ve Günüm sayfalarında bu, ara öğünler için değil ana öğünler için geçerlidir.",
+"di_meat_h":"Sadece et",
+"di_meat_p":"Et; yanında en fazla yumurta, tereyağı, sıvı yağ ve baharat. Fiyatı, proteini ve kaloriyi ben veriyorum. Bilgi: Hollanda Beslenme Merkezi (Voedingscentrum) yetişkinlere haftada en fazla 300 g et öneriyor, bunun en fazla 100 gramı kırmızı et.",
+"meat_def":"Sadece et: en fazla yumurta, tereyağı, sıvı yağ ve baharatla.",
+"wz_meat":"Et ve yumurta, başka bir şey yok.",
 "prot_def":"Yüksek protein: kalorinin en az %20'si proteinden gelir. Alışılmış malzemelere göre bir tahmindir (NEVO).",
 "all_diets":"Tüm beslenme biçimleri",
 "di_carb_h":"En fazla 50 g karbonhidrat",
@@ -1009,6 +1013,50 @@ DISH={
 "Humus: süzülmüş nohutu sarımsak, limon suyu, kalan yağ, tuz ve 2 ila 3 yemek kaşığı suyla pürüzsüz olana kadar çek.",
 "Süzülmüş siyah fasulyeyi tencerede taco baharatı ve biraz suyla 5 dakika ısıt. Domatesleri küp küp kes.",
 "Tortillaları kuru tavada kısaca ısıt. Humus sür, üzerine fasulye, tatlı patates, ıspanak ve domatesi koy. Sar ve servis et."]),
+"Biefstuk uit de grillpan":("Izgara tavada biftek","Pembe pişmiş dana biftek, üstünde ızgara çizgileri. Beş dakika dinlensin, sen de çayını koy.",[
+"Bifteği yarım saat önce buzdolabından çıkar ve kurula.",
+"Tereyağını ezilmiş sarımsakla erit ve ete sür.",
+"Izgara tavasını iyice kızdır. Bifteği pembe kalması için her yüzünü 2 ila 3 dakika pişir.",
+"Eti folyonun altında 5 dakika dinlendir. Tuz ve karabiber serp."]),
+"Karbonade uit de pan":("Tavada domuz pirzola","Tereyağında kızarmış domuz pirzola, hardallı sosla. Tabakta başka bir şey yok, arama.",[
+"Domuz pirzolayı kurula, tuz ve karabiber serp.",
+"Tereyağını kızdır ve pirzolanın her yüzünü 3 dakika kızart.",
+"Ateşi kıs ve eti 10 ila 12 dakika, iyice pişene kadar pişir. Yarısında çevir.",
+"Hardalı biraz suyla tavadaki yağa karıştır ve sosu etin üzerine gezdir."]),
+"Krokante speklappen uit de oven":("Fırında çıtır domuz göğsü","Tuzlu, toz biberli domuz göğsü dilimleri, fırından çıtır çıtır. Sesi yan daireden duyulur.",[
+"Fırını 200 dereceye ısıt. Domuz göğsü dilimlerini iyice kurula.",
+"Tuz, karabiber ve toz biberle ov, fırın tepsisinin üzerindeki ızgaraya diz.",
+"35 ila 40 dakika, çıtır olana kadar pişir. Yarısında çevir.",
+"Dilimleri kısa süre kâğıt havluda beklet."]),
+"Kippendijen uit de oven":("Fırında tavuk but eti","Toz biberli, sarımsaklı tavuk but eti, fırından. Tavuk göğsü bunu duymasın.",[
+"Fırını 200 dereceye ısıt.",
+"Yağı toz biber, ezilmiş sarımsak, karabiber ve tuzla karıştır. Tavuğu bununla ov.",
+"Tavuğu fırın kabına koy ve 25 ila 30 dakika pişir. Etin içi artık pembe olmamalı.",
+"Kaptaki suyu tavuğun üzerine gezdir."]),
+"Drumsticks uit de oven":("Fırında tavuk baget","Toz biberli tavuk baget, derisi çıtır. Çatal bıçak misafire.",[
+"Fırını 200 dereceye ısıt. Bagetleri kurula.",
+"Yağı toz biber, ezilmiş sarımsak, karabiber ve tuzla karıştır, bagetleri bununla ov.",
+"Tepsiye diz ve 40 ila 45 dakika, kızarıp pişene kadar pişir. Yarısında çevir.",
+"En kalın yerine bıçak batır: akan su berrak olmalı."]),
+"Varkenshaas met mosterdboter":("Hardallı tereyağlı domuz bonfile","Dilimlenmiş domuz bonfile, tereyağı ve hardalla. Bayramlık gibi durur, salı günü de olur.",[
+"Domuz bonfileyi kurula, tuz ve karabiber serp.",
+"Tereyağını tavada kızdır ve eti 5 dakikada her yanından kızart.",
+"Ateşi kıs, kapağı aralık kapat ve eti 10 ila 12 dakika, iyice pişene kadar pişir. Arada çevir.",
+"Eti 5 dakika dinlendir ve dilimle. Hardalı biraz suyla tereyağına karıştır ve üzerine gezdir."]),
+"Hamburgers zonder broodje":("Ekmeksiz hamburger","Tavada iki dana hamburger köftesi, yanında hardal. Ekmek nerede diye sorma, bugün izinli.",[
+"Tereyağını tavada kızdır.",
+"Hamburgerlerin her yüzünü 4 ila 5 dakika, kızarana ve içi tamamen pişene kadar pişir. Bastırma ki suyu içinde kalsın.",
+"Karabiber serp ve hardalla servis et."]),
+"Braadworst uit de pan":("Tavada domuz sosisi","Kızarmış domuz sosisi (braadworst), yanında hardal. Kapağı kapat, ocağı silmek sana kalmasın.",[
+"Tereyağını tavada kızdır ve sosisi her yanından kızart.",
+"Biraz su ekle, kapağı kapat ve kısık ateşte 15 dakika pişir. Arada çevir.",
+"Kapağı aç ve su uçana, sosis yeniden güzelce kızarana kadar pişir.",
+"Hardalla servis et."]),
+"Gehaktballetjes met mosterd":("Hardallı minik köfte","Dana ve domuz karışık kıymadan, galeta unsuz minik köfte. Annenin köftesi değil, öyle bir iddiam da yok.",[
+"Kıymayı çırpılmış yumurta, hardalın yarısı, karabiber ve tuzla yoğur. Küçük toplar yap.",
+"Tereyağını kızdır ve köfteleri 5 dakikada her yanından kızart.",
+"Ateşi kıs ve 8 ila 10 dakika, içi tamamen pişene kadar pişir. Arada tavayı salla.",
+"Kalan hardalla servis et."]),
 }
 # Day planner: meal id without "m-": name, how-to (snacks need none).
 MEALS={
@@ -1037,6 +1085,9 @@ MEALS={
 "salade-nicoise":("Ton balıklı ve yumurtalı niçoise salatası","Bebek patatesleri 15 dakika haşla, taze fasulyeyi son 8 dakikada ekle. Yumurtayı ayrı bir tencerede 8 dakika haşla. Hepsini soğuk sudan geçir. Sebzeleri ve yumurtayı kes, süzülmüş ton balığı, zeytin ve zeytinyağıyla karıştır, karabiberle tatlandır."),
 "appel":("Bir elma",""),"mandarijnen":("İki mandalina",""),"banaan":("Bir muz",""),"walnoten":("Bir avuç ceviz",""),
 "snoeptomaatjes":("Kiraz domates",""),"wortel-hummus":("Humuslu havuç",""),"schaaltje-yoghurt":("Küçük bir kâse yoğurt",""),
+"spek-ei":("Domuz pastırmalı sahanda yumurta","Domuz pastırmasını kuru tavada çıtır olana kadar kızart. Yumurtaları üzerine kır ve 3 ila 4 dakika pişir. Üzerine karabiber çek."),
+"roerei-ham":("Jambonlu çırpılmış yumurta","Yumurtaları biraz karabiberle çırp. Tereyağını kısık ateşte erit ve yumurtayı yeni tutana kadar karıştır. Jambonu (domuz) tavanın diğer yanında kısaca kızart ve yanına koy."),
+"omelet-spek":("Domuz pastırmalı omlet","Domuz pastırmasını kuru tavada çıtır olana kadar kızart ve çıkar. Yumurtaları biraz karabiberle çırp. Tereyağını erit, yumurtayı dök ve kısık ateşte pişir. Omleti rulo yap, pastırmayı yanına koy."),
 }
 # Vegetable sides: name, cooking step.
 # 100+ recipes round

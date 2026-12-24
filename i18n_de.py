@@ -349,6 +349,50 @@ DISH={
 "Hummus: Püriere die abgetropften Kichererbsen mit Knoblauch, Zitronensaft, dem restlichen Öl, Salz und 2 bis 3 Esslöffeln Wasser, bis er cremig ist.",
 "Erwärme die abgetropften schwarzen Bohnen 5 Minuten in einem Topf mit den Tacogewürzen und einem Schuss Wasser. Schneide die Tomaten in Würfel.",
 "Erwärme die Wraps kurz in einer trockenen Pfanne. Bestreiche sie mit Hummus und verteile Bohnen, Süßkartoffel, Spinat und Tomate darauf. Aufrollen und servieren."]),
+"Biefstuk uit de grillpan":("Steak aus der Grillpfanne","Rosa Steak mit Streifen aus der Grillpfanne. Fünf Minuten ruhen lassen, und ja, das dauert ewig.",[
+"Das Steak eine halbe Stunde vorher aus dem Kühlschrank nehmen und trocken tupfen.",
+"Die Butter mit dem gepressten Knoblauch schmelzen und das Fleisch damit bestreichen.",
+"Eine Grillpfanne stark erhitzen. Das Steak pro Seite 2 bis 3 Minuten rosa braten.",
+"Das Fleisch 5 Minuten unter Folie ruhen lassen. Mit Salz und Pfeffer bestreuen."]),
+"Karbonade uit de pan":("Schweinekotelett aus der Pfanne","Schulterkotelett, in Butter gebraten, mit Senfsauce. Mehr liegt nicht auf dem Teller, und das stimmt so.",[
+"Das Kotelett trocken tupfen und mit Pfeffer und Salz würzen.",
+"Die Butter erhitzen und das Kotelett pro Seite 3 Minuten braun braten.",
+"Die Hitze reduzieren und das Fleisch in 10 bis 12 Minuten gar braten. Nach der Hälfte wenden.",
+"Den Senf mit einem Schuss Wasser in das Bratfett rühren und die Sauce über das Fleisch geben."]),
+"Krokante speklappen uit de oven":("Knuspriger Schweinebauch aus dem Ofen","Bauchscheiben mit Salz und Paprikapulver, knusprig aus dem Ofen. Du hörst dich selbst kauen.",[
+"Den Ofen auf 200 Grad vorheizen. Die Bauchscheiben gut trocken tupfen.",
+"Mit Salz, Pfeffer und Paprikapulver einreiben und auf einen Rost über ein Backblech legen.",
+"In 35 bis 40 Minuten knusprig backen. Nach der Hälfte wenden.",
+"Die Scheiben kurz auf Küchenpapier abtropfen lassen."]),
+"Kippendijen uit de oven":("Hähnchenschenkel aus dem Ofen","Hähnchenschenkel mit Paprikapulver und Knoblauch, aus dem Ofen. Die Hähnchenbrust ist neidisch.",[
+"Den Ofen auf 200 Grad vorheizen.",
+"Das Öl mit Paprikapulver, gepresstem Knoblauch, Pfeffer und Salz mischen. Das Hähnchen damit einreiben.",
+"In eine Auflaufform legen und in 25 bis 30 Minuten gar backen. Das Fleisch darf innen nicht mehr rosa sein.",
+"Den Bratensaft aus der Form über das Hähnchen geben."]),
+"Drumsticks uit de oven":("Hähnchenkeulen aus dem Ofen","Hähnchenkeulen mit Paprikapulver und knuspriger Haut. Der Griff ist schon dran.",[
+"Den Ofen auf 200 Grad vorheizen. Die Keulen trocken tupfen.",
+"Das Öl mit Paprikapulver, gepresstem Knoblauch, Pfeffer und Salz mischen und die Keulen damit einreiben.",
+"Auf ein Backblech legen und in 40 bis 45 Minuten braun und gar backen. Nach der Hälfte wenden.",
+"In die dickste Stelle stechen: Der Saft muss klar sein."]),
+"Varkenshaas met mosterdboter":("Schweinefilet mit Senfbutter","Schweinefilet in Scheiben, mit Butter und Senf. Klingt nach Sonntag, geht am Dienstag.",[
+"Das Filet trocken tupfen und mit Pfeffer und Salz würzen.",
+"Die Butter in einer Pfanne erhitzen und das Fleisch in 5 Minuten rundum braun braten.",
+"Die Hitze reduzieren, den Deckel schräg auflegen und das Fleisch in 10 bis 12 Minuten gar braten. Ab und zu wenden.",
+"Das Fleisch 5 Minuten ruhen lassen und in Scheiben schneiden. Den Senf mit einem Schuss Wasser in die Butter rühren und darübergeben."]),
+"Hamburgers zonder broodje":("Hamburger ohne Brötchen","Zwei Hamburger aus der Pfanne, mit Senf. Das Brötchen fehlt nicht, es war nicht eingeladen.",[
+"Die Butter in einer Pfanne erhitzen.",
+"Die Hamburger pro Seite 4 bis 5 Minuten braun und ganz durchbraten. Nicht flach drücken, dann bleiben sie saftig.",
+"Mit Pfeffer bestreuen und mit dem Senf servieren."]),
+"Braadworst uit de pan":("Bratwurst aus der Pfanne","Bratwurst aus der Pfanne, mit Senf. Deckel drauf, dann ist auch dein Herd noch zu retten.",[
+"Die Butter in einer Pfanne erhitzen und die Bratwurst rundum braun braten.",
+"Einen Schuss Wasser zugeben, den Deckel auflegen und 15 Minuten sanft garen. Ab und zu wenden.",
+"Den Deckel abnehmen und das Wasser verdampfen lassen, bis die Wurst wieder schön braun ist.",
+"Mit dem Senf servieren."]),
+"Gehaktballetjes met mosterd":("Hackbällchen mit Senf","Kleine Hackbällchen ohne Paniermehl, in Butter gebraten. Zähl sie vorher, sonst stimmt es nachher nicht.",[
+"Das Hackfleisch mit dem verquirlten Ei, der Hälfte des Senfs, Pfeffer und Salz verkneten. Kleine Bällchen formen.",
+"Die Butter erhitzen und die Bällchen in 5 Minuten rundum braun braten.",
+"Die Hitze reduzieren und in 8 bis 10 Minuten ganz durchbraten. Die Pfanne ab und zu rütteln.",
+"Mit dem restlichen Senf servieren."]),
 }
 ING={"aardappelen":"Kartoffeln","krieltjes":"Drillinge","winterpeen":"Möhren","uien":"Zwiebeln","runderlappen":"Rinderschmorfleisch","boter":"Butter","boerenkool":"Grünkohl","rookworst":"Räucherwurst","melk":"Fettarme Milch","spekjes":"Speckwürfel","spaghetti":"Spaghetti","rundergehakt":"Rinderhack","tomatenblokjes":"Gehackte Tomaten","knoflook":"Knoblauch","parmigiano":"Parmigiano Reggiano","rijst":"Weißer Reis","kipfilet":"Hähnchenbrust","eieren":"Eier","wokgroente":"Wokgemüse","ketjap":"Ketjap (süße Sojasoße)","macaroni":"Makkaroni","hamblokjes":"Schinkenwürfel","geraspte kaas":"Geriebener Käse","tomatenpuree":"Tomatenmark","paprika":"Rote Paprika","spliterwten":"Schälerbsen","prei":"Lauch","knolselderij":"Knollensellerie","kokosmelk":"Kokosmilch","kerrie":"Currypulver","bloem":"Weizenmehl","stroop":"Sirup","kidneybonen":"Kidneybohnen","mais":"Mais","zalmfilet":"Lachsfilet","broccoli":"Brokkoli","zuurkool":"Sauerkraut","andijvie":"Endivie","hoh gehakt":"Gemischtes Hack","sperziebonen":"Grüne Bohnen","slavink":"Slavink (Hack im Speckmantel)","mie":"Eiernudeln","bamigroente":"Wokgemüse","soepgroente":"Suppengemüse","soepballetjes":"Suppenklößchen","bouillon":"Gemüsebrühwürfel","stokbrood":"Baguette","creme fraiche":"Crème fraîche","kibbeling":"Kibbeling (Backfisch)","friet":"Ofen-Pommes","ijsbergsla":"Eisbergsalat","rode linzen":"Rote Linsen","spinazie":"Spinat","wraps":"Tortilla-Wraps","lasagne":"Lasagneplatten","rode kool":"Rotkohl mit Apfel","witlof":"Chicorée","doperwten":"Erbsen","drumsticks":"Hähnchenunterschenkel","appelmoes":"Apfelmus","risottorijst":"Risottoreis","champignons":"Champignons","satesaus":"Satésoße","penne":"Penne","couscous":"Couscous","courgette":"Zucchini","bloemkool":"Blumenkohl","vissticks":"Fischstäbchen","pesto":"Grünes Pesto","kapucijners":"Kapuzinererbsen"}
 ING.update({"tomaten": "Tomaten", "cherrytomaten": "Kirschtomaten", "komkommer": "Gurke", "rucola": "Rucola", "verse spinazie": "Frischer Spinat", "rode ui": "Rote Zwiebeln", "sjalotten": "Schalotten", "aubergine": "Aubergine", "pompoen": "Kürbis", "zoete aardappel": "Süßkartoffeln", "bleekselderij": "Staudensellerie", "venkel": "Fenchel", "spruitjes": "Rosenkohl", "rode bieten": "Rote Bete (gekocht)", "peultjes": "Zuckerschoten", "tauge": "Sojasprossen", "paksoi": "Pak Choi", "spitskool": "Spitzkohl", "avocado": "Avocado", "lente-ui": "Frühlingszwiebeln", "gember": "Frischer Ingwer", "rode peper": "Rote Chilischoten", "citroen": "Zitronen", "limoen": "Limetten", "verse kruiden": "Frische Kräuter (Petersilie/Koriander)", "appels": "Äpfel", "diepvries groente": "TK Erbsen & Möhren", "fusilli": "Fusilli", "tagliatelle": "Tagliatelle", "volkoren pasta": "Vollkornnudeln", "zilvervliesrijst": "Naturreis", "basmatirijst": "Basmatireis", "bulgur": "Bulgur", "quinoa": "Quinoa", "havermout": "Haferflocken", "rijstnoedels": "Reisnudeln", "gnocchi": "Gnocchi", "tortellini": "Tortellini", "bladerdeeg": "Blätterteig", "paneermeel": "Paniermehl", "maizena": "Speisestärke", "suiker": "Zucker", "pita": "Pitabrot", "naan": "Naan-Brot", "hamburgerbroodjes": "Burgerbrötchen", "tortillachips": "Tortilla-Chips", "taco schelpen": "Taco-Schalen", "kookroom": "Kochsahne", "slagroom": "Schlagsahne", "griekse yoghurt": "Griechischer Joghurt", "kwark": "Quark", "roomkaas": "Frischkäse", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Gouda-Käse", "yoghurt": "Joghurt", "kippendijen": "Hähnchenschenkel­filet", "kipshoarma": "Hähnchen-Schawarma", "kipgehakt": "Hähnchenhack", "speklappen": "Schweinebauchscheiben", "varkenshaas": "Schweinefilet", "karbonade": "Schweinekoteletts", "braadworst": "Bratwurst", "hamplakjes": "Kochschinken (Scheiben)", "chorizo": "Chorizo", "hamburgers": "Rindfleisch-Burger", "biefstuk": "Rindersteak", "kalkoenfilet": "Putenbrust", "kabeljauw": "Kabeljaufilet", "witvis": "Weißfischfilet", "tonijn blik": "Thunfisch (Dose)", "garnalen": "Garnelen (geschält)", "gerookte zalm": "Räucherlachs", "bacon": "Frühstücksspeck", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Kichererbsen", "zwarte bonen": "Schwarze Bohnen", "witte bonen": "Weiße Bohnen", "bonen in tomatensaus": "Bohnen in Tomatensoße", "vegagehakt": "Vegetarisches Hack", "groene linzen": "Linsen (grün/braun)", "olijfolie": "Olivenöl", "zonnebloemolie": "Sonnenblumenöl", "sojasaus": "Sojasoße", "sambal": "Sambal (Chilipaste)", "mosterd": "Senf", "mayonaise": "Mayonnaise", "ketchup": "Tomatenketchup", "honing": "Honig", "passata": "Passata", "pastasaus": "Pastasoße (Glas)", "currypasta": "Currypaste (rot/grün)", "pindakaas": "Erdnussbutter", "pijnboompitten": "Pinienkerne", "cashewnoten": "Cashewnüsse", "walnoten": "Walnüsse", "kippenbouillon": "Hühnerbrühe (Würfel)", "runderbouillon": "Rinderbrühe (Würfel)", "paprikapoeder": "Paprikapulver", "komijn": "Kreuzkümmel (gemahlen)", "italiaanse kruiden": "Italienische Kräuter", "kaneel": "Zimt", "tacokruiden": "Taco-/Fajita-Gewürz", "olijven": "Oliven", "augurken": "Gewürzgurken", "azijn": "Essig", "tomatensoep": "Tomatensuppe (fertig)", "sesamzaad": "Sesamsamen"})

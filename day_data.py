@@ -144,6 +144,16 @@ _m("rijstwafel-pindakaas","s",3,[("rijstwafels",16),("pindakaas",15),("griekse y
 _m("dadels","s",1,[("dadels",32)],
  ("Vier dadels","Vier Datteln","Four dates","Quatre dattes"),
  ("Eet ze zo uit de hand. Let op de pit als die er nog in zit.","Einfach so essen. Auf den Kern achten, falls er noch drin ist.","Eat them as they are. Watch out for the stone if it is still in.","À manger telles quelles. Attention au noyau s'il y est encore.")),
+# meat only
+_m("spek-ei","b",10,[("eieren",120),("bacon",40)],
+ ("Gebakken eieren met spek","Spiegeleier mit Speck","Bacon and eggs","Œufs au plat et bacon"),
+ ("Bak het spek in een droge pan krokant. Breek de eieren erboven en bak ze in 3 tot 4 minuten gaar. Maal er wat peper over.","Den Speck in einer trockenen Pfanne knusprig braten. Die Eier darüber aufschlagen und in 3 bis 4 Minuten braten. Mit Pfeffer übermahlen.","Fry the bacon in a dry pan until crisp. Break the eggs over it and fry for 3 to 4 minutes. Grind some pepper on top.","Faites croustiller le bacon dans une poêle sèche. Cassez les œufs dessus et faites cuire 3 à 4 minutes. Poivrez.")),
+_m("roerei-ham","b",10,[("eieren",120),("hamplakjes",60),("boter",10)],
+ ("Roerei met ham","Rührei mit Schinken","Scrambled eggs with ham","Œufs brouillés au jambon"),
+ ("Klop de eieren los met wat peper. Smelt de boter op laag vuur en roer het ei tot het net gestold is. Bak de ham kort mee aan de andere kant van de pan en leg hem ernaast.","Die Eier mit etwas Pfeffer verquirlen. Die Butter bei kleiner Hitze schmelzen und das Ei rühren, bis es gerade stockt. Den Schinken auf der anderen Seite der Pfanne kurz mitbraten und danebenlegen.","Beat the eggs with a little pepper. Melt the butter over low heat and stir the egg until just set. Warm the ham on the other side of the pan and serve it alongside.","Battez les œufs avec un peu de poivre. Faites fondre le beurre à feu doux et remuez les œufs jusqu'à ce qu'ils prennent. Faites revenir le jambon de l'autre côté de la poêle et servez-le à côté.")),
+_m("omelet-spek","l",12,[("eieren",180),("bacon",50),("boter",5)],
+ ("Omelet met spek","Omelett mit Speck","Omelette with bacon","Omelette au bacon"),
+ ("Bak het spek in een droge pan krokant en haal het eruit. Klop de eieren los met wat peper. Smelt de boter, giet het ei erin en bak het op laag vuur gaar. Rol de omelet op en leg het spek ernaast.","Den Speck in einer trockenen Pfanne knusprig braten und herausnehmen. Die Eier mit etwas Pfeffer verquirlen. Die Butter schmelzen, das Ei hineingießen und bei kleiner Hitze garen. Das Omelett aufrollen und den Speck danebenlegen.","Fry the bacon in a dry pan until crisp and take it out. Beat the eggs with a little pepper. Melt the butter, pour in the egg and cook it over low heat. Roll up the omelette and serve the bacon alongside.","Faites croustiller le bacon dans une poêle sèche, puis retirez-le. Battez les œufs avec un peu de poivre. Faites fondre le beurre, versez les œufs et faites cuire à feu doux. Roulez l'omelette et servez le bacon à côté.")),
 ]
 for _m2 in MEALS: _m2["name"]["tr"],_m2["how"]["tr"]=i18n_tr.pick(i18n_tr.MEALS,_m2["id"][2:],(_m2["name"]["en"],_m2["how"]["en"]))
 assert len({m["id"] for m in MEALS})==len(MEALS)
@@ -200,6 +210,9 @@ DAY_IMG={
 "m-gekookt-ei":{"file": "img/m-gekookt-ei.jpg", "author": "Ramesh NG", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Boiled_Egg_-_Crossection.jpg"},
 "m-rijstwafel-pindakaas":{"file": "img/m-rijstwafel-pindakaas.jpg", "author": "slgckgc", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Rice_cracker,_peanut_butter,_and_marshmallow_fluff.jpg"},
 "m-dadels":{"file": "img/m-dadels.jpg", "author": "Oksana Makarenko ( UA-Lora )", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Dried_dates_1.jpg"},
+"m-spek-ei":{"file": "img/m-spek-ei.jpg", "author": "Ocdp", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Bacon_and_eggs_001.jpg"},
+"m-roerei-ham":{"file": "img/m-roerei-ham.jpg", "author": "Nathan Yergler from San Francisco, CA, USA", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Ham_steak_and_scrambled_eggs.jpg"},
+"m-omelet-spek":{"file": "img/m-omelet-spek.jpg", "author": "paleosafe", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Bacon_and_Eggs_closeup.jpg"},
 }
 assert set(DAY_IMG)<={m["id"] for m in MEALS}
 for m in MEALS:

@@ -51,5 +51,6 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 - Photos in `site/img/` are restyled versions (round plate on a cream tile, warm colour) of the Wikimedia Commons photos credited in `IMG`; the site marks them "bewerkt".
 - `VEG`, `FISH`, `MEAT`, `PLANT` in `foodie_data.py` list which ingredient ids count as vegetables and protein types, for the veg grams and the balance check.
 - Vegan dinners: the filter uses `VEG`-style lists (`MEAT`, `FISH`, `NOTVEGA`) plus the milk and egg allergens and honey.
+- Meat only (`meat`): dishes whose ingredients are all in `MEAT` or `WITHMEAT` (egg, fat, herbs, seasoning).
 - `DRAINED` in `foodie_data.py`: tinned pulses are priced on drained weight (about 60% of the tin).
 - `price_drop.py` finds last week's `data.json` in git history (price date at least 6 days older) and lists dinners whose organic price per portion dropped by 3% and at least €0,05, for the "Goedkoper dan vorige week" section. Needs the git history, so build from a git clone.
