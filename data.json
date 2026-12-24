@@ -8955,7 +8955,7 @@
   {
    "id": "hutspot-met-klapstuk",
    "name": "Hutspot met klapstuk",
-   "blurb": "Peen, ui en aardappel gestampt, met mals gestoofd rundvlees.",
+   "blurb": "Peen, ui en aardappel door elkaar gestampt, met zacht stoofvlees. Mooi is het niet, lekker wel.",
    "lines": [
     [
      "aardappelen",
@@ -9001,7 +9001,7 @@
   {
    "id": "boerenkool-met-rookworst",
    "name": "Boerenkool met rookworst",
-   "blurb": "De wintertopper, met spekjes en een flinke rookworst.",
+   "blurb": "Met spekjes en een flinke rookworst. Smaakt het best als het buiten rotweer is.",
    "lines": [
     [
      "aardappelen",
@@ -9046,7 +9046,7 @@
   {
    "id": "spaghetti-bolognese",
    "name": "Spaghetti bolognese",
-   "blurb": "Doordeweekse klassieker met rundergehakt en tomaat.",
+   "blurb": "Rundergehakt, tomaat en geduld. Trek geen wit shirt aan.",
    "lines": [
     [
      "spaghetti",
@@ -9095,7 +9095,7 @@
   {
    "id": "nasi-goreng",
    "name": "Nasi goreng",
-   "blurb": "Gebakken rijst met kip, groente en een gebakken ei.",
+   "blurb": "Gebakken rijst met kip, groente en een ei erop. Het ei is niet onderhandelbaar.",
    "lines": [
     [
      "rijst",
@@ -9140,7 +9140,7 @@
   {
    "id": "macaroni-met-ham-en-kaas",
    "name": "Macaroni met ham en kaas",
-   "blurb": "Kindvriendelijk, snel en altijd op.",
+   "blurb": "Ham, kaas, paprika en klaar in 25 minuten. Niemand is hier te oud voor.",
    "lines": [
     [
      "macaroni",
@@ -9185,7 +9185,7 @@
   {
    "id": "erwtensoep",
    "name": "Erwtensoep",
-   "blurb": "Dikke snert met rookworst en spek. Als maaltijd.",
+   "blurb": "Dikke snert met rookworst en spek. Blijft de lepel staan, dan is hij goed.",
    "lines": [
     [
      "spliterwten",
@@ -9239,7 +9239,7 @@
   {
    "id": "kip-kerrie-met-rijst",
    "name": "Kip kerrie met rijst",
-   "blurb": "Romige kerrie met kokosmelk en paprika.",
+   "blurb": "Romig, met kokosmelk en paprika. Niet authentiek, wel lekker.",
    "lines": [
     [
      "rijst",
@@ -9285,7 +9285,7 @@
   {
    "id": "pannenkoeken",
    "name": "Pannenkoeken",
-   "blurb": "Goedkoopste avondeten van Nederland, met stroop.",
+   "blurb": "Bloem, melk, ei en stroop. De eerste mislukt altijd, dat hoort zo.",
    "lines": [
     [
      "bloem",
@@ -9327,7 +9327,7 @@
   {
    "id": "chili-con-carne",
    "name": "Chili con carne",
-   "blurb": "Gehakt, bonen en mais, met rijst.",
+   "blurb": "Gehakt, bonen en mais, met rijst. Morgen is hij nog beter.",
    "lines": [
     [
      "rundergehakt",
@@ -9380,7 +9380,7 @@
   {
    "id": "zalm-met-broccoli-en-krieltjes",
    "name": "Zalm met broccoli en krieltjes",
-   "blurb": "Vis op tafel, met groente en gebakken krieltjes.",
+   "blurb": "Zalm, broccoli en gebakken krieltjes. Ziet er duur uit, en eerlijk: goedkoop is zalm ook niet.",
    "lines": [
     [
      "zalmfilet",
@@ -9416,7 +9416,7 @@
   {
    "id": "zuurkoolstamppot-met-spek",
    "name": "Zuurkoolstamppot met spek",
-   "blurb": "Zuur en hartig, met krokante spekjes.",
+   "blurb": "Zuurkool door de puree, met krokante spekjes. Je houdt ervan of je bent nog niet zover.",
    "lines": [
     [
      "aardappelen",
@@ -9457,7 +9457,7 @@
   {
    "id": "andijviestamppot-met-gehaktbal",
    "name": "Andijviestamppot met gehaktbal",
-   "blurb": "Frisse andijvie door de puree, met een zelfgedraaide gehaktbal.",
+   "blurb": "Rauwe andijvie door de puree, met een zelfgedraaide gehaktbal. Laat een kuiltje voor de jus.",
    "lines": [
     [
      "aardappelen",
@@ -9503,7 +9503,7 @@
   {
    "id": "aardappelen-sperziebonen-en-slavink",
    "name": "Aardappelen, sperziebonen en slavink",
-   "blurb": "Het ouderwetse bord: aardappel, groente, vlees.",
+   "blurb": "Aardappel, groente, vlees. Zo at je oma ook, en die had gelijk.",
    "lines": [
     [
      "aardappelen",
@@ -9539,7 +9539,7 @@
   {
    "id": "bami-goreng",
    "name": "Bami goreng",
-   "blurb": "Mie met kip, groente en ketjap. Snel klaar.",
+   "blurb": "Mie met kip, groente en ketjap. Klaar terwijl jij nog twijfelt over de afhaal.",
    "lines": [
     [
      "mie",
@@ -9580,7 +9580,7 @@
   {
    "id": "wraps-met-kip",
    "name": "Wraps met kip",
-   "blurb": "Kip, paprika en sla in een wrap. Iedereen vult zelf.",
+   "blurb": "Kip, paprika en sla in een wrap. Iedereen vult zelf, en altijd te vol.",
    "lines": [
     [
      "wraps",
@@ -9628,7 +9628,7 @@
   {
    "id": "ovenschotel-met-gehakt-en-aardappel",
    "name": "Ovenschotel met gehakt en aardappel",
-   "blurb": "In de oven en klaar. Met gesmolten kaas erover.",
+   "blurb": "Gehakt en aardappel met gesmolten kaas. De oven doet het werk, jij krijgt de complimenten.",
    "lines": [
     [
      "aardappelen",
@@ -9668,7 +9668,7 @@
   {
    "id": "groentesoep-met-balletjes",
    "name": "Groentesoep met balletjes",
-   "blurb": "Heldere soep met balletjes en stokbrood erbij.",
+   "blurb": "Heldere soep met balletjes en stokbrood. Iedereen telt stiekem de balletjes.",
    "lines": [
     [
      "soepgroente",
@@ -9708,7 +9708,7 @@
   {
    "id": "tomatensoep-met-brood",
    "name": "Tomatensoep met brood",
-   "blurb": "Zelfgemaakte tomatensoep, romig met crème fraîche.",
+   "blurb": "Zelfgemaakt en romig met crème fraîche. Het blik mag in de kast blijven.",
    "lines": [
     [
      "tomatenblokjes",
@@ -9753,7 +9753,7 @@
   {
    "id": "kibbeling-met-friet",
    "name": "Kibbeling met friet",
-   "blurb": "Vrijdagavond, maar dan uit de oven.",
+   "blurb": "Vis en friet uit de oven. Smaakt naar de kraam, zonder de meeuwen.",
    "lines": [
     [
      "kibbeling",
@@ -9785,7 +9785,7 @@
   {
    "id": "linzencurry",
    "name": "Linzencurry",
-   "blurb": "Vegan, romig en vullend, met rode linzen en spinazie.",
+   "blurb": "Vegan en romig, met rode linzen en spinazie. Kost weinig, vult veel.",
    "lines": [
     [
      "rode linzen",
@@ -9839,7 +9839,7 @@
   {
    "id": "lasagne",
    "name": "Lasagne",
-   "blurb": "Laagjes pasta, gehaktsaus en witte saus, met kaas uit de oven.",
+   "blurb": "Pasta, gehaktsaus, witte saus, kaas. En dan nog een keer. Het is werk, ik ga niet liegen.",
    "lines": [
     [
      "lasagne",
@@ -9896,7 +9896,7 @@
   {
    "id": "hachee-met-rode-kool",
    "name": "Hachee met rode kool",
-   "blurb": "Lang gestoofd rundvlees met veel ui. Echte winterkost.",
+   "blurb": "Rundvlees en veel ui, lang gestoofd. Je huis ruikt er morgen nog naar, en dat is een pluspunt.",
    "lines": [
     [
      "runderlappen",
@@ -9941,7 +9941,7 @@
   {
    "id": "witlofschotel-met-ham-en-kaas",
    "name": "Witlofschotel met ham en kaas",
-   "blurb": "Witlof, ham en kaassaus over de aardappelen, uit de oven.",
+   "blurb": "Witlof, ham en kaassaus uit de oven. Een beetje bitter, net als sommige gasten.",
    "lines": [
     [
      "witlof",
@@ -9990,7 +9990,7 @@
   {
    "id": "gehaktballen-met-doperwten",
    "name": "Gehaktballen met doperwten",
-   "blurb": "Gehaktbal, aardappelen en doperwten. Kinderen eten het altijd.",
+   "blurb": "Gehaktbal, aardappelen en doperwten. De helft van de erwten rolt van je vork.",
    "lines": [
     [
      "hoh gehakt",
@@ -10030,7 +10030,7 @@
   {
    "id": "kippenpootjes-met-appelmoes-en-friet",
    "name": "Kippenpootjes met appelmoes en friet",
-   "blurb": "Krokante pootjes uit de oven, met friet en appelmoes.",
+   "blurb": "Krokante pootjes uit de oven, met friet en appelmoes. Bestek is optioneel.",
    "lines": [
     [
      "drumsticks",
@@ -10062,7 +10062,7 @@
   {
    "id": "shakshuka",
    "name": "Shakshuka",
-   "blurb": "Eieren gepocheerd in tomaat en paprika, met brood om te dippen.",
+   "blurb": "Eieren gepocheerd in tomaat en paprika, met brood om te dippen. Moeilijke naam, makkelijk gerecht.",
    "lines": [
     [
      "eieren",
@@ -10107,7 +10107,7 @@
   {
    "id": "boerenomelet",
    "name": "Boerenomelet",
-   "blurb": "Grote omelet met aardappel, spek en groente. Klaar in een half uur.",
+   "blurb": "Ei met aardappel, spek en groente. Redt elke avond waarop je geen plan had.",
    "lines": [
     [
      "eieren",
@@ -10156,7 +10156,7 @@
   {
    "id": "risotto-met-champignons",
    "name": "Risotto met champignons",
-   "blurb": "Romige rijst met champignons en Parmezaanse kaas.",
+   "blurb": "Romige rijst met champignons en Parmezaan. Je moet blijven roeren, dus leg je telefoon weg.",
    "lines": [
     [
      "risottorijst",
@@ -10201,7 +10201,7 @@
   {
    "id": "pasta-carbonara",
    "name": "Pasta carbonara",
-   "blurb": "Spek, ei en kaas door de spaghetti. Snel en goedkoop.",
+   "blurb": "Spek, ei en kaas door de spaghetti. Geen room, anders belt Italië.",
    "lines": [
     [
      "spaghetti",
@@ -10238,7 +10238,7 @@
   {
    "id": "prei-ovenschotel-met-kaas",
    "name": "Prei-ovenschotel met kaas",
-   "blurb": "Zachte prei in kaassaus over aardappelpuree, uit de oven.",
+   "blurb": "Zachte prei in kaassaus over aardappelpuree. Prei klinkt saai, tot er kaas op ligt.",
    "lines": [
     [
      "aardappelen",
@@ -10283,7 +10283,7 @@
   {
    "id": "kipsat-met-rijst",
    "name": "Kipsaté met rijst",
-   "blurb": "Kip met satésaus en rijst, met frisse sla erbij.",
+   "blurb": "Kip met satésaus, rijst en frisse sla. We weten allemaal dat het om de saus gaat.",
    "lines": [
     [
      "kipfilet",
@@ -10324,7 +10324,7 @@
   {
    "id": "pasta-met-zalm-en-rucola",
    "name": "Pasta met zalm en rucola",
-   "blurb": "Romige pasta met zalm, verse rucola en pijnboompitten in 25 minuten.",
+   "blurb": "Romige pasta met zalm, rucola en pijnboompitten in 25 minuten. Doet duurder dan het koken is.",
    "lines": [
     [
      "fusilli",
@@ -10373,7 +10373,7 @@
   {
    "id": "kip-met-sperziebonen-en-krieltjes",
    "name": "Kip met sperziebonen en krieltjes",
-   "blurb": "Gewoon goed: kip, boontjes en gebakken krieltjes.",
+   "blurb": "Kip, boontjes en gebakken krieltjes. Niet spannend, wel gewoon goed.",
    "lines": [
     [
      "kipfilet",
@@ -10409,7 +10409,7 @@
   {
    "id": "gevulde-paprika",
    "name": "Gevulde paprika",
-   "blurb": "Paprika gevuld met gehakt en rijst, kaas erover.",
+   "blurb": "Paprika met gehakt en rijst, kaas erover. Je mag je bord opeten.",
    "lines": [
     [
      "paprika",
@@ -10454,7 +10454,7 @@
   {
    "id": "couscous-met-kip-en-groente",
    "name": "Couscous met kip en groente",
-   "blurb": "Snelle couscous met kip, courgette en paprika.",
+   "blurb": "Couscous met kip, courgette en paprika. De couscous kookt zichzelf, bijna dan.",
    "lines": [
     [
      "couscous",
@@ -10499,7 +10499,7 @@
   {
    "id": "broccoli-aardappelgratin-met-garnalen",
    "name": "Broccoli-aardappelgratin met garnalen",
-   "blurb": "Plakjes aardappel, broccoli en garnalen onder een goudbruin kaaskorstje.",
+   "blurb": "Aardappel, broccoli en garnalen onder een kaaskorst. Om het korstje wordt gevochten.",
    "lines": [
     [
      "aardappelen",
@@ -10543,7 +10543,7 @@
   {
    "id": "bloemkool-met-kaassaus-en-gehaktbal",
    "name": "Bloemkool met kaassaus en gehaktbal",
-   "blurb": "Bloemkool met kaassaus, aardappelen en een gehaktbal.",
+   "blurb": "Bloemkool, aardappelen en een gehaktbal. De kaassaus doet het praatwerk.",
    "lines": [
     [
      "bloemkool",
@@ -10592,7 +10592,7 @@
   {
    "id": "vissticks-met-puree-en-spinazie",
    "name": "Vissticks met puree en spinazie",
-   "blurb": "Vissticks met puree en spinazie. Snel en vertrouwd.",
+   "blurb": "Vissticks, puree en spinazie. Doe niet alsof het alleen voor de kinderen is.",
    "lines": [
     [
      "vissticks",
@@ -10632,7 +10632,7 @@
   {
    "id": "pasta-pesto-met-kip-en-courgette",
    "name": "Pasta pesto met kip en courgette",
-   "blurb": "Pasta met groene pesto, kip en courgette in 20 minuten.",
+   "blurb": "Groene pesto, kip en courgette in 20 minuten. Geen smoesjes dus.",
    "lines": [
     [
      "penne",
@@ -10668,7 +10668,7 @@
   {
    "id": "kapucijners-met-spek-en-ui",
    "name": "Kapucijners met spek en ui",
-   "blurb": "Kapucijners met gebakken spek en ui, met aardappelen.",
+   "blurb": "Kapucijners met spek, ui en aardappelen. Ouderwets, en daar is niets mis mee.",
    "lines": [
     [
      "kapucijners",
@@ -10704,7 +10704,7 @@
   {
    "id": "chili-sin-carne",
    "name": "Chili sin carne",
-   "blurb": "Chili met twee soorten bonen, mais en paprika. Zonder vlees.",
+   "blurb": "Twee soorten bonen, mais en paprika. Zonder vlees, en je hoeft het niemand te vertellen.",
    "lines": [
     [
      "kidneybonen",
@@ -10761,7 +10761,7 @@
   {
    "id": "kikkererwtencurry-met-bloemkool",
    "name": "Kikkererwtencurry met bloemkool",
-   "blurb": "Milde curry met kokosmelk, bloemkool en kikkererwten.",
+   "blurb": "Milde curry met kokosmelk, bloemkool en kikkererwten. Pittiger mag, dat is jouw feestje.",
    "lines": [
     [
      "kikkererwten",
@@ -10814,7 +10814,7 @@
   {
    "id": "tofu-uit-de-wok-met-broccoli",
    "name": "Tofu uit de wok met broccoli",
-   "blurb": "Krokante tofu met broccoli en paprika, en een kleine portie rijst.",
+   "blurb": "Krokante tofu met broccoli, paprika en een beetje rijst. Tofu smaakt naar niets, tot je hem goed bakt.",
    "lines": [
     [
      "tofu",
@@ -10867,7 +10867,7 @@
   {
    "id": "pasta-met-rode-linzensaus",
    "name": "Pasta met rode linzensaus",
-   "blurb": "Fusilli met een dikke tomatensaus van rode linzen, met wat taugé erop.",
+   "blurb": "Fusilli met een dikke tomatensaus van rode linzen, met taugé erop. Die taugé is raar, maar werkt.",
    "lines": [
     [
      "fusilli",
@@ -10924,7 +10924,7 @@
   {
    "id": "boerenkoolstamppot-met-tempeh",
    "name": "Boerenkoolstamppot met tempeh",
-   "blurb": "Stamppot zonder worst, met gebakken tempeh, ui en mosterd.",
+   "blurb": "Stamppot met gebakken tempeh, ui en mosterd. Zonder worst, en de boerenkool klaagt niet.",
    "lines": [
     [
      "aardappelen",
@@ -10969,7 +10969,7 @@
   {
    "id": "couscous-met-geroosterde-groente",
    "name": "Couscous met geroosterde groente",
-   "blurb": "Groente uit de oven met kikkererwten, citroen en komijn.",
+   "blurb": "Groente uit de oven met kikkererwten, citroen en komijn. Snijden, schuiven, wachten.",
    "lines": [
     [
      "couscous",
@@ -11022,7 +11022,7 @@
   {
    "id": "erwtensoep-zonder-vlees",
    "name": "Erwtensoep zonder vlees",
-   "blurb": "Dikke snert met veel groente, zonder worst en spek.",
+   "blurb": "Dikke snert met veel groente, zonder worst en spek. De lepel blijft ook hier staan.",
    "lines": [
     [
      "spliterwten",
@@ -11067,7 +11067,7 @@
   {
    "id": "wraps-met-zwarte-bonen-en-hummus",
    "name": "Wraps met zwarte bonen en hummus",
-   "blurb": "Zelfgemaakte hummus, gekruide zwarte bonen en geroosterde zoete aardappel in een wrap.",
+   "blurb": "Zelfgemaakte hummus, zwarte bonen en zoete aardappel in een wrap. Servetten klaarleggen.",
    "lines": [
     [
      "wraps",

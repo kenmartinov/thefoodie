@@ -1,281 +1,281 @@
 # Deutsch: Name, Kurzbeschreibung, Zubereitung (gleiche Anzahl Schritte wie im Niederländischen).
 DISH={
-"Hutspot met klapstuk":("Hutspot mit Schmorfleisch","Stampf aus Möhren, Zwiebeln und Kartoffeln, mit zartem geschmortem Rindfleisch.",[
+"Hutspot met klapstuk":("Hutspot mit Schmorfleisch","Karotten, Zwiebeln und Kartoffeln gestampft, mit zartem Schmorfleisch. Schön ist es nicht, lecker schon.",[
 "Das Fleisch in einem Bräter in etwas Butter rundum anbraten. Mit einer Prise Salz und Pfeffer würzen.",
 "Das Fleisch knapp mit Wasser bedecken und mit Deckel 2 bis 2,5 Stunden sanft schmoren, bis es zerfällt.",
 "Kartoffeln, Möhren und Zwiebeln schälen und in Stücke schneiden.",
 "Kartoffeln, Möhren und Zwiebeln zusammen in 20 bis 25 Minuten gar kochen. Abgießen und eine Tasse Kochwasser aufheben.",
 "Alles mit der restlichen Butter und der Milch grob stampfen. Mit Salz und Pfeffer abschmecken.",
 "Das Fleisch zerzupfen und auf dem Hutspot servieren, mit etwas Schmorfond als Soße."]),
-"Boerenkool met rookworst":("Grünkohl-Stampf mit Räucherwurst","Der Winterklassiker, mit Speckwürfeln und einer kräftigen Räucherwurst.",[
+"Boerenkool met rookworst":("Grünkohl-Stampf mit Räucherwurst","Mit Speckwürfeln und einer ordentlichen Räucherwurst. Am besten bei Mistwetter.",[
 "Kartoffeln schälen, in Stücke schneiden und mit dem Grünkohl obendrauf in etwa 20 Minuten gar kochen.",
 "Die Räucherwurst 15 Minuten in heißem, nicht kochendem Wasser erwärmen.",
 "Die Speckwürfel in einer trockenen Pfanne knusprig braten.",
 "Kartoffeln und Kohl abgießen. Mit Butter und warmer Milch zu einem cremigen Stampf stampfen.",
 "Den Speck unterrühren, mit Pfeffer und Salz abschmecken und mit Scheiben Räucherwurst servieren."]),
-"Spaghetti bolognese":("Spaghetti Bolognese","Alltagsklassiker mit Rinderhack und Tomate.",[
+"Spaghetti bolognese":("Spaghetti Bolognese","Rinderhack, Tomaten und Geduld. Zieh kein weißes Hemd an.",[
 "Zwiebel würfeln, Knoblauch fein hacken und die Möhre reiben oder sehr fein schneiden.",
 "Das Hackfleisch in einer tiefen Pfanne krümelig braten. Zwiebel, Knoblauch und Möhre dazugeben und 5 Minuten mitbraten.",
 "Die gehackten Tomaten dazugeben, mit Salz, Pfeffer und nach Belieben italienischen Kräutern würzen und 20 Minuten sanft köcheln lassen.",
 "Inzwischen die Spaghetti nach Packungsangabe kochen.",
 "Die Soße über die Spaghetti geben und den Parmigiano darüber reiben."]),
-"Nasi goreng":("Nasi Goreng","Gebratener Reis mit Hähnchen, Gemüse und Spiegelei.",[
+"Nasi goreng":("Nasi Goreng","Gebratener Reis mit Hähnchen, Gemüse und einem Ei. Über das Ei wird nicht verhandelt.",[
 "Den Reis kochen, am besten eine Stunde vorher oder am Vortag, und abkühlen lassen.",
 "Das Hähnchen würfeln und die Zwiebel klein schneiden.",
 "Das Hähnchen im Wok mit etwas Öl goldbraun braten. Zwiebel und Gemüse dazugeben und 4 Minuten pfannenrühren.",
 "Den kalten Reis dazugeben und bei starker Hitze braten, bis alles heiß ist. Ketjap darübergießen.",
 "Die Eier als Spiegeleier braten und auf jeden Teller eins legen."]),
-"Macaroni met ham en kaas":("Makkaroni mit Schinken und Käse","Kinderfreundlich, schnell und immer aufgegessen.",[
+"Macaroni met ham en kaas":("Makkaroni mit Schinken und Käse","Schinken, Käse, Paprika und in 25 Minuten fertig. Dafür ist niemand zu alt.",[
 "Die Makkaroni nach Packungsangabe kochen.",
 "Zwiebel würfeln und Paprika in Stücke schneiden.",
 "Zwiebel und Paprika 5 Minuten in einer tiefen Pfanne braten. Schinkenwürfel und Tomatenmark dazugeben und 2 Minuten mitbraten.",
 "Die abgegossenen Makkaroni mit einem Schuss Kochwasser unterheben.",
 "Den geriebenen Käse darüberstreuen, Deckel auflegen und den Käse schmelzen lassen."]),
-"Erwtensoep":("Niederländische Erbsensuppe (Erwtensoep)","Dicke Erbsensuppe mit Räucherwurst und Speck. Eine ganze Mahlzeit.",[
+"Erwtensoep":("Niederländische Erbsensuppe (Erwtensoep)","Dicke Erbsensuppe mit Räucherwurst und Speck. Steht der Löffel, ist sie gut.",[
 "Die Schälerbsen abspülen und mit 1,25 Liter Wasser pro 4 Personen aufsetzen. Aufkochen und den Schaum abschöpfen.",
 "1 Stunde sanft köcheln lassen und ab und zu umrühren, damit nichts anbrennt.",
 "Möhre, Lauch, Knollensellerie, Kartoffel und Zwiebel klein schneiden und mit dem Speck dazugeben.",
 "Noch 45 bis 60 Minuten ziehen lassen, bis die Suppe dick ist. Bei Bedarf etwas Wasser zugeben.",
 "Die Räucherwurst die letzten 10 Minuten in der Suppe erwärmen. In Scheiben schneiden und mit Salz und Pfeffer abschmecken.",
 "Erbsensuppe schmeckt am nächsten Tag noch besser, also ruhig einen großen Topf kochen."]),
-"Kip kerrie met rijst":("Hähnchen-Curry mit Reis","Cremiges Curry mit Kokosmilch und Paprika.",[
+"Kip kerrie met rijst":("Hähnchen-Curry mit Reis","Cremig, mit Kokosmilch und Paprika. Nicht authentisch, aber lecker.",[
 "Den Reis nach Packungsangabe kochen.",
 "Hähnchen würfeln, Zwiebel klein schneiden und Paprika in Streifen schneiden.",
 "Das Hähnchen in einer tiefen Pfanne anbraten. Die Zwiebel dazugeben und 3 Minuten mitbraten.",
 "Das Currypulver darüberstreuen und 1 Minute mitbraten, bis es duftet.",
 "Paprika und Kokosmilch dazugeben und 10 Minuten sanft köcheln lassen. Mit Salz abschmecken.",
 "Das Hähnchen-Curry mit dem Reis servieren."]),
-"Pannenkoeken":("Holländische Pfannkuchen","Das günstigste Abendessen der Niederlande, mit Sirup.",[
+"Pannenkoeken":("Holländische Pfannkuchen","Mehl, Milch, Ei und Sirup. Der erste misslingt immer, das gehört so.",[
 "Das Mehl mit einer Prise Salz in eine Schüssel geben und in der Mitte eine Mulde machen.",
 "Die Eier in die Mulde geben und die Milch nach und nach mit dem Schneebesen unterrühren, bis ein glatter Teig entsteht.",
 "Den Teig 15 Minuten ruhen lassen.",
 "Etwas Butter in einer Pfanne schmelzen, eine dünne Schicht Teig hineingießen und die Pfanne schwenken.",
 "Backen, bis die Oberseite trocken ist, wenden und die andere Seite kurz backen.",
 "Mit Sirup servieren. Auch lecker mit Speck, Apfel oder Käse im Teig."]),
-"Chili con carne":("Chili con Carne","Hackfleisch, Bohnen und Mais, mit Reis.",[
+"Chili con carne":("Chili con Carne","Hackfleisch, Bohnen und Mais, mit Reis. Morgen schmeckt es noch besser.",[
 "Den Reis nach Packungsangabe kochen.",
 "Zwiebel würfeln, Knoblauch fein hacken und Paprika in Würfel schneiden.",
 "Das Hackfleisch krümelig braten. Zwiebel, Knoblauch und Paprika dazugeben und 5 Minuten mitbraten.",
 "Gehackte Tomaten, abgetropfte Kidneybohnen und Mais dazugeben. Mit Chilipulver, Kreuzkümmel, Salz und Pfeffer würzen.",
 "15 bis 20 Minuten sanft köcheln lassen und mit dem Reis servieren."]),
-"Zalm met broccoli en krieltjes":("Lachs mit Brokkoli und Drillingen","Fisch auf dem Tisch, mit Gemüse und gebratenen Drillingen.",[
+"Zalm met broccoli en krieltjes":("Lachs mit Brokkoli und Drillingen","Lachs, Brokkoli und gebratene Kartoffeln. Sieht teuer aus, und ehrlich: Billig ist Lachs auch nicht.",[
 "Die Drillinge halbieren und in 20 Minuten in einer Pfanne mit etwas Öl oder im Airfryer goldbraun braten.",
 "Den Brokkoli in Röschen teilen und in 5 Minuten bissfest kochen oder dämpfen.",
 "Den Lachs mit Salz und Pfeffer würzen. Mit der Hautseite nach unten 4 Minuten in etwas Butter braten, wenden und noch 2 Minuten braten.",
 "Lachs, Brokkoli und Drillinge zusammen servieren, wenn vorhanden mit einer Zitronenspalte."]),
-"Zuurkoolstamppot met spek":("Sauerkraut-Stampf mit Speck","Sauer und herzhaft, mit knusprigen Speckwürfeln.",[
+"Zuurkoolstamppot met spek":("Sauerkraut-Stampf mit Speck","Sauerkraut im Kartoffelpüree, mit krossem Speck. Man liebt es, oder man ist noch nicht so weit.",[
 "Kartoffeln schälen und in Stücke schneiden. In einen Topf geben, das Sauerkraut obendrauf, und knapp mit Wasser bedecken.",
 "In 20 Minuten gar kochen.",
 "Inzwischen die Speckwürfel in einer trockenen Pfanne knusprig braten.",
 "Abgießen und mit Butter und warmer Milch stampfen.",
 "Den Speck unterrühren und mit Pfeffer abschmecken."]),
-"Andijviestamppot met gehaktbal":("Endivien-Stampf mit Frikadelle","Frische Endivie im Kartoffelstampf, mit einer selbstgemachten Fleischkugel.",[
+"Andijviestamppot met gehaktbal":("Endivien-Stampf mit Frikadelle","Roher Endiviensalat im Püree, mit selbst gemachter Frikadelle. Lass eine Mulde für die Soße.",[
 "Das Hackfleisch mit Salz, Pfeffer und nach Belieben etwas Paniermehl und einem Ei verkneten. Pro Person eine Kugel formen.",
 "Die Fleischkugeln in etwas Butter rundum anbraten. Einen Schuss Wasser dazugeben und mit Deckel 20 Minuten garen.",
 "Die Kartoffeln gar kochen. Die Speckwürfel knusprig braten.",
 "Die Kartoffeln abgießen und mit der restlichen Butter und warmer Milch stampfen.",
 "Die rohe Endivie und den Speck erst ganz zum Schluss unterrühren, damit die Endivie frisch bleibt.",
 "Mit der Fleischkugel und der Soße aus der Pfanne servieren."]),
-"Aardappelen, sperziebonen en slavink":("Kartoffeln, grüne Bohnen und Slavink","Der klassische holländische Teller: Kartoffel, Gemüse, Fleisch.",[
+"Aardappelen, sperziebonen en slavink":("Kartoffeln, grüne Bohnen und Slavink","Kartoffeln, Gemüse, Fleisch. So hat schon Oma gegessen, und sie hatte recht.",[
 "Die Kartoffeln schälen und in 20 Minuten gar kochen.",
 "Die Bohnen putzen und in 8 Minuten bissfest kochen.",
 "Die Slavinken in etwas Butter bei mittlerer Hitze 15 bis 20 Minuten rundum braun und gar braten.",
 "Einen Schuss Wasser für die Soße in die Pfanne geben und alles zusammen servieren."]),
-"Bami goreng":("Bami Goreng","Nudeln mit Hähnchen, Gemüse und Ketjap. Schnell gemacht.",[
+"Bami goreng":("Bami Goreng","Nudeln mit Hähnchen, Gemüse und Ketjap. Da überlegst du beim Lieferdienst noch.",[
 "Die Nudeln nach Packungsangabe kochen, kalt abspülen und abtropfen lassen.",
 "Das Hähnchen in Streifen schneiden und die Zwiebel klein schneiden.",
 "Das Hähnchen im Wok mit etwas Öl goldbraun braten. Zwiebel und Gemüse dazugeben und 4 Minuten pfannenrühren.",
 "Die Nudeln dazugeben und bei starker Hitze braten, bis alles heiß ist.",
 "Ketjap darübergießen, gut mischen und sofort servieren."]),
-"Wraps met kip":("Wraps mit Hähnchen","Hähnchen, Paprika und Salat im Wrap. Jeder füllt selbst.",[
+"Wraps met kip":("Wraps mit Hähnchen","Hähnchen, Paprika und Salat im Wrap. Jeder füllt selbst, und immer zu voll.",[
 "Das Hähnchen in Streifen, die Paprika in Streifen und die Zwiebel in halbe Ringe schneiden.",
 "Das Hähnchen goldbraun braten. Zwiebel und Paprika dazugeben und 5 Minuten mitbraten. Mit Paprikapulver, Salz und Pfeffer würzen.",
 "Die Wraps in einer trockenen Pfanne pro Seite ein paar Sekunden erwärmen.",
 "Alles auf den Tisch stellen: Wraps, Hähnchenmischung, Salat, Crème fraîche und geriebenen Käse. Jeder füllt und rollt seinen eigenen Wrap."]),
-"Ovenschotel met gehakt en aardappel":("Hackfleisch-Kartoffel-Auflauf","In den Ofen und fertig. Mit geschmolzenem Käse obendrauf.",[
+"Ovenschotel met gehakt en aardappel":("Hackfleisch-Kartoffel-Auflauf","Hackfleisch und Kartoffeln mit geschmolzenem Käse. Der Ofen arbeitet, du bekommst das Lob.",[
 "Den Ofen auf 200 °C vorheizen. Kartoffeln schälen, in dünne Scheiben schneiden und 8 Minuten vorkochen.",
 "Das Hackfleisch mit der gewürfelten Zwiebel krümelig braten. Gehackte Tomaten dazugeben und mit Salz, Pfeffer und Kräutern würzen.",
 "In eine Auflaufform eine Schicht Kartoffeln, dann das Hackfleisch, dann die restlichen Kartoffeln geben.",
 "Den geriebenen Käse darüberstreuen und den Auflauf 25 Minuten backen, bis der Käse goldbraun ist."]),
-"Groentesoep met balletjes":("Gemüsesuppe mit Klößchen","Klare Suppe mit Fleischklößchen und Baguette dazu.",[
+"Groentesoep met balletjes":("Gemüsesuppe mit Klößchen","Klare Suppe mit Fleischbällchen und Baguette. Jeder zählt heimlich die Bällchen.",[
 "400 ml Wasser pro Person aufkochen und die Brühwürfel darin auflösen.",
 "Die Zwiebel klein schneiden und mit dem Suppengemüse dazugeben. 15 Minuten sanft köcheln lassen.",
 "Die Klößchen dazugeben und noch 8 Minuten mitziehen lassen.",
 "Mit Pfeffer abschmecken und mit Baguette servieren."]),
-"Tomatensoep met brood":("Tomatensuppe mit Brot","Selbstgemachte Tomatensuppe, cremig mit Crème fraîche.",[
+"Tomatensoep met brood":("Tomatensuppe mit Brot","Selbst gemacht und cremig mit Crème fraîche. Die Dosensuppe darf im Schrank bleiben.",[
 "Die Zwiebel klein schneiden und in etwas Butter in einem Suppentopf andünsten.",
 "Gehackte Tomaten, 200 ml Wasser pro Person und den Brühwürfel dazugeben. 15 Minuten sanft köcheln lassen.",
 "Die Suppe mit einem Stabmixer glatt pürieren.",
 "Die Crème fraîche unterrühren und mit Pfeffer, Salz und nach Belieben einer Prise Zucker abschmecken.",
 "Mit Baguette und Butter servieren."]),
-"Kibbeling met friet":("Kibbeling mit Pommes","Backfisch mit Pommes wie am Freitagabend, aber aus dem Ofen.",[
+"Kibbeling met friet":("Kibbeling mit Pommes","Fisch und Pommes aus dem Ofen. Wie am Fischstand, nur ohne Möwen.",[
 "Ofen oder Airfryer nach Angabe auf der Pommes-Packung vorheizen.",
 "Die Pommes in 20 bis 25 Minuten goldbraun und knusprig backen. Nach der Hälfte wenden.",
 "Den Kibbeling die letzten 10 bis 12 Minuten mitbacken oder in einer Pfanne mit etwas Öl braten.",
 "Mit Salat und einer Soße nach Wahl servieren, zum Beispiel Ravigote- oder Knoblauchsoße."]),
-"Linzencurry":("Linsencurry","Vegan, cremig und sättigend, mit roten Linsen und Spinat.",[
+"Linzencurry":("Linsencurry","Vegan und cremig, mit roten Linsen und Spinat. Kostet wenig, macht satt.",[
 "Den Reis nach Packungsangabe kochen.",
 "Zwiebel würfeln und Knoblauch fein hacken. In einem Topf mit etwas Öl 3 Minuten andünsten.",
 "Das Currypulver dazugeben und 1 Minute mitbraten.",
 "Die abgespülten roten Linsen, gehackte Tomaten, Kokosmilch und 150 ml Wasser pro Person dazugeben. 15 Minuten sanft köcheln lassen, bis die Linsen weich sind.",
 "Den Spinat unterrühren, bis er zusammenfällt, und mit Salz abschmecken.",
 "Mit dem Reis servieren."]),
-"Lasagne":("Lasagne","Schichten aus Nudelplatten, Hackfleischsoße und Béchamel, mit Käse überbacken.",[
+"Lasagne":("Lasagne","Nudeln, Hacksoße, weiße Soße, Käse. Und dann noch mal. Es ist Arbeit, ich lüge nicht.",[
 "Den Ofen auf 200 °C vorheizen. Zwiebel und Knoblauch klein schneiden.",
 "Das Hackfleisch in einer tiefen Pfanne krümelig braten. Zwiebel und Knoblauch kurz mitbraten, gehackte Tomaten dazugeben und 10 Minuten köcheln lassen. Mit Salz, Pfeffer und italienischen Kräutern würzen.",
 "Béchamel: Butter schmelzen, Mehl einrühren und 1 Minute anschwitzen. Die Milch nach und nach unter Rühren zugießen, bis eine dicke Soße entsteht. Mit Salz, Pfeffer und Muskat würzen.",
 "In einer Auflaufform schichten: Hackfleischsoße, Lasagneplatten, Béchamel. Wiederholen, bis alles aufgebraucht ist, und mit Béchamel abschließen.",
 "Den Käse darüberstreuen und die Lasagne 35 bis 40 Minuten backen, bis die Platten weich sind und der Käse goldbraun ist."]),
-"Hachee met rode kool":("Holländischer Zwiebel-Rindfleisch-Eintopf (Hachee) mit Rotkohl","Lange geschmortes Rindfleisch mit viel Zwiebel. Echtes Winteressen.",[
+"Hachee met rode kool":("Holländischer Zwiebel-Rindfleisch-Eintopf (Hachee) mit Rotkohl","Rindfleisch und viele Zwiebeln, lange geschmort. Morgen riecht es noch danach, und das ist ein Plus.",[
 "Das Fleisch in große Stücke schneiden und mit Salz, Pfeffer und dem Mehl bestreuen.",
 "Das Fleisch in einem Bräter in der Butter rundum anbraten. Herausnehmen.",
 "Die Zwiebeln in halbe Ringe schneiden und im selben Topf 10 Minuten weich und braun braten.",
 "Das Fleisch zurückgeben, knapp mit Wasser bedecken und nach Belieben ein Lorbeerblatt, eine Nelke und einen Schuss Essig dazugeben. Mit Deckel 2 bis 2,5 Stunden sanft schmoren.",
 "In den letzten 25 Minuten die Kartoffeln kochen und den Rotkohl erwärmen. Das Hachee mit Kartoffeln und Rotkohl servieren."]),
-"Witlofschotel met ham en kaas":("Chicorée-Auflauf mit Schinken und Käse","Chicorée, Schinken und Käsesoße über Kartoffeln, aus dem Ofen.",[
+"Witlofschotel met ham en kaas":("Chicorée-Auflauf mit Schinken und Käse","Chicorée, Schinken und Käsesoße aus dem Ofen. Etwas bitter, wie manche Gäste.",[
 "Den Ofen auf 200 °C vorheizen. Kartoffeln schälen und in 20 Minuten gar kochen. Mit einem Schuss Milch zu Püree stampfen.",
 "Den Strunk vom Chicorée abschneiden und den bitteren Keil entfernen. Die Stauden 8 Minuten kochen und gut abtropfen lassen.",
 "Käsesoße: Butter schmelzen, Mehl einrühren, die restliche Milch zugießen und zu einer glatten Soße rühren. Die Hälfte des Käses unterrühren.",
 "Das Püree in eine Auflaufform geben, den Chicorée darauflegen und den Schinken darüberstreuen. Die Soße darübergießen und mit dem restlichen Käse bestreuen.",
 "20 Minuten backen, bis die Oberfläche goldbraun ist."]),
-"Gehaktballen met doperwten":("Fleischbällchen mit Erbsen","Fleischbällchen, Kartoffeln und Erbsen. Kinder essen es immer.",[
+"Gehaktballen met doperwten":("Fleischbällchen mit Erbsen","Frikadelle, Kartoffeln und Erbsen. Die Hälfte der Erbsen rollt von der Gabel.",[
 "Das Hackfleisch mit dem Ei und einer Prise Salz, Pfeffer und Muskat mischen. Feste Bällchen formen.",
 "Die Bällchen in der Butter rundum anbraten. Einen ordentlichen Schuss Wasser dazugeben und mit Deckel 20 Minuten sanft garen. So hast du gleich Soße.",
 "Die Kartoffeln schälen und in 20 Minuten gar kochen.",
 "Die Erbsen in einem kleinen Topf erwärmen. Alles zusammen servieren, mit der Soße über den Kartoffeln."]),
-"Kippenpootjes met appelmoes en friet":("Hähnchenschenkel mit Apfelmus und Pommes","Knusprige Unterschenkel aus dem Ofen, mit Pommes und Apfelmus.",[
+"Kippenpootjes met appelmoes en friet":("Hähnchenschenkel mit Apfelmus und Pommes","Knusprige Hähnchenkeulen aus dem Ofen, mit Pommes und Apfelmus. Besteck ist freiwillig.",[
 "Den Ofen auf 200 °C vorheizen. Die Hähnchenschenkel mit Salz, Pfeffer und Paprikapulver würzen und mit etwas Öl einreiben.",
 "Auf ein Backblech legen und 40 bis 45 Minuten backen, bis die Haut knusprig und das Fleisch am Knochen nicht mehr rosa ist.",
 "Die Pommes die letzten 20 Minuten im Ofen oder Airfryer nach Packungsangabe backen.",
 "Die Schenkel mit Pommes und einem großen Löffel Apfelmus servieren."]),
-"Shakshuka":("Shakshuka","In Tomate und Paprika pochierte Eier, mit Brot zum Dippen.",[
+"Shakshuka":("Shakshuka","Eier in Tomaten und Paprika gegart, mit Brot zum Dippen. Schwerer Name, leichtes Gericht.",[
 "Zwiebel würfeln, Paprika in Streifen schneiden und Knoblauch fein hacken.",
 "Zwiebel und Paprika 8 Minuten in etwas Öl in einer Pfanne weich dünsten. Knoblauch und einen Teelöffel Kreuzkümmel oder Paprikapulver kurz mitbraten.",
 "Die gehackten Tomaten dazugeben, mit Salz und Pfeffer würzen und 10 Minuten zu einer dicken Soße einkochen.",
 "Kleine Mulden in die Soße drücken und in jede ein Ei schlagen. Deckel auflegen und die Eier 6 bis 8 Minuten garen, bis das Eiweiß gestockt ist.",
 "Direkt aus der Pfanne mit Baguette zum Dippen servieren."]),
-"Boerenomelet":("Bauernomelett","Großes Omelett mit Kartoffel, Speck und Gemüse. In einer halben Stunde fertig.",[
+"Boerenomelet":("Bauernomelett","Ei mit Kartoffeln, Speck und Gemüse. Rettet jeden Abend ohne Plan.",[
 "Die Kartoffeln mit Schale in 15 Minuten fast gar kochen. Abkühlen lassen und in Scheiben schneiden.",
 "Die Speckwürfel in einer großen Pfanne auslassen. Zwiebel, Paprika und Lauchringe dazugeben und 5 Minuten mitbraten.",
 "Butter und Kartoffelscheiben dazugeben und alles goldbraun braten.",
 "Die Eier mit Salz und Pfeffer verquirlen und über das Gemüse gießen. Mit Deckel bei schwacher Hitze 8 bis 10 Minuten stocken lassen.",
 "Das Omelett in Stücke schneiden und sofort servieren."]),
-"Risotto met champignons":("Pilzrisotto","Cremiger Reis mit Champignons und Parmesan.",[
+"Risotto met champignons":("Pilzrisotto","Cremiger Reis mit Champignons und Parmesan. Du musst rühren, also leg das Handy weg.",[
 "Die Brühe in etwa 300 ml heißem Wasser pro Person auflösen. Zwiebel würfeln und Champignons in Scheiben schneiden.",
 "Die Champignons in der Hälfte der Butter goldbraun braten. Aus der Pfanne nehmen.",
 "Die Zwiebel in der restlichen Butter andünsten, den Reis dazugeben und 1 Minute braten, bis die Körner glasig sind.",
 "Immer wieder eine Kelle Brühe zum Reis geben und rühren, bis sie aufgenommen ist. 18 bis 20 Minuten so weitermachen, bis der Reis cremig und gerade gar ist.",
 "Champignons und Parmesan unterrühren. Mit Salz und Pfeffer abschmecken."]),
-"Pasta carbonara":("Pasta Carbonara","Speck, Ei und Käse durch die Spaghetti. Schnell und günstig.",[
+"Pasta carbonara":("Pasta Carbonara","Speck, Ei und Käse in den Spaghetti. Keine Sahne, sonst ruft Italien an.",[
 "Die Spaghetti in reichlich Salzwasser kochen. Vor dem Abgießen eine Tasse Kochwasser aufheben.",
 "Inzwischen die Speckwürfel in einer trockenen Pfanne knusprig braten.",
 "Die Eier mit dem geriebenen Käse und reichlich schwarzem Pfeffer verquirlen.",
 "Die Pfanne vom Herd nehmen. Die Spaghetti zum Speck geben, die Eiermischung darübergießen und schnell vermengen. Einen Schuss Kochwasser zugeben, bis es cremig ist. Das Ei darf nicht stocken.",
 "Sofort mit extra Pfeffer servieren."]),
-"Prei-ovenschotel met kaas":("Lauch-Kartoffel-Auflauf mit Käse","Weicher Lauch in Käsesoße über Kartoffelpüree, aus dem Ofen.",[
+"Prei-ovenschotel met kaas":("Lauch-Kartoffel-Auflauf mit Käse","Weicher Lauch in Käsesoße auf Kartoffelpüree. Lauch klingt langweilig, bis Käse drauf ist.",[
 "Heize den Ofen auf 200 °C vor. Schäle die Kartoffeln, koche sie gar und stampfe sie mit einem Schuss Milch.",
 "Schneide den Lauch in Ringe und brate ihn 5 Minuten in der Hälfte der Butter.",
 "Käsesoße: Schmelze die restliche Butter, rühre das Mehl ein, gieße die Milch dazu und rühre bis zu einer glatten Soße. Rühre die Hälfte des Käses ein und würze mit Salz, Pfeffer und Muskat.",
 "Gib das Püree in eine Auflaufform und den Lauch darauf. Gieße die Soße darüber und streue den restlichen Käse darauf.",
 "Backe 20 Minuten im Ofen, bis die Oberseite goldbraun ist."]),
-"Kipsaté met rijst":("Hähnchen-Saté mit Reis","Hähnchen mit Erdnusssoße und Reis, dazu frischer Salat.",[
+"Kipsaté met rijst":("Hähnchen-Saté mit Reis","Hähnchen mit Erdnusssoße, Reis und frischem Salat. Alle wissen, dass es um die Soße geht.",[
 "Das Hähnchen würfeln und mit dem Ketjap mischen. 10 Minuten ziehen lassen. Nach Belieben auf Spieße stecken.",
 "Den Reis nach Packungsangabe kochen.",
 "Das Hähnchen in etwas Öl 8 bis 10 Minuten rundum braun und gar braten.",
 "Die Satésoße mit einem Schuss Wasser erwärmen.",
 "Das Hähnchen mit Reis und Satésoße servieren, den Salat daneben."]),
-"Pasta met zalm en rucola":("Pasta mit Lachs und Rucola","Cremige Pasta mit Lachs, frischem Rucola und Pinienkernen in 25 Minuten.",[
+"Pasta met zalm en rucola":("Pasta mit Lachs und Rucola","Cremige Pasta mit Lachs, Rucola und Pinienkernen in 25 Minuten. Wirkt schwieriger, als es ist.",[
 "Koche die Fusilli nach Packungsangabe.",
 "Röste die Pinienkerne 2 Minuten in einer trockenen Pfanne goldbraun. Beiseitestellen.",
 "Brate den Lachs 3 Minuten pro Seite in etwas Öl. Aus der Pfanne nehmen und in Stücke zupfen.",
 "Brate den fein gehackten Knoblauch kurz an, rühre Crème fraîche und Zitronensaft ein und würze mit Salz und Pfeffer.",
 "Mische die Pasta unter die Soße und dann den Rucola, sodass er gerade zusammenfällt. Lachs und Pinienkerne darauf verteilen und sofort servieren."]),
-"Kip met sperziebonen en krieltjes":("Hähnchen mit grünen Bohnen und Drillingen","Einfach gut: Hähnchen, Bohnen und gebratene Drillinge.",[
+"Kip met sperziebonen en krieltjes":("Hähnchen mit grünen Bohnen und Drillingen","Hähnchen, Bohnen und gebratene Kartoffeln. Nicht aufregend, einfach gut.",[
 "Die Drillinge waschen und in der Hälfte der Butter in einer Pfanne mit Deckel 20 bis 25 Minuten goldbraun und gar braten. Die Pfanne ab und zu schütteln.",
 "Die Bohnen putzen und in 8 Minuten bissfest kochen.",
 "Das Hähnchen mit Salz, Pfeffer und Paprikapulver würzen und in der restlichen Butter pro Seite 5 bis 6 Minuten gar braten.",
 "Das Hähnchen in Scheiben schneiden und mit Bohnen und Drillingen servieren."]),
-"Gevulde paprika":("Gefüllte Paprika","Paprika gefüllt mit Hackfleisch und Reis, mit Käse überbacken.",[
+"Gevulde paprika":("Gefüllte Paprika","Paprika mit Hackfleisch und Reis, Käse drüber. Die Schüssel isst du mit.",[
 "Den Ofen auf 200 °C vorheizen. Den Reis nach Packungsangabe kochen.",
 "Die gewürfelte Zwiebel und das Hackfleisch krümelig braten. Tomatenmark einrühren und 2 Minuten mitbraten. Mit Salz, Pfeffer und Paprikapulver würzen.",
 "Das Hackfleisch mit dem Reis mischen.",
 "Die Paprika längs halbieren und entkernen. Mit der Hackfleischmischung füllen und den Käse darüberstreuen.",
 "Die Paprika 25 bis 30 Minuten backen, bis sie weich sind und der Käse geschmolzen ist."]),
-"Couscous met kip en groente":("Couscous mit Hähnchen und Gemüse","Schneller Couscous mit Hähnchen, Zucchini und Paprika.",[
+"Couscous met kip en groente":("Couscous mit Hähnchen und Gemüse","Couscous mit Hähnchen, Zucchini und Paprika. Der Couscous kocht sich selbst, fast.",[
 "Das Hähnchen in Streifen, Zucchini, Paprika und Zwiebel in Würfel schneiden. Knoblauch fein hacken.",
 "Das Hähnchen mit etwas Öl, Salz, Pfeffer und einem Teelöffel Kreuzkümmel oder Ras el Hanout 6 Minuten gar braten. Aus der Pfanne nehmen.",
 "Das Gemüse in derselben Pfanne 6 bis 8 Minuten braten. Den Knoblauch kurz mitbraten.",
 "Kochendes Wasser über den Couscous gießen (gleiche Menge wie Couscous, mit einer Prise Salz), abdecken und 5 Minuten quellen lassen. Mit einer Gabel auflockern.",
 "Hähnchen und Gemüse unter den Couscous heben."]),
-"Broccoli-aardappelgratin met garnalen":("Brokkoli-Kartoffelgratin mit Garnelen","Kartoffelscheiben, Brokkoli und Garnelen unter einer goldbraunen Käsekruste.",[
+"Broccoli-aardappelgratin met garnalen":("Brokkoli-Kartoffelgratin mit Garnelen","Kartoffeln, Brokkoli und Garnelen unter einer Käsekruste. Um die Kruste wird gestritten.",[
 "Heize den Ofen auf 200 °C vor. Schäle die Kartoffeln, schneide sie in dünne Scheiben und koche sie 5 Minuten. Koche die Brokkoliröschen 3 Minuten. Lass alles abtropfen.",
 "Verrühre die Crème fraîche mit der Milch, Salz, Pfeffer und einer Prise Muskat.",
 "Lege Kartoffeln, Brokkoli und Garnelen in eine Auflaufform und gieße die Sahnemischung darüber.",
 "Streue den Käse darüber und backe 25 Minuten im Ofen, bis die Oberseite goldbraun ist."]),
-"Bloemkool met kaassaus en gehaktbal":("Blumenkohl mit Käsesoße und Frikadelle","Blumenkohl mit Käsesoße, Kartoffeln und einer Fleischkugel.",[
+"Bloemkool met kaassaus en gehaktbal":("Blumenkohl mit Käsesoße und Frikadelle","Blumenkohl, Kartoffeln und eine Frikadelle. Die Käsesoße übernimmt das Reden.",[
 "Aus Hackfleisch, Salz und Pfeffer pro Person eine Kugel formen. In der Hälfte der Butter rundum anbraten, Wasser dazugeben und 20 Minuten garen.",
 "Die Kartoffeln schälen und in 20 Minuten gar kochen.",
 "Den Blumenkohl in Röschen teilen und in 8 Minuten bissfest kochen.",
 "Käsesoße: restliche Butter schmelzen, Mehl einrühren, Milch zugießen und glatt rühren. Den Käse unterrühren, bis er geschmolzen ist.",
 "Den Blumenkohl mit der Käsesoße servieren, dazu die Kartoffeln und die Fleischkugel mit Soße."]),
-"Vissticks met puree en spinazie":("Fischstäbchen mit Püree und Spinat","Fischstäbchen mit Püree und Spinat. Schnell und vertraut.",[
+"Vissticks met puree en spinazie":("Fischstäbchen mit Püree und Spinat","Fischstäbchen, Püree und Spinat. Tu nicht so, als wäre es nur für die Kinder.",[
 "Die Kartoffeln schälen und in 20 Minuten gar kochen. Mit Milch, Butter und einer Prise Muskat zu Püree stampfen.",
 "Den Spinat auftauen und in einem Topf erwärmen. Die Flüssigkeit verdampfen lassen und mit Salz und Pfeffer abschmecken.",
 "Die Fischstäbchen nach Packungsangabe im Ofen, im Airfryer oder in der Pfanne zubereiten.",
 "Mit Püree und Spinat servieren, nach Belieben mit einer Zitronenspalte."]),
-"Pasta pesto met kip en courgette":("Pesto-Pasta mit Hähnchen und Zucchini","Pasta mit grünem Pesto, Hähnchen und Zucchini in 20 Minuten.",[
+"Pasta pesto met kip en courgette":("Pesto-Pasta mit Hähnchen und Zucchini","Grünes Pesto, Hähnchen und Zucchini in 20 Minuten. Also keine Ausreden.",[
 "Die Penne nach Packungsangabe kochen.",
 "Das Hähnchen in Streifen und die Zucchini in halbe Scheiben schneiden.",
 "Das Hähnchen in etwas Öl mit Salz und Pfeffer 6 Minuten gar braten. Die Zucchini 4 Minuten mitbraten.",
 "Pasta und Pesto unter Hähnchen und Zucchini heben und sofort servieren."]),
-"Kapucijners met spek en ui":("Kapuzinererbsen mit Speck und Zwiebel","Kapuzinererbsen mit gebratenem Speck und Zwiebel, dazu Kartoffeln.",[
+"Kapucijners met spek en ui":("Kapuzinererbsen mit Speck und Zwiebel","Kapuzinererbsen mit Speck, Zwiebeln und Kartoffeln. Altmodisch, und das ist gut so.",[
 "Die Kartoffeln schälen und in 20 Minuten gar kochen.",
 "Die Speckwürfel in einer Pfanne auslassen. Die Zwiebel in Ringe schneiden und 8 Minuten mitbraten, bis sie braun und weich ist.",
 "Die Erbsen abtropfen lassen und in einem kleinen Topf erwärmen.",
 "Die Erbsen mit Speck und Zwiebel obendrauf servieren, die Kartoffeln daneben. Lecker mit einer Gewürzgurke oder etwas Piccalilli."]),
-"Chili sin carne":("Chili sin Carne","Chili mit zwei Sorten Bohnen, Mais und Paprika. Ohne Fleisch.",[
+"Chili sin carne":("Chili sin Carne","Zwei Sorten Bohnen, Mais und Paprika. Ohne Fleisch, und du musst es niemandem sagen.",[
 "Den Reis nach Packungsangabe kochen.",
 "Die Zwiebel würfeln, den Knoblauch fein hacken und die Paprika in Stücke schneiden. Alles 5 Minuten in etwas Öl anbraten.",
 "Den Kreuzkümmel zugeben und 1 Minute mitbraten.",
 "Die Tomatenstücke und die abgetropften Bohnen und den Mais zugeben. 15 Minuten sanft köcheln lassen.",
 "Mit Salz, Pfeffer und nach Wunsch etwas Chilipulver abschmecken. Mit dem Reis servieren."]),
-"Kikkererwtencurry met bloemkool":("Kichererbsencurry mit Blumenkohl","Mildes Curry mit Kokosmilch, Blumenkohl und Kichererbsen.",[
+"Kikkererwtencurry met bloemkool":("Kichererbsencurry mit Blumenkohl","Milde Curry mit Kokosmilch, Blumenkohl und Kichererbsen. Schärfer geht auch, deine Entscheidung.",[
 "Den Reis nach Packungsangabe kochen.",
 "Den Blumenkohl in kleine Röschen teilen. Die Zwiebel würfeln und den Knoblauch fein hacken.",
 "Zwiebel und Knoblauch 3 Minuten in etwas Öl andünsten. Das Currypulver zugeben und 1 Minute mitbraten.",
 "Blumenkohl, Tomatenstücke, Kokosmilch und einen Schuss Wasser zugeben. Zugedeckt 12 Minuten kochen.",
 "Die abgetropften Kichererbsen unterrühren und 3 Minuten erwärmen. Mit Salz abschmecken und mit dem Reis servieren."]),
-"Tofu uit de wok met broccoli":("Tofu aus dem Wok mit Brokkoli","Knuspriger Tofu mit Brokkoli und Paprika, dazu eine kleine Portion Reis.",[
+"Tofu uit de wok met broccoli":("Tofu aus dem Wok mit Brokkoli","Knuspriger Tofu mit Brokkoli, Paprika und etwas Reis. Tofu schmeckt nach nichts, bis man ihn richtig brät.",[
 "Den Reis nach Packungsangabe kochen.",
 "Den Tofu trocken tupfen und würfeln. Den Brokkoli in kleine Röschen und die Paprika in Streifen schneiden.",
 "Den Tofu in der Hälfte des Öls in 8 Minuten rundum knusprig braten. Aus dem Wok nehmen.",
 "Brokkoli und Paprika 5 Minuten im restlichen Öl unter Rühren braten. Fein gehackten Knoblauch und geriebenen Ingwer zugeben und 1 Minute mitbraten.",
 "Tofu und Sojasauce zugeben, durchschwenken und mit dem Reis servieren."]),
-"Pasta met rode linzensaus":("Pasta mit Rote-Linsen-Soße","Fusilli mit einer dicken Tomatensoße aus roten Linsen, mit etwas Sojasprossen obendrauf.",[
+"Pasta met rode linzensaus":("Pasta mit Rote-Linsen-Soße","Fusilli mit dicker Tomatensoße aus roten Linsen, obendrauf Sojasprossen. Klingt seltsam, passt aber.",[
 "Würfle die Zwiebel, hacke den Knoblauch fein und raspele die Möhre grob.",
 "Brate Zwiebel und Möhre 5 Minuten weich im Öl. Gib den Knoblauch dazu und brate 1 Minute mit.",
 "Spüle die roten Linsen ab. Gib sie mit den Tomatenstücken, den italienischen Kräutern und 150 ml Wasser pro Person dazu. Lass alles 15 bis 20 Minuten leise köcheln, bis die Linsen zerfallen. Ab und zu umrühren.",
 "Koche inzwischen die Fusilli nach Packungsangabe.",
 "Würze die Soße mit Salz und Pfeffer, mische sie unter die Pasta und lege die Sprossen darauf."]),
-"Boerenkoolstamppot met tempeh":("Grünkohl-Stampf mit Tempeh","Stampfkartoffeln mit Grünkohl, ohne Wurst, mit gebratenem Tempeh, Zwiebel und Senf.",[
+"Boerenkoolstamppot met tempeh":("Grünkohl-Stampf mit Tempeh","Grünkohl-Stampf mit gebratenem Tempeh, Zwiebeln und Senf. Ohne Wurst, und der Grünkohl beschwert sich nicht.",[
 "Die Kartoffeln schälen und in Stücke schneiden. Mit Wasser in einen Topf geben und den Grünkohl darauflegen. Alles in 20 Minuten gar kochen.",
 "Den Tempeh würfeln und die Zwiebel in Ringe schneiden.",
 "Tempeh und Zwiebel in der Hälfte des Öls in 8 Minuten braun braten. Mit Salz und Pfeffer bestreuen.",
 "Kartoffeln und Grünkohl abgießen und eine Tasse Kochwasser aufheben.",
 "Mit dem restlichen Öl, dem Senf und einem Schuss Kochwasser stampfen. Tempeh und Zwiebel daraufgeben."]),
-"Couscous met geroosterde groente":("Couscous mit Ofengemüse","Ofengemüse mit Kichererbsen, Zitrone und Kreuzkümmel.",[
+"Couscous met geroosterde groente":("Couscous mit Ofengemüse","Gemüse aus dem Ofen mit Kichererbsen, Zitrone und Kreuzkümmel. Schneiden, schieben, warten.",[
 "Den Backofen auf 200 Grad vorheizen.",
 "Zucchini und Paprika in Stücke und die rote Zwiebel in Spalten schneiden. Auf einem Blech mit den abgetropften Kichererbsen, Öl, Kreuzkümmel, Salz und Pfeffer mischen.",
 "Alles 25 Minuten im Ofen rösten und nach der Hälfte wenden.",
 "Den Couscous nach Packungsangabe zubereiten und mit einer Gabel auflockern.",
 "Das Gemüse unter den Couscous heben und mit Zitronensaft beträufeln."]),
-"Erwtensoep zonder vlees":("Erbsensuppe ohne Fleisch","Dicke Erbsensuppe mit viel Gemüse, ohne Wurst und Speck.",[
+"Erwtensoep zonder vlees":("Erbsensuppe ohne Fleisch","Dicke Erbsensuppe mit viel Gemüse, ohne Wurst und Speck. Der Löffel steht auch hier.",[
 "Die Schälerbsen abspülen. Mit 500 ml Wasser pro Person und dem Brühwürfel aufkochen. Den Schaum abschöpfen.",
 "Knollensellerie und Möhren würfeln, den Lauch in Ringe schneiden und die Zwiebel fein würfeln.",
 "Die Erbsen 30 Minuten sanft kochen und ab und zu umrühren.",
 "Das ganze Gemüse zugeben und weitere 30 Minuten kochen, bis die Suppe dick ist und die Erbsen zerfallen.",
 "Mit Salz und Pfeffer abschmecken. Zu dick? Einen Schuss Wasser zugeben."]),
-"Wraps met zwarte bonen en hummus":("Wraps mit schwarzen Bohnen und Hummus","Selbstgemachter Hummus, gewürzte schwarze Bohnen und geröstete Süßkartoffel im Wrap.",[
+"Wraps met zwarte bonen en hummus":("Wraps mit schwarzen Bohnen und Hummus","Selbst gemachter Hummus, schwarze Bohnen und Süßkartoffel im Wrap. Servietten bereitlegen.",[
 "Heize den Ofen auf 200 °C vor. Schäle die Süßkartoffel, schneide sie in Würfel, mische sie mit der Hälfte des Öls, Salz und Pfeffer und röste sie 25 Minuten.",
 "Hummus: Püriere die abgetropften Kichererbsen mit Knoblauch, Zitronensaft, dem restlichen Öl, Salz und 2 bis 3 Esslöffeln Wasser, bis er cremig ist.",
 "Erwärme die abgetropften schwarzen Bohnen 5 Minuten in einem Topf mit den Tacogewürzen und einem Schuss Wasser. Schneide die Tomaten in Würfel.",
