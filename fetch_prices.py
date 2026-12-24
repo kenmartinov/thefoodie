@@ -2,7 +2,7 @@
 Usage: python3 fetch_prices.py <checkjebon supermarkets.json> <data.json to write> [previous data.json]
 Looks up every chosen product by exact name. If a product is gone, keeps last week's price and marks it 'stale'."""
 import json,sys,datetime,re
-from foodie_data import ING,REC,BLURB,KEYS,STEPS,IMG,ALLERGENS
+from foodie_data import ING,REC,BLURB,KEYS,STEPS,IMG,ALLERGENS,HALAL
 src={s['n']:s for s in json.load(open(sys.argv[1]))}
 prev={}
 if len(sys.argv)>3:
@@ -38,6 +38,13 @@ for iid,nm,kcal,picks in ING:
                     src_item=e[other].get("r") or e[other].get("b")
                     e[shop]["r"]={"n":src_item["n"],"p":src_item["p"],"g":src_item["g"],"u":"","est":other}
                     break
+    # products from the shop's halal range, used on the site when someone chooses halal
+    for shop,pk in HALAL.get(iid,{}).items():
+        old=prev.get(iid,{}).get("h",{}).get(shop); p,base=find(shop,pk[0],(old or {}).get("p",pk[1]))
+        if p: item={"n":pk[0],"p":p['p'],"g":pk[2],"u":base+p['l']}
+        else: item=dict(old or {"n":pk[0],"p":pk[1],"g":pk[2],"u":""}); item["stale"]=True; stale.append(f"{shop} {pk[0]}")
+        if len(pk)>3: item["note"]=pk[3]
+        e.setdefault("h",{})[shop]=item
     ing[iid]=e
 dinners=[{"id":slug(n),"name":n,"blurb":BLURB.get(n,""),"lines":[[i,g] for i,g in lines],"min":STEPS.get(n,(0,[]))[0],"steps":STEPS.get(n,(0,[]))[1],"img":IMG.get(n)} for n,lines in REC]
 out={"date":datetime.date.today().isoformat(),"ing":ing,"dinners":dinners}
