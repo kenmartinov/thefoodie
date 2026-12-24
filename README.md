@@ -16,6 +16,7 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 
 - Dinners, grams per portion, chosen products, cooking steps, affiliate links: `foodie_data.py`
 - Vegetable sides on the dish page (names, steps, which side goes with which dinner): `sides.py`
+- Thermomix steps ("I have a Thermomix" on the dish page, 21 dinners, four languages): `thermomix.py`. The build stops if the languages do not match.
 - Look and text of the site: `template.html`
 - Tab logo: `site/favicon.svg`. Preview card for shared links: `site/share-<lang>.jpg`. After changing the logo or the headline, run `node brand/make_images.js` (needs Playwright), then build.
 

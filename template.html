@@ -529,7 +529,7 @@ body.dish .band#dish{padding-top:20px}
 .prc .stat{margin-top:8px;gap:8px}.prc .stat div{padding:7px 9px}.prc .stat b{font-size:18px}.prc .stat .meta{font-size:14px}.prc .cmp{margin-top:12px;gap:6px}.prc .cmp .t,.prc .cmp .f{height:8px}.prc label[for=slide]{margin-top:10px!important}.prc input[type=range]{height:32px;margin:0}.prc .note{margin:12px 0 0;font-size:14px}
 .incl{color:var(--leaf);font-weight:600;font-size:15px;margin:2px 0 0}
 .d2{margin-top:20px}.d2 .recipe{margin-top:22px}.d2 .panel{margin-top:20px;padding:20px 22px}.d2 .order{margin:0;padding:0;border:0}
-.ipad tr.add td{background:var(--leaf-bg)}.recipe li.add{background:var(--leaf-bg);padding:10px 12px;border-radius:4px}
+.ipad tr.add td{background:var(--leaf-bg)}.tmx{margin:14px 0}.tmx label{display:inline-flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;font-size:17px}.tmx p{margin:4px 0 0}.tmx .warn{color:var(--red);font-weight:600}.recipe .tms{background:var(--mustard-bg);border-radius:3px;padding:1px 5px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.recipe li.add{background:var(--leaf-bg);padding:10px 12px;border-radius:4px}
 @media(max-width:1080px){.d3{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}.d3 .prc{grid-column:1/-1}}
 @media(max-width:700px){.d3{grid-template-columns:minmax(0,1fr)}.dl{display:contents}.d3 figure{order:0}.prc{order:1}.d3 .bordc{order:2}.d3 .try{order:3}.d3 #dimg{aspect-ratio:4/3}.prc .seg button{font-size:14px;padding-inline:4px}.pie{grid-template-columns:112px minmax(0,1fr);gap:14px}.pie svg{width:112px;height:112px}.pie li{font-size:14px;gap:7px}}
 body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
@@ -732,7 +732,8 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 <div class="row" id="shopbtns"></div>
 <p class="meta" id="copied" aria-live="polite"></p>
 </div></div>
-</div><div><section class="recipe"><h2>{{recipe_h}}</h2><p class="meta" id="dmin"></p><div id="dext" hidden><h3>{{extras_h}}</h3><ul id="dextl"></ul></div><ol id="dsteps"></ol>
+</div><div><section class="recipe"><h2>{{recipe_h}}</h2><p class="meta" id="dmin"></p><div id="dext" hidden><h3>{{extras_h}}</h3><ul id="dextl"></ul></div><div class="tmx" id="dtmw" hidden><label><input type="checkbox" id="dtm"> <b>{{tm_have}}</b></label><p class="warn" id="dtmwarn" hidden></p><p class="meta" id="dtmno" hidden>{{tm_none}}</p></div><ol id="dsteps"></ol>
+<p class="meta" id="dtmnote" hidden>{{tm_note}} {{tm_own}}</p>
 <p class="meta">{{salt_note}}</p></section>
 <p class="meta" id="dalg"></p></div></div>
 </div></main>
@@ -834,15 +835,15 @@ function natural(id,g){const u=U[id]||{};for(const k of ['st','teen','blik','pot
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
 let oldWeek=[];
-let st={goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',need:[],name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0}};
-try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;if(s.goal>=1400&&s.goal<=3000)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
+let st={tm:false,goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',need:[],name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0}};
+try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;st.tm=s.tm===true;if(s.goal>=1400&&s.goal<=3000)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
 const ALG=['gluten','melk','ei','vis','schaaldieren','pinda','noten','sesam','soja','selderij','mosterd'];
 const algOf=x=>[...new Set([...x.lines.flatMap(([id])=>D.ing[id].al||[]),...(x.al||[])])];
 const ok=x=>!st.no.some(a=>algOf(x).includes(a));
 const isFav=x=>st.fav.includes(x.id);
 const toggleFav=x=>{st.fav=isFav(x)?st.fav.filter(i=>i!==x.id):[...st.fav,x.id];save()};
 let SBc=null,SBu=null,pushT=0;
-const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({goal:st.goal,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,wshop:st.wshop,need:st.need,name:st.name,stats:st.stats}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
+const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({tm:st.tm,goal:st.goal,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,wshop:st.wshop,need:st.need,name:st.name,stats:st.stats}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
 
 /* cost model: per line, regular and organic cost for one portion at one shop */
 function lines(dish,shop){
@@ -1123,7 +1124,18 @@ function plate(x){
 document.getElementById('dsides').addEventListener('change',e=>{const k=e.target.dataset.side;if(!k)return;if(e.target.checked)picked.add(k);else picked.delete(k);dish();const n=document.querySelector(`#dsides [data-side="${k}"]`);if(n)n.focus({preventScroll:true})});
 
 let cur=null;
+/* cooking steps: the normal ones, or the Thermomix ones when the reader has one; {150} = grams per person, [[...]] = machine setting */
+function stepsUI(){
+  const x=cur,el=i=>document.getElementById(i),n=st.pers,own=!x.user&&!x.t,on=own&&st.tm,tm=on&&x.tm;
+  el('dtmw').hidden=!own||(!x.tm&&!st.tm);el('dtm').checked=!!st.tm;
+  const w=!tm?'':n>tm.max?tr('tm_big',{n,max:tm.max}):n<2?T.tm_small:'';
+  el('dtmwarn').hidden=!w;el('dtmwarn').textContent=w;
+  el('dtmno').hidden=!on||!!tm;el('dtmnote').hidden=!tm;
+  el('dsteps').innerHTML=tm?tm.steps.map(s=>`<li><span>${esc(s).replace(/\{(\d+)\}/g,(m,g)=>g*n).replace(/\[\[(.+?)\]\]/g,'<b class="tms">$1</b>')}</span></li>`).join(''):(x.steps||[]).map(s=>`<li>${esc(x.user?s.replace(/^\d+\s*[.)]\s*/,''):s)}</li>`).join('');
+}
+document.getElementById('dtm').addEventListener('change',e=>{st.tm=e.target.checked;save();dish()});
 function dish(){
+  stepsUI();
   const x=cur,n=st.pers,p=P[x.id][st.shop],sl=document.getElementById('slide');
   for(const k of SK)document.getElementById('s-'+k).setAttribute('aria-pressed',st.shop===k);
   sl.max=p.steps.length-1;if(+sl.value>+sl.max)sl.value=sl.max;
@@ -1202,7 +1214,6 @@ function showDish(x){
   document.getElementById('dmin').textContent=x.min?tr('dmin',{min:x.min}):'';
   {const ex=(x.extras||'').split('\n').map(s=>s.trim()).filter(Boolean);document.getElementById('dext').hidden=!ex.length;document.getElementById('dextl').innerHTML=ex.map(s=>`<li>${esc(s)}</li>`).join('')}
   document.querySelector('.recipe').hidden=!!x.t&&!(x.steps||[]).length;
-  document.getElementById('dsteps').innerHTML=(x.steps||[]).map(s=>`<li>${esc(x.user?s.replace(/^\d+\s*[.)]\s*/,''):s)}</li>`).join('');
   {const sl=document.getElementById('slide');sl.max=999;sl.value=999}picked.clear();dish();window.scrollTo(0,0);
 }
 /* salt, pepper and water: fine to leave out of the price */
