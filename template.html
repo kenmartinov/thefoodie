@@ -26,6 +26,13 @@
 @font-face{font-family:Atkinson;font-style:normal;font-weight:400;font-display:swap;src:url({{root}}fonts/atkinson-400.woff2) format("woff2")}
 @font-face{font-family:Atkinson;font-style:normal;font-weight:700;font-display:swap;src:url({{root}}fonts/atkinson-700.woff2) format("woff2")}
 @font-face{font-family:Fraunces;font-style:normal;font-weight:100 900;font-display:swap;src:url({{root}}fonts/fraunces.woff2) format("woff2")}
+/* letters outside western Europe (Turkish ğ ş İ); the browser only fetches these when a page uses them */
+@font-face{font-family:Atkinson;font-style:normal;font-weight:400;font-display:swap;src:url({{root}}fonts/atkinson-400-ext.woff2) format("woff2");unicode-range:U+0100-012F,U+0132-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Atkinson;font-style:normal;font-weight:700;font-display:swap;src:url({{root}}fonts/atkinson-700-ext.woff2) format("woff2");unicode-range:U+0100-012F,U+0132-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+/* Atkinson has no İ; this one letter comes from its successor, Atkinson Hyperlegible Next */
+@font-face{font-family:Atkinson;font-style:normal;font-weight:400;font-display:swap;src:url({{root}}fonts/atkinson-next-idot.woff2) format("woff2");unicode-range:U+0130}
+@font-face{font-family:Atkinson;font-style:normal;font-weight:700;font-display:swap;src:url({{root}}fonts/atkinson-next-idot.woff2) format("woff2");unicode-range:U+0130}
+@font-face{font-family:Fraunces;font-style:normal;font-weight:100 900;font-display:swap;src:url({{root}}fonts/fraunces-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{color-scheme:light dark;
 --bg:light-dark(#FBF7F0,#111a14);--ink:light-dark(#1F2A24,#eef3ef);--soft:light-dark(#55645B,#a9b8ae);--card:light-dark(#ffffff,#18241d);
 --kale:light-dark(#1F3B2B,#1d3a28);--kale-ink:#ffffff;--oat:light-dark(#F2EADB,#18241d);--line:light-dark(#E8DFCF,#2a3a30);
@@ -346,6 +353,8 @@ h1{font-size:34px}
 /* recipe box: paper, index cards, handwriting, red-pen notes */
 @font-face{font-family:Hand;font-style:normal;font-weight:400;font-display:swap;src:url({{root}}fonts/caveat-400.woff2) format("woff2")}
 @font-face{font-family:Hand;font-style:normal;font-weight:700;font-display:swap;src:url({{root}}fonts/caveat-700.woff2) format("woff2")}
+@font-face{font-family:Hand;font-style:normal;font-weight:400;font-display:swap;src:url({{root}}fonts/caveat-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:Hand;font-style:normal;font-weight:700;font-display:swap;src:url({{root}}fonts/caveat-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 :root{--bg:light-dark(#F7F3EA,#141a15);--card:light-dark(#FFFDF7,#1b241d);--ink:light-dark(#2B2A26,#eef0ea);--soft:light-dark(#6B665B,#b3b6aa);--line:light-dark(#E4DCC9,#2d382f);
 --kale:light-dark(#2F5D3A,#24402b);--leaf:light-dark(#2F5D3A,#8fd0a0);--leaf-bg:light-dark(#E4ECE3,#21392a);--oat:light-dark(#EFE8D8,#1b241d);--peach:light-dark(#F6E7C2,#3a3020);
 --on-leaf:light-dark(#fff,#141a15);--carrot:#B4462F;--carrot-ink:light-dark(#B4462F,#f09a85);--mustard:#D9A441;--mustard-bg:light-dark(#F6E7C2,#3a3020);--red:light-dark(#B4462F,#f09a85);--blue-ink:light-dark(#2D5B8A,#9cc3ec);
@@ -919,6 +928,12 @@ const SH0={ah:'Albert Heijn',jumbo:'Jumbo',lidl:'Lidl',aldi:'Aldi'};const SHORT=
 /* a shop shows only when it has its own price for at least one ingredient */
 const SK=Object.keys(SH0).filter(k=>Object.values(D.ing).some(i=>i[k]&&((i[k].r&&!i[k].r.est)||i[k].b)));const SH=Object.fromEntries(SK.map(k=>[k,SH0[k]]));
 const T=D.t,tr=(k,o={})=>T[k].replace(/\{(\w+)\}/g,(m,x)=>x in o?o[x]:m);
+/* lower case by the rules of the page's language: Turkish has I/ı and İ/i */
+const low=s=>s.toLocaleLowerCase(T.locale);
+/* Turkish puts the sign first: %90 */
+const pcs=n=>D.lang==='tr'?'%'+n:n+'%';
+/* for searching: ı and i count as the same letter, many people type Turkish without the dots */
+const sfold=s=>low(s).replace(/ı/g,'i');
 const NF=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});const eur=v=>NF.format(v);
 const per=n=>n===1?T.person1:tr('personsN',{n});
 const U=D.units||{};
@@ -1039,9 +1054,9 @@ function shown(x){
 const bioPrice=x=>{const b=shown(x);return ap(unsure(x,b.shop,b.on),eur(b.cost))};
 const img=(x,cls)=>x.img?`<img class="${cls}" src="${esc(x.img.file)}" alt="${esc(x.name)}" loading="lazy" width="800" height="800">`:`<div class="${cls} ph" role="img" aria-label="${T.photo_soon}"><i class="plate" aria-hidden="true"></i><small>${T.photo_soon}</small></div>`;
 let qf=new Set(),sortBy='veg',query='';
-const words=x=>(x.name+' '+x.lines.map(([id])=>D.ing[id].name).join(' ')).toLowerCase();
+const words=x=>sfold(x.name+' '+x.lines.map(([id])=>D.ing[id].name).join(' '));
 function pick(pool=coursePool()){
-  const terms=query.toLowerCase().split(/[,\s]+/).filter(w=>w.length>=3);
+  const terms=sfold(query).split(/[,\s]+/).filter(w=>w.length>=3);
   let a=pool.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('pesc')||isPesc(x))&&(!qf.has('prot')||hiProt(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('few')||isFew(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
   const fg=new Map(foc()?a.map(x=>[x,focG(x)]):[]),dir=foc()==='prot'?-1:1;
   const by={veg:foc()?(a,b)=>(fg.get(a)==null)-(fg.get(b)==null)||dir*(fg.get(a)-fg.get(b))||shown(a).cost-shown(b).cost:(a,b)=>vegG(b)-vegG(a)||shown(a).cost-shown(b).cost,
@@ -1050,7 +1065,7 @@ function pick(pool=coursePool()){
   return a.sort((p,q)=>(p.img?0:1)-(q.img?0:1)||by[sortBy](p,q));
 }
 function cardTrend(x,b){const pc=prevCost(x,b.shop,b.on);if(pc==null)return'';const df=b.cost-pc;if(Math.abs(df)<0.05)return'';const o={x:eur(Math.abs(df))};return `<span class="ctr ${df<0?'dn':'up'}" title="${esc(tr(df<0?'trend_down':'trend_up',{x:eur(Math.abs(df)),date:PV.txt}))}">${tr(df<0?'ct_down':'ct_up',o)}</span>`}
-const cardBadge=b=>`<span class="biob"${b.share>0.004?'':' hidden'}>${Math.round(b.share*100)}% ${T.bio}</span>`;
+const cardBadge=b=>`<span class="biob"${b.share>0.004?'':' hidden'}>${pcs(Math.round(b.share*100))} ${T.bio}</span>`;
 /* beside the price: the regular price, or the organic one when the slider is not at "most organic" */
 const besides=x=>st.bio===10?tr('reg_from',{price:eur(cheapest(x))}):tr('org_from',{price:eur(bioBest(x).cost)});
 const cardPrice=(x,b)=>`<b>${bioPrice(x)}</b><small>${besides(x)}</small>${cardTrend(x,b)}${b.extra>=0.2&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}`;
@@ -1058,7 +1073,7 @@ function card(x){
   const b=shown(x),v=vegG(x),fo=foc(),mp=qf.has('prot')&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?protEur(x):0;
   return `<div class="cw"><a class="card" href="#${x.id}">${cardBadge(b)}${img(x,'cimg')}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
 <div class="bp">${cardPrice(x,b)}</div>
-<div class="vg"><b>${focLab(x)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' min':''}</span></div>${fo?(pe?`<span class="redn ppe">${ap(unsure(x,b.shop,b.on),tr('me_ppe',{n:Math.round(pe)}))}</span>`:''):`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?'♥':'♡'}</button></div>`;
+<div class="vg"><b>${focLab(x)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}</span></div>${fo?(pe?`<span class="redn ppe">${ap(unsure(x,b.shop,b.on),tr('me_ppe',{n:Math.round(pe)}))}</span>`:''):`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?'♥':'♡'}</button></div>`;
 }
 /* ---------- the swipe card: fills the evenings of "Mijn week". st.sw = dinners swiped yes / no, kept on this device ----------
    No = never suggested again (undo, or the profile page, brings it back). Both also teach which kinds of dinner come first. */
@@ -1081,18 +1096,18 @@ function deck(all){
   const s=new Map(a.map(x=>[x,pos.get(x.id)*.6+dayRnd(x.id)*.8-tst(x)*1.5-(st.sw.yes.includes(x.id)?.4:0)+(st.sw.old.includes(x.id)?1.2:0)+(cnt[protOf(x)]||0)*.2+(protOf(x)===prev?.5:0)]));
   return a.sort((p,q)=>(q.id===tipForce)-(p.id===tipForce)||s.get(p)-s.get(q));
 }
-const dayName=i=>{const n=T.days.split('|')[i];return D.lang==='nl'||D.lang==='fr'?n.toLowerCase():n};
+const dayName=i=>{const n=T.days.split('|')[i];return ['nl','fr','tr'].includes(D.lang)?low(n):n};
 function tip(){
   dyInit();
   const all=pick(D.dinners),withPic=all.filter(x=>x.img),fit=withPic.length?withPic:all,el=document.getElementById('tipcard'),q=i=>document.getElementById(i);
   const days=st.dy.days,nx=nextOpen(),full=nx===undefined,got=days.filter(d=>d.d).length,open=days.filter(d=>!d.d&&!d.off.d).length,x=full?null:deck(fit)[0];
   el.classList.toggle('end',!x);q('tipbtns').hidden=!x;el.dataset.id=x?x.id:'';
   if(x){const b=shown(x);el.href='#'+x.id;q('tipday').textContent=tr('tip_day',{day:dayName(nx)});
-    el.innerHTML=`${img(x,'')}<div class="b"><span class="k">${tr('tip_k',{pct:Math.round(b.share*100)})}</span><h3 style="font-size:28px">${esc(x.name)}</h3><div class="r"><span class="meta">${besides(x)}</span><b>${bioPrice(x)}</b></div><div class="pills"><span class="pill g">${foc()?focLab(x):`${vegG(x)} g ${T.veg_word.toLowerCase()}`}</span><span class="pill">≈ ${kcalOf(x)} kcal</span>${x.min?`<span class="pill">${x.min} min</span>`:''}</div></div>`}
+    el.innerHTML=`${img(x,'')}<div class="b"><span class="k">${tr('tip_k',{pct:Math.round(b.share*100)})}</span><h3 style="font-size:28px">${esc(x.name)}</h3><div class="r"><span class="meta">${besides(x)}</span><b>${bioPrice(x)}</b></div><div class="pills"><span class="pill g">${foc()?focLab(x):`${vegG(x)} g ${low(T.veg_word)}`}</span><span class="pill">≈ ${kcalOf(x)} kcal</span>${x.min?`<span class="pill">${x.min} ${T.min}</span>`:''}</div></div>`}
   else if(full){el.href='#week';el.innerHTML=`<div class="twall">${days.map(d=>dyBy.get(d.d)).filter(Boolean).map(m=>img(m,'')).join('')}</div><div class="b"><h3 style="font-size:28px">${T.tip_full}</h3><p style="margin:0">${T.tip_full_p}</p></div>`}
   else{el.removeAttribute('href');el.innerHTML=`<div class="b"><p>${fit.length?T.tip_seen:T.tip_none}</p></div>`}
   const w=q('tipweek');w.hidden=full;w.setAttribute('aria-label',tr('tip_n',{n:got}));
-  w.innerHTML=days.map((d,i)=>{const m=dyBy.get(d.d);return `<span class="${i===nx?'nx':!m&&d.off.d?'of':''}">${m&&m.img?`<img src="${esc(m.img.file)}" alt="" width="40" height="40">`:'<i></i>'}${T.days.split('|')[i].slice(0,2)}</span>`}).join('');
+  w.innerHTML=days.map((d,i)=>{const m=dyBy.get(d.d);return `<span class="${i===nx?'nx':!m&&d.off.d?'of':''}">${m&&m.img?`<img src="${esc(m.img.file)}" alt="" width="40" height="40">`:'<i></i>'}${T.days2.split('|')[i]}</span>`}).join('');
   const b=(a,t,o)=>`<button type="button" class="btn${o?' o':''}" data-tip="${a}">${t}</button>`;
   q('tipact').innerHTML=full?b('go',T.tip_go)+b('new',T.tip_new,1):(got?b('fill',tr(open===1?'tip_fill1':'tip_fill',{n:open})):'')+(!x&&fit.some(z=>isNope(z.id))?b('again',T.tip_again,1):'');
   if(!q('tipmsg').innerHTML&&!got)q('tipmsg').textContent=T.tip_start;
@@ -1116,7 +1131,7 @@ function drops(){
   document.getElementById('goedkoper').classList.toggle('one',!list.length);
   for(const a of document.querySelectorAll('.navdrop'))a.hidden=!list.length;
   document.getElementById('droplead').textContent=!r.prev?tr('drop_wait',{date:r.next_txt}):list.length?tr('drop_p',{date:r.prev_txt}):tr('drop_none',{date:r.next_txt});
-  document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${Math.round((1-d.now/d.was)*100)}%</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span>${gapLine(d)}</div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${weekHas(x.id)}">${weekHas(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
+  document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${pcs(Math.round((1-d.now/d.was)*100))}</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span>${gapLine(d)}</div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${weekHas(x.id)}">${weekHas(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
 }
 /* dinners that fit the saved diet and allergens; everything when too few are left for a list */
 const meDiet=x=>st.me.off||dyDiet(x);
@@ -1128,7 +1143,7 @@ function ticker(){
 }
 function extras(){
   const a=mine(D.dinners).filter(x=>bioBest(x).share>=0.9).sort((a,b)=>bioBest(a).extra-bioBest(b).extra).slice(0,5);
-  document.getElementById('xlist').innerHTML=a.map(x=>{const b=bioBest(x);return `<a class="xrow" href="#${x.id}"><span>${esc(x.name)} <small>· ${Math.round(b.share*100)}% ${T.bio}</small></span><b>${b.extra<0?'−':'+'} ${eur(Math.abs(b.extra))}</b></a>`}).join('');
+  document.getElementById('xlist').innerHTML=a.map(x=>{const b=bioBest(x);return `<a class="xrow" href="#${x.id}"><span>${esc(x.name)} <small>· ${pcs(Math.round(b.share*100))} ${T.bio}</small></span><b>${b.extra<0?'−':'+'} ${eur(Math.abs(b.extra))}</b></a>`}).join('');
 }
 /* my week */
 const byId=id=>D.dinners.find(z=>z.id===id)||MX.get(id);
@@ -1252,7 +1267,7 @@ const gtxt=g=>g>=1000?(Math.round(g/100)/10).toLocaleString(T.locale)+' kg':Math
 const TICK=new Set();
 /* shopping list per shop; used by the week and the day planner */
 function shopHtml(B,week){
-  const dn=T.days.split('|').map(q=>q.slice(0,2).toLowerCase()),dl=week?st.dy.days.map(d=>dyList(d).map(m=>m.id)):[],on=e=>{const a=dn.filter((_,i)=>(dl[i]||[]).some(q=>e.uses.includes(q)));return !e.stock&&a.length>1?`<em class="wdays">${tr('lo_days',{list:a.join(', ')})}</em>`:''};
+  const dn=T.days2.split('|').map(low),dl=week?st.dy.days.map(d=>dyList(d).map(m=>m.id)):[],on=e=>{const a=dn.filter((_,i)=>(dl[i]||[]).some(q=>e.uses.includes(q)));return !e.stock&&a.length>1?`<em class="wdays">${tr('lo_days',{list:a.join(', ')})}</em>`:''};
   const shops=[...new Set(B.items.map(e=>e.shop))];
   const row=e=>`<div class="wrow" role="checkbox" tabindex="0" ${e.stock?`aria-checked="${e.buy}" data-need="${e.id}"`:`aria-checked="${TICK.has(e.pr.n)}" data-t="${esc(e.pr.n)}"`}><b>${e.packs}×</b><span>${esc(e.pr.n)}${e.bio?' <span class="pill g">'+T.bio+'</span>':''}</span><b>${ap(shaky(e.pr,e.shop),eur(e.cost))}</b><small>${esc(e.name)} · ${tr('w_need',{need:gtxt(e.g),pack:gtxt(e.pr.g)})}${e.left>=e.pr.g*0.25?' · '+tr('w_left',{amount:gtxt(e.left)}):''}${on(e)}</small></div>`;
   const items=B.items.filter(e=>!e.stock),st0=B.items.filter(e=>e.stock);
@@ -1297,7 +1312,7 @@ function week(){
   logWeek(plan);
   const B=basket(ws),zz=dySum(ws),vg=Math.round(focOf(zz)/plan.length),kc=dyR(zz.k/plan.length);
   t.innerHTML=`<div><span class="meta">${T.w_checkout}</span><b>${eur(B.tot)}</b><span class="meta">${tr('w_checkout_p',{persons:per(n),plate:eur(B.tot-B.left)})}</span><button class="small" type="button" data-bl>${T.bl_btn}</button></div><div><span class="meta">${T[{prot:'me_w_prot',carb:'me_w_carb'}[foc()]||'w_veg']}</span><b class="g">${vg} g</b></div><div><span class="meta">${T.w_kcal}</span><b>≈ ${kc} kcal</b></div><div class="stack2" style="margin:0"><button class="btn" id="wcopy" type="button">${T.w_list}</button>${AFF.picnic?`<a class="btn o" href="${esc(AFF.picnic)}" rel="sponsored noopener">${T.order_picnic}</a>`:`<button class="btn o" disabled>${T.order_picnic} · ${T.soon}</button>`}</div>`;
-  tp.innerHTML=leftPanel(B)+wtips(B).map(({e,x})=>`<div class="wtip"><span>${tr('w_tip',{amount:gtxt(e.left),name:esc(e.name.toLowerCase()),dish:`<a href="#${x.id}">${esc(x.name)}</a>`})}</span><button class="small" data-w="add" data-id="${x.id}">${T.w_add}</button></div>`).join('');
+  tp.innerHTML=leftPanel(B)+wtips(B).map(({e,x})=>`<div class="wtip"><span>${tr('w_tip',{amount:gtxt(e.left),name:esc(low(e.name)),dish:`<a href="#${x.id}">${esc(x.name)}</a>`})}</span><button class="small" data-w="add" data-id="${x.id}">${T.w_add}</button></div>`).join('');
   document.getElementById('wlist').innerHTML=shopHtml(B,true)
     +`<p class="wleft">${T.w_left_note}</p><p class="meta">${T.w_list_note}</p>`;
 }
@@ -1492,7 +1507,7 @@ function home(){
 const SIDES=D.sides||{};
 const picked=new Set();
 const PCT=new Intl.NumberFormat(T.locale,{style:'percent',maximumFractionDigits:0});
-const inText=n=>{n=n.split(' / ')[0];return D.lang==='de'?n:n.toLowerCase()};
+const inText=n=>{n=n.split(' / ')[0];return D.lang==='de'?n:low(n)};
 /* side size per person: the veg that is missing, between 75 and 150 g */
 const sideG=x=>Math.max(75,Math.min(150,Math.ceil((vegDay()-vegG(x))/25)*25));
 function sideLines(x,k){const L=SIDES[k].parts,vf=L.reduce((a,[id,f])=>a+(VEG.has(id)?f:0),0);return L.map(([id,f])=>[id,f*sideG(x)/vf])}
@@ -1584,7 +1599,7 @@ function dish(){
   document.getElementById('dsure').textContent=un?T.guessed:T.sure;
   document.getElementById('dtot').textContent=tr('dtot',{total:eur((s.cost+add)*n),persons:per(st.pers),shop:SH[st.shop]});
   {const t=document.getElementById('dtrend'),pc=prevCost(x,st.shop,s.on);t.hidden=pc==null;if(pc!=null){const df=s.cost-pc,o={x:eur(Math.abs(df)),date:PV.txt};t.className='trend'+(df<=-0.005?' dn':df>=0.005?' up':'');t.textContent=df<=-0.005?tr('trend_down',o):df>=0.005?tr('trend_up',o):tr('trend_same',o)}}
-  document.getElementById('dbio').textContent=Math.round((s.share*sum(p.L,l=>l.g)+sum(SL,l=>l.useB?l.g:0))/(sum(p.L,l=>l.g)+sum(SL,l=>l.g))*100)+'%';
+  document.getElementById('dbio').textContent=pcs(Math.round((s.share*sum(p.L,l=>l.g)+sum(SL,l=>l.useB?l.g:0))/(sum(p.L,l=>l.g)+sum(SL,l=>l.g))*100));
   const ex=s.cost-b.cost,exS=ex+add-sum(SL,l=>l.rc);
   document.getElementById('dextra').textContent=(exS<-0.004?'−':'+')+eur(Math.abs(exS));
   /* compare all shops at the same organic share */
@@ -1594,7 +1609,7 @@ function dish(){
   document.getElementById('dcmp').innerHTML=rows.map(([sh,c])=>c==null?
     `<div><div class="l"><span>${SH[sh]}</span><span class="meta">${T.not_bio}</span></div></div>`:
     `<div><div class="l"><span>${SH[sh]}</span><span>${eur(c)}</span></div><div class="t"><div class="f" style="width:${c/mx*100}%;background:var(--${sh})"></div></div></div>`).join('');
-  const miss=p.L.filter(l=>!l.bio&&!l.base).map(l=>l.name.toLowerCase());
+  const miss=p.L.filter(l=>!l.bio&&!l.base).map(l=>low(l.name));
   let note='';
   if(k>0&&ex<=0.005)note=T.note_free;
   if(k<p.steps.length-1){const nx=p.steps[k+1],dx=nx.cost-s.cost;note+=tr('note_next',{pct:Math.round(nx.share*100)})+(dx<-0.004?tr('note_less',{price:eur(-dx)}):dx<0.005?T.note_same:tr('note_more',{price:eur(dx)}))}
@@ -1655,9 +1670,9 @@ function showDish(x){
   {const sl=document.getElementById('slide');sl.max=999;sl.value=999}picked.clear();dish();window.scrollTo(0,0);
 }
 /* salt, pepper and water: fine to leave out of the price */
-const PANTRY_W=new Set('zout peper water kraanwater salt pepper salz pfeffer sel poivre eau wasser'.split(' '));
-const FILL_W=new Set('een snufje beetje scheutje naar smaak zwarte witte versgemalen en a pinch of to taste black white and eine prise nach geschmack schwarzer und une pincée de selon goût noir et g gr gram ml l el tl'.split(' '));
-const pantry=z=>{const w=z.toLowerCase().replace(/[0-9.,;:!()\/&+-]+/g,' ').split(/\s+/).filter(Boolean).filter(v=>!FILL_W.has(v));return w.length>0&&w.every(v=>PANTRY_W.has(v))};
+const PANTRY_W=new Set('zout peper water kraanwater salt pepper salz pfeffer sel poivre eau wasser tuz karabiber biber su'.split(' '));
+const FILL_W=new Set('een snufje beetje scheutje naar smaak zwarte witte versgemalen en a pinch of to taste black white and eine prise nach geschmack schwarzer und une pincée de selon goût noir et bir tutam biraz isteğe bağlı göre damak tadına çekilmiş siyah beyaz ve g gr gram ml l el tl'.split(' '));
+const pantry=z=>{const w=low(z).replace(/[0-9.,;:!()\/&+-]+/g,' ').split(/\s+/).filter(Boolean).filter(v=>!FILL_W.has(v));return w.length>0&&w.every(v=>PANTRY_W.has(v))};
 const UUID=/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 async function showShared(id){
   setView('mine');document.getElementById('rform').hidden=true;document.getElementById('mbody').innerHTML=`<p>${T.loading}</p>`;
@@ -1824,7 +1839,7 @@ function weekAdd(id){
 }
 function weekDrop(id){for(const d of st.dy.days)if((dyBy.get(d.d)||{}).base===id){d.d='';d.lock.d=d.ate.d=false}save()}
 const dyR=v=>Math.round(v/10)*10;
-const dyFacts=m=>[`≈ ${dyR(m.k)} kcal`,(foc()?!m.miss:m.v)?`<b>${focTxt(focOf(m))}</b>`:'',m.fr?`<b>${tr('dy_gfruit',{n:Math.round(m.fr)})}</b>`:'',m.min?m.min+' min':''].filter(Boolean).join(' · ');
+const dyFacts=m=>[`≈ ${dyR(m.k)} kcal`,(foc()?!m.miss:m.v)?`<b>${focTxt(focOf(m))}</b>`:'',m.fr?`<b>${tr('dy_gfruit',{n:Math.round(m.fr)})}</b>`:'',m.min?m.min+' '+T.min:''].filter(Boolean).join(' · ');
 const dyPr=m=>ap(dyRough(m),eur(dyCost(m)));
 const dyBtn=(a,t,txt,on)=>`<button type="button" data-a="${a}" data-t="${t}"${on==null?'':` aria-pressed="${!!on}" class="${a==='ate'?'dy-eat':on?'on':''}"`}>${txt}</button>`;
 function dyMeal(t,d){
@@ -1839,7 +1854,7 @@ function dayView(){
   {const q=need();el('dy-need').innerHTML=!q?`<a href="#mijn">${T.bd_ask}</a>`:G===q?`${T.bd_from} <a href="#mijn">${T.me_change}</a>`:`<button type="button" class="small" id="dy-back">${tr('bd_back',{n:q})}</button>`;el('dy-note').textContent=q?T.bd_note+(kid()?' '+T.bd_kid:''):T.dy_note}
   el('dy-pers').innerHTML=document.getElementById('pers').innerHTML;el('dy-pers').value=st.pers;
   el('dy-shop').innerHTML=SK.map(k=>`<option value="${k}">${SH[k]}</option>`).join('')+`<option value="mix">${T.week_mix}</option>`;el('dy-shop').value=sh;
-  el('dy-days').innerHTML=st.dy.days.map((x,i)=>`<button type="button" data-day="${i}" aria-pressed="${i===dyI}" aria-label="${names[i]}, ${isPlan(x)?dyR(dySum(dyList(x)).k)+' kcal':T.dy_open}"><b>${names[i].slice(0,2)}</b><small>${isPlan(x)?dyR(dySum(dyList(x)).k):'–'}</small></button>`).join('');
+  el('dy-days').innerHTML=st.dy.days.map((x,i)=>`<button type="button" data-day="${i}" aria-pressed="${i===dyI}" aria-label="${names[i]}, ${isPlan(x)?dyR(dySum(dyList(x)).k)+' kcal':T.dy_open}"><b>${T.days2.split('|')[i]}</b><small>${isPlan(x)?dyR(dySum(dyList(x)).k):'–'}</small></button>`).join('');
   const sn=d.s.map(i=>dyBy.get(i)),sc=sn.reduce((q,m)=>q+dyCost(m),0);
   el('dy-meals').innerHTML=eat.map(t=>dyMeal(t,d)).join('')+(!st.dy.eat.includes('s')?'':`<article class="dy-meal sn" style="--c:var(--dys)"><div class="dy-b"><div class="dy-k">${T.dy_s}${sn.length?dyBtn('ate','s',T.dy_ate,!!d.ate.s)+`<b>${ap(sn.some(dyRough),eur(sc))}</b>`:''}</div><ul class="dy-sn">${sn.map(m=>`<li>${m.img?img(m,'dy-th'):''}<span><a href="#${m.base}">${esc(m.name)}</a><small>${dyFacts(m)}</small></span><b>${dyPr(m)}</b><button type="button" class="dy-x" data-a="rm" data-t="${m.id}" aria-label="${T.remove}: ${esc(m.name)}">✕</button></li>`).join('')||`<li>${T.dy_nosnack}</li>`}</ul><div class="dy-act">${dyBtn('pick','s',T.dy_addsnack)}${dyBtn('lock','s',d.lock.s?T.dy_locked:T.dy_lock,!!d.lock.s)}</div></div></article>`);
   const part={};for(const t of eat)part[t]=0;if(st.dy.eat.includes('s'))part.s=dySum(sn).k;for(const t of eat)part[t]=(dyBy.get(d[t])||dyNone).k;
@@ -2102,7 +2117,7 @@ document.getElementById('rform').addEventListener('submit',async e=>{
   const mn=document.getElementById('rf-min').value;
   const row={title,blurb:document.getElementById('rf-blurb').value.trim().slice(0,300),minutes:mn===''?null:Math.max(0,Math.min(1440,Math.round(+mn))),lines,
     extras:document.getElementById('rf-extras').value.trim().slice(0,1000),steps:document.getElementById('rf-steps').value.split('\n').map(s=>s.trim().replace(/^\d+\s*[.)]\s*/,'')).filter(Boolean).slice(0,30),
-    visibility:document.getElementById('rf-vis').value==='link'?'link':'private',lang:D.lang,updated_at:new Date().toISOString()};
+    visibility:document.getElementById('rf-vis').value==='link'?'link':'private',lang:D.lang==='tr'?'en':D.lang/* the database only knows nl, de, en, fr; nothing reads this yet */,updated_at:new Date().toISOString()};
   const eid=document.getElementById('rform').dataset.id||editing;
   const q=eid?SBc.from('recipes').update(row).eq('id',eid).select('id'):SBc.from('recipes').insert(row);
   const {data:sv,error}=await q;if(error||(eid&&!(sv&&sv.length))){m.textContent=T.save_err;return}

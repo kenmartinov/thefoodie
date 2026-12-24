@@ -1,6 +1,7 @@
-"""Page texts in four languages. {x} parts are filled in by build_site.py or by the page itself."""
-LANGS=["nl","de","en","fr"]
-LABEL={"nl":"NL","de":"DE","en":"EN","fr":"FR"}
+"""Page texts in Dutch, German, English and French; Turkish is in i18n_tr.py and added at the bottom. {x} parts are filled in by build_site.py or by the page itself."""
+import i18n_tr
+LANGS=["nl","de","en","fr","tr"]
+LABEL={"nl":"NL","de":"DE","en":"EN","fr":"FR","tr":"TR"}
 UI={
 "locale":{"nl":"nl-NL","de":"de-DE","en":"en-GB","fr":"fr-FR"},
 "and":{"nl":" en ","de":" und ","en":" and ","fr":" et "},
@@ -128,6 +129,7 @@ MONTHS={"nl":["januari","februari","maart","april","mei","juni","juli","augustus
 "de":["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],
 "en":["January","February","March","April","May","June","July","August","September","October","November","December"],
 "fr":["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"]}
+MONTHS["tr"]=i18n_tr.MONTHS
 def date_txt(lang,iso):
     y,m,d=map(int,iso.split('-'))
     if lang=="de": return f"{d}. {MONTHS[lang][m-1]} {y}"
@@ -739,3 +741,7 @@ UI.update({
 "sw_p":_t("Dit koos je met de kaarten op de voorpagina. Mijn week houdt er rekening mee. Tik op een gerecht om je keuze te wissen. Alleen bewaard op dit apparaat.","Das hast du mit den Karten auf der Startseite gewählt. Meine Woche berücksichtigt es. Tippe auf ein Gericht, um die Wahl zu löschen. Nur auf diesem Gerät gespeichert.","You chose these with the cards on the front page. My week takes them into account. Tap a dinner to forget your choice. Kept on this device only.","Vous avez choisi ces plats avec les cartes de la page d'accueil. Ma semaine en tient compte. Touchez un plat pour effacer votre choix. Conservé sur cet appareil seulement."),
 "sw_rm":_t("Wis mijn keuze voor {name}","Meine Wahl für {name} löschen","Forget my choice for {name}","Effacer mon choix pour {name}"),
 })
+# Only for the page itself: "min" after a cooking time, and two-letter day names where the first two letters are not unique.
+UI["min"]=_t("min","min","min","min")
+UI["days2"]={l:"|".join(d[:2] for d in v.split("|")) for l,v in UI["days"].items()}
+for _k,_v in UI.items(): _v["tr"]=i18n_tr.pick(i18n_tr.UI,_k,_v["en"])
