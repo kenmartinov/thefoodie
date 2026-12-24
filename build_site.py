@@ -2,7 +2,7 @@
 Usage: python3 build_site.py data.json template.html site/index.html
 Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/, site/tr/ index.html next to it."""
 import sys,json,os,copy,html,hashlib,subprocess
-from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,WITHMEAT,STEP_ALLERGENS,FRUIT,EAT_SOON,FREEZE,AISLE
+from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,WITHMEAT,NOTHALAL,HALAL,STEP_ALLERGENS,FRUIT,EAT_SOON,FREEZE,AISLE
 from day_data import MEALS
 from i18n_ui import UI,LANGS,LABEL,date_txt
 import i18n_de,i18n_en,i18n_fr,i18n_tr
@@ -33,12 +33,13 @@ try:
         if v and None not in v and _r['ingredient_id'] in base['ing']: base['ing'][_r['ingredient_id']]['nv']=[round(x,1) for x in v]
 except FileNotFoundError: pass
 thermomix.check(base['dinners'])
+assert not set(NOTHALAL)&set(HALAL) and set(NOTHALAL)|set(HALAL)==set(MEAT),('every meat belongs in NOTHALAL or HALAL',set(MEAT)^(set(NOTHALAL)|set(HALAL)))
 assert not set(EAT_SOON)&set(FREEZE) and set(EAT_SOON)|set(FREEZE)<=set(base['ing']),'EAT_SOON and FREEZE: unknown or double ingredient'
 _ai=[i for a in AISLE.values() for i in a]
 assert sorted(_ai)==sorted(base['ing']),('AISLE: missing, unknown or double',set(base['ing'])^set(_ai),{i for i in _ai if _ai.count(i)>1})
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
-    d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['withmeat']=WITHMEAT;d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE};d['aisle']=AISLE
+    d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['withmeat']=WITHMEAT;d['nothalal']=NOTHALAL+NOTVEGA;d['halal']=sorted(HALAL);d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE};d['aisle']=AISLE
     d['meals']=[dict(m,name=m['name'][lang],how=m['how'][lang],img=dict(m['img'],file=('' if lang=='nl' else '../')+m['img']['file']) if m['img'] and os.path.exists(os.path.join('site',m['img']['file'])) else None) for m in MEALS]
     d['sides']={k:{'parts':v['parts'],'min':v['min'],'name':v[lang][0],'step':v[lang][1]} for k,v in SIDES.items()}; d['fit']=FIT; d['fit0']=DEFAULT
     d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))

@@ -656,6 +656,14 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/biologisch-rundergehakt-1217930.html"
     }
+   },
+   "h": {
+    "ah": {
+     "n": "Marhaba Rundvlees gehakt",
+     "p": 7.69,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi593391/marhaba-rundvlees-gehakt"
+    }
    }
   },
   "tomatenblokjes": {
@@ -934,6 +942,20 @@
      "p": 9.19,
      "g": 800,
      "u": "https://www.aldi.nl/product/scharrelkipfilet-1215333.html"
+    }
+   },
+   "h": {
+    "ah": {
+     "n": "Wahid Halal kipfilet blokjes",
+     "p": 6.49,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi519411/wahid-halal-kipfilet-blokjes"
+    },
+    "jumbo": {
+     "n": "Lezziz Kipfiletblokjes Halal 350 g",
+     "p": 5.66,
+     "g": 350,
+     "u": "https://www.jumbo.com/producten/lezziz-kipfiletblokjes-halal-350-g-623150TRA"
     }
    }
   },
@@ -2949,6 +2971,15 @@
      "p": 6.69,
      "g": 1000,
      "u": "https://www.aldi.nl/product/scharrelkipdrumsticks-1202038.html"
+    }
+   },
+   "h": {
+    "jumbo": {
+     "n": "Lezziz Kipdrumsticks Halal 4 Stuks",
+     "p": 3.47,
+     "g": 480,
+     "u": "https://www.jumbo.com/producten/lezziz-kipdrumsticks-halal-4-stuks-745479KGR",
+     "note": "gewicht geschat"
     }
    }
   },
@@ -6121,6 +6152,20 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/scharrelkipdijfilet-1238981.html"
     }
+   },
+   "h": {
+    "ah": {
+     "n": "Wahid Halal kipdijfilet",
+     "p": 5.39,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi519410/wahid-halal-kipdijfilet"
+    },
+    "jumbo": {
+     "n": "Lezziz Kipdijfilet Halal 750 g",
+     "p": 8.62,
+     "g": 750,
+     "u": "https://www.jumbo.com/producten/lezziz-kipdijfilet-halal-750-g-623154TRA"
+    }
    }
   },
   "kipshoarma": {
@@ -6158,6 +6203,14 @@
      "p": 5.29,
      "g": 400,
      "u": "https://www.aldi.nl/product/kipshoarma-of-gyros-1200251.html"
+    }
+   },
+   "h": {
+    "ah": {
+     "n": "Cucina Kipshoarma",
+     "p": 5.99,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi569380/cucina-kipshoarma"
     }
    }
   },
@@ -6202,6 +6255,14 @@
      "p": 4.99,
      "g": 400,
      "u": "https://www.aldi.nl/product/kipgehakt-1235169.html"
+    }
+   },
+   "h": {
+    "ah": {
+     "n": "Wahid Kip gehakt",
+     "p": 4.39,
+     "g": 300,
+     "u": "https://www.ah.nl/producten/product/wi549284/wahid-kip-gehakt"
     }
    }
   },
@@ -6506,6 +6567,14 @@
      "g": 900,
      "u": "https://www.aldi.nl/product/rundvleeshamburgers-1219007.html",
      "note": "12 stuks"
+    }
+   },
+   "h": {
+    "ah": {
+     "n": "Wahid Hamburgers",
+     "p": 5.99,
+     "g": 360,
+     "u": "https://www.ah.nl/producten/product/wi507472/wahid-hamburgers"
     }
    }
   },
