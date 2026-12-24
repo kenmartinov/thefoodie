@@ -84,9 +84,21 @@ def _pack(data,iid,shop,t,name):
     p=((data['ing'].get(iid) or {}).get(shop) or {}).get(t)
     return p['p'] if p and p.get('n')==name and not p.get('est') else None
 
+DAILY,WEEKS=14,26
+def _keep(dates):
+    """prices come in daily: keep every date of the last DAILY days, and the last date of each week before that"""
+    day=datetime.date.fromisoformat; last=day(dates[-1]); out={}
+    for x in dates:
+        age=(last-day(x)).days
+        if age<=WEEKS*7: out[x if age<=DAILY else day(x).isocalendar()[:2]]=x
+    return sorted(out.values())
+
 FROZEN_DAYS,FROZEN_MIN=7,50
-def history(cur,shops,keep=26):
-    """for the prices page (#prijzen): every price date we have (the newest `keep`), and per shop
+# Last date the free price list really moved, from its own history (checked 24 Dec 2026): older than our data.json files can show.
+# Only used while a shop is frozen, so new prices switch it off by themselves.
+SOURCE_SINCE={'ah':'2025-11-13','jumbo':'2026-12-12','lidl':'2026-12-12'}
+def history(cur,shops):
+    """for the prices page (#prijzen): the price dates that _keep() picks, and per shop
     ix     what 100 euros of the same products on the first date cost on each date. Each step compares only products known on both dates.
     n      number of products in the last step
     frozen date since which not one price moved, when that is so long that the source must be standing still (no shop does that), else None
@@ -94,7 +106,8 @@ def history(cur,shops,keep=26):
     by={cur['date']:cur}
     for s in _snapshots():
         if s.get('date','9')<cur['date']: by.setdefault(s['date'],s)
-    dates=sorted(by)[-keep:]; snaps=[by[d] for d in dates]; out={'dates':dates,'shops':{}}
+        if (datetime.date.fromisoformat(cur['date'])-datetime.date.fromisoformat(s.get('date',cur['date']))).days>WEEKS*7: break
+    dates=_keep(sorted(by)); snaps=[by[d] for d in dates]; out={'dates':dates,'shops':{}}
     for k in shops:
         rows={}
         for iid,i in cur['ing'].items():
@@ -108,14 +121,14 @@ def history(cur,shops,keep=26):
             ix.append(ix[-1]*b/a if a else ix[-1])
             if any(x!=y for x,y in both): since=dates[j]
         days=(datetime.date.fromisoformat(dates[-1])-datetime.date.fromisoformat(since)).days
-        out['shops'][k]={'ix':[round(x,2) for x in ix],'n':n,'frozen':since if days>=FROZEN_DAYS and n>=FROZEN_MIN else None,
+        out['shops'][k]={'ix':[round(x,2) for x in ix],'n':n,'frozen':(SOURCE_SINCE.get(k,since) if since==dates[0] else since) if days>=FROZEN_DAYS and n>=FROZEN_MIN else None,
             'items':[r for r in rows.values() if len({x for x in r[2] if x is not None})>1]}
     return out
 
 def drops(cur,shops,min_pct=3,min_eur=0.05,prev=False):
     if prev is False: prev=previous(cur['date'])
     nxt=datetime.date.fromisoformat(cur['date'])
-    nxt+=datetime.timedelta(days=(5-nxt.weekday())%7 or 7)  # next Saturday
+    nxt+=datetime.timedelta(days=6)  # first day that can have prices of 6 days before
     out={'prev':prev['date'] if prev else None,'next':nxt.isoformat(),'list':[]}
     if not prev: return out
     pd={x['id']:x for x in prev['dinners']}
