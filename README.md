@@ -36,6 +36,9 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 
 - `supabase/setup.sql`: paste once into Supabase (SQL Editor → New query → Run). Creates `profiles` (favourites, persons, shop) and `recipes` (own recipes, private or shared by link). Row level security: everyone can only change their own rows; shared recipes can be read by anyone with the link. Includes `delete_my_account()`.
 - Login shows on the site only when `SUPA` (Project URL + publishable key), `OWNER` and `CONTACT` in `foodie_data.py` are all filled in. Never put the secret key in this repo.
+- Sign in with Google: switch it on in Supabase (Authentication → Sign In / Providers → Google) with a client ID and secret from Google Cloud. The button appears on the site by itself once it is on; the secret stays in Supabase, never in this repo.
+- `site/vendor/supabase-2.120.1.js` is the unchanged browser build of `@supabase/supabase-js` (MIT), served from our own site so visitors do not contact another company.
+- Cookie note (`#ck`, texts `ck_*` in `i18n_ui.py`): information only, no consent. If the site ever sets cookies or adds ads or affiliate tracking, change the note and the privacy page first; those may need real consent.
 - Allergen choices are kept on the device only, on purpose.
 - Fonts (Fraunces for headings, Atkinson Hyperlegible for text; SIL Open Font License) are served from `site/fonts/`, so no visitor data goes to Google.
 - Photos in `site/img/` are restyled versions (round plate on a cream tile, warm colour) of the Wikimedia Commons photos credited in `IMG`; the site marks them "bewerkt".

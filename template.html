@@ -668,6 +668,16 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 .lo-c{display:grid;gap:10px;margin-top:10px}.lo-c article{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;border-top:1px solid var(--line);padding-top:10px}.lo-c img,.lo-c .ph{width:84px;height:84px;object-fit:cover;border-radius:4px}.lo-c a{font-weight:700;font-size:17px;line-height:1.25}.lo-c small{display:block;font-size:15px;line-height:1.4;color:var(--leaf)}.lo-c p{margin:2px 0 6px;font-size:15px;line-height:1.4}
 .wdays{font-style:normal;display:block;color:var(--leaf);font-weight:700}.lo-t{color:var(--leaf);font-weight:700}
 @media(max-width:820px){.dlo:not([hidden]){grid-template-columns:minmax(0,1fr)}}
+/* sign in with Google (shows only when it is switched on in Supabase) and the cookie note */
+.gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:48px;border:1px solid #747775;border-radius:10px;background:#fff;color:#1f1f1f;font:700 17px Atkinson,system-ui,sans-serif;cursor:pointer}.gbtn:hover{background:#f3f4f3}
+.gor{display:flex;align-items:center;gap:12px;margin:14px 0 10px;color:var(--soft);font-size:15px}.gor::before,.gor::after{content:"";flex:1;border-top:1px solid var(--line)}
+.ck{position:fixed;z-index:3;left:max(20px,env(safe-area-inset-left));bottom:calc(18px + env(safe-area-inset-bottom));width:min(400px,calc(100vw - 24px));display:flex;gap:14px;align-items:flex-start;padding:14px 16px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.24);transition:opacity .25s,transform .25s}
+.ck[hidden]{display:none}.ck h2{font-size:19px;margin:0 0 4px}.ck p{margin:0;font-size:15px;line-height:1.4}.ck-c{flex:none;margin-top:2px}.ck-a{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:10px}.ck-a .pri{min-height:44px;padding:0 18px;border:0;border-radius:6px;font-size:16px;cursor:pointer}.ck-a a{font-size:15px;padding:10px 0}
+.ck .b2,.ck .b3{opacity:0}.ck.eat .b2{animation:ckb 0s .15s forwards}.ck.eat .b3{animation:ckb 0s .45s forwards}.ck.eat{opacity:0;transform:translateY(8px);transition-delay:.7s}@keyframes ckb{to{opacity:1}}
+.bl:has(#bl-panel:not([hidden]))~.ck{visibility:hidden}
+@media(max-width:820px){.ck{left:12px;right:12px;width:auto;max-width:440px;margin:0 auto;bottom:calc(12px + env(safe-area-inset-bottom))}body.v-home .ck,body.v-day .ck,body.v-diets .ck{bottom:calc(74px + env(safe-area-inset-bottom))}}
+@media(max-width:600px){.ck{padding:10px 12px;gap:10px}.ck-c{width:40px;height:40px}.ck h2{font-size:18px}.ck-a{gap:0 12px;margin-top:6px}.ck-a .pri{padding:0 14px}}
+@media(prefers-reduced-motion:reduce){.ck,.ck.eat{transition:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -891,6 +901,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <dialog id="dlg" aria-labelledby="dlg-h">
 <button class="xbtn" id="dlg-x" type="button" aria-label="{{close}}">✕</button>
 <div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p>{{login_p}}</p><p><a href="#mijn" style="color:inherit;font-weight:700">{{prof_open}}</a></p>
+<div id="lgoo" hidden><button type="button" class="gbtn" id="lgoo-b"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>{{login_google}}</button><p class="gor">{{login_or}}</p></div>
 <form id="lform" class="stack2" novalidate><label class="meta" for="lemail">{{email_label}}</label><input class="inp" id="lemail" type="email" autocomplete="email" placeholder="{{email_ph}}"><button class="pri" type="submit">{{login_btn}}</button><p class="meta" id="lmsg" aria-live="polite"></p></form>
 <p class="meta">{{login_priv}} <a href="#privacy">{{privacy}}</a></p></div>
 <div id="dlg-in" hidden><h2>{{acct}}</h2><p id="dlg-who"></p>
@@ -903,6 +914,9 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <input type="range" id="bl-r" min="0" max="10" step="1" aria-label="{{slider}}"><div class="ends"><span>{{cheapest}}</span><span>{{mostbio}}</span></div>
 <p class="bl-msg" id="bl-msg" aria-live="polite"></p>
 <div id="bl-sh" hidden><p class="meta">{{bl_shops}}</p><div class="bl-shops" id="bl-shops" role="group" aria-label="{{bl_shops}}"></div></div></section></div>
+
+<section class="ck" id="ck" aria-labelledby="ck-h" hidden><svg class="ck-c" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><mask id="ck-m"><rect width="56" height="56" fill="#fff"/><g fill="#000"><path class="b1" d="M56 0v22a8 8 0 0 1-9-5 8 8 0 0 1-8-6A8 8 0 0 1 36 0z"/><path class="b2" d="M56 0v44a9 9 0 0 1-12-4 9 9 0 0 1-11-8 9 9 0 0 1-9-10 9 9 0 0 1-4-22z"/><path class="b3" d="M0 0h56v56H0z"/></g></mask><g mask="url(#ck-m)"><circle cx="28" cy="28" r="25" fill="#D59A55"/><circle cx="28" cy="28" r="25" fill="none" stroke="#A86B2D" stroke-width="2.5"/><g fill="#4A2A17"><circle cx="18" cy="17" r="4"/><circle cx="31" cy="24" r="3.6"/><circle cx="14" cy="31" r="3.4"/><circle cx="26" cy="39" r="4.2"/><circle cx="40" cy="35" r="3.6"/><circle cx="33" cy="11" r="2.6"/></g></g></svg>
+<div><h2 id="ck-h">{{ck_h}}</h2><p>{{ck_p}}</p><div class="ck-a"><button type="button" class="pri" id="ck-ok">{{ck_ok}}</button><a href="#privacy">{{ck_more}}</a></div></div></section>
 
 <footer class="band"><div class="wrap">
 <p><b>thefoodie.nl</b>. {{footer1}}</p>
@@ -2032,8 +2046,11 @@ async function pushProfile(){
 }
 if(D.supa&&D.supa.url&&D.supa.key){
   document.getElementById('acct').hidden=false;
-  sbReady=import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/+esm').then(m=>{
-    SBc=m.createClient(D.supa.url,D.supa.key,{auth:{flowType:'pkce',detectSessionInUrl:true,persistSession:true}});
+  const authErr=new URLSearchParams(location.search);
+  if(authErr.has('error')){history.replaceState(null,'',location.pathname);
+    if(authErr.get('error')!=='access_denied'||authErr.get('error_code')==='otp_expired')setTimeout(()=>{document.getElementById('acct').click();document.getElementById('lmsg').textContent=T.login_err},0)}
+  sbReady=new Promise((ok,no)=>{const s=document.createElement('script');s.src=(D.lang==='nl'?'':'../')+'vendor/supabase-2.120.1.js';s.onload=ok;s.onerror=no;document.head.append(s)}).then(()=>{
+    SBc=window.supabase.createClient(D.supa.url,D.supa.key,{auth:{flowType:'pkce',detectSessionInUrl:true,persistSession:true}});
     SBc.auth.onAuthStateChange((ev,session)=>{const u=session?session.user:null,was=SBu;SBu=u;
       if(location.search.includes('code='))history.replaceState(null,'',location.pathname+location.hash);
       setTimeout(()=>{acctUI();if(u&&(!was||was.id!==u.id))pullProfile()},0)});
@@ -2041,6 +2058,21 @@ if(D.supa&&D.supa.url&&D.supa.key){
   }).catch(()=>null);
 }
 document.getElementById('acct').addEventListener('click',()=>{document.getElementById('lmsg').textContent='';document.getElementById('dlg-msg').textContent='';delArm=false;document.getElementById('dlg-del').textContent=T.delete_acct;dlg.showModal()});
+/* the Google button shows once Google is switched on in Supabase (Authentication, Sign In / Providers) */
+let gooAsked=false;
+document.getElementById('acct').addEventListener('click',async()=>{
+  if(gooAsked||SBu||!(D.supa&&D.supa.url))return;gooAsked=true;
+  try{const r=await fetch(D.supa.url+'/auth/v1/settings',{headers:{apikey:D.supa.key}});if(!r.ok)throw 0;const j=await r.json();document.getElementById('lgoo').hidden=!(j.external&&j.external.google)}catch(e){gooAsked=false}
+});
+document.getElementById('lgoo-b').addEventListener('click',async()=>{
+  const m=document.getElementById('lmsg'),c=await sbReady;if(!c){m.textContent=T.login_err;return}
+  const {error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
+  if(error)m.textContent=T.login_err;
+});
+/* cookie note: information only, nothing waits for it; remembers on the device that it was read */
+{const ck=document.getElementById('ck');let seen=null;try{seen=localStorage.getItem('foodie-ck')}catch(e){}
+  if(!seen)ck.hidden=false;
+  document.getElementById('ck-ok').addEventListener('click',()=>{try{localStorage.setItem('foodie-ck','1')}catch(e){}ck.classList.add('eat');setTimeout(()=>{ck.hidden=true},matchMedia('(prefers-reduced-motion:reduce)').matches?0:1000)})}
 document.getElementById('dlg-x').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 for(const a of dlg.querySelectorAll('a[href^="#"]'))a.addEventListener('click',()=>dlg.close());
