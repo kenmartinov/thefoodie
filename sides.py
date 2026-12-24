@@ -65,6 +65,19 @@ DEFAULT=["groene-salade","wortelsalade","tomatensalade"]
 _STEW=["wortelsalade","witlofsalade","komkommersalade"]
 _ASIA=["komkommersalade","spitskool","broccoli"]
 FIT={
+"quiche-met-spinazie-en-feta":["tomatensalade", "wortelsalade", "groene-salade"],
+"pompoensoep-met-kokosmelk":["snackgroente", "groene-salade", "tomatensalade"],
+"moussaka":["groene-salade", "tomatensalade", "komkommersalade"],
+"ratatouille-met-brood":["groene-salade", "snackgroente", "sperziebonen"],
+"mosselen-met-friet":["groene-salade", "komkommersalade", "wortelsalade"],
+"pad-thai-met-garnalen":["komkommersalade", "spitskool", "broccoli"],
+"goulash-met-aardappel":["komkommersalade", "sperziebonen", "groene-salade"],
+"hamburger-met-friet":["wortelsalade", "komkommersalade", "snackgroente"],
+"groene-curry-met-kip":["komkommersalade", "broccoli", "spitskool"],
+"gnocchi-met-tomaat-en-mozzarella":["groene-salade", "spinazie", "broccoli"],
+"salade-met-gebakken-halloumi":["wortelsalade", "sperziebonen", "broccoli"],
+"aubergine-uit-de-oven-met-mozzarella":["groene-salade", "tomatensalade", "spinazie"],
+"broccolisoep-met-roomkaas":["snackgroente", "tomatensalade", "wortelsalade"],
 "pannenkoeken":["snackgroente","wortelsalade","tomatensalade"],
 "kippenpootjes-met-appelmoes-en-friet":["snackgroente","sperziebonen","groene-salade"],
 "pasta-carbonara":["doperwten","tomatensalade","groene-salade"],

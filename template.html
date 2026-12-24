@@ -627,7 +627,7 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 .tbl{list-style:none;margin:8px 0 0;padding:0}.tbl li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid var(--line);padding:6px 0;font-size:15px}.tbl b{white-space:nowrap}
 .credx{margin:28px 0 0;font-size:12px;line-height:1.5;color:var(--soft)}.credx summary{cursor:pointer;display:inline-block;opacity:.75}.credx summary:hover{opacity:1}.credx p{margin:8px 0 0;opacity:.8}.credx a{color:inherit}
 /* the list for in the shop: big rows, one hand, progress at the bottom */
-body.v-shop>header,body.v-shop>footer,body.v-shop .bl{display:none}
+body.v-shop>header,body.v-shop>footer,body.v-shop .bl,body.v-shop .ck{display:none}
 #shopv{padding:14px max(5vw,16px) 130px}#shopv .wrap{max-width:720px}
 .sm-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.sm-top .back{margin:0}.sm-top .meta{text-align:right}
 #shopv h1{margin:4px 0 6px}#shopv .lead{margin:0}
@@ -669,7 +669,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 .bl-sum{display:flex;align-items:center;gap:14px}.bl-sum b{flex:none;font-size:30px;font-variant-numeric:tabular-nums;white-space:nowrap}.bl-sum .meta{font-size:14px;line-height:1.35}#bl-r{accent-color:var(--leaf);margin:4px 0 0}
 .bl-msg{margin:10px 0 0;font-size:15px;line-height:1.4;min-height:2.8em}#bl-sh>.meta{margin:10px 0 4px}.bl-shops{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}.bl-shops .chip{white-space:nowrap;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 10px;font-size:15px}.bl-shops b{font-variant-numeric:tabular-nums}.bl-shops .lo{color:var(--leaf)}
 .bl-shops [data-sh=mix]{grid-column:1/-1}.tots .small[data-bl]{display:block;margin-top:10px}.bl-shops .chip>*{flex:none}.biob[hidden]{display:none}
-@media(max-width:600px){.bl{right:12px;left:12px;bottom:calc(12px + env(safe-area-inset-bottom))}.bl-pill{margin:0 auto}.bl-panel{width:100%}}
+@media(max-width:600px){.bl{right:12px;left:12px;bottom:calc(12px + env(safe-area-inset-bottom))}.bl-pill{margin:0 auto}.bl-panel{width:100%}}@media(max-width:380px){.bl-pill{padding:0 14px;gap:8px;font-size:14px}}
 /* hero motion: the tip card hints a swipe, flies off on X / tick, and can be dragged */
 .stack3::before,.stack3::after{transform-origin:50% 100%}
 .stack3::before{animation:stkA 7s ease-in-out infinite}.stack3::after{animation:stkB 7s ease-in-out infinite}
@@ -711,6 +711,17 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 .lo-c{display:grid;gap:10px;margin-top:10px}.lo-c article{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;border-top:1px solid var(--line);padding-top:10px}.lo-c img,.lo-c .ph{width:84px;height:84px;object-fit:cover;border-radius:4px}.lo-c a{font-weight:700;font-size:17px;line-height:1.25}.lo-c small{display:block;font-size:15px;line-height:1.4;color:var(--leaf)}.lo-c p{margin:2px 0 6px;font-size:15px;line-height:1.4}
 .wdays{font-style:normal;display:block;color:var(--leaf);font-weight:700}.lo-t{color:var(--leaf);font-weight:700}
 @media(max-width:820px){.dlo:not([hidden]){grid-template-columns:minmax(0,1fr)}}
+.box[hidden]{display:none}.syl{display:flex;gap:12px;align-items:flex-start;font-weight:700;cursor:pointer;padding:8px 0}.syl input{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:var(--leaf)}
+/* sign in with Google (shows only when it is switched on in Supabase) and the cookie note */
+.gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:48px;border:1px solid #747775;border-radius:10px;background:#fff;color:#1f1f1f;font:700 17px Atkinson,system-ui,sans-serif;cursor:pointer}.gbtn:hover{background:#f3f4f3}
+.gor{display:flex;align-items:center;gap:12px;margin:14px 0 10px;color:var(--soft);font-size:15px}.gor::before,.gor::after{content:"";flex:1;border-top:1px solid var(--line)}
+.ck{position:fixed;z-index:3;left:max(20px,env(safe-area-inset-left));bottom:calc(18px + env(safe-area-inset-bottom));width:min(400px,calc(100vw - 24px));display:flex;gap:14px;align-items:flex-start;padding:14px 16px;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.24);transition:opacity .25s,transform .25s}
+.ck[hidden]{display:none}.ck h2{font-size:19px;margin:0 0 4px}.ck p{margin:0;font-size:15px;line-height:1.4}.ck-c{flex:none;margin-top:2px}.ck-a{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:10px}.ck-a .pri{min-height:44px;padding:0 18px;border:0;border-radius:6px;font-size:16px;cursor:pointer}.ck-a a{font-size:15px;padding:10px 0}
+.ck .b2,.ck .b3{opacity:0}.ck.eat .b2{animation:ckb 0s .15s forwards}.ck.eat .b3{animation:ckb 0s .45s forwards}.ck.eat{opacity:0;transform:translateY(8px);transition-delay:.7s}@keyframes ckb{to{opacity:1}}
+.bl:has(#bl-panel:not([hidden]))~.ck{visibility:hidden}
+@media(max-width:820px){.ck{left:12px;right:12px;width:auto;max-width:440px;margin:0 auto;bottom:calc(12px + env(safe-area-inset-bottom))}body.v-home .ck,body.v-day .ck,body.v-diets .ck{bottom:calc(74px + env(safe-area-inset-bottom))}}
+@media(max-width:600px){.ck{padding:10px 12px;gap:10px}.ck-c{width:40px;height:40px}.ck h2{font-size:18px}.ck-a{gap:0 12px;margin-top:6px}.ck-a .pri{padding:0 14px}}
+@media(prefers-reduced-motion:reduce){.ck,.ck.eat{transition:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -867,6 +878,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <a class="back" href="#gerechten">{{back}}</a>
 <h1>{{my_h}}</h1>
 <div class="phead" id="phead"></div>
+<section class="box mebox" id="psync" aria-label="{{sy_h}}" hidden></section>
 <section class="box mebox" id="fam" aria-label="{{fa_h}}"></section>
 <section class="box mebox" id="body" aria-label="{{bd_h}}"></section>
 <section class="box mebox" id="me" aria-label="{{me_h}}"></section>
@@ -940,6 +952,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <dialog id="dlg" aria-labelledby="dlg-h">
 <button class="xbtn" id="dlg-x" type="button" aria-label="{{close}}">✕</button>
 <div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p>{{login_p}}</p><p><a href="#mijn" style="color:inherit;font-weight:700">{{prof_open}}</a></p>
+<div id="lgoo" hidden><button type="button" class="gbtn" id="lgoo-b"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>{{login_google}}</button><p class="gor">{{login_or}}</p></div>
 <form id="lform" class="stack2" novalidate><label class="meta" for="lemail">{{email_label}}</label><input class="inp" id="lemail" type="email" autocomplete="email" placeholder="{{email_ph}}"><button class="pri" type="submit">{{login_btn}}</button><p class="meta" id="lmsg" aria-live="polite"></p></form>
 <p class="meta">{{login_priv}} <a href="#privacy">{{privacy}}</a></p></div>
 <div id="dlg-in" hidden><h2>{{acct}}</h2><p id="dlg-who"></p>
@@ -952,6 +965,9 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <input type="range" id="bl-r" min="0" max="10" step="1" aria-label="{{slider}}"><div class="ends"><span>{{cheapest}}</span><span>{{mostbio}}</span></div>
 <p class="bl-msg" id="bl-msg" aria-live="polite"></p>
 <div id="bl-sh" hidden><p class="meta">{{bl_shops}}</p><div class="bl-shops" id="bl-shops" role="group" aria-label="{{bl_shops}}"></div></div></section></div>
+
+<section class="ck" id="ck" aria-labelledby="ck-h" hidden><svg class="ck-c" width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><mask id="ck-m"><rect width="56" height="56" fill="#fff"/><g fill="#000"><path class="b1" d="M56 0v22a8 8 0 0 1-9-5 8 8 0 0 1-8-6A8 8 0 0 1 36 0z"/><path class="b2" d="M56 0v44a9 9 0 0 1-12-4 9 9 0 0 1-11-8 9 9 0 0 1-9-10 9 9 0 0 1-4-22z"/><path class="b3" d="M0 0h56v56H0z"/></g></mask><g mask="url(#ck-m)"><circle cx="28" cy="28" r="25" fill="#D59A55"/><circle cx="28" cy="28" r="25" fill="none" stroke="#A86B2D" stroke-width="2.5"/><g fill="#4A2A17"><circle cx="18" cy="17" r="4"/><circle cx="31" cy="24" r="3.6"/><circle cx="14" cy="31" r="3.4"/><circle cx="26" cy="39" r="4.2"/><circle cx="40" cy="35" r="3.6"/><circle cx="33" cy="11" r="2.6"/></g></g></svg>
+<div><h2 id="ck-h">{{ck_h}}</h2><p>{{ck_p}}</p><div class="ck-a"><button type="button" class="pri" id="ck-ok">{{ck_ok}}</button><a href="#privacy">{{ck_more}}</a></div></div></section>
 
 <footer class="band"><div class="wrap">
 <p><b>thefoodie.nl</b>. {{footer1}}</p>
@@ -1008,15 +1024,28 @@ function avgNeed(sex,age){
 }
 const famOk=a=>(Array.isArray(a)?a:[]).filter(p=>p&&['m','v','x'].includes(p.sex)&&p.age>=1&&p.age<=110).slice(0,5).map(p=>({n:String(p.n||'').slice(0,20),sex:p.sex,age:Math.floor(p.age)}));
 const need=()=>needOf(st.me.b),kid=()=>!!st.me.b&&st.me.b.age<18;
-let st={bio:10,tm:false,goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',need:[],name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0},sw:{yes:[],no:[],old:[]},me:{f:'',few:false,off:false,b:null,fam:[],made:false}};
-try{const s=JSON.parse(localStorage.getItem('foodie')||'{}');if(s.pers)st.pers=s.pers;st.tm=s.tm===true;if(Number.isInteger(s.bio)&&s.bio>=0&&s.bio<=10)st.bio=s.bio;if(s.goal>=GMIN&&s.goal<=GMAX)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.me&&typeof s.me==='object')st.me={f:['prot','carb'].includes(s.me.f)?s.me.f:'',few:s.me.few===true,off:s.me.off===true,b:bodyOk(s.me.b),fam:famOk(s.me.fam),made:s.me.made===true};if(s.sw&&typeof s.sw==='object')for(const k of ['yes','no','old'])if(Array.isArray(s.sw[k]))st.sw[k]=s.sw[k].filter(i=>D.dinners.some(x=>x.id===i));if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats)}catch(e){}
-const ALG=['gluten','melk','ei','vis','schaaldieren','pinda','noten','sesam','soja','selderij','mosterd'];
+let st={bio:10,tm:false,goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',need:[],name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0},sw:{yes:[],no:[],old:[]},me:{f:'',few:false,off:false,b:null,fam:[],made:false},at:{},sync:false,acc:''};
+function readSt(s){if(s.pers)st.pers=s.pers;st.tm=s.tm===true;if(Number.isInteger(s.bio)&&s.bio>=0&&s.bio<=10)st.bio=s.bio;if(s.goal>=GMIN&&s.goal<=GMAX)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.me&&typeof s.me==='object')st.me={f:['prot','carb'].includes(s.me.f)?s.me.f:'',few:s.me.few===true,off:s.me.off===true,b:bodyOk(s.me.b),fam:famOk(s.me.fam),made:s.me.made===true};if(s.sw&&typeof s.sw==='object')for(const k of ['yes','no','old'])if(Array.isArray(s.sw[k]))st.sw[k]=s.sw[k].filter(i=>D.dinners.some(x=>x.id===i));if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats);if(s.at&&typeof s.at==='object')st.at=s.at;st.sync=s.sync===true;if(typeof s.acc==='string')st.acc=s.acc}
+try{readSt(JSON.parse(localStorage.getItem('foodie')||'{}'))}catch(e){}
+const ALG=['gluten','melk','ei','vis','schaaldieren','weekdieren','pinda','noten','sesam','soja','selderij','mosterd'];
 const algOf=x=>[...new Set([...x.lines.flatMap(([id])=>D.ing[id].al||[]),...(x.al||[])])];
 const ok=x=>!st.no.some(a=>algOf(x).includes(a));
 const isFav=x=>st.fav.includes(x.id);
 const toggleFav=x=>{st.fav=isFav(x)?st.fav.filter(i=>i!==x.id):[...st.fav,x.id];save()};
 let SBc=null,SBu=null,pushT=0;
-const save=()=>{try{localStorage.setItem('foodie',JSON.stringify({bio:st.bio,tm:st.tm,goal:st.goal,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,wshop:st.wshop,need:st.need,name:st.name,stats:st.stats,sw:st.sw,me:st.me}))}catch(e){};if(SBu){clearTimeout(pushT);pushT=setTimeout(pushProfile,800)}};
+const store=()=>{try{localStorage.setItem('foodie',JSON.stringify({bio:st.bio,tm:st.tm,goal:st.goal,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,wshop:st.wshop,need:st.need,name:st.name,stats:st.stats,sw:st.sw,me:st.me,at:st.at,sync:st.sync,acc:st.acc}))}catch(e){}};
+const save=()=>{syStamp();store();if(SBu){clearTimeout(pushT);pushT=setTimeout(syncAcct,800)}};
+/* Account sync, per setting: st.at holds when each one was last changed, the newest change wins on every device.
+   SYB may say something about health (allergens, diet, body, family): only sent when the person ticked the box (st.sync). */
+const SYA=['fav','pers','shop','name','bio','tm','wshop','need','sw','dy','sync'],SYB=['no','me','goal','diet'];
+const SYD={fav:[],pers:2,shop:'ah',name:'',bio:10,tm:false,wshop:'mix',need:[],sw:{yes:[],no:[],old:[]},sync:false,no:[],goal:0,diet:''};
+const canon=v=>JSON.stringify(v===undefined?null:v,(k,x)=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.keys(x).sort().map(q=>[q,x[q]])):x);
+const syGet=k=>{if(k==='diet')return (st.dy||{}).diet||'';if(k==='dy'){const {diet,...r}=st.dy||{};return r}return st[k]};
+const syEmpty=(k,v)=>v===undefined||v===null||(k==='dy'?!(Array.isArray(v.days)&&v.days.some(d=>d&&(d.b||d.l||d.d||(d.s||[]).length))):k==='me'?!(v.f||v.few||v.off||v.b||(v.fam||[]).length||v.made):canon(v)===canon(SYD[k]));
+let sySig=null,syBusy=false,syAgain=false,syLast=0;
+const syBase=()=>{sySig={};for(const k of [...SYA,...SYB])sySig[k]=canon(syGet(k))};
+function syStamp(){if(!sySig)return;for(const k of [...SYA,...SYB]){const g=canon(syGet(k));if(g!==sySig[k]){sySig[k]=g;if(SBu&&!syLast)syEarly.add(k);else st.at[k]=Date.now()}}}
+const syEarly=new Set(); /* changed while the account was still loading: counts only if the account has nothing newer */
 
 /* cost model: per line, regular and organic cost for one portion at one shop */
 function lines(dish,shop){
@@ -1154,12 +1183,14 @@ function tip(){
   q('tipact').innerHTML=full?b('go',T.tip_go)+b('new',T.tip_new,1):(got?b('fill',tr(open===1?'tip_fill1':'tip_fill',{n:open})):'')+(!x&&fit.some(z=>isNope(z.id))?b('again',T.tip_again,1):'');
   if(!q('tipmsg').innerHTML&&!got)q('tipmsg').textContent=T.tip_start;
 }
+/* rounds down to whole hundreds, so "100+" and "1.000+" are always true */
+const about=n=>{const f=Math.floor(n/100)*100;return f?f.toLocaleString(T.locale)+(n>f?'+':''):n.toLocaleString(T.locale)};
 function nums(){
   const prod=new Set();for(const i of Object.values(D.ing))for(const k of SK)for(const t of ['r','b']){const p=i[k]&&i[k][t];if(p&&!p.est)prod.add(p.u||p.n)}
   const all=[...D.dinners,...D.meals],nb=all.filter(x=>bioBest(x).share>=0.9).length;
-  const items=[[all.length,T.nums_dinners],[SK.length,T.nums_shops],[prod.size,T.nums_products],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),T.nums_date]];
+  const items=[[all.length,T.nums_dinners,1],[SK.length,T.nums_shops],[prod.size,T.nums_products,1],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),T.nums_date]];
   const IC=['<path d="M4 13h16M6 13a6 6 0 0 0 12 0"/><path d="M12 4v5M9 6l3-2 3 2"/>','<path d="M4 8h16l-1.5 11h-13z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>','<path d="M4 7h16M4 12h16M4 17h10"/>','<path d="M12 21c-5-3-8-7-8-11a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 4-3 8-8 11z"/>','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'];
-  document.getElementById('nums').innerHTML=items.map(([n,l])=>`<li><b>${typeof n==='number'?n.toLocaleString(T.locale):esc(n)}</b> ${esc(l)}</li>`).join('');
+  document.getElementById('nums').innerHTML=items.map(([n,l,r])=>`<li><b>${typeof n==='number'?r?about(n):n.toLocaleString(T.locale):esc(n)}</b> ${esc(l)}</li>`).join('');
 }
 function gapLine(d){
   if(d.gap_now==null)return '';
@@ -1395,7 +1426,7 @@ function profile(){
 <div class="pstats"><span class="pill">${tr('prof_cooked',{n:s.cookN})}</span><span class="pill">${tr('prof_weeks',{n:s.weekN})}</span><span class="pill">${tr('prof_favn',{n:s.favN})}</span><span class="pill">${tr('prof_recn',{n:st.stats.rc||0})}</span></div>
 <p class="meta" style="margin:0;width:100%">${T.prof_how}</p>`;
   document.getElementById('pname').addEventListener('submit',e=>{e.preventDefault();st.name=document.getElementById('pname-i').value.trim().slice(0,40);save();profile()});
-  famUI();bodyUI();meUI();
+  syncUI();famUI();bodyUI();meUI();
   document.getElementById('pbadges').innerHTML=s.B.map(([k,e,on])=>`<div class="badge${on?'':' off'}"><span class="e" aria-hidden="true">${e}</span><b>${T['badge_'+k]}</b><small>${on?T.prof_earned:T['badge_'+k+'_how']}</small></div>`).join('');
   const fs=st.fav.map(byId).filter(Boolean);
   document.getElementById('pfavs').innerHTML=fs.length?fs.map(x=>`<a class="pfav" href="#${x.id}">${img(x,'')}<span>${esc(x.name)}</span><small>${bioPrice(x)} · ${tr('prof_cookn',{n:(st.stats.cook[x.id]||[0])[0]})}</small></a>`).join(''):`<p class="meta">${T.prof_nofav}</p>`;
@@ -1407,7 +1438,7 @@ function swUI(){
   document.getElementById('pswipe').innerHTML=l('yes',T.sw_yes)+l('no',T.sw_no)+(st.sw.yes.length+st.sw.no.length?`<p class="meta">${T.sw_p}</p>`:'');
 }
 document.getElementById('pswipe').addEventListener('click',e=>{const b=e.target.closest('[data-sw]');if(b){swSet(b.dataset.sw);swUI()}});
-/* ---------- "what matters to you": the site follows these choices. Kept on this device only, never sent to the account. ---------- */
+/* ---------- "what matters to you": the site follows these choices. Kept on this device; sent to the account only when the person ticked the box (st.sync). ---------- */
 /* of these four a person has at most one */
 const ONEOF=['vega','vegan','pesc','meat'];
 const MEQ=['vega','vegan','pesc','meat','prot','carb'];
@@ -2254,33 +2285,84 @@ function acctUI(){
   if(SBu)document.getElementById('dlg-who').textContent=tr('signed_in',{email:SBu.email||''});
   if(document.body.classList.contains('v-mine')&&!location.hash.startsWith('#r=')){profile();renderMine()}
 }
-async function pullProfile(){
-  if(!SBu)return;
-  const {data,error}=await SBc.from('profiles').select('favs,prefs').eq('id',SBu.id).maybeSingle();
-  if(error)return;
-  st.fav=[...new Set([...(data&&data.favs||[]),...st.fav])].filter(i=>D.dinners.some(z=>z.id===i));
-  const pr=data&&data.prefs||{};if(pr.pers>=1&&pr.pers<=6&&!st.me.fam.length)st.pers=pr.pers;if(SK.includes(pr.shop))st.shop=pr.shop;
-  if(typeof pr.name==='string'&&!st.name)st.name=pr.name.slice(0,40);
-  if(pr.stats&&typeof pr.stats==='object'){const a=st.stats,b=pr.stats;for(const [id,c] of Object.entries(b.cook||{})){const m=a.cook[id]||[0,''];a.cook[id]=[Math.max(m[0],c[0]||0),m[1]>(c[1]||'')?m[1]:(c[1]||'')]}
-    a.weeks=[...new Set([...(b.weeks||[]),...a.weeks])].sort().slice(-60);for(const k of ['bioN','vegN','vegaN','rc','rs'])a[k]=Math.max(a[k]||0,b[k]||0);for(const k of ['bioW','vegW','vegaW'])if((b[k]||'')>(a[k]||''))a[k]=b[k]}
-  document.getElementById('pers').value=st.pers;document.getElementById('pers2').value=st.pers;
-  save();route();
+/* take what is newer in the account, then send what is newer here */
+async function syncAcct(){
+  if(!SBu)return;if(syBusy){syAgain=true;return}
+  syBusy=true;const uid=SBu.id;
+  try{
+    const {data,error}=await SBc.from('profiles').select('favs,prefs').eq('id',uid).maybeSingle();
+    if(error||!SBu||SBu.id!==uid)return;
+    syStamp();
+    const pr=data&&data.prefs||{},far=pr.at&&typeof pr.at==='object'?pr.at:{},srv={...pr,...(pr.body||{}),fav:data?data.favs:undefined,sync:pr.sync===true};
+    const first=st.acc!==uid,fresh=!st.acc,was=st.sync,now=Date.now(),take={},uni=(a,b)=>[...new Set([...(Array.isArray(a)?a:[]),...(Array.isArray(b)?b:[])])];
+    const pick=(k,link)=>{const v=srv[k];if(v===undefined||v===null)return;
+      if(link){if(!syEmpty(k,v)&&!(k==='pers'&&!far.pers&&st.me.fam.length)&&!(k==='name'&&!far.name&&st.name))take[k]=v}else if((far[k]||0)>(st.at[k]||0))take[k]=v};
+    if(first)st.sync=false;
+    SYA.forEach(k=>pick(k,first));const on='sync' in take?take.sync===true:st.sync,join=on&&!was;
+    if(on)SYB.forEach(k=>pick(k,first||join));
+    if(first&&fresh){if(take.fav)take.fav=uni(take.fav,st.fav);if(take.sw){const w=take.sw,yes=uni(w.yes,st.sw.yes);take.sw={yes,no:uni(w.no,st.sw.no).filter(i=>!yes.includes(i)),old:uni(w.old,st.sw.old)}}}
+    if(join&&Array.isArray(srv.no)&&(first?fresh:true))take.no=uni(srv.no,st.no);
+    const o={...st,...take,at:st.at,acc:uid,stats:st.stats,sync:on};
+    const y=take.dy||('diet' in take?{...st.dy}:null);if(y)o.dy={...y,diet:'diet' in take?String(take.diet||''):(st.dy||{}).diet||''};
+    if('goal' in take)st.goal=0;if('need' in take&&take.need===null)st.need=[];
+    readSt(o);
+    st.fav=st.fav.filter(i=>D.dinners.some(z=>z.id===i));if(!(st.pers>=1&&st.pers<=6))st.pers=2;if(!SK.includes(st.shop))st.shop=SK[0];if(st.wshop!=='mix'&&!SK.includes(st.wshop))st.wshop='mix';
+    if(!Array.isArray(st.need))st.need=[];st.no=st.no.filter(a=>ALG.includes(a));
+    if(pr.stats&&typeof pr.stats==='object'){const a=st.stats,b=pr.stats;for(const [id,c] of Object.entries(b.cook||{})){const m=a.cook[id]||[0,''];a.cook[id]=[Math.max(m[0],c[0]||0),m[1]>(c[1]||'')?m[1]:(c[1]||'')]}
+      a.weeks=[...new Set([...(b.weeks||[]),...a.weeks])].sort().slice(-60);for(const k of ['bioN','vegN','vegaN','rc','rs'])a[k]=Math.max(a[k]||0,b[k]||0);for(const k of ['bioW','vegW','vegaW'])if((b[k]||'')>(a[k]||''))a[k]=b[k]}
+    for(const k of [...SYA,...SYB]){if(k in take)st.at[k]=canon(take[k])===canon(srv[k])?far[k]||now:now;else if(syEarly.has(k)||((first||(join&&SYB.includes(k)))&&!syEmpty(k,syGet(k))))st.at[k]=now;else if(first)delete st.at[k]}
+    syEarly.clear();syLast=now;
+    if(Object.keys(take).length){dyInit();syncMe();document.getElementById('pers').value=st.pers;document.getElementById('pers2').value=st.pers;syBase();store();
+      if(document.getElementById('rform').hidden){const y0=scrollY;route();bioBar();window.scrollTo(0,y0)}}
+    else{syBase();store()}
+    if(document.body.classList.contains('v-mine'))syncUI();
+    /* what is not newer here goes back as it was: a week that was only adjusted to this device's allergens is not sent */
+    const sent=st.sync?[...SYA,...SYB]:SYA,at={},val=k=>k in srv&&srv[k]!=null&&(st.at[k]||0)<=(far[k]||0)?srv[k]:syGet(k),out={at,stats:st.stats},favs=val('fav');
+    for(const k of sent){if(st.at[k])at[k]=st.at[k];if(k!=='fav'&&SYA.includes(k))out[k]=val(k)}
+    if(st.sync)out.body=Object.fromEntries(SYB.map(k=>[k,val(k)]));
+    if(data&&canon(out)===canon(pr)&&canon(favs)===canon(data.favs))return;
+    const put=prefs=>SBc.from('profiles').upsert({id:uid,favs,prefs,updated_at:new Date().toISOString()});
+    const r=await put(out);
+    /* too big for a database where setup.sql was not run again: send the small settings, never leave old health details behind */
+    if(r.error&&r.error.code==='23514'){for(const k of ['dy','sw','body']){delete out[k];for(const q of k==='body'?SYB:[k])delete at[q]}await put(out)}
+  }catch(e){}finally{syBusy=false;if(syAgain){syAgain=false;clearTimeout(pushT);pushT=setTimeout(syncAcct,300)}}
 }
-async function pushProfile(){
-  if(!SBu)return;
-  await SBc.from('profiles').upsert({id:SBu.id,favs:st.fav,prefs:{pers:st.pers,shop:st.shop,name:st.name,stats:st.stats},updated_at:new Date().toISOString()});
-}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&SBu&&Date.now()-syLast>15000)syncAcct()});
+/* the account box on the profile page; the tick box is only for people who are signed in, off until they tick it */
+function syncUI(){const b=document.getElementById('psync');b.hidden=!(D.supa&&D.supa.url);if(b.hidden)return;
+  /* not signed in: say what an account is good for, with the sign-in button */
+  if(!SBu){b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.login_p}</p><div><button type="button" class="btn" id="sy-in">${T.login_h}</button></div>`;document.getElementById('sy-in').addEventListener('click',()=>document.getElementById('acct').click());return}
+  b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.sy_p}</p><label class="syl"><input type="checkbox" id="sy-on"${st.sync?' checked':''}><span>${T.sy_box}</span></label><p class="meta" aria-live="polite">${st.sync?T.sy_on:T.sy_off}</p>`;
+  document.getElementById('sy-on').addEventListener('change',e=>{st.sync=e.target.checked;save();syncUI();document.getElementById('sy-on').focus()})}
 if(D.supa&&D.supa.url&&D.supa.key){
   document.getElementById('acct').hidden=false;
-  sbReady=import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/+esm').then(m=>{
-    SBc=m.createClient(D.supa.url,D.supa.key,{auth:{flowType:'pkce',detectSessionInUrl:true,persistSession:true}});
+  const authErr=new URLSearchParams(location.search);
+  if(authErr.has('error')){history.replaceState(null,'',location.pathname);
+    if(authErr.get('error')!=='access_denied'||authErr.get('error_code')==='otp_expired')setTimeout(()=>{document.getElementById('acct').click();document.getElementById('lmsg').textContent=T.login_err},0)}
+  sbReady=new Promise((ok,no)=>{const s=document.createElement('script');s.src=(D.lang==='nl'?'':'../')+'vendor/supabase-2.120.1.js';s.onload=ok;s.onerror=no;document.head.append(s)}).then(()=>{
+    SBc=window.supabase.createClient(D.supa.url,D.supa.key,{auth:{flowType:'pkce',detectSessionInUrl:true,persistSession:true}});
     SBc.auth.onAuthStateChange((ev,session)=>{const u=session?session.user:null,was=SBu;SBu=u;
       if(location.search.includes('code='))history.replaceState(null,'',location.pathname+location.hash);
-      setTimeout(()=>{acctUI();if(u&&(!was||was.id!==u.id))pullProfile()},0)});
+      setTimeout(()=>{acctUI();if(u&&(!was||was.id!==u.id)){syLast=0;syncAcct()}},0)});
     return SBc;
   }).catch(()=>null);
 }
 document.getElementById('acct').addEventListener('click',()=>{document.getElementById('lmsg').textContent='';document.getElementById('dlg-msg').textContent='';delArm=false;document.getElementById('dlg-del').textContent=T.delete_acct;dlg.showModal()});
+/* the Google button shows once Google is switched on in Supabase (Authentication, Sign In / Providers) */
+let gooAsked=false;
+document.getElementById('acct').addEventListener('click',async()=>{
+  if(gooAsked||SBu||!(D.supa&&D.supa.url))return;gooAsked=true;
+  try{const r=await fetch(D.supa.url+'/auth/v1/settings',{headers:{apikey:D.supa.key}});if(!r.ok)throw 0;const j=await r.json();document.getElementById('lgoo').hidden=!(j.external&&j.external.google)}catch(e){gooAsked=false}
+});
+document.getElementById('lgoo-b').addEventListener('click',async()=>{
+  const m=document.getElementById('lmsg'),c=await sbReady;if(!c){m.textContent=T.login_err;return}
+  const {error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
+  if(error)m.textContent=T.login_err;
+});
+/* cookie note: information only, nothing waits for it; remembers on the device that it was read */
+{const ck=document.getElementById('ck');let seen=null;try{seen=localStorage.getItem('foodie-ck')}catch(e){}
+  if(!seen)ck.hidden=false;
+  document.getElementById('ck-ok').addEventListener('click',()=>{try{localStorage.setItem('foodie-ck','1')}catch(e){}ck.classList.add('eat');setTimeout(()=>{ck.hidden=true},matchMedia('(prefers-reduced-motion:reduce)').matches?0:1000)})}
 document.getElementById('dlg-x').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 for(const a of dlg.querySelectorAll('a[href^="#"]'))a.addEventListener('click',()=>dlg.close());
@@ -2298,7 +2380,7 @@ document.getElementById('dlg-del').addEventListener('click',async()=>{
   if(!delArm){delArm=true;b.textContent=T.delete_confirm;return}
   const {error}=await SBc.rpc('delete_my_account');
   if(error){document.getElementById('dlg-msg').textContent=T.save_err;return}
-  await SBc.auth.signOut({scope:'local'});delArm=false;b.textContent=T.delete_acct;
+  clearTimeout(pushT);st.sync=false;st.acc='';st.at={};store();await SBc.auth.signOut({scope:'local'});delArm=false;b.textContent=T.delete_acct;
   document.getElementById('dlg-out').hidden=true;document.getElementById('dlg-msg').textContent='';
   document.getElementById('dlg-in').hidden=false;document.getElementById('dlg-who').textContent=T.deleted;
   for(const id of ['dlg-mine','dlg-out-btn','dlg-del'])document.getElementById(id).hidden=true;
@@ -2374,7 +2456,7 @@ window.addEventListener('hashchange',route);
 document.getElementById('lang').addEventListener('change',e=>{const l=e.target.value;try{localStorage.setItem('foodie-lang',l)}catch(_){};location.href=(D.lang==='nl'?'':'../')+(l==='nl'?'':l+'/')+(location.protocol==='file:'?'index.html':'')+location.hash});
 document.getElementById('pers').value=st.pers;document.getElementById('pers2').value=st.pers;
 dyInit();syncMe();
-route();
+route();syBase();
 }
 
 /* header slides away on scroll down, back on scroll up; phone tabs follow the section in view */

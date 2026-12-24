@@ -1,8 +1,9 @@
 -- thefoodie.nl account storage. Paste this whole file once into Supabase: SQL Editor -> New query -> Run.
 -- Safe to run again: it only creates what is missing.
 
--- 1. Profile: favourites and simple settings (persons, shop). One row per person.
---    Allergen choices are NOT stored here on purpose (they can say something about health); they stay on the device.
+-- 1. Profile: favourites and settings (persons, shop, week plan, swipes). One row per person.
+--    Allergens, diet, age, weight and family can say something about health: the site only puts them in prefs.body
+--    after the person ticked the box on the profile page, and removes them when it is unticked.
 create table if not exists public.profiles (
   id uuid primary key references auth.users(id) on delete cascade,
   favs text[] not null default '{}',
@@ -12,6 +13,9 @@ create table if not exists public.profiles (
   constraint prefs_size check (pg_column_size(prefs) < 4000)
 );
 alter table public.profiles enable row level security;
+-- The week plan needs more room than the first version allowed (4000).
+alter table public.profiles drop constraint if exists prefs_size;
+alter table public.profiles add constraint prefs_size check (pg_column_size(prefs) < 32000);
 drop policy if exists "read own profile" on public.profiles;
 create policy "read own profile" on public.profiles for select to authenticated using ((select auth.uid()) = id);
 drop policy if exists "add own profile" on public.profiles;

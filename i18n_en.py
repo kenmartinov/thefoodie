@@ -1,5 +1,74 @@
 # English: dinner name, short description, cooking steps (same number of steps as the Dutch).
 DISH={
+"Quiche met spinazie en feta":("Spinach and feta quiche","Spinach, egg and feta in a pastry case. Squeeze the spinach well, or you'll be eating soup.",[
+"Heat the oven to 200 °C. Knead the flour, cold butter, a pinch of salt and a splash of cold water into a dough. Roll it out, line a greased tart tin with it and prick the base.",
+"Finely chop the onion and fry it in the oil for 5 minutes. Wilt the spinach in batches and squeeze out the liquid well.",
+"Beat the eggs with the cream and some pepper. Stir in the spinach, onion and crumbled feta.",
+"Pour the filling into the tin and bake for 35 minutes, until the egg has set and the edge is golden. Leave for 5 minutes before you cut it."]),
+"Pompoensoep met kokosmelk":("Pumpkin soup with coconut milk","Pumpkin, carrot and coconut milk, with bread. Cutting the pumpkin counts as exercise.",[
+"Cut the pumpkin, carrot and onion into chunks. Butternut squash needs peeling, an orange hokkaido does not.",
+"Soften the onion with the finely chopped garlic and ginger in the oil for 3 minutes.",
+"Add the pumpkin and carrot with 250 ml of water per person and the stock cube. Boil for 20 minutes until tender.",
+"Blend the soup until smooth with the coconut milk. Briefly toast the pumpkin seeds in a dry pan, sprinkle them on top and serve with bread."]),
+"Moussaka":("Moussaka","Aubergine, potato and mince under a layer of yoghurt. Lots of pans, few regrets.",[
+"Heat the oven to 200 °C. Slice the aubergine and potatoes half a centimetre thick. Parboil the potatoes for 5 minutes.",
+"Brush the aubergine with half the oil and roast the slices in the oven for 20 minutes.",
+"Fry the chopped onion, garlic and mince in the rest of the oil. Add the tomatoes and cinnamon and simmer for 15 minutes.",
+"Layer the potato, mince and aubergine in an oven dish.",
+"Beat the yoghurt with the egg and crumbled feta, pour it over the dish and bake for 30 minutes until golden."]),
+"Ratatouille met brood":("Ratatouille with bread","Aubergine, courgette, pepper and tomato, with bread. The rat from the film is not included.",[
+"Cut the aubergine, courgette, pepper and onion into 2 centimetre cubes.",
+"Fry the aubergine in two thirds of the oil over high heat for 6 minutes. Take it out of the pan.",
+"Fry the onion, pepper and garlic in the rest of the oil for 5 minutes. Add the courgette and fry for 3 more minutes.",
+"Return the aubergine, add the tomatoes and herbs and simmer gently for 20 minutes. Season with salt and pepper and serve with bread."]),
+"Mosselen met friet":("Mussels with chips","Mussels with leek and carrot, chips on the side. The first empty shell is your fork.",[
+"Bake the chips in the oven following the pack.",
+"Rinse the mussels under cold water. Throw away broken ones, and open ones that do not close when you tap them.",
+"Chop the leek, carrot, onion and celery and fry them in the butter in a large pan for 4 minutes. Add a splash of water and pepper.",
+"Add the mussels, put the lid on and cook over high heat for 6 to 8 minutes. Shake the pan halfway.",
+"Do not eat mussels that stay closed. Serve with the chips and mayonnaise."]),
+"Pad thai met garnalen":("Pad thai with prawns","Rice noodles with prawns, egg, bean sprouts and lime. Get everything ready, the wok won't wait.",[
+"Soak the noodles in hot water following the pack, then drain.",
+"Stir the soy sauce, sugar, peanut butter, the juice of half the lime and a splash of hot water into a sauce.",
+"Fry the prawns and garlic in the oil over high heat for 3 minutes. Push them aside, break the egg into the pan and stir until it sets.",
+"Add the carrot in thin strips, the noodles and the sauce and stir-fry for 2 minutes. Briefly toss in the bean sprouts and spring onion.",
+"Serve with the rest of the lime in wedges."]),
+"Goulash met aardappel":("Goulash with potatoes","Beef, pepper and potato, slowly stewed. You do half an hour, the pan does the rest.",[
+"Cut the meat into cubes and brown it on all sides in the oil in a casserole.",
+"Add the chopped onion and garlic and fry for 5 minutes. Briefly stir in the paprika powder.",
+"Add the tomatoes, stock cube and 150 ml of water per person. Simmer gently with the lid on for 1.5 hours.",
+"Add the potatoes and pepper in cubes and simmer for 30 more minutes, until the meat and potatoes are tender.",
+"Serve with a spoonful of crème fraîche."]),
+"Hamburger met friet":("Hamburger with chips","Burger with cheese, lettuce and tomato, plus chips. You can't eat it neatly, so don't try.",[
+"Bake the chips in the oven following the pack.",
+"Slice the tomato, onion and gherkin and tear the lettuce.",
+"Fry the burgers in the oil for 8 to 10 minutes until cooked right through. Put the cheese on top for the last minute.",
+"Briefly toast the buns. Fill them with lettuce, tomato, burger, onion, gherkin and ketchup."]),
+"Groene curry met kip":("Green curry with chicken","Chicken, green beans and pepper in green coconut sauce. Taste the curry paste first, it means business.",[
+"Cook the rice following the pack.",
+"Fry the curry paste in the oil for 1 minute. Add the chicken in strips and fry for 4 minutes.",
+"Pour in the coconut milk and a splash of water. Add the beans and simmer for 8 minutes.",
+"Add the pepper in strips and cook for 4 more minutes, until the chicken is done. Finish with lime juice and serve with the rice."]),
+"Gnocchi met tomaat en mozzarella":("Gnocchi with tomato and mozzarella","Gnocchi in tomato sauce with melted mozzarella. If they float, they're done. It doesn't get easier.",[
+"Finely chop the onion and garlic and fry them in the oil for 4 minutes. Add the halved tomatoes and fry for 3 minutes.",
+"Pour in the passata and simmer the sauce for 8 minutes with salt and pepper.",
+"Cook the gnocchi following the pack, usually until they float. Drain and stir into the sauce.",
+"Scatter the mozzarella over in pieces, put the lid on and let it melt for 2 minutes. Sprinkle with the herbs."]),
+"Salade met gebakken halloumi":("Salad with fried halloumi","Fried halloumi on rocket, cucumber and tomato. The cheese squeaks when you chew, that's normal.",[
+"Chop the cucumber, tomatoes and onion and grate the carrot. Mix with the rocket and olives in a bowl.",
+"Whisk two thirds of the oil with the lemon juice and some pepper. Toss through the salad.",
+"Slice the halloumi and fry it in the rest of the oil for 2 minutes on each side until golden.",
+"Put the warm cheese on the salad and sprinkle with the pumpkin seeds. Eat straight away, while the cheese is soft."]),
+"Aubergine uit de oven met mozzarella":("Baked aubergine with mozzarella","Aubergine, tomato sauce and mozzarella in layers. A lasagne that forgot the pasta.",[
+"Heat the oven to 200 °C. Slice the aubergine a centimetre thick, brush with two thirds of the oil and roast for 25 minutes.",
+"Fry the finely chopped onion and garlic in the rest of the oil. Add the passata and herbs and simmer for 10 minutes.",
+"Layer aubergine, sauce and mozzarella in an oven dish. Finish with sauce and mozzarella.",
+"Bake for 20 minutes, until the cheese is golden and the sauce bubbles. Leave to rest for 5 minutes."]),
+"Broccolisoep met roomkaas":("Broccoli soup with cream cheese","Broccoli, potato and cream cheese, with bread. Your Tuesday won't get any greener.",[
+"Chop the onion, potato and broccoli. Use the broccoli stalk too.",
+"Fry the onion and garlic in the oil for 3 minutes. Add the potato, 250 ml of water per person and the stock cube and boil for 5 minutes.",
+"Add the broccoli and boil for 8 more minutes, until everything is soft.",
+"Blend the soup with the cream cheese and season with pepper. Serve with bread."]),
 "Hutspot met klapstuk":("Hutspot with braised beef","Carrot, onion and potato mashed together, with tender stewed beef. Not pretty, but good.",[
 "Brown the meat on all sides in a knob of butter in a casserole. Add a pinch of salt and pepper.",
 "Just cover the meat with water and let it simmer gently with the lid on for 2 to 2.5 hours, until it falls apart.",
@@ -285,3 +354,5 @@ ING={"aardappelen":"Potatoes","krieltjes":"Baby potatoes","winterpeen":"Carrots"
 ING.update({"tomaten": "Tomatoes", "cherrytomaten": "Cherry tomatoes", "komkommer": "Cucumber", "rucola": "Rocket", "verse spinazie": "Fresh spinach", "rode ui": "Red onions", "sjalotten": "Shallots", "aubergine": "Aubergine", "pompoen": "Pumpkin / squash", "zoete aardappel": "Sweet potatoes", "bleekselderij": "Celery", "venkel": "Fennel", "spruitjes": "Brussels sprouts", "rode bieten": "Beetroot (cooked)", "peultjes": "Mangetout / sugar snaps", "tauge": "Bean sprouts", "paksoi": "Pak choi", "spitskool": "Pointed cabbage", "avocado": "Avocado", "lente-ui": "Spring onions", "gember": "Fresh ginger", "rode peper": "Red chillies", "citroen": "Lemons", "limoen": "Limes", "verse kruiden": "Fresh herbs (parsley/coriander)", "appels": "Apples", "diepvries groente": "Frozen peas & carrots", "fusilli": "Fusilli", "tagliatelle": "Tagliatelle", "volkoren pasta": "Wholewheat pasta", "zilvervliesrijst": "Brown rice", "basmatirijst": "Basmati rice", "bulgur": "Bulgur", "quinoa": "Quinoa", "havermout": "Rolled oats", "rijstnoedels": "Rice noodles", "gnocchi": "Gnocchi", "tortellini": "Tortellini (filled pasta)", "bladerdeeg": "Puff pastry", "paneermeel": "Breadcrumbs", "maizena": "Cornflour", "suiker": "Sugar", "pita": "Pitta breads", "naan": "Naan bread", "hamburgerbroodjes": "Burger buns", "tortillachips": "Tortilla chips", "taco schelpen": "Taco shells", "kookroom": "Cooking cream", "slagroom": "Whipping cream", "griekse yoghurt": "Greek yoghurt", "kwark": "Quark", "roomkaas": "Cream cheese", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Gouda cheese", "yoghurt": "Yoghurt", "kippendijen": "Chicken thigh fillet", "kipshoarma": "Chicken shawarma strips", "kipgehakt": "Minced chicken", "speklappen": "Pork belly slices", "varkenshaas": "Pork tenderloin", "karbonade": "Pork chops", "braadworst": "Fresh sausage", "hamplakjes": "Sliced ham", "chorizo": "Chorizo", "hamburgers": "Beef burgers", "biefstuk": "Beef steak", "kalkoenfilet": "Turkey breast", "kabeljauw": "Cod fillet", "witvis": "White fish fillet", "tonijn blik": "Tuna (tin)", "garnalen": "Prawns (peeled)", "gerookte zalm": "Smoked salmon", "bacon": "Bacon", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Chickpeas", "zwarte bonen": "Black beans", "witte bonen": "White beans", "bonen in tomatensaus": "Baked beans", "vegagehakt": "Vegetarian mince", "groene linzen": "Lentils (green/brown)", "olijfolie": "Olive oil", "zonnebloemolie": "Sunflower / cooking oil", "sojasaus": "Soy sauce", "sambal": "Sambal (chilli paste)", "mosterd": "Mustard", "mayonaise": "Mayonnaise", "ketchup": "Tomato ketchup", "honing": "Honey", "passata": "Passata", "pastasaus": "Pasta sauce (jar)", "currypasta": "Curry paste (red/green)", "pindakaas": "Peanut butter", "pijnboompitten": "Pine nuts", "cashewnoten": "Cashew nuts", "walnoten": "Walnuts", "kippenbouillon": "Chicken stock cubes", "runderbouillon": "Beef stock cubes", "paprikapoeder": "Paprika powder", "komijn": "Ground cumin", "italiaanse kruiden": "Italian herbs", "kaneel": "Cinnamon", "tacokruiden": "Taco / fajita spice mix", "olijven": "Olives", "augurken": "Gherkins", "azijn": "Vinegar", "tomatensoep": "Tomato soup (ready-made)", "sesamzaad": "Sesame seeds"})
 # breakfast and lunch products (day planner)
 ING.update({"volkorenbrood": "Wholemeal bread", "muesli": "Muesli (wholegrain)", "banaan": "Bananas", "blauwe bessen": "Blueberries", "mandarijn": "Mandarins", "peer": "Pears", "cottage cheese": "Cottage cheese", "knackebrod": "Crispbread (wholemeal)", "hummus": "Hummus"})
+# 100+ recipes round
+ING.update({"sinaasappel": "Oranges", "kiwi": "Kiwis", "druiven": "Grapes", "aardbeien": "Strawberries", "frambozen": "Raspberries", "dadels": "Dates (dried)", "rozijnen": "Raisins", "amandelen": "Almonds", "chiazaad": "Chia seeds", "sojadrink": "Soya drink (unsweetened)", "sojayoghurt": "Soya yoghurt", "edamame": "Edamame (soya beans)", "roggebrood": "Rye bread", "rijstwafels": "Rice cakes", "witte bollen": "Soft white rolls", "haring": "Salted herring", "mosselen": "Mussels", "geitenkaas": "Soft goat's cheese", "radijs": "Radishes", "pompoenpitten": "Pumpkin seeds", "kappertjes": "Capers"})
