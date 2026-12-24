@@ -65,6 +65,9 @@ for lang in LANGS:
     date=date_txt(lang,d['date'])
     prices=u['prices_of'].replace('{date}',date)
     fill={k:html.escape(v,quote=True) for k,v in u.items()}
+    for k in u:
+        if k.startswith('hs_'): fill[k]=u[k] # these have <b> around button names
+    fill['hs_i1']=u['hs_i1'].replace('</b>','</b> <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9.5H5.5v11h13v-11H16"/><path class="rp" d="M12 14.5V3.2M8.4 6.6L12 3l3.6 3.6"/></svg>',1) # the share icon, next to its name
     fill['hero_p']=html.escape(u['hero_p']).replace('{shops}',shops)
     fill['prices_of']=html.escape(prices)
     fill['all_lead']=html.escape(u['all_lead']).replace('{prices}',prices[0].lower()+prices[1:] if lang in('nl','en','fr') else prices)
@@ -92,6 +95,12 @@ for lang in LANGS:
     out=out_nl if lang=='nl' else os.path.join(root,lang,'index.html')
     os.makedirs(os.path.dirname(out),exist_ok=True)
     open(out,'w').write(page)
+    # the shortcut on a phone or computer (see "shortcut on the home screen" in template.html); starts in the language it was made in
+    icon=lambda n,p='any':{"src":f"/icon-{n}{'-round' if p=='maskable' else ''}.png","sizes":f"{n}x{n}","type":"image/png","purpose":p}
+    json.dump({"id":"/","name":"thefoodie.nl","short_name":"thefoodie","description":u['meta_desc'],"lang":lang,"start_url":"./","scope":"/",
+      "display":"standalone","background_color":"#F7F3EA","theme_color":"#2F5D3A","icons":[icon(192),icon(512),icon(512,'maskable')],
+      "shortcuts":[{"name":u['sm_week'],"url":"./#week"},{"name":u['sm_go'],"url":"./#winkel"}]},
+      open(os.path.join(os.path.dirname(out),'app.webmanifest'),'w'),ensure_ascii=False,indent=1)
     print('built',out,date,shops)
 if i18n_tr.MISSING: print('Turkish missing, English shown (add to i18n_tr.py):',', '.join(i18n_tr.MISSING))
 # The weekly run that first pulls Turkish still has the old update.sh in memory, which does not add site/tr.

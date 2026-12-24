@@ -740,6 +740,10 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 @media(max-width:820px){.ck{left:12px;right:12px;width:auto;max-width:440px;margin:0 auto;bottom:calc(12px + env(safe-area-inset-bottom))}body.v-home .ck,body.v-day .ck,body.v-diets .ck{bottom:calc(74px + env(safe-area-inset-bottom))}}
 @media(max-width:600px){.ck{padding:10px 12px;gap:10px}.ck-c{width:40px;height:40px}.ck h2{font-size:18px}.ck-a{gap:0 12px;margin-top:6px}.ck-a .pri{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){.ck,.ck.eat{transition:none}}
+/* shortcut on the home screen: card under the week, link in the footer */
+.hs{padding-top:0}.hs .yours{flex-wrap:nowrap;justify-content:flex-start;padding:24px 28px}.hs img{flex:none;align-self:flex-start;border-radius:16px;box-shadow:0 4px 12px rgba(60,40,10,.2)}.hs-t{flex:1;min-width:0}.hs h2{font-size:24px;margin:0 0 6px;outline:0}.hs p{margin:0;max-width:38em}.hs ol{margin:14px 0 0;padding-left:1.4em}.hs li{padding:5px 0}.hs li .ic{vertical-align:-4px}.hs p[data-hs]{margin-top:12px}.hs-b{display:flex;gap:10px;flex:none}.hs .btn[hidden]{display:none}
+.hs-f{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}.hs-f:not([hidden])::after{content:" · ";white-space:pre;display:inline-block;text-decoration:none}
+@media(max-width:820px){.hs .yours{flex-wrap:wrap;gap:14px 16px;padding:20px}.hs img{width:56px;height:56px;border-radius:13px}.hs-t{flex:1 1 200px}.hs-b{width:100%}.hs-b .btn{flex:1;padding:0 12px}}
 /* own icons: thin ink lines with one red-pen mark (.rp) */
 .ic{flex:none}.ic .rp{stroke:var(--red);stroke-width:1.7}
 .bl-pill .ic .rp,.round.yes .ic .rp,.btn:not(.o) .ic .rp{stroke:#f09a85}
@@ -786,6 +790,14 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <details class="wbask" id="wbask"><summary>{{w_list_h}}</summary><div id="wlist"></div></details>
 <p class="meta" id="wmsg" aria-live="polite"></p>
 </div></section>
+
+<section class="band hs" id="hs" aria-labelledby="hs-h" hidden><div class="wrap"><div class="yours">
+<img src="{{root}}apple-touch-icon.png" alt="" width="72" height="72" loading="lazy">
+<div class="hs-t"><h2 id="hs-h" tabindex="-1"></h2><p>{{hs_p}}</p>
+<ol data-hs="ios" hidden><li>{{hs_i1}}</li><li>{{hs_i2}}</li><li>{{hs_i3}}</li><li>{{hs_i4}}</li></ol>
+<ol data-hs="and" hidden><li>{{hs_a1}}</li><li>{{hs_a2}}</li></ol>
+<p data-hs="pc" hidden>{{hs_pc}}</p><p data-hs="lost" hidden>{{hs_lost}}</p></div>
+<div class="hs-b"><button type="button" class="btn" id="hs-go"></button><button type="button" class="btn o" id="hs-no">{{hs_no}}</button></div></div></div></section>
 
 <section class="band drop" id="goedkoper"><div class="wrap">
 <p class="eyebrow">{{drop_eyebrow}}</p><h2>{{drop_h}}</h2><p class="lead" id="droplead" style="margin:0"></p>
@@ -997,7 +1009,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <p><b>thefoodie.nl</b>. {{footer1}}</p>
 <p>{{prices_of}}. {{footer2}}</p>
 <p class="fb" id="ffb"></p>
-<p><a href="#mijn" style="color:inherit">{{my_h}}</a> · <a href="#privacy" style="color:inherit">{{privacy}}</a></p>
+<p><button type="button" class="hs-f" id="hs-f" hidden></button><a href="#mijn" style="color:inherit">{{my_h}}</a> · <a href="#privacy" style="color:inherit">{{privacy}}</a></p>
 </div></footer>
 
 <script id="data" type="application/json">__DATA__</script>
@@ -2478,6 +2490,29 @@ document.getElementById('lgoo-b').addEventListener('click',async()=>{
   const {error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
   if(error)m.textContent=T.login_err;
 });
+/* shortcut on the home screen. Android and Chrome/Edge on a computer: the browser's own install window (beforeinstallprompt), and the
+   shortcut shares this browser's storage. An iPhone gives a web app its own empty storage, so the week would be gone. There we want a
+   plain bookmark that opens the browser: no manifest, and the steps say to switch "Open as Web App" off. */
+{const $=i=>document.getElementById(i),hs=$('hs'),go=$('hs-go'),ua=navigator.userAgent;
+  const ios=/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1),and=/Android/.test(ua),kind=ios?'ios':and?'and':'pc';
+  const app=navigator.standalone===true||matchMedia('(display-mode:standalone)').matches;
+  let ask=null,seen=null,had=null;try{seen=localStorage.getItem('foodie-hs');had=localStorage.getItem('foodie')}catch(e){}
+  const done=()=>{hs.hidden=true;seen='1';try{localStorage.setItem('foodie-hs','1')}catch(e){}};
+  const steps=k=>{for(const e of hs.querySelectorAll('[data-hs]'))e.hidden=e.dataset.hs!==k;go.hidden=true;$('hs-no').textContent=T.sm_fin};
+  /* the iPhone saves the address as it is now, so make it the front page */
+  const how=()=>{if(ios)history.replaceState(null,'',location.pathname);steps(kind)};
+  const start=async()=>{if(!ask)return how();const a=ask;ask=null;a.prompt();const c=await a.userChoice;if(c.outcome==='accepted')done()};
+  $('hs-h').textContent=$('hs-f').textContent=kind==='pc'?T.hs_h_pc:T.hs_h;go.textContent=ios?T.hs_how:T.hs_go;
+  if(app){if(ios&&!had){steps('lost');hs.hidden=false}}
+  else{
+    $('hs-f').hidden=false;if(!seen&&kind!=='pc')hs.hidden=false;
+    addEventListener('beforeinstallprompt',e=>{e.preventDefault();ask=e;if(!seen)hs.hidden=false});
+    addEventListener('appinstalled',()=>{done();$('hs-f').hidden=true});
+    if(!ios){const l=document.createElement('link');l.rel='manifest';l.href='app.webmanifest';document.head.append(l)}
+  }
+  go.addEventListener('click',start);$('hs-no').addEventListener('click',done);
+  $('hs-f').addEventListener('click',()=>{if(ask)return start();if(!document.body.classList.contains('v-home')){history.pushState(null,'',location.pathname);route()}
+    hs.hidden=false;how();hs.scrollIntoView({block:'center'});$('hs-h').focus({preventScroll:true})})}
 /* cookie note: information only, nothing waits for it; remembers on the device that it was read */
 {const ck=document.getElementById('ck');let seen=null;try{seen=localStorage.getItem('foodie-ck')}catch(e){}
   if(!seen)ck.hidden=false;
