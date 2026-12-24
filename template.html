@@ -159,11 +159,9 @@ textarea.inp{min-height:120px;resize:vertical}
 .nat{display:block;font-size:13px;color:var(--soft);white-space:nowrap}
 .ghost{background:var(--oat);color:var(--ink)}
 .danger{background:transparent;color:#b3261e;border:1px solid #b3261e}
-.phead{background:var(--card);border-radius:22px;padding:20px 22px;display:flex;flex-wrap:wrap;gap:16px 20px;align-items:center;margin:10px 0 6px}
+.phead{margin:12px 0 6px}.phead .row{gap:6px}.phead .inp{max-width:14em}.phead .meta{margin:8px 0 0}
 .pav{width:64px;height:64px;border-radius:50%;background:var(--leaf);color:var(--on-leaf);display:grid;place-items:center;font:700 28px Fraunces,Georgia,serif;flex:none}
-.pwho{flex:1 1 220px;min-width:0}.pwho b{font-size:22px;display:block;overflow-wrap:anywhere}
-.plev{flex:1 1 240px}.plev .pts{font:700 30px Fraunces,Georgia,serif}.pbar{height:10px;border-radius:99px;background:var(--oat);overflow:hidden;margin:6px 0}.pbar i{display:block;height:100%;background:var(--leaf)}
-.pstats{display:flex;flex-wrap:wrap;gap:8px;width:100%}
+.pbar{height:10px;border-radius:99px;background:var(--oat);overflow:hidden;margin:6px 0}.pbar i{display:block;height:100%;background:var(--leaf)}
 .psec{margin:26px 0 10px}
 .badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:10px}
 .badge{background:var(--card);border-radius:16px;padding:12px;text-align:center;border:2px solid var(--leaf)}.badge .e{font-size:32px;display:block}.badge b{display:block;margin:4px 0 2px}.badge small{color:var(--soft);font-size:14px;display:block}
@@ -373,11 +371,11 @@ h3{font-family:Hand,"Segoe Print",cursive;font-weight:700;letter-spacing:0}
 header{border-bottom:1.5px dashed var(--line)}
 .eyebrow{color:var(--leaf);letter-spacing:.06em}
 /* all numbers in the clean sans */
-.big,.bp b,.tots b,.pr b,.stat b,.numrow b,.xrow b,.tipcard .r b,.dcard .dpr b,.plev .pts,.steps b,.pav,.recipe li::before{font-family:Atkinson,system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.big,.bp b,.tots b,.pr b,.stat b,.numrow b,.xrow b,.tipcard .r b,.dcard .dpr b,.steps b,.pav,.recipe li::before{font-family:Atkinson,system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
 /* red-pen margin notes */
 .note-r,.redn{font:400 23px/1.05 Hand,cursive;color:var(--red);transform:rotate(-2deg);display:inline-block;white-space:nowrap}
 /* index cards with a dog-eared corner */
-.card,.dcard,.wcard,.tipcard,.box:not(.dark),.phead,.badge,.pfav,.wtip,.wbask,.tots,.numrow li{border-radius:4px}
+.card,.dcard,.wcard,.tipcard,.box:not(.dark),.badge,.pfav,.wtip,.wbask,.tots,.numrow li{border-radius:4px}
 .card,.dcard,.wcard{background:var(--card) var(--grain);border:1px solid light-dark(#EAE2CF,#2d382f);box-shadow:var(--shadow);clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%)}
 .card::after,.dcard::after,.wcard::after{content:"";position:absolute;right:0;bottom:0;width:26px;height:26px;background:linear-gradient(135deg,light-dark(#E7DCC3,#2d382f) 0 50%,transparent 50%);box-shadow:-2px -2px 4px rgba(60,45,20,.12);border-radius:0 0 0 3px;pointer-events:none}
 .card,.wcard{position:relative}
@@ -742,7 +740,32 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 #dlg{z-index:4;margin:0;width:min(400px,calc(100vw - 24px));max-width:none;padding:20px;border:1px solid var(--line);border-radius:6px;background:var(--card);box-shadow:0 14px 34px rgba(0,0,0,.24);scroll-margin:12px}
 #dlg h2{margin-bottom:14px}#dlg p{margin:0 0 10px}#dlg .stack2{margin-top:0}#dlg p:empty,#dlg p:last-child{margin:0}#lmsg:not(:empty){font-weight:700;padding-top:6px}#dlg.only-in .dlg-p,#dlg.only-in .mcard{display:none}
 /* the profile card on top of the account menu */
-#dlg .xbtn{position:absolute;top:14px;right:14px;float:none}.mcard{padding-bottom:16px;margin-bottom:16px;border-bottom:1.5px dashed var(--line)}.mc-t{display:flex;align-items:center;gap:14px;padding-right:44px;min-height:56px}.mc-t .pav{width:56px;height:56px;font-size:24px}.mc-t b{display:block;font-size:20px;line-height:1.25;overflow-wrap:anywhere}.mc-t span{display:block;color:var(--soft);font-size:16px}.mc-p{display:flex;justify-content:space-between;gap:12px;font-size:16px;margin-top:12px}.mc-p b{flex:none}.mcard .pbar{background:var(--line)}.mcard .btn{display:flex;min-height:46px;margin-top:12px;font-size:17px}.mcard .btn.o{background:transparent!important;color:var(--leaf)!important;border-color:var(--leaf)!important}
+#dlg .xbtn{z-index:1;position:absolute;top:14px;right:14px;float:none}.mcard{padding-bottom:16px;margin-bottom:16px;border-bottom:1.5px dashed var(--line)}.mcard .btn{display:flex;min-height:46px;margin-top:12px;font-size:17px}.mcard .btn.o{background:transparent!important;color:var(--leaf)!important;border-color:var(--leaf)!important}
+/* character card */
+.ch{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.ch-top{background:var(--kale);color:#fff;padding:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 16px;align-items:center}
+.ch-face{position:relative;width:84px;height:84px;border-radius:50%;padding:6px;background:conic-gradient(var(--gold) var(--xp),rgba(255,255,255,.2) 0)}
+.ch{--gold:#E3A93C}.ch-face .pav{width:100%;height:100%;font-size:32px;background:#F7F3EA;color:#1F3B2B;border:3px solid var(--kale)}
+.ch-face img{position:absolute;inset:6px;width:calc(100% - 12px);height:calc(100% - 12px);border-radius:50%;object-fit:cover;border:3px solid var(--kale)}
+.ch-lv{position:absolute;right:-4px;bottom:-4px;width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:var(--gold);color:#1F2A24;border:3px solid var(--kale);font-size:16px}
+.ch-id>*{display:block}.ch-n{font:600 25px/1.15 Fraunces,Georgia,serif;overflow-wrap:anywhere}.ch-cl{font:700 25px/1.15 Hand,cursive;color:var(--gold)}.ch-t{font-size:16px;color:#dfe8e2;margin-top:2px}
+.ch-xp{grid-column:1/-1}.ch-xp p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 12px;margin:0 0 6px;font-size:16px}.ch-xp span{color:#dfe8e2}
+.ch-xp>div{height:10px;border-radius:99px;background:rgba(255,255,255,.2);overflow:hidden}.ch-xp i{display:block;height:100%;border-radius:99px;background:var(--gold);animation:chxp .7s ease-out}@keyframes chxp{from{width:0}}
+.ch-b{padding:16px 18px 18px}.ch h3{font:600 18px/1.2 Fraunces,Georgia,serif;margin:18px 0 8px}.ch ul{list-style:none;margin:0;padding:0}
+.ch-v{margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:4px;overflow:hidden}.ch-v div{background:var(--card);padding:8px 10px}.ch-v dt{font-size:15px;color:var(--soft)}.ch-v dd{margin:0;font-weight:700;font-size:18px}
+.ch-s{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px}.ch-s p{margin:0 0 5px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px;font-size:16px}.ch-s span{color:var(--soft);font-size:15px}
+.ch-s div{display:flex;gap:4px}.ch-s i{flex:1;height:9px;border-radius:2px;background:var(--line);transform:skewX(-18deg)}.ch-s i.on{background:var(--leaf)}
+.ch-p{display:grid;gap:8px}.ch-p li{display:flex;align-items:center;gap:12px}.ch-p li>span:last-child{flex:1}.ch-p .pav{width:42px;height:42px;font-size:18px}.ch-p b{display:block;font-size:17px;line-height:1.25;overflow-wrap:anywhere}.ch-p small{display:block;font-size:15px;color:var(--soft)}
+.ch-slot{display:flex;flex:1;align-items:center;min-height:44px;padding:6px 12px;border:1.5px dashed var(--soft);border-radius:4px;color:var(--ink);font-weight:700;font-size:16px;text-decoration:none}
+.ch-q{display:block;margin-top:18px;padding:10px 14px;border-left:4px solid var(--red);background:var(--bg);color:var(--ink);text-decoration:none;border-radius:0 4px 4px 0}.ch-q>*{display:block}.ch-q small{font-size:15px;color:var(--red);font-weight:700}.ch-q b{font-size:18px}.ch-q span{font-size:16px;color:var(--soft)}
+.ch a:hover b,.ch-slot:hover{text-decoration:underline}
+.mcard .ch{margin:-20px -20px 0;border:0;border-radius:5px 5px 0 0}.mcard .ch-id{padding-right:44px}.mcard .ch-b{padding:16px 20px 4px}
+@media(max-width:799px){#pchar .ch-s{grid-template-columns:minmax(0,1fr);gap:8px}#pchar .ch-s li{display:grid;grid-template-columns:minmax(0,1fr) 34%;align-items:center;gap:12px}#pchar .ch-s p{margin:0}}
+.mcard .ch-s{grid-template-columns:minmax(0,1fr);gap:8px}.mcard .ch-s li{display:grid;grid-template-columns:minmax(0,1fr) 34%;align-items:center;gap:12px}#dlg .ch-s p{margin:0}#dlg .ch-xp p{margin:0 0 6px}
+#pchar{margin-top:18px}body:has(#dlg[open]) .bl{visibility:hidden}
+@media(min-width:800px){#pchar .ch{display:grid;grid-template-columns:300px minmax(0,1fr)}#pchar .ch-top{align-content:center;grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;padding:26px 24px}#pchar .ch-face{width:128px;height:128px}#pchar .ch-face .pav{font-size:50px}#pchar .ch-lv{width:40px;height:40px;font-size:20px}#pchar .ch-n{font-size:30px}#pchar .ch-xp{width:100%;grid-column:auto}#pchar .ch-xp p{justify-content:center}#pchar .ch-b{padding:22px 26px 24px}#pchar .ch-p{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px}}
+@media(min-width:1000px){#pchar .ch-v{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}}
+@media(prefers-reduced-motion:reduce){.ch-xp i{animation:none}}
 .dlg-del{min-height:44px;background:none;border:0;color:var(--red);text-decoration:underline;font-size:16px;cursor:pointer}#dlg[open]~.ck{visibility:hidden}.mdd{display:inline-flex;align-items:center;justify-content:center}.mdd::after{content:"";width:8px;height:8px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.mdd[aria-expanded=true]::after{margin-top:4px;transform:rotate(225deg)}
 /* sign in with Google (shows only when it is switched on in Supabase) and the cookie note */
 .gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:48px;border:1px solid #747775;border-radius:10px;background:#fff;color:#1f1f1f;font:700 17px Atkinson,system-ui,sans-serif;cursor:pointer}.gbtn:hover{background:#f3f4f3}
@@ -926,6 +949,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <main id="mine" class="band"><div class="wrap">
 <a class="back" href="#gerechten">{{back}}</a>
 <h1>{{my_h}}</h1>
+<section id="pchar" aria-label="{{ch_h}}"></section>
 <div class="phead" id="phead"></div>
 <section class="box mebox pw" id="pweek" aria-label="{{pw_h}}"></section>
 <section class="pmean" id="pmean" aria-label="{{pm_h}}"></section>
@@ -1481,22 +1505,32 @@ function score(){
 }
 const LEV=[0,100,300,700,1500];
 const myName=()=>st.name||(SBu&&SBu.email?SBu.email.split('@')[0]:'')||T.prof_guest;
-/* the small profile card in the menu under the person icon; the link to the full page is always there */
-function acctCard(){
-  const s=score(),li=LEV.filter(v=>s.pts>=v).length-1,lo=LEV[li],hi=LEV[li+1],who=myName(),made=st.me.made||meSet();
-  document.getElementById('dlg-card').innerHTML=`<div class="mc-t"><div class="pav" aria-hidden="true">${esc((who[0]||'?').toUpperCase())}</div><div><b>${esc(who)}</b>${made?`<span>${className()}</span>`:''}</div></div>
-<div class="mc-p"><span>${tr('prof_level',{n:li+1,name:T.prof_levels.split('|')[li]||''})}</span><b>${s.pts} ${T.prof_pts}</b></div><div class="pbar"><i style="width:${hi?Math.round((s.pts-lo)/(hi-lo)*100):100}%"></i></div>
-<a class="btn o" href="#mijn">${T.prof_go}</a>`;
+/* the character card, like in a role-playing game: level, own values, skills, the family as the party, one next task.
+   Shown in the menu under the person icon and on top of the profile page. Skill bars count what was really done on the site. */
+const SKILL=[['cook',[1,5,10,25,50]],['plan',[1,2,4,8,16]],['find',[1,5,10,20,40]],['shop',[1,50,150,300,600]]];
+const QUEST=[['week1','#week'],['fav1','#gerechten'],['cook1','#gerechten'],['shop1','#week'],['explore','#gerechten'],['veg','#week'],['bio','#week'],['cook10','#gerechten'],['week4','#week'],['rec1','#mijn-recepten'],['vega','#week'],['fav10','#gerechten'],['find50','#week'],['share1','#mijn-recepten']];
+const face=(n,c='')=>`<span class="pav${c}" aria-hidden="true">${esc(([...n][0]||'?').toUpperCase())}</span>`;
+/* the picture of the Google account, shown straight from Google; the first letter stays underneath in case it doesn't load */
+const gPic=()=>{const m=SBu&&SBu.user_metadata||{},u=String(m.avatar_url||m.picture||'');return /^https:\/\/[a-z0-9-]+\.googleusercontent\.com\//.test(u)?u.replace(/=s\d+(-c)?$/,'=s256-c'):''};
+function charCard(){
+  const s=score(),S=st.stats,li=LEV.filter(v=>s.pts>=v).length-1,lo=LEV[li],hi=LEV[li+1],names=T.prof_levels.split('|'),pc=hi?Math.round((s.pts-lo)/(hi-lo)*100):100,who=myName(),b=st.me.b;
+  const n={cook:s.cookN,plan:s.weekN,find:Object.keys(S.cook).length,shop:S.found||0};
+  const val=b?[[T.bd_age,b.age],b.cm?[T.ch_cm,b.cm+' cm']:0,b.kg?[T.ch_kg,nTxt(b.kg)+' kg']:0,[T.wz_r_day,`≈ ${need()} kcal`]].filter(Boolean):[];
+  /* no veg or veggie tasks for who eats only meat or little veg */
+  const plain=few()||dyHas('meat'),todo=QUEST.find(([k])=>!(plain&&(k==='veg'||k==='vega'))&&!s.B.find(q=>q[0]===k)[2]);
+  const party=st.me.fam.map(p=>{const w=leaves(p.di?[p.di]:[],p.no),nm=famName(p);return `<li>${face(nm)}<span><b>${esc(nm)}</b><small>${tr('fa_port',{n:nTxt(portOf(avgNeed(p.sex,p.age)))})}${w?' · '+w:''}</small></span></li>`}).join('');
+  return `<div class="ch"><div class="ch-top"><div class="ch-face" style="--xp:${pc}%">${face(who)}${gPic()?`<img src="${esc(gPic())}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`:''}<b class="ch-lv" aria-hidden="true">${li+1}</b></div><div class="ch-id"><b class="ch-n">${esc(who)}</b>${st.me.made||meSet()?`<span class="ch-cl">${className()}</span>`:`<a class="ch-cl" href="#start">${T.wz_btn}</a>`}<span class="ch-t">${tr('prof_level',{n:li+1,name:names[li]||''})}</span></div>
+<div class="ch-xp"><p><b>${s.pts} ${T.prof_pts}</b><span>${hi?tr('prof_next',{n:hi-s.pts,name:names[li+1]||''}):T.prof_top}</span></p><div aria-hidden="true"><i style="width:${pc}%"></i></div></div></div>
+<div class="ch-b">${val.length?`<dl class="ch-v">${val.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:`<a class="ch-slot" href="#start-4">${T.ch_fill}</a>`}
+<h3>${T.ch_sk}</h3><ul class="ch-s">${SKILL.map(([k,g])=>{const l=g.filter(v=>n[k]>=v).length;return `<li><p><b>${T['ch_'+k]}</b><span>${tr('ch_'+k+'_n',{n:n[k]})}</span></p><div aria-hidden="true">${g.map((_,i)=>`<i${i<l?' class="on"':''}></i>`).join('')}</div></li>`}).join('')}</ul>
+<h3>${T.ch_party}</h3><ul class="ch-p">${party}${st.me.fam.length<5?`<li><a class="ch-slot" href="#start-2">${T.ch_add}</a></li>`:''}</ul>
+${todo?`<a class="ch-q" href="${todo[1]}"><small>${T.ch_quest}</small><b>${T['badge_'+todo[0]]}</b><span>${T['badge_'+todo[0]+'_how']}</span></a>`:''}</div></div>`;
 }
+function acctCard(){document.getElementById('dlg-card').innerHTML=charCard()+`<a class="btn o" href="#mijn">${T.prof_go}</a>`}
 function profile(){
-  const s=score(),li=LEV.filter(v=>s.pts>=v).length-1,lo=LEV[li],hi=LEV[li+1],names=T.prof_levels.split('|');
-  const who=myName();
-  document.getElementById('phead').innerHTML=`<div class="pav" aria-hidden="true">${esc((who[0]||'?').toUpperCase())}</div>
-<div class="pwho"><b>${esc(who)}</b><span class="meta">${st.me.made||meSet()?className()+' · ':''}${SBu?esc(tr('signed_in',{email:SBu.email||''})):T.prof_device}</span>
-<form id="pname" class="row" style="gap:6px;margin-top:6px"><input class="inp" id="pname-i" maxlength="40" value="${esc(st.name)}" placeholder="${esc(T.prof_name_ph)}" aria-label="${esc(T.prof_name_ph)}" style="max-width:14em"><button class="small" type="submit">${T.prof_name_save}</button></form></div>
-<div class="plev"><span class="meta">${tr('prof_level',{n:li+1,name:names[li]||''})}</span><div class="pts">${s.pts} ${T.prof_pts}</div><div class="pbar"><i style="width:${hi?Math.round((s.pts-lo)/(hi-lo)*100):100}%"></i></div><span class="meta">${hi?tr('prof_next',{n:hi-s.pts,name:names[li+1]||''}):T.prof_top}</span></div>
-<div class="pstats"><span class="pill">${tr('prof_cooked',{n:s.cookN})}</span><span class="pill">${tr('prof_weeks',{n:s.weekN})}</span><span class="pill">${tr('prof_favn',{n:s.favN})}</span><span class="pill">${tr('prof_recn',{n:st.stats.rc||0})}</span></div>
-<p class="meta" style="margin:0;width:100%">${T.prof_how}</p>`;
+  const s=score();
+  document.getElementById('phead').innerHTML=`<form id="pname" class="row"><input class="inp" id="pname-i" maxlength="40" value="${esc(st.name)}" placeholder="${esc(T.prof_name_ph)}" aria-label="${esc(T.prof_name_ph)}"><button class="small" type="submit">${T.prof_name_save}</button></form>
+<p class="meta">${SBu?esc(tr('signed_in',{email:SBu.email||''})):T.prof_device}</p><p class="meta">${T.prof_how}</p>`;
   document.getElementById('pname').addEventListener('submit',e=>{e.preventDefault();st.name=document.getElementById('pname-i').value.trim().slice(0,40);save();profile()});
   syncUI();famUI();bodyUI();meUI();sumUI();
   document.getElementById('mrec-n').textContent=st.stats.rc||'';
@@ -1660,7 +1694,7 @@ function meanings(){
   const row=(h,f)=>`<tr><th scope="row">${h}</th><td>${f(mine)}</td><td>${f(all)}</td></tr>`,cmp=some&&mine.length<=all.length*.9?`<div class="pm-c"><table><caption><b>${T.pm_cmp}</b><span class="meta">${T.pm_cmp_p}</span></caption><thead><tr><td></td><th scope="col">${tr('pm_you',{n:mine.length})}</th><th scope="col">${tr('pm_every',{n:all.length})}</th></tr></thead><tbody>${row(T.rp_kcal,a=>`≈ ${kc(a)} kcal`)}${row(T.dy_veg,a=>R(avg(a,vegG))+' g')}${row(T.rp_prot,a=>nut(a,'p')+' g')}${row(T.rp_carb,a=>nut(a,'c')+' g')}${row(T.rp_fib,a=>nut(a,'b')+' g')}${row(T.pm_price,a=>`≈ ${eur(cost(a))}`)}</tbody></table></div>`:'';
   document.getElementById('pmean').innerHTML=`<h2>${T.pm_h}</h2><p class="lead">${T.pm_p}</p><div class="pm-g">${o.join('')}</div>${cmp}<p class="meta pm-s">${T.pm_src}</p>`;
 }
-function sumUI(){dyInit();weekSum();meanings()}
+function sumUI(){dyInit();document.getElementById('pchar').innerHTML=charCard();weekSum();meanings()}
 document.getElementById('pmean').addEventListener('click',e=>{const b=e.target.closest('[data-to]');if(!b)return;const h=document.querySelector(`#${b.dataset.to} h2`);h.tabIndex=-1;h.focus({preventScroll:true});h.closest('.box').scrollIntoView({behavior:calm.matches?'auto':'smooth'})});
 document.getElementById('pweek').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.day){dyI=+b.dataset.day;dyRange='day';location.hash='mijn-dag'}
