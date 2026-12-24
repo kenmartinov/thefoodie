@@ -2,7 +2,7 @@
 Usage: python3 build_site.py data.json template.html site/index.html
 Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/ index.html next to it."""
 import sys,json,os,copy,html,hashlib
-from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,STEP_ALLERGENS,FRUIT,EAT_SOON,FREEZE
+from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,WITHMEAT,STEP_ALLERGENS,FRUIT,EAT_SOON,FREEZE
 from day_data import MEALS
 from i18n_ui import UI,LANGS,LABEL,date_txt
 import i18n_de,i18n_en,i18n_fr
@@ -36,7 +36,7 @@ thermomix.check(base['dinners'])
 assert not set(EAT_SOON)&set(FREEZE) and set(EAT_SOON)|set(FREEZE)<=set(base['ing']),'EAT_SOON and FREEZE: unknown or double ingredient'
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
-    d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE}
+    d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['withmeat']=WITHMEAT;d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE}
     d['meals']=[dict(m,name=m['name'][lang],how=m['how'][lang],img=dict(m['img'],file=('' if lang=='nl' else '../')+m['img']['file']) if m['img'] and os.path.exists(os.path.join('site',m['img']['file'])) else None) for m in MEALS]
     d['sides']={k:{'parts':v['parts'],'min':v['min'],'name':v[lang][0],'step':v[lang][1]} for k,v in SIDES.items()}; d['fit']=FIT; d['fit0']=DEFAULT
     d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))

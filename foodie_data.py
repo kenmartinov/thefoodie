@@ -947,6 +947,8 @@ FRUIT=["appels","banaan","blauwe bessen","mandarijn","peer"]
 NOTVEGA=["parmigiano","pesto","kippenbouillon","runderbouillon","tortellini"]
 FISH=["garnalen","gerookte zalm","kabeljauw","kibbeling","tonijn blik","vissticks","witvis","zalmfilet"]
 MEAT=["bacon","biefstuk","braadworst","chorizo","drumsticks","hamblokjes","hamburgers","hamplakjes","hoh gehakt","kalkoenfilet","karbonade","kipfilet","kipgehakt","kippendijen","kipshoarma","rookworst","rundergehakt","runderlappen","slavink","soepballetjes","spekjes","speklappen","varkenshaas"]
+# "Meat only": besides meat, a dish may hold just egg, fat, herbs and seasoning
+WITHMEAT=["boter","citroen","eieren","knoflook","komijn","mosterd","olijfolie","paprikapoeder","verse kruiden","zonnebloemolie"]
 PLANT=["bonen in tomatensaus","groene linzen","kapucijners","kidneybonen","kikkererwten","rode linzen","spliterwten","tempeh","tofu","vegagehakt","witte bonen","zwarte bonen"]
 
 # Tinned pulses: the shops list the weight with liquid, the recipes use drained weight. About 60% is beans (240 g in a 400 g tin).
