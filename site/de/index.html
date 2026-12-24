@@ -688,7 +688,7 @@ body.v-shop>header,body.v-shop>footer,body.v-shop .bl,body.v-shop .ck{display:no
 .sm-rec{background:var(--mustard-bg);border-radius:4px;padding:14px 16px;margin:14px 0}.sm-rec p{margin:0}.sm-rec p+p{margin-top:4px}
 /* floating slider for every price on the site */
 .bl{display:none;position:fixed;z-index:4;right:max(20px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}
-body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer,body.v-day footer,body.v-diets footer{padding-bottom:96px}
+body.v-home .bl,body.v-day .bl,body.v-diets .bl,body.v-mine:not(:has(#rform:not([hidden]))) .bl{display:block}body.v-home footer,body.v-day footer,body.v-diets footer,body.v-mine footer{padding-bottom:96px}
 .bl [hidden]{display:none}.bl-pill{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;border-radius:999px;border:1px solid light-dark(transparent,#4a6a54);background:var(--kale);color:#fff;font-size:16px;box-shadow:0 8px 24px rgba(0,0,0,.28);white-space:nowrap}.bl-pill b{font-size:18px;font-variant-numeric:tabular-nums}.bl-pill svg{flex:none}
 .bl-panel{width:min(400px,calc(100vw - 24px));max-height:calc(100dvh - 90px);overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:6px solid var(--mustard);border-radius:6px;box-shadow:0 14px 40px rgba(0,0,0,.32);padding:14px 18px 16px}
 .bl-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.bl-top h2{margin:0;font-size:20px}#bl-x{width:44px;height:44px;margin-right:-10px;border:0;background:none;color:var(--ink);font-size:18px}
@@ -1694,13 +1694,13 @@ function weekSum(){
   const kinds=Object.keys(kind).filter(k=>kind[k]).map(k=>tr('pw_'+k,{n:kind[k]})).join(', '),rough=ws.some(dyRough),fact=(t,s,v)=>`<div><dt>${t}<small>${s}</small></dt><dd>${v}</dd></div>`;
   el.innerHTML=`<div class="pw-top"><h2>${T.pw_h}</h2><span class="meta">${tr('pw_days',{n:pl.length})}</span></div><ul class="pw-d">${D7.map((d,i)=>{const l=dyList(d),m=dyBy.get(d.d)||l[0];return `<li><button type="button" data-day="${i}"${i===now?' class="now" aria-current="date"':''}>${m?img({...m,name:''},''):'<i class="no"></i>'}<span><b>${days[i]}</b><em>${m?esc(m.name):T.dy_open}</em></span><small>${l.length?`≈ ${dyR(dySum(l).k)} kcal`:''}</small></button></li>`}).join('')}</ul>
 <div class="pw-2"><div><h3>${T.pw_avg}</h3>${bar(T.rp_kcal,f?tr('pw_kcal',{a:'≈ '+dyR(a('k')),b:goal()}):`≈ ${dyR(a('k'))} kcal`,a('k'),f&&goal())}${order.map(k=>row[k]).join('')}<p class="meta" style="margin-top:12px">${f?tr(full.length===1?'pw_full1':'pw_full',{n:full.length}):T.pw_some}</p></div>
-<div><dl class="pw-f">${fact(T.w_checkout,tr('w_checkout_p',{persons:per(st.pers),plate:eur(B.tot-B.left)}),ap(rough,eur(B.tot)))}${fact(T.pw_pp,T.pw_ppp,ap(rough,eur(ws.reduce((q,m)=>q+dyCost(m),0)/pl.length)))}${fact(T.pw_bio,T.pw_biop,PCT.format(bioShare(B)))}</dl>${kinds?`<p>${tr('pw_din',{list:kinds})}</p>`:''}${tip}</div></div>
+<div><dl class="pw-f">${fact(T.w_checkout,tr('w_checkout_p',{persons:per(st.pers),plate:eur(B.tot-B.left)}),ap(rough,eur(B.tot)))}${fact(T.pw_pp,T.pw_ppp,ap(rough,eur(ws.reduce((q,m)=>q+dyCost(m),0)/pl.length)))}${fact(T.pw_bio,T.pw_biop,PCT.format(bioShare(B)))}</dl><p><button class="small" type="button" data-bl>${T.bl_btn}</button></p>${kinds?`<p>${tr('pw_din',{list:kinds})}</p>`:''}${tip}</div></div>
 <div class="wz-nav"><a class="btn" href="#week">${T.pw_go}</a><a class="btn o" href="#winkel" data-sm="week">${T.sm_go}</a></div>`;
 }
 function meanings(){
   const all=D.dinners,mine=all.filter(x=>ok(x)&&dyDiet(x)),avg=(a,f)=>a.length?a.reduce((q,x)=>q+f(x),0)/a.length:0,R=v=>Math.round(v),N=v=>v.toLocaleString(T.locale,{maximumFractionDigits:2});
   const nut=(a,k)=>R(avg(a.filter(x=>!macOf(x).miss),x=>macOf(x)[k])),kc=a=>dyR(avg(a,kcalOf)),cost=(a,b)=>avg(a,b==null?x=>shown(x).cost:x=>atBio(b,()=>shown(x).cost)),b=st.me.b,q=need(),G=goal(),F=foc(),[lo,hi]=fibR();
-  const card=(h,n,t,to)=>`<article class="pm"><h3>${h}</h3><div class="n">${n}</div>${t.filter(Boolean).map(p=>`<p>${p}</p>`).join('')}${to?`<button type="button" class="small" data-to="${to}" aria-label="${T.me_change}: ${h}">${T.me_change}</button>`:''}</article>`,o=[],some=mine.length>0;
+  const card=(h,n,t,to)=>`<article class="pm"><h3>${h}</h3><div class="n">${n}</div>${t.filter(Boolean).map(p=>`<p>${p}</p>`).join('')}${to?`<button type="button" class="small" ${to==='bl'?'data-bl':`data-to="${to}"`} aria-label="${T.me_change}: ${h}">${T.me_change}</button>`:''}</article>`,o=[],some=mine.length>0;
   o.push(card(T.dy_goal,`≈ ${G} kcal`,[st.goal&&st.goal!==q?T.pm_own+(q?' '+tr('pm_ownq',{q}):''):!q?T.pm_def:kid()?T.pm_kid:tr('pm_rest',{r:R(q/b.act/50)*50,g:q}),some&&tr('pm_din',{k:kc(mine),p:PCT.format(kc(mine)/G)})],'body'));
   if(!F)o.push(card(T.dy_veg,tr('pm_perday',{n:vegDay()}).replace('≈ ',''),[some&&tr('pm_veg',{v:vegDay(),a:R(avg(mine,vegG))}),tr('pm_vegn',{n:mine.filter(x=>vegG(x)>=vegDay()).length})],'me'));
   else if(F==='prot'){const g=protDay(),a=nut(mine,'p');if(some)o.push(card(T.rp_prot,g?tr('pm_perday',{n:g}):tr('pm_avg',{n:a}),kid()?[tr('pm_protk',{a})]:[g?tr('pm_prot',{f:N(protKg()),a,p:PCT.format(a/g)}):tr('pm_prot0',{f:N(protKg()),a}),T.pm_sport],g||kid()?'me':'body'))}
@@ -1713,12 +1713,12 @@ function meanings(){
   if(na.length)o.push(card(na.length>st.no.length?T.pm_not_h:T.pm_no_h,tr('pm_no_n',{n:all.filter(x=>!ok(x)).length}),[tr('pm_no',{b:all.length,list:na.map(n=>`${T['alg_'+n]} ${all.filter(x=>algOf(x).includes(n)).length}`).join(', ')})],'me'));
   if(famOn())o.push(card(T.pm_fam_h,tr('pm_fam_n',{n:nTxt(portN())}),[tr(st.me.fam.some(p=>p.age<13)?'pm_fam':'pm_fama',{persons:per(st.pers)})],'fam'));
   {const w=st.me.fam.map(p=>[famName(p),leaves(p.di?[p.di]:[],p.no)]).filter(q=>q[1]);if(w.length)o.push(card(T.pm_tab_h,tr('pm_of',{a:mine.length,b:all.length}),[...w.map(q=>`<b>${esc(q[0])}</b>: ${q[1]}`),some?T.pm_tab:T.pm_tab0],'fam'))}
-  if(some){const l=cost(mine,0),h=cost(mine,10);o.push(card(T.pm_bio_h,`≈ ${eur(cost(mine))}`,[tr('pm_bio',{lo:eur(l),hi:eur(h)}),h-l>=.01?tr('pm_bio7',{persons:per(st.pers),d:eur((h-l)*7*portN())}):'']))}
+  if(some){const l=cost(mine,0),h=cost(mine,10);o.push(card(T.pm_bio_h,`≈ ${eur(cost(mine))}`,[tr('pm_bio',{lo:eur(l),hi:eur(h)}),h-l>=.01?tr('pm_bio7',{persons:per(st.pers),d:eur((h-l)*7*portN())}):''],'bl'))}
   /* only when the choices leave out enough dinners to make a difference */
   const row=(h,f)=>`<tr><th scope="row">${h}</th><td>${f(mine)}</td><td>${f(all)}</td></tr>`,cmp=some&&mine.length<=all.length*.9?`<div class="pm-c"><table><caption><b>${T.pm_cmp}</b><span class="meta">${T.pm_cmp_p}</span></caption><thead><tr><td></td><th scope="col">${tr('pm_you',{n:mine.length})}</th><th scope="col">${tr('pm_every',{n:all.length})}</th></tr></thead><tbody>${row(T.rp_kcal,a=>`≈ ${kc(a)} kcal`)}${row(T.dy_veg,a=>R(avg(a,vegG))+' g')}${row(T.rp_prot,a=>nut(a,'p')+' g')}${row(T.rp_carb,a=>nut(a,'c')+' g')}${row(T.rp_fib,a=>nut(a,'b')+' g')}${row(T.pm_price,a=>`≈ ${eur(cost(a))}`)}</tbody></table></div>`:'';
   document.getElementById('pmean').innerHTML=`<h2>${T.pm_h}</h2><p class="lead">${T.pm_p}</p><div class="pm-g">${o.join('')}</div>${cmp}<p class="meta pm-s">${T.pm_src}</p>`;
 }
-function sumUI(){dyInit();document.getElementById('pchar').innerHTML=charCard();weekSum();meanings()}
+function sumUI(){dyInit();document.getElementById('pchar').innerHTML=charCard();weekSum();meanings();bioBar()}
 document.getElementById('pmean').addEventListener('click',e=>{const b=e.target.closest('[data-to]');if(!b)return;const h=document.querySelector(`#${b.dataset.to} h2`);h.tabIndex=-1;h.focus({preventScroll:true});h.closest('.box').scrollIntoView({behavior:calm.matches?'auto':'smooth'})});
 document.getElementById('pweek').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   if(b.dataset.day){dyI=+b.dataset.day;dyRange='day';location.hash='mijn-dag'}
@@ -2538,6 +2538,7 @@ function bioBar(){
 /* draw the prices of the page in view again, without the page jumping */
 function bioView(){
   const c=document.body.classList;if(c.contains('v-day'))return dayView();if(c.contains('v-diets')){diets();return bioBar()}
+  if(c.contains('v-mine')){const a=[...document.querySelectorAll('#mine .wrap>*')].find(q=>q.getBoundingClientRect().bottom>innerHeight/2),y=a&&a.getBoundingClientRect().top;sumUI();if(a)scrollBy({top:a.getBoundingClientRect().top-y,behavior:'instant'});return}
   const a=[...document.querySelectorAll('#home>section')].find(q=>q.getBoundingClientRect().bottom>innerHeight/2),y=a&&a.getBoundingClientRect().top;home();if(a)scrollBy({top:a.getBoundingClientRect().top-y,behavior:'instant'});
 }
 function bioOpen(on){blEl('panel').hidden=!on;blEl('pill').hidden=on;blEl('pill').setAttribute('aria-expanded',on);(on?blEl('r'):blEl('pill')).focus({preventScroll:true})}
