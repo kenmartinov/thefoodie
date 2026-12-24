@@ -92,7 +92,7 @@ ING=[
 ("paksoi","Paksoi",14,{"ahr":("AH Paksoi",1.29,200,"1 stuk, gewicht geschat"),"jr":("Jumbo Paksoi 1 Stuk",1.59,200,"1 stuk, gewicht geschat"),"lr":("Paksoi",1.25,200,"1 stuk, gewicht geschat")}),
 ("spitskool","Spitskool",42,{"ahr":("AH Spitskool",1.65,800,"1 stuk, ca. 800 g"),"ahb":("AH Biologisch Spitskool",2.19,800,"1 stuk, ca. 800 g"),"jr":("Jumbo Spitskool 2-3 Personen",1.99,800,"1 stuk, gewicht geschat"),"jb":("Jumbo Biologisch Spitskool",2.19,800,"1 stuk, gewicht geschat"),"lr":("Spitskool",1.69,800,"1 stuk, gewicht geschat")}),
 ("avocado","Avocado",186,{"ahr":("AH Avocado",1.35,170,"1 stuk, gewicht geschat"),"jr":("Jumbo Avocado",1.39,170,"1 stuk, gewicht geschat"),"jb":("Jumbo Biologische Avocado 650 g",3.19,650),"lr":("Avocado's in net",2.79,700),"lb":("Bio avocado",2.29,340,"2 stuks, gewicht geschat")}),
-("lente-ui","Lente-uitjes",32,{"ahr":("AH Bosui",0.85,100,"1 bosje, gewicht geschat"),"jr":("Jumbo Bosui",0.99,100,"1 bosje, gewicht geschat"),"lr":("Lente ui",0.89,100,"1 bosje, gewicht geschat")}),
+("lente-ui","Lente-uitjes",37,{"ahr":("AH Bosui",0.85,100,"1 bosje, gewicht geschat"),"jr":("Jumbo Bosui",0.99,100,"1 bosje, gewicht geschat"),"lr":("Lente ui",0.89,100,"1 bosje, gewicht geschat")}),
 ("gember","Verse gember",81,{"ahb":("AH Biologisch Gember",2.19,150),"jb":("Jumbo Biologische Verse Gember",2.19,150,"gewicht geschat"),"lb":("Bio gember",1.99,200)}),
 ("rode peper","Rode pepers",30,{"ahb":("AH Biologisch Rode peper",0.49,15,"1 stuk, gewicht geschat"),"jr":("Jumbo Rode Peper Mild 2 Stuks",1.09,30,"gewicht geschat"),"lr":("Rode peper",0.99,50,"gewicht geschat")}),
 ("citroen","Citroenen",36,{"ahr":("AH Citroen",0.69,120,"1 stuk, ca. 120 g"),"ahb":("AH Biologisch Citroenen",1.99,300),"jr":("Jumbo Citroenen 500 g",1.65,500),"lr":("Citroenen",1.49,500)}),
@@ -108,7 +108,7 @@ ING=[
 ("bulgur","Bulgur",340,{"ahr":("Duru Bulgur grof",2.89,1000),"ahb":("AH Biologisch Volkoren bulgur",1.59,400),"jr":("Jumbo Bulgur 300 g",1.35,300),"jb":("Lassie Bio Bulgur 275 g",1.85,275)}),
 ("quinoa","Quinoa",354,{"ahr":("AH Quinoa",2.79,400),"ahb":("AH Biologisch Drie kleuren quinoa",2.99,400),"jb":("Jumbo Biologisch Quinoa 275 g",2.06,275),"lr":("Quinoa",2.49,400)}),
 ("havermout","Havermout",366,{"ahr":("AH Volkoren havermout fijne vlokken",0.75,500),"ahb":("AH Biologisch Havermout fijne vlokken",1.19,500),"jr":("Jumbo Havermout Fijne Vlokken Volkoren 500 g",0.75,500),"lr":("Havermout grove vlokken",0.74,500),"lb":("Biologisch havermout",1.08,500)}),
-("rijstnoedels","Rijstnoedels",360,{"ahr":("AH Mihoen",1.49,250),"jr":("Jumbo Mihoen 250 g",1.69,250),"lr":("Rijstnoedels",1.19,200)}),
+("rijstnoedels","Rijstnoedels",352,{"ahr":("AH Mihoen",1.49,250),"jr":("Jumbo Mihoen 250 g",1.69,250),"lr":("Rijstnoedels",1.19,200)}),
 ("gnocchi","Gnocchi",174,{"ahr":("AH Gnocchi",1.49,500),"jr":("Grand'Italia Gnocchi di Patate 500 g",2.39,500),"lr":("Gnocchi",1.69,500)}),
 ("tortellini","Tortellini (gevuld)",270,{"ahr":("AH Verse ravioli 5 formaggio",2.39,250),"jr":("Jumbo Tortellini Kaas 250 g",1.69,250),"lr":("Tortellini",1.65,250)}),
 ("bladerdeeg","Bladerdeeg",390,{"ahr":("AH Bladerdeeg",1.19,450,"10 plakjes"),"jr":("Jumbo Bladerdeeg 10 Plakjes",1.18,450,"10 plakjes"),"lr":("Margarine bladerdeeg",1.17,450,"10 plakjes")}),
@@ -127,7 +127,7 @@ ING=[
 ("roomkaas","Roomkaas",316,{"ahr":("Philadelphia original",2.19,200),"jr":("MonChou Zacht & Luchtig 200 g",2.99,200),"lr":("Roomkaas",0.99,200)}),
 ("mozzarella","Mozzarella",253,{"ahr":("AH Mozzarella",0.99,200),"ahb":("AH Biologisch Italiaanse mozzarella",2.59,317,"bevat vocht"),"jr":("Galbani Mozzarella 125 g",1.75,125),"lr":("Galbani mozzarella",1.65,125),"lb":("Bio mozzarella",1.49,125,"gewicht geschat")}),
 ("feta","Feta",274,{"ahr":("AH Griekse feta",2.35,200),"ahb":("AH Biologisch Griekse feta",2.79,150),"jr":("Jumbo Feta Kaas 43+ Plak 200 g",1.79,200),"jb":("Jumbo Biologisch Feta Plak 150 g",2.59,150),"lr":("Feta kaas",1.59,200),"lb":("Bio feta",3.4,200)}),
-("halloumi","Halloumi",320,{"ahr":("AH Grillkaas voor grillen of bakken",2.49,225),"lr":("Halloumi",2.39,225)}),
+("halloumi","Halloumi",297,{"ahr":("AH Grillkaas voor grillen of bakken",2.49,225),"lr":("Halloumi",2.39,225)}),
 ("goudse kaas","Goudse kaas (plakken/stuk)",370,{"ahr":("De Zaanse Hoeve Jong belegen 48+ stuk",4.26,440),"jr":("Jumbo Jong Belegen Kaas 48+ Voordeelverpakking 930 g",11.49,930),"lb":("Biologische jong belegen kaasplakken",2.99,175)}),
 ("yoghurt","Yoghurt (halfvol)",50,{"ahr":("De Zaanse Hoeve Halfvolle yoghurt",1.19,1000),"ahb":("AH Biologisch Halfvolle yoghurt",1.69,1000),"jr":("Halfvolle Yoghurt 1 L",0.85,1000),"jb":("Jumbo Biologische Halfvolle Yoghurt 1 L",1.65,1000),"lr":("Halfvolle yoghurt",0.83,1000),"lb":("Biologische magere yoghurt",1.39,1000,"mager")}),
 ("kippendijen","Kippendijfilet",139,{"ahr":("AH Scharrel kipdijfilet",6.24,480),"ahb":("AH Biologisch Kipdijfilet",9.29,390),"jr":("Jumbo Kipdijfilet ca. 380g",4.71,380),"jb":("Jumbo Biologische Kipdijfilet ca. 235 g",5.71,235),"lr":("Kipdijfilet BL",4.89,400)}),
@@ -193,6 +193,28 @@ ING=[
 ("cottage cheese","Cottage cheese (hüttenkäse)",92,{"ahr":("AH Cottage cheese",1.79,400),"ahb":("AH Biologisch Cottage cheese",1.29,200),"jr":("Jumbo cottage cheese 2 x 200g",1.78,400),"lr":("Cottage cheese",1.49,400),"lb":("Biologische cottage cheese",1.39,200)}),
 ("knackebrod","Knäckebröd (volkoren)",363,{"ahr":("AH Knäckebröd volkoren",1.25,375),"ahb":("AH Biologisch Knäckebröd sesam",1.55,225),"jr":("Jumbo Knäckebröd Volkoren 5 x 5 Stuks",1.19,375),"lr":("Volkoren knäckebrod",1.19,250),"lb":("Bio knäckebröd",1.79,250)}),
 ("hummus","Hummus",320,{"ahr":("AH Terra Plantaardige hummus naturel",1.39,200),"ahb":("AH Terra Plantaardig biologische hummus naturel",2.89,175),"jr":("Jumbo Houmous Naturel 200 g",1.28,200),"lr":("Hummus",1.27,200)}),
+# 100+ recipes round (2026-12-24)
+("sinaasappel","Sinaasappels",48,{"ahr":("AH Handsinaasappelen",3.29,1450,"gewicht zonder schil geschat"),"ahb":("AH Biologisch Handsinaasappelen",3.69,580,"4 stuks, gewicht zonder schil geschat"),"jr":("Jumbo Handsinaasappelen 2 kg",2.99,1450,"gewicht zonder schil geschat"),"jb":("Jumbo Biologische Perssinaasappel 1 kg",3.49,720,"perssinaasappel, gewicht zonder schil geschat"),"lr":("Handsinaasappels",2.89,1450,"gewicht zonder schil geschat"),"lb":("Bio handsinaasappels",2.49,720,"gewicht zonder schil geschat")}),
+("kiwi","Kiwi's",62,{"ahr":("AH Groene kiwi's",4.99,870,"gewicht zonder schil geschat"),"ahb":("Zespri Sungold kiwi bio",4.99,350,"gele kiwi, 4 stuks, gewicht geschat"),"jr":("Jumbo Kiwi Groen 1 kg",4.99,870,"gewicht zonder schil geschat"),"jb":("Zespri Kiwifruit Biologisch Green 4 Stuks",4.39,350,"4 stuks, gewicht geschat"),"lr":("Kiwi groen schaal",3.99,870,"gewicht zonder schil geschat")}),
+("druiven","Druiven",78,{"ahr":("AH Witte druiven pitloos",2.49,500),"jr":("Jumbo Pitloze Druiven Wit 500 g",2.65,500),"lr":("Druiven mix",2.49,500)}),
+("aardbeien","Aardbeien",29,{"ahr":("AH Zakje met aardbeien",4.65,1000,"diepvries"),"jr":("Jumbo Vriesverse Aardbeien 250 g",1.99,250,"diepvries"),"lr":("Aardbeien DV",3.49,750,"diepvries"),"lb":("Bio aardbeien",2.99,200)}),
+("frambozen","Frambozen",37,{"ahr":("AH Zakje met frambozen",4.89,750,"diepvries"),"jr":("Jumbo Frambozen 250 g",4.39,250),"lr":("DV Frambozen",3.57,500,"diepvries")}),
+("dadels","Dadels (gedroogd)",305,{"ahr":("AH Dadels",1.89,250),"ahb":("AH Biologisch Medjoul dadels",3.69,225),"jr":("Jumbo Dadels Zonder Pit 225 g",2.39,225),"lr":("Dadels zonder pit",1.49,250),"lb":("Bio dadels deglet nour",1.79,250)}),
+("rozijnen","Rozijnen",325,{"ahr":("AH Rozijnen",1.69,250),"ahb":("AH Biologisch Rozijnen",1.89,250),"jr":("Jumbo Zongedroogde Sultana Rozijnen 250g",1.69,250),"jb":("Jumbo Zongedroogde Sultana Rozijnen Biologisch 250g",2.39,250),"lr":("Rozijnen",0.79,250),"lb":("Biologische rozijnen",1.89,200)}),
+("amandelen","Amandelen (ongebrand)",622,{"ahr":("AH Terra Ongebrande amandelen",2.29,200),"ahb":("AH Terra Biologisch amandelen ongebrand",7.99,400),"jr":("Jumbo Ongebrande Amandelen 200 g",2.49,200),"lr":("Amandelen",2.49,200)}),
+("chiazaad","Chiazaad",443,{"ahb":("AH Biologisch Chiazaad",3.99,275)}),
+("sojadrink","Sojadrink (ongezoet)",34,{"ahr":("AH Terra Plantaardige sojadrink ongezoet",0.89,1000),"jr":("Jumbo Sojadrink Ongezoet 1 L",0.85,1000),"lr":("Soja drink ongezoet",0.88,1000),"lb":("Bio sojadrink ongez.",0.83,1000)}),
+("sojayoghurt","Sojayoghurt (naturel)",39,{"ahr":("AH Terra Plantaardig alternatief voor yoghurt",0.99,500),"jr":("Alpro Plantaardige Variatie Op Yoghurt Naturel Zonder Suiker 500g",2.49,500),"lr":("Plantaardig alternatief voor yoghurt",0.76,500)}),
+("edamame","Edamame (sojabonen)",123,{"ahr":("AH Terra Gepelde edamame boontjes",2.39,450,"diepvries, gepeld"),"jr":("Jumbo Edamame Boontjes Gepeld 450 g",2.49,450,"diepvries, gepeld"),"lr":("Edamame sojabonen",1.49,400)}),
+("roggebrood","Roggebrood",193,{"ahr":("Van Dijk Roggebrood",1.29,500),"jr":("Van Dijk's Ambachtelijk Fries Roggebrood 10 Plakjes 500 g",1.45,500),"lr":("Fries roggebrood",1.39,500)}),
+("rijstwafels","Rijstwafels",390,{"ahr":("AH Rijstwafels naturel",0.55,130),"ahb":("AH Biologisch Rijstwafels naturel",0.75,100,"13 stuks, gewicht geschat"),"jr":("Jumbo Rijstwafels Naturel 130 g",0.62,130),"jb":("Jumbo Biologisch Rijstwafels Zeezout 130 g",0.97,130),"lr":("Ongezouten rijstwafels",0.55,130),"lb":("Bio rijstwafels",1.95,100)}),
+("witte bollen","Zachte witte bollen",250,{"ahr":("AH Witte bollen",1.35,500,"10 stuks, gewicht geschat"),"jr":("Jumbo - Witte Puntjes - 6 Stuks",1.59,300,"6 stuks, gewicht geschat"),"lr":("Witte bollen 10x50g",1.28,500)}),
+("haring","Zoute haring",172,{"ahr":("AH Zoute haringen",1.69,175,"gewicht zonder vocht en graat geschat"),"jr":("Jumbo Maatjesharing met Uitjes 1 Stuk",1.75,75,"1 stuk, gewicht geschat"),"lr":("Maatjesharing XXL",2.99,350)}),
+("mosselen","Mosselen",67,{"ahr":("AH Verse mosselen",8.99,500,"2 kg met schelp, gewicht zonder schelp geschat"),"jr":("Jumbo Mosselen Super 2kg",9.99,500,"2 kg met schelp, gewicht zonder schelp geschat"),"lr":("Mosselen MSC",8.99,500,"2 kg met schelp, gewicht zonder schelp geschat")}),
+("geitenkaas","Zachte geitenkaas",207,{"ahr":("AH Geitenkaas ongesneden",1.99,180),"ahb":("AH Biologisch Geitenkaas naturel 48+",2.99,122),"jr":("Chabichou Zachte Geitenkaas 45+ 150 g",4.99,150),"jb":("Jumbo Biologisch Geitenkaas 48+ ca. 125 g",2.49,125),"lr":("Geitenkaasrol",2.29,180)}),
+("radijs","Radijs",22,{"ahr":("AH Radijs",0.79,200),"jr":("Jumbo Radijs 200 g",0.85,200),"lr":("Snackradijs",0.89,250)}),
+("pompoenpitten","Pompoenpitten",574,{"ahr":("AH Pompoenpitten",3.29,100),"ahb":("AH Biologisch Pompoenpitten",6.39,500),"jr":("Jumbo Pompoenpitten Ongeroosterd 125 g",3.49,125),"jb":("Jumbo Pompoenpitten Biologisch 500 g",6.39,500),"lr":("Pompoenpitten",1.99,200)}),
+("kappertjes","Kappertjes",43,{"ahr":("AH Kappertjes",0.79,60,"uitgelekt gewicht geschat"),"ahb":("AH Biologisch Kappertjes",0.85,60,"uitgelekt gewicht geschat"),"jr":("Jumbo Kappertjes in Azijn 100 g",0.49,60,"uitgelekt gewicht geschat"),"lr":("Kappertjes",0.45,60,"uitgelekt gewicht geschat")}),
 ]
 REC=[
 ("Hutspot met klapstuk",[("aardappelen",250),("winterpeen",150),("uien",75),("runderlappen",125),("boter",10),("melk",30)]),
@@ -244,9 +266,35 @@ REC=[
 ("Couscous met geroosterde groente",[("couscous",60),("kikkererwten",100),("courgette",150),("paprika",85),("rode ui",50),("olijfolie",12),("citroen",15),("komijn",2)]),
 ("Erwtensoep zonder vlees",[("spliterwten",70),("knolselderij",100),("winterpeen",75),("prei",75),("uien",25),("bouillon",5)]),
 ("Wraps met zwarte bonen en hummus",[("wraps",80),("zwarte bonen",100),("kikkererwten",80),("zoete aardappel",150),("verse spinazie",30),("tomaten",60),("citroen",10),("knoflook",3),("olijfolie",10),("tacokruiden",3)]),
+("Quiche met spinazie en feta",[("bloem",45),("boter",22),("verse spinazie",150),("eieren",90),("kookroom",50),("feta",40),("uien",40),("olijfolie",5)]),
+("Pompoensoep met kokosmelk",[("pompoen",300),("winterpeen",75),("uien",50),("knoflook",3),("gember",5),("bouillon",4),("kokosmelk",50),("olijfolie",5),("pompoenpitten",10),("stokbrood",75)]),
+("Moussaka",[("aubergine",200),("aardappelen",150),("rundergehakt",100),("tomatenblokjes",150),("uien",50),("knoflook",3),("griekse yoghurt",75),("eieren",30),("feta",20),("olijfolie",10),("kaneel",0.5)]),
+("Ratatouille met brood",[("aubergine",120),("courgette",120),("paprika",100),("tomatenblokjes",150),("uien",60),("knoflook",4),("olijfolie",12),("italiaanse kruiden",1),("stokbrood",120)]),
+("Mosselen met friet",[("mosselen",250),("friet",200),("prei",75),("winterpeen",50),("uien",50),("bleekselderij",30),("boter",8),("mayonaise",15)]),
+("Pad thai met garnalen",[("rijstnoedels",80),("garnalen",100),("eieren",60),("tauge",100),("lente-ui",25),("winterpeen",50),("knoflook",3),("limoen",20),("sojasaus",15),("suiker",6),("pindakaas",15),("zonnebloemolie",10)]),
+("Goulash met aardappel",[("runderlappen",125),("uien",100),("paprika",100),("tomatenblokjes",100),("aardappelen",200),("paprikapoeder",4),("knoflook",3),("runderbouillon",3),("zonnebloemolie",8),("creme fraiche",15)]),
+("Hamburger met friet",[("hamburgers",100),("hamburgerbroodjes",60),("goudse kaas",20),("ijsbergsla",30),("tomaten",60),("rode ui",20),("augurken",20),("ketchup",15),("friet",150),("zonnebloemolie",4)]),
+("Groene curry met kip",[("kipfilet",110),("kokosmelk",100),("currypasta",15),("sperziebonen",100),("paprika",80),("basmatirijst",70),("limoen",10),("zonnebloemolie",5)]),
+("Gnocchi met tomaat en mozzarella",[("gnocchi",175),("passata",150),("cherrytomaten",100),("mozzarella",50),("uien",40),("knoflook",3),("olijfolie",8),("verse kruiden",3)]),
+("Salade met gebakken halloumi",[("halloumi",100),("komkommer",100),("cherrytomaten",120),("winterpeen",60),("rucola",50),("rode ui",25),("olijven",20),("citroen",15),("olijfolie",12),("pompoenpitten",10)]),
+("Aubergine uit de oven met mozzarella",[("aubergine",300),("passata",200),("mozzarella",90),("knoflook",4),("uien",40),("olijfolie",15),("italiaanse kruiden",1)]),
+("Broccolisoep met roomkaas",[("broccoli",250),("aardappelen",75),("uien",50),("knoflook",3),("bouillon",4),("roomkaas",30),("olijfolie",5),("stokbrood",75)]),
 ]
 
 BLURB={
+"Quiche met spinazie en feta":"Spinazie, ei en feta op een bodem van deeg. Knijp de spinazie goed uit, anders eet je soep.",
+"Pompoensoep met kokosmelk":"Pompoen, wortel en kokosmelk, met brood erbij. De pompoen snijden is meteen je sport.",
+"Moussaka":"Aubergine, aardappel en gehakt onder een laag yoghurt. Veel pannen, weinig spijt.",
+"Ratatouille met brood":"Aubergine, courgette, paprika en tomaat, met brood. De rat uit de film doe ik er niet bij.",
+"Mosselen met friet":"Mosselen met prei en wortel, friet erbij. De eerste lege schelp is je vork.",
+"Pad thai met garnalen":"Rijstnoedels met garnalen, ei, taugé en limoen. Leg alles klaar, want de wok wacht niet.",
+"Goulash met aardappel":"Rundvlees, paprika en aardappel, lang gestoofd. Jij doet een half uur, de pan de rest.",
+"Hamburger met friet":"Burger met kaas, sla en tomaat, friet erbij. Netjes eten lukt niet, dus begin er niet aan.",
+"Groene curry met kip":"Kip, sperziebonen en paprika in groene kokossaus. Proef de currypasta eerst, die meent het.",
+"Gnocchi met tomaat en mozzarella":"Gnocchi in tomatensaus met gesmolten mozzarella. Drijven ze, dan zijn ze klaar. Makkelijker wordt het niet.",
+"Salade met gebakken halloumi":"Gebakken halloumi op rucola, komkommer en tomaat. De kaas piept als je kauwt, dat hoort zo.",
+"Aubergine uit de oven met mozzarella":"Aubergine, tomatensaus en mozzarella in laagjes. Lasagne die de pasta vergeten is.",
+"Broccolisoep met roomkaas":"Broccoli, aardappel en roomkaas, met brood erbij. Groener wordt je dinsdag niet.",
 "Zuurkoolstamppot met spek":"Zuurkool door de puree, met krokante spekjes. Je houdt ervan of je bent nog niet zover.",
 "Andijviestamppot met gehaktbal":"Rauwe andijvie door de puree, met een zelfgedraaide gehaktbal. Laat een kuiltje voor de jus.",
 "Aardappelen, sperziebonen en slavink":"Aardappel, groente, vlees. Zo at je oma ook, en die had gelijk.",
@@ -315,6 +363,75 @@ FEEDBACK="feedback@thefoodie.nl"
 # Cooking steps, written for thefoodie.nl, matched to the ingredient lists above.
 # name: (minutes, [steps])
 STEPS={
+"Quiche met spinazie en feta":(70,[
+"Verwarm de oven voor op 200 °C. Kneed de bloem, koude boter, een snufje zout en een scheutje koud water tot een deeg. Rol het uit, bekleed er een ingevette taartvorm mee en prik gaatjes in de bodem.",
+"Snijd de ui fijn en bak hem 5 minuten in de olie. Laat de spinazie in delen slinken en knijp het vocht er goed uit.",
+"Klop de eieren los met de room en wat peper. Schep de spinazie, ui en verkruimelde feta erdoor.",
+"Giet de vulling in de vorm en bak de quiche 35 minuten, tot het ei gestold is en de rand goudbruin is. Laat 5 minuten staan voor je snijdt."]),
+"Pompoensoep met kokosmelk":(35,[
+"Snijd de pompoen, wortel en ui in stukken. Een flespompoen moet je schillen, een oranje pompoen niet.",
+"Fruit de ui met de fijngehakte knoflook en gember 3 minuten in de olie.",
+"Voeg pompoen en wortel toe met 250 ml water per persoon en het bouillonblokje. Kook in 20 minuten gaar.",
+"Pureer de soep glad met de kokosmelk. Rooster de pompoenpitten kort in een droge pan, strooi ze erover en eet er brood bij."]),
+"Moussaka":(80,[
+"Verwarm de oven voor op 200 °C. Snijd aubergine en aardappel in plakken van een halve centimeter. Kook de aardappel 5 minuten voor.",
+"Bestrijk de aubergine met de helft van de olie en rooster de plakken 20 minuten in de oven.",
+"Bak de gesneden ui, knoflook en het gehakt in de rest van de olie. Voeg de tomaat en kaneel toe en laat 15 minuten inkoken.",
+"Leg de aardappel, het gehakt en de aubergine in lagen in een ovenschaal.",
+"Klop de yoghurt met het ei en de verkruimelde feta, giet over de schotel en bak 30 minuten tot de bovenkant goudbruin is."]),
+"Ratatouille met brood":(50,[
+"Snijd de aubergine, courgette, paprika en ui in blokjes van 2 centimeter.",
+"Bak de aubergine 6 minuten in twee derde van de olie op hoog vuur. Schep hem uit de pan.",
+"Bak de ui, paprika en knoflook 5 minuten in de rest van de olie. Voeg de courgette toe en bak nog 3 minuten.",
+"Doe de aubergine terug, voeg de tomaat en kruiden toe en laat 20 minuten zacht stoven. Breng op smaak met zout en peper en eet er brood bij."]),
+"Mosselen met friet":(35,[
+"Bak de friet in de oven volgens de verpakking.",
+"Spoel de mosselen onder koud water. Gooi kapotte mosselen weg, en ook open mosselen die niet dichtgaan als je erop tikt.",
+"Snijd prei, wortel, ui en selderij klein en bak ze 4 minuten in de boter in een grote pan. Voeg een scheut water en peper toe.",
+"Doe de mosselen erbij, deksel erop, en kook ze 6 tot 8 minuten op hoog vuur. Schud de pan halverwege om.",
+"Eet geen mosselen die dicht zijn gebleven. Serveer met de friet en mayonaise."]),
+"Pad thai met garnalen":(25,[
+"Week de noedels in heet water volgens de verpakking en giet ze af.",
+"Roer de sojasaus, suiker, pindakaas, het sap van de helft van de limoen en een scheut heet water tot een saus.",
+"Bak de garnalen en knoflook 3 minuten in de olie op hoog vuur. Schuif ze opzij, breek het ei in de pan en roer tot het stolt.",
+"Voeg de wortel in reepjes, noedels en saus toe en wok 2 minuten. Schep de taugé en lente-ui er kort door.",
+"Serveer met de rest van de limoen in partjes."]),
+"Goulash met aardappel":(150,[
+"Snijd het vlees in blokjes en bak het in de olie rondom bruin in een braadpan.",
+"Voeg de gesneden ui en knoflook toe en bak 5 minuten mee. Roer het paprikapoeder er kort door.",
+"Doe de tomaat, het bouillonblokje en 150 ml water per persoon erbij. Laat met het deksel op de pan 1,5 uur zacht stoven.",
+"Voeg de aardappel en paprika in blokjes toe en stoof nog 30 minuten, tot het vlees en de aardappel zacht zijn.",
+"Serveer met een lepel crème fraîche."]),
+"Hamburger met friet":(30,[
+"Bak de friet in de oven volgens de verpakking.",
+"Snijd de tomaat, ui en augurk in plakjes en scheur de sla.",
+"Bak de burgers in de olie in 8 tot 10 minuten door en door gaar. Leg de laatste minuut de kaas erop.",
+"Rooster de broodjes kort. Beleg ze met sla, tomaat, burger, ui, augurk en ketchup."]),
+"Groene curry met kip":(30,[
+"Kook de rijst volgens de verpakking.",
+"Bak de currypasta 1 minuut in de olie. Voeg de kip in reepjes toe en bak 4 minuten.",
+"Schenk de kokosmelk en een scheut water erbij. Voeg de boontjes toe en laat 8 minuten zacht koken.",
+"Doe de paprika in reepjes erbij en kook nog 4 minuten, tot de kip gaar is. Maak af met limoensap en serveer met de rijst."]),
+"Gnocchi met tomaat en mozzarella":(25,[
+"Snijd de ui en knoflook fijn en bak ze 4 minuten in de olie. Voeg de gehalveerde tomaatjes toe en bak 3 minuten mee.",
+"Schenk de gezeefde tomaten erbij en laat de saus 8 minuten zacht koken met zout en peper.",
+"Kook de gnocchi volgens de verpakking, meestal tot ze bovendrijven. Giet af en schep door de saus.",
+"Verdeel de mozzarella in stukjes erover, leg het deksel op de pan en laat 2 minuten smelten. Strooi de kruiden erover."]),
+"Salade met gebakken halloumi":(20,[
+"Snijd de komkommer, tomaatjes en ui klein en rasp de wortel. Meng met de rucola en olijven in een kom.",
+"Klop twee derde van de olie met het citroensap en wat peper. Schep door de salade.",
+"Snijd de halloumi in plakken en bak ze in de rest van de olie 2 minuten per kant goudbruin.",
+"Leg de warme kaas op de salade en strooi de pompoenpitten erover. Eet meteen, dan is de kaas nog zacht."]),
+"Aubergine uit de oven met mozzarella":(65,[
+"Verwarm de oven voor op 200 °C. Snijd de aubergine in plakken van een centimeter, bestrijk met twee derde van de olie en rooster 25 minuten.",
+"Bak de fijngesneden ui en knoflook in de rest van de olie. Voeg de gezeefde tomaten en kruiden toe en laat 10 minuten zacht koken.",
+"Leg om en om aubergine, saus en mozzarella in een ovenschaal. Eindig met saus en mozzarella.",
+"Bak 20 minuten, tot de kaas goudbruin is en de saus bubbelt. Laat 5 minuten rusten."]),
+"Broccolisoep met roomkaas":(25,[
+"Snijd de ui, aardappel en broccoli klein. Gebruik ook de steel van de broccoli.",
+"Bak de ui en knoflook 3 minuten in de olie. Voeg de aardappel, 250 ml water per persoon en het bouillonblokje toe en kook 5 minuten.",
+"Doe de broccoli erbij en kook nog 8 minuten, tot alles zacht is.",
+"Pureer de soep met de roomkaas en breng op smaak met peper. Eet er brood bij."]),
 "Hutspot met klapstuk":(150,[
 "Bak het vlees rondom bruin in een klontje boter in een braadpan. Voeg een snufje zout en peper toe.",
 "Zet het vlees net onder water en laat het met de deksel op de pan 2 tot 2,5 uur zachtjes stoven, tot het uit elkaar valt.",
@@ -605,12 +722,53 @@ for _iid,_nm,_k,_picks in ING:
 # Aldi picks (prices read from aldi.nl by aldi_prices.py). Same format as LIDL:
 # ingredient id -> {"ar": regular, "ab": organic}, each (exact name, price, pack grams[, note])
 ALDI={'aardappelen': {'ar': ('Kruimige aardappelen', 1.09, 1000), 'ab': ('Biologische vastkokende aardappelen', 2.95, 2000, 'vastkokend')}, 'krieltjes': {'ar': ('Mini krieltjes', 1.29, 700)}, 'winterpeen': {'ar': ('Wortels', 1.29, 1000)}, 'uien': {'ar': ('Gele uien', 0.89, 1000), 'ab': ('Biologische uien', 0.79, 500)}, 'runderlappen': {'ar': ('Sukadelappen', 7.19, 500, 'aanbieding')}, 'boter': {'ar': ('Roomboter', 0.99, 250), 'ab': ('Biologische roomboter', 2.59, 250)}, 'boerenkool': {'ar': ('Boerenkool fijn', 1.99, 500)}, 'rookworst': {'ar': ('Gelderse rookworst', 1.33, 275)}, 'melk': {'ar': ('Verse halfvolle melk', 1.55, 2000), 'ab': ('Biologisch houdbare halfvolle melk', 1.26, 1000, 'houdbaar')}, 'spekjes': {'ar': ('Spekreepjes', 2.13, 200)}, 'spaghetti': {'ar': ('Spaghetti', 0.39, 500)}, 'rundergehakt': {'ar': ('Rundergehakt', 10.45, 1000), 'ab': ('Biologisch rundergehakt', 5.69, 400)}, 'tomatenblokjes': {'ar': ('Tomatenblokjes', 0.39, 400)}, 'knoflook': {'ar': ('Knoflook', 0.99, 100, '2 bollen, gewicht geschat')}, 'parmigiano': {'ar': ('Parmigiano Reggiano', 2.89, 125)}, 'rijst': {'ar': ('Witte snelkook rijst', 0.59, 1000)}, 'kipfilet': {'ar': ('Scharrelkipfilet', 9.19, 800)}, 'eieren': {'ar': ('Scharreleieren', 3.29, 720, '12 stuks, gewicht geschat'), 'ab': ('Biologisch eieren', 2.31, 360, '6 stuks, gewicht geschat')}, 'wokgroente': {'ar': ('Nasi-bamigroenten', 1.79, 450)}, 'ketjap': {'ar': ('Ketjap manis', 1.48, 500)}, 'macaroni': {'ar': ('Macaroni', 0.65, 1000)}, 'hamblokjes': {'ar': ('Hamblokjes', 2.29, 300)}, 'geraspte kaas': {'ar': ('Goudse kaas mild 48+ geraspt', 1.99, 200)}, 'tomatenpuree': {'ar': ('4-pack tomatenpuree', 1.19, 280)}, 'paprika': {'ar': ('Rode paprika', 0.99, 170, 'gewicht geschat'), 'ab': ("Biologische paprika's", 2.49, 340, '2 stuks, gewicht geschat')}, 'spliterwten': {'ab': ('Biologische spliterwten', 1.99, 500)}, 'prei': {'ar': ('Prei', 0.55, 250, 'gewicht geschat')}, 'knolselderij': {'ar': ('Knolselderij', 1.49, 700, 'gewicht geschat')}, 'kokosmelk': {'ar': ('Kokosmelk', 1.29, 200)}, 'kerrie': {'ar': ('Kerrie', 0.59, 50)}, 'bloem': {'ar': ('Fijngemalen patentbloem', 0.8, 1000)}, 'stroop': {'ar': ('Schenkstroop', 1.58, 500)}, 'kidneybonen': {'ar': ('Rode kidneybonen', 0.66, 410)}, 'mais': {'ar': ('3-pack maïskorrels', 2.05, 450)}, 'zalmfilet': {'ar': ('Wilde zalmfilets', 5.29, 500, 'wilde zalm')}, 'broccoli': {'ar': ('Broccoli', 1.15, 500), 'ab': ('Biologische broccoli', 4.25, 750)}, 'zuurkool': {'ar': ('Zuurkool naturel', 0.51, 520)}, 'andijvie': {'ar': ('Gesneden andijvie', 1.79, 400)}, 'hoh gehakt': {'ar': ('Half om half gehakt ongekruid', 2.49, 300)}, 'sperziebonen': {'ar': ('Sperziebonen', 1.99, 500)}, 'slavink': {'ar': ('Slavinken', 3.65, 400)}, 'mie': {'ar': ('Mie nestjes', 1.18, 500)}, 'bamigroente': {'ar': ('Nasi-bamigroenten', 1.79, 450)}, 'soepgroente': {'ar': ('Soepgroenten basis', 1.15, 400)}, 'soepballetjes': {'ar': ('Soepballetjes', 3.39, 250)}, 'bouillon': {'ar': ('Bouillonblokjes groente', 0.54, 120)}, 'stokbrood': {'ar': ('Stokbrood', 0.99, 300, 'gewicht geschat')}, 'creme fraiche': {'ar': ('Crème fraîche', 0.95, 200)}, 'kibbeling': {'ar': ('Voorgebakken kibbeling', 4.27, 500)}, 'friet': {'ar': ('Oven en airfryer friet', 1.59, 1000)}, 'ijsbergsla': {'ar': ('IJsbergsla', 1.19, 200)}, 'rode linzen': {'ar': ('Linzen', 0.99, 400, 'soort niet vermeld')}, 'spinazie': {'ar': ('Spinazie', 1.19, 800), 'ab': ('Biologische gesneden bladspinazie', 2.29, 750)}, 'wraps': {'ar': ('Tortilla wraps naturel', 0.95, 370, '6 stuks')}, 'lasagne': {'ar': ('Lasagnebladen', 1.65, 500)}, 'rode kool': {'ar': ('Rode kool met appel', 0.39, 720)}, 'witlof': {'ar': ('Witlof', 1.19, 500)}, 'doperwten': {'ar': ('Doperwten', 0.37, 370, 'pot')}, 'drumsticks': {'ar': ('Scharrelkipdrumsticks', 6.69, 1000)}, 'appelmoes': {'ar': ('Appelmoes', 0.39, 710)}, 'risottorijst': {'ar': ('Risotto', 1.94, 500, 'Arborio')}, 'champignons': {'ar': ('Grove champignons', 1.55, 400)}, 'satesaus': {'ar': ('Satésaus kant & klaar', 1.19, 500)}, 'penne': {'ar': ('Penne', 0.69, 500)}, 'couscous': {'ar': ('Couscous', 2.95, 1000)}, 'courgette': {'ar': ('Courgette', 0.72, 300, 'gewicht geschat'), 'ab': ('Biologische courgette', 1.19, 300, 'gewicht geschat')}, 'bloemkool': {'ar': ('Bloemkool', 1.85, 600, 'gewicht geschat')}, 'vissticks': {'ar': ('Krokante vissticks', 1.69, 450, '15 stuks, gewicht geschat')}, 'pesto': {'ar': ('Pesto alla genovese', 1.19, 190)}, 'kapucijners': {'ar': ('Jonge kapucijners', 1.55, 720, 'pot')}, 'tomaten': {'ar': ('Ronde tomaten', 1.69, 500), 'ab': ('Biologische trostomaten', 2.49, 500)}, 'cherrytomaten': {'ar': ('Cherrytomaten', 0.95, 250)}, 'komkommer': {'ar': ('Komkommer', 0.79, 400, '1 stuk, ca. 400 g'), 'ab': ('Biologische komkommer', 1.49, 400, '1 stuk, ca. 400 g')}, 'rucola': {'ar': ('Rucola', 0.98, 85)}, 'verse spinazie': {'ar': ('Babyspinazie', 0.99, 100)}, 'rode ui': {'ar': ('Rode uien', 0.89, 750)}, 'aubergine': {'ar': ('Aubergine', 0.79, 350, '1 stuk, gewicht geschat')}, 'pompoen': {'ar': ('Flespompoen', 1.99, 1000, '1 stuk, gewicht geschat')}, 'zoete aardappel': {'ar': ('Zoete aardappelen', 2.29, 750)}, 'bleekselderij': {'ar': ('Bleekselderij', 1.29, 400, '1 stuk, gewicht geschat')}, 'spruitjes': {'ar': ('Spruiten', 1.99, 350)}, 'rode bieten': {'ab': ('Biologische rode bieten', 1.25, 500)}, 'tauge': {'ar': ('Taugé', 0.99, 125)}, 'spitskool': {'ar': ('Spitskool', 1.69, 800, '1 stuk, gewicht geschat')}, 'avocado': {'ar': ("Avocado's", 2.79, 700)}, 'lente-ui': {'ar': ('Bosui', 0.89, 120)}, 'rode peper': {'ar': ('2-pack pepers', 0.89, 30, '2 stuks, gewicht geschat')}, 'citroen': {'ar': ('Citroenen', 1.49, 500)}, 'limoen': {'ar': ('Limoenen', 0.99, 250)}, 'verse kruiden': {'ar': ('Verse kruiden', 0.79, 30, '20-40 g, soort wisselt')}, 'appels': {'ar': ('Hollandse Jonagold appels', 1.89, 1500)}, 'diepvries groente': {'ar': ('Doperwten en wortelen', 0.58, 720, 'pot')}, 'fusilli': {'ar': ('Fusilli', 1.09, 500)}, 'tagliatelle': {'ar': ('Tagliatelle of gnocchi', 1.79, 600, 'tagliatelle of gnocchi')}, 'volkoren pasta': {'ar': ('Penne volkoren', 0.79, 500)}, 'zilvervliesrijst': {'ar': ('Zilvervliesrijst', 0.94, 1000)}, 'basmatirijst': {'ar': ('Basmatirijst', 1.59, 1000)}, 'havermout': {'ar': ('Fijne volkoren havermout', 0.75, 500)}, 'gnocchi': {'ar': ('Tagliatelle of gnocchi', 1.79, 600, 'tagliatelle of gnocchi')}, 'tortellini': {'ar': ('Verse gevulde tortelloni', 2.6, 400)}, 'bladerdeeg': {'ar': ('Margarinebladerdeeg', 1.17, 450)}, 'paneermeel': {'ar': ('Paneermeel', 0.74, 400)}, 'maizena': {'ar': ('Maïszetmeel', 1.39, 400)}, 'suiker': {'ar': ('Kristalsuiker', 0.59, 1000)}, 'pita': {'ar': ('Pitabroodjes', 0.75, 500, '10 stuks')}, 'naan': {'ar': ('Naanbrood', 1.76, 260, '2 stuks')}, 'hamburgerbroodjes': {'ar': ('Hamburgerbroodjes', 1.39, 300, '4-6 stuks, gewicht geschat')}, 'tortillachips': {'ar': ('Tortillachips', 1.09, 300)}, 'kookroom': {'ar': ('Kookroom', 0.98, 250)}, 'slagroom': {'ar': ('Verse slagroom', 1.34, 250)}, 'griekse yoghurt': {'ar': ('Griekse stijl yoghurt 10% vet', 1.55, 1000)}, 'kwark': {'ar': ('Magere kwark', 0.99, 500)}, 'roomkaas': {'ar': ('Roomkaas', 1.79, 300)}, 'mozzarella': {'ar': ('Mozzarella', 0.89, 125)}, 'feta': {'ar': ('Feta', 1.65, 200)}, 'goudse kaas': {'ar': ('Gouda jong belegen 48+ stuk', 4.29, 450)}, 'yoghurt': {'ar': ('Halfvolle yoghurt', 0.95, 1000), 'ab': ('Biologische magere yoghurt', 1.39, 1000, 'mager')}, 'kippendijen': {'ar': ('Scharrelkipdijfilet', 4.99, 400)}, 'kipshoarma': {'ar': ('Kipshoarma of -gyros', 5.29, 400)}, 'kipgehakt': {'ar': ('Kipgehakt', 4.99, 400)}, 'speklappen': {'ar': ('Speklappen', 4.31, 400)}, 'varkenshaas': {'ar': ('Varkenshaas', 6.0, 500, 'ca. 500 g')}, 'karbonade': {'ar': ('Schouderkarbonade', 5.57, 700)}, 'braadworst': {'ar': ('Braadworsten', 3.59, 500)}, 'hamplakjes': {'ar': ('Achterham', 2.19, 200)}, 'chorizo': {'ar': ('Chorizo', 1.58, 100)}, 'hamburgers': {'ar': ('Rundvleeshamburgers', 9.99, 900, '12 stuks')}, 'biefstuk': {'ar': ('Kogelbiefstuk', 5.99, 250)}, 'kabeljauw': {'ar': ('Kabeljauwfilet', 9.99, 540)}, 'witvis': {'ar': ('Alaska koolvisfilets', 2.79, 400)}, 'tonijn blik': {'ar': ('Tonijnfilets in eigen vocht', 1.79, 140, 'uitlekgewicht geschat')}, 'garnalen': {'ar': ('Roerbakgarnalen naturel', 6.39, 400)}, 'gerookte zalm': {'ar': ('Gerookte Noorse zalm', 5.95, 200)}, 'bacon': {'ar': ('Ontbijtspek', 1.57, 150)}, 'tofu': {'ab': ('Biologische tofu', 1.86, 500)}, 'tempeh': {'ar': ('Tempeh blokjes', 1.85, 180)}, 'kikkererwten': {'ar': ('Kikkererwten', 0.99, 400)}, 'zwarte bonen': {'ar': ('Zwarte bonen', 0.99, 400)}, 'witte bonen': {'ar': ('Bruine bonen', 0.64, 340, 'bruine bonen')}, 'bonen in tomatensaus': {'ar': ('Witte bonen in tomatensaus', 0.59, 370)}, 'vegagehakt': {'ar': ('Plantaardig rulgehakt', 1.3, 175)}, 'groene linzen': {'ar': ('Linzen', 0.99, 400, 'soort niet vermeld')}, 'olijfolie': {'ar': ('Olijfolie', 4.99, 500), 'ab': ('Biologische olijfolie extra virgin', 5.99, 500)}, 'zonnebloemolie': {'ar': ('Zonnebloemolie', 1.29, 1000)}, 'sojasaus': {'ar': ('Sojasaus', 1.87, 250)}, 'sambal': {'ar': ('Sambal', 1.95, 550)}, 'mosterd': {'ar': ('Mosterd', 0.71, 250)}, 'mayonaise': {'ar': ('Mayonaise', 0.99, 650)}, 'ketchup': {'ar': ('Tomatenketchup', 0.99, 500)}, 'honing': {'ar': ('Vloeibare bloemenhoning', 2.13, 500), 'ab': ('Biologisch honing knijpfles', 2.42, 340)}, 'passata': {'ar': ('Gezeefde tomaten', 0.58, 500)}, 'pastasaus': {'ar': ('Pastasaus', 1.32, 420)}, 'pindakaas': {'ar': ('Pindakaas extra smeuïg', 1.79, 600)}, 'pijnboompitten': {'ar': ('Pijnboompitten', 1.99, 50)}, 'cashewnoten': {'ar': ('Cashewnoten ongezouten', 3.19, 170)}, 'walnoten': {'ar': ('Walnoten ongebrand', 2.55, 200)}, 'kippenbouillon': {'ar': ('Bouillonblokjes kip', 0.54, 120)}, 'runderbouillon': {'ar': ('Bouillonblokjes rundvlees', 0.42, 120)}, 'paprikapoeder': {'ar': ('Paprikapoeder', 0.79, 50)}, 'italiaanse kruiden': {'ar': ('Italiaanse kruiden', 0.66, 18)}, 'kaneel': {'ar': ('Kaneel', 0.59, 40)}, 'tacokruiden': {'ar': ('Taco of fajita specerijenmix', 0.39, 28)}, 'olijven': {'ar': ('Spaanse olijven', 1.59, 320)}, 'augurken': {'ar': ('Augurken', 1.09, 670)}, 'azijn': {'ar': ('Natuurazijn', 0.89, 1500)}, 'tomatensoep': {'ar': ('Rijkgevulde tomatensoep', 1.48, 800)}}
+# 100+ recipes round (2026-12-24)
+ALDI.update({
+"sinaasappel":{"ar":('Handsinaasappels', 2.89, 1450, 'gewicht zonder schil geschat')},
+"kiwi":{"ar":("Groene kiwi's", 3.79, 870, 'gewicht zonder schil geschat')},
+"druiven":{"ar":('Pitloze witte druiven', 2.39, 500)},
+"aardbeien":{"ar":('Aardbeien', 3.39, 750)},
+"frambozen":{"ar":('Frambozen', 5.36, 750)},
+"dadels":{"ar":('Zongedroogde dadels', 1.99, 250)},
+"rozijnen":{"ar":('Rozijnen', 2.49, 500)},
+"amandelen":{"ar":('Ongebrande amandelen', 2.49, 200)},
+"sojadrink":{"ar":('Sojadrink ongezoet', 0.83, 1000)},
+"sojayoghurt":{"ar":('Sojagurt', 0.76, 500)},
+"rijstwafels":{"ar":('Rijstwafels met zeezout', 0.63, 130)},
+"witte bollen":{"ar":('Witte bollen', 1.89, 600, '12 stuks, gewicht geschat')},
+"haring":{"ar":('Hollandse Nieuwe haring', 2.29, 130)},
+"geitenkaas":{"ar":('Geitenkaas gerijpt', 1.99, 125)},
+"radijs":{"ar":('Radijs', 0.89, 250)},
+"kappertjes":{"ar":('Kappertjes', 0.48, 60, 'uitgelekt gewicht geschat')},
+"gember":{"ar":('Gember', 5.98, 1000)},
+"hummus":{"ar":('Hummus naturel', 1.27, 200)},
+"muesli":{"ar":('Volkoren muesli', 3.15, 1000)},
+"banaan":{"ar":('Bananen', 1.19, 650, 'prijs per kg, gewicht zonder schil geschat')},
+"blauwe bessen":{"ar":('Blauwe bessen', 4.49, 750)},
+"peer":{"ar":('Conference peren', 1.79, 1000)},
+"cottage cheese":{"ar":('Cottage cheese', 1.29, 200)},
+"knackebrod":{"ar":('Knäckebröd volkoren', 1.15, 375)},
+"volkorenbrood":{"ar":('Extra vezelrijk volkorenbrood half', 1.09, 400, 'gewicht geschat')},
+})
 for _iid,_nm,_k,_picks in ING:
     _picks.update(ALDI.get(_iid,{}))
 
 # Photos per dinner (free licences from Wikimedia Commons). Files live in site/img/.
 # name: {"file": "img/<slug>.jpg", "author": "...", "license": "CC BY-SA 4.0", "url": "<Commons file page>"}
 IMG={
+"Quiche met spinazie en feta": {"file": "img/quiche-met-spinazie-en-feta.jpg", "author": "E4024", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Chard_quiche.jpg"},
+"Pompoensoep met kokosmelk": {"file": "img/pompoensoep-met-kokosmelk.jpg", "author": "Schnobby", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:K%C3%BCrbissuppe.jpg"},
+"Moussaka": {"file": "img/moussaka.jpg", "author": "Willis Lam", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Lamb_Moussaka_(20610440690).jpg"},
+"Ratatouille met brood": {"file": "img/ratatouille-met-brood.jpg", "author": "Schnobby", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Ratatouille_2.jpg"},
+"Mosselen met friet": {"file": "img/mosselen-met-friet.jpg", "author": "Daderot", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Moules-frites_-_Boston,_MA.jpg"},
+"Pad thai met garnalen": {"file": "img/pad-thai-met-garnalen.jpg", "author": "Kgbo", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Dish_at_Yim_Thai_Yeronga,_2020,_03.jpg"},
+"Goulash met aardappel": {"file": "img/goulash-met-aardappel.jpg", "author": "RitaE", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Goulash_hungarian.jpg"},
+"Hamburger met friet": {"file": "img/hamburger-met-friet.jpg", "author": "Horacio Cambeiro", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Homemade_Argentine_hamburger_with_fried_potatoes.jpg"},
+"Groene curry met kip": {"file": "img/groene-curry-met-kip.jpg", "author": "Chainwit.", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Rongros_-_Thai_green_curry.jpg"},
+"Gnocchi met tomaat en mozzarella": {"file": "img/gnocchi-met-tomaat-en-mozzarella.jpg", "author": "Davide Zambelli", "license": "CC BY 3.0", "url": "https://commons.wikimedia.org/wiki/File:Gnocchi_alla_sorrentina.jpg"},
+"Salade met gebakken halloumi": {"file": "img/salade-met-gebakken-halloumi.jpg", "author": "Khaled", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:DSC04493edtrftu.jpg"},
+"Aubergine uit de oven met mozzarella": {"file": "img/aubergine-uit-de-oven-met-mozzarella.jpg", "author": "Schellenberg", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Parmigiana_di_melanzane.jpg"},
+"Broccolisoep met roomkaas": {"file": "img/broccolisoep-met-roomkaas.jpg", "author": "ParentingPatch", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Broccoli_Soup.JPG"},
 "Boerenomelet": {
 "file": "img/boerenomelet.jpg",
 "author": "Kobako",
@@ -940,14 +1098,17 @@ ALLERGENS.update({"bleekselderij": ["selderij"], "fusilli": ["gluten"], "tagliat
 UNITS.update({"volkorenbrood":{"st":35},"banaan":{"st":120},"mandarijn":{"st":65},"peer":{"st":175},"knackebrod":{"st":13},"muesli":{"el":10},"cottage cheese":{"el":25},"hummus":{"el":20}})
 ALLERGENS.update({"volkorenbrood":["gluten"],"muesli":["gluten","noten"],"cottage cheese":["melk"],"knackebrod":["gluten","sesam"],"hummus":["sesam"]})
 
+UNITS.update({"sinaasappel":{"st":150},"kiwi":{"st":75},"dadels":{"st":8},"chiazaad":{"el":12},"sojadrink":{"ml":1.03},"sojayoghurt":{"el":20},"rozijnen":{"el":12},"roggebrood":{"st":50},"rijstwafels":{"st":8},"witte bollen":{"st":50},"haring":{"st":75},"pompoenpitten":{"el":10},"kappertjes":{"el":10}})
+ALLERGENS.update({"amandelen":["noten"],"sojadrink":["soja"],"sojayoghurt":["soja"],"edamame":["soja"],"roggebrood":["gluten"],"witte bollen":["gluten"],"haring":["vis"],"mosselen":["weekdieren"],"geitenkaas":["melk"]})
+
 # Food groups for the balance check (veg grams, main protein). Vegetables as the Voedingscentrum counts them; potatoes, pulses and fruit are not veg.
-VEG=["andijvie","aubergine","bamigroente","bleekselderij","bloemkool","boerenkool","broccoli","champignons","cherrytomaten","courgette","diepvries groente","doperwten","ijsbergsla","knolselderij","komkommer","lente-ui","mais","paksoi","paprika","passata","peultjes","pompoen","prei","rode bieten","rode kool","rode ui","rucola","sjalotten","soepgroente","sperziebonen","spinazie","spitskool","spruitjes","tauge","tomaten","tomatenblokjes","uien","venkel","verse spinazie","winterpeen","witlof","wokgroente","zuurkool"]
-FRUIT=["appels","banaan","blauwe bessen","mandarijn","peer"]
+VEG=["andijvie","aubergine","bamigroente","bleekselderij","bloemkool","boerenkool","broccoli","champignons","cherrytomaten","courgette","diepvries groente","doperwten","ijsbergsla","knolselderij","komkommer","lente-ui","mais","paksoi","paprika","passata","peultjes","pompoen","prei","radijs","rode bieten","rode kool","rode ui","rucola","sjalotten","soepgroente","sperziebonen","spinazie","spitskool","spruitjes","tauge","tomaten","tomatenblokjes","uien","venkel","verse spinazie","winterpeen","witlof","wokgroente","zuurkool"]
+FRUIT=["aardbeien","appels","banaan","druiven","frambozen","kiwi","sinaasappel","blauwe bessen","mandarijn","peer"]
 # No meat or fish, but not vegetarian either: animal rennet or meat stock
 NOTVEGA=["parmigiano","pesto","kippenbouillon","runderbouillon","tortellini"]
-FISH=["garnalen","gerookte zalm","kabeljauw","kibbeling","tonijn blik","vissticks","witvis","zalmfilet"]
+FISH=["garnalen","gerookte zalm","haring","kabeljauw","kibbeling","mosselen","tonijn blik","vissticks","witvis","zalmfilet"]
 MEAT=["bacon","biefstuk","braadworst","chorizo","drumsticks","hamblokjes","hamburgers","hamplakjes","hoh gehakt","kalkoenfilet","karbonade","kipfilet","kipgehakt","kippendijen","kipshoarma","rookworst","rundergehakt","runderlappen","slavink","soepballetjes","spekjes","speklappen","varkenshaas"]
-PLANT=["bonen in tomatensaus","groene linzen","kapucijners","kidneybonen","kikkererwten","rode linzen","spliterwten","tempeh","tofu","vegagehakt","witte bonen","zwarte bonen"]
+PLANT=["bonen in tomatensaus","edamame","groene linzen","kapucijners","kidneybonen","kikkererwten","rode linzen","spliterwten","tempeh","tofu","vegagehakt","witte bonen","zwarte bonen"]
 
 # Tinned pulses: the shops list the weight with liquid, the recipes use drained weight. About 60% is beans (240 g in a 400 g tin).
 DRAINED=["kidneybonen","kikkererwten","zwarte bonen","groene linzen"]
@@ -958,17 +1119,17 @@ for _i,_n,_k,_p in ING:
 
 # What to do with the rest of an open pack. EAT_SOON = fresh, keeps a few days; FREEZE = goes in the freezer if you do not use it soon.
 # Everything else keeps for weeks or is frozen already. The week planner tries hardest to use up EAT_SOON, then FREEZE.
-EAT_SOON=["andijvie", "appelmoes", "aubergine", "avocado", "bamigroente", "banaan", "blauwe bessen", "bleekselderij", "bloemkool", "boerenkool", "bonen in tomatensaus", "broccoli", "champignons", "cherrytomaten", "cottage cheese", "courgette", "creme fraiche", "doperwten", "feta", "gerookte zalm", "gnocchi", "griekse yoghurt", "groene linzen", "halloumi", "hamplakjes", "hummus", "ijsbergsla", "kapucijners", "kidneybonen", "kikkererwten", "komkommer", "kookroom", "kwark", "lente-ui", "mais", "mandarijn", "melk", "mozzarella", "olijven", "paksoi", "paprika", "peer", "pesto", "peultjes", "prei", "rode bieten", "rode kool", "rode peper", "roomkaas", "rucola", "slagroom", "soepgroente", "sperziebonen", "spitskool", "spruitjes", "tauge", "tofu", "tomaten", "tomatensoep", "tonijn blik", "tortellini", "venkel", "verse kruiden", "verse spinazie", "witlof", "witte bonen", "wokgroente", "yoghurt", "zuurkool", "zwarte bonen"]
-FREEZE=["bacon", "biefstuk", "boter", "braadworst", "chorizo", "currypasta", "drumsticks", "garnalen", "geraspte kaas", "hamblokjes", "hamburgerbroodjes", "hamburgers", "hoh gehakt", "kabeljauw", "kalkoenfilet", "karbonade", "kibbeling", "kipfilet", "kipgehakt", "kippendijen", "kipshoarma", "kokosmelk", "naan", "passata", "pastasaus", "pita", "rookworst", "rundergehakt", "runderlappen", "slavink", "soepballetjes", "spekjes", "speklappen", "stokbrood", "tempeh", "tomatenblokjes", "tomatenpuree", "varkenshaas", "vegagehakt", "volkorenbrood", "witvis", "wraps", "zalmfilet"]
+EAT_SOON=["andijvie", "appelmoes", "aubergine", "avocado", "bamigroente", "banaan", "blauwe bessen", "bleekselderij", "bloemkool", "boerenkool", "bonen in tomatensaus", "broccoli", "champignons", "cherrytomaten", "cottage cheese", "courgette", "creme fraiche", "doperwten", "feta", "gerookte zalm", "gnocchi", "griekse yoghurt", "groene linzen", "halloumi", "hamplakjes", "hummus", "ijsbergsla", "kapucijners", "kidneybonen", "kikkererwten", "komkommer", "kookroom", "kwark", "lente-ui", "mais", "mandarijn", "melk", "mozzarella", "olijven", "paksoi", "paprika", "peer", "pesto", "peultjes", "prei", "rode bieten", "rode kool", "rode peper", "roomkaas", "rucola", "slagroom", "soepgroente", "sperziebonen", "spitskool", "spruitjes", "tauge", "tofu", "tomaten", "tomatensoep", "tonijn blik", "tortellini", "venkel", "verse kruiden", "verse spinazie", "witlof", "witte bonen", "wokgroente", "yoghurt", "zuurkool", "zwarte bonen", "druiven", "geitenkaas", "haring", "kiwi", "mosselen", "radijs", "sojadrink", "sojayoghurt"]
+FREEZE=["bacon", "biefstuk", "boter", "braadworst", "chorizo", "currypasta", "drumsticks", "garnalen", "geraspte kaas", "hamblokjes", "hamburgerbroodjes", "hamburgers", "hoh gehakt", "kabeljauw", "kalkoenfilet", "karbonade", "kibbeling", "kipfilet", "kipgehakt", "kippendijen", "kipshoarma", "kokosmelk", "naan", "passata", "pastasaus", "pita", "rookworst", "rundergehakt", "runderlappen", "slavink", "soepballetjes", "spekjes", "speklappen", "stokbrood", "tempeh", "tomatenblokjes", "tomatenpuree", "varkenshaas", "vegagehakt", "volkorenbrood", "witvis", "wraps", "zalmfilet", "roggebrood", "witte bollen"]
 # Where an ingredient is in the shop, in walking order (most Dutch shops start with vegetables and end with frozen).
 # Used by the list for in the shop (#winkel). A product with "diepvries" in its name goes to frozen by itself.
 # Every ingredient belongs in exactly one aisle; the build stops if one is missing.
 AISLE={
- "veg":["aardappelen", "krieltjes", "winterpeen", "uien", "boerenkool", "knoflook", "wokgroente", "paprika", "prei", "knolselderij", "broccoli", "andijvie", "sperziebonen", "bamigroente", "soepgroente", "ijsbergsla", "witlof", "champignons", "courgette", "bloemkool", "tomaten", "cherrytomaten", "komkommer", "rucola", "verse spinazie", "rode ui", "sjalotten", "aubergine", "pompoen", "zoete aardappel", "bleekselderij", "venkel", "spruitjes", "rode bieten", "peultjes", "tauge", "paksoi", "spitskool", "avocado", "lente-ui", "gember", "rode peper", "citroen", "limoen", "verse kruiden", "appels", "zuurkool", "banaan", "blauwe bessen", "mandarijn", "peer"],
- "bread":["stokbrood", "wraps", "pita", "naan", "hamburgerbroodjes", "volkorenbrood", "knackebrod"],
- "meat":["runderlappen", "rookworst", "spekjes", "rundergehakt", "kipfilet", "hamblokjes", "zalmfilet", "hoh gehakt", "slavink", "soepballetjes", "kibbeling", "drumsticks", "kippendijen", "kipshoarma", "kipgehakt", "speklappen", "varkenshaas", "karbonade", "braadworst", "hamplakjes", "chorizo", "hamburgers", "biefstuk", "kalkoenfilet", "kabeljauw", "witvis", "garnalen", "gerookte zalm", "bacon", "tofu", "tempeh", "vegagehakt"],
- "chill":["boter", "melk", "parmigiano", "eieren", "geraspte kaas", "creme fraiche", "kookroom", "slagroom", "griekse yoghurt", "kwark", "roomkaas", "mozzarella", "feta", "halloumi", "goudse kaas", "yoghurt", "cottage cheese", "gnocchi", "tortellini", "hummus"],
- "dry":["spaghetti", "tomatenblokjes", "rijst", "macaroni", "tomatenpuree", "spliterwten", "kokosmelk", "kidneybonen", "mais", "mie", "rode linzen", "lasagne", "rode kool", "doperwten", "appelmoes", "risottorijst", "penne", "couscous", "pesto", "kapucijners", "fusilli", "tagliatelle", "volkoren pasta", "zilvervliesrijst", "basmatirijst", "bulgur", "quinoa", "rijstnoedels", "tortillachips", "taco schelpen", "tonijn blik", "kikkererwten", "zwarte bonen", "witte bonen", "bonen in tomatensaus", "groene linzen", "passata", "pastasaus", "olijven", "augurken", "tomatensoep"],
- "jar":["ketjap", "kerrie", "bloem", "stroop", "bouillon", "satesaus", "paneermeel", "maizena", "suiker", "olijfolie", "zonnebloemolie", "sojasaus", "sambal", "mosterd", "mayonaise", "ketchup", "honing", "currypasta", "pindakaas", "pijnboompitten", "cashewnoten", "walnoten", "kippenbouillon", "runderbouillon", "paprikapoeder", "komijn", "italiaanse kruiden", "kaneel", "tacokruiden", "azijn", "sesamzaad", "havermout", "muesli"],
- "frozen":["spinazie", "friet", "vissticks", "diepvries groente", "bladerdeeg"],
+ "veg":["aardappelen", "krieltjes", "winterpeen", "uien", "boerenkool", "knoflook", "wokgroente", "paprika", "prei", "knolselderij", "broccoli", "andijvie", "sperziebonen", "bamigroente", "soepgroente", "ijsbergsla", "witlof", "champignons", "courgette", "bloemkool", "tomaten", "cherrytomaten", "komkommer", "rucola", "verse spinazie", "rode ui", "sjalotten", "aubergine", "pompoen", "zoete aardappel", "bleekselderij", "venkel", "spruitjes", "rode bieten", "peultjes", "tauge", "paksoi", "spitskool", "avocado", "lente-ui", "gember", "rode peper", "citroen", "limoen", "verse kruiden", "appels", "zuurkool", "banaan", "blauwe bessen", "mandarijn", "peer", "sinaasappel", "kiwi", "druiven", "radijs"],
+ "bread":["stokbrood", "wraps", "pita", "naan", "hamburgerbroodjes", "volkorenbrood", "knackebrod", "roggebrood", "witte bollen", "rijstwafels"],
+ "meat":["runderlappen", "rookworst", "spekjes", "rundergehakt", "kipfilet", "hamblokjes", "zalmfilet", "hoh gehakt", "slavink", "soepballetjes", "kibbeling", "drumsticks", "kippendijen", "kipshoarma", "kipgehakt", "speklappen", "varkenshaas", "karbonade", "braadworst", "hamplakjes", "chorizo", "hamburgers", "biefstuk", "kalkoenfilet", "kabeljauw", "witvis", "garnalen", "gerookte zalm", "bacon", "tofu", "tempeh", "vegagehakt", "haring", "mosselen"],
+ "chill":["boter", "melk", "parmigiano", "eieren", "geraspte kaas", "creme fraiche", "kookroom", "slagroom", "griekse yoghurt", "kwark", "roomkaas", "mozzarella", "feta", "halloumi", "goudse kaas", "yoghurt", "cottage cheese", "gnocchi", "tortellini", "hummus", "geitenkaas", "sojayoghurt"],
+ "dry":["spaghetti", "tomatenblokjes", "rijst", "macaroni", "tomatenpuree", "spliterwten", "kokosmelk", "kidneybonen", "mais", "mie", "rode linzen", "lasagne", "rode kool", "doperwten", "appelmoes", "risottorijst", "penne", "couscous", "pesto", "kapucijners", "fusilli", "tagliatelle", "volkoren pasta", "zilvervliesrijst", "basmatirijst", "bulgur", "quinoa", "rijstnoedels", "tortillachips", "taco schelpen", "tonijn blik", "kikkererwten", "zwarte bonen", "witte bonen", "bonen in tomatensaus", "groene linzen", "passata", "pastasaus", "olijven", "augurken", "tomatensoep", "sojadrink", "dadels", "rozijnen"],
+ "jar":["ketjap", "kerrie", "bloem", "stroop", "bouillon", "satesaus", "paneermeel", "maizena", "suiker", "olijfolie", "zonnebloemolie", "sojasaus", "sambal", "mosterd", "mayonaise", "ketchup", "honing", "currypasta", "pindakaas", "pijnboompitten", "cashewnoten", "walnoten", "kippenbouillon", "runderbouillon", "paprikapoeder", "komijn", "italiaanse kruiden", "kaneel", "tacokruiden", "azijn", "sesamzaad", "havermout", "muesli", "amandelen", "chiazaad", "pompoenpitten", "kappertjes"],
+ "frozen":["spinazie", "friet", "vissticks", "diepvries groente", "bladerdeeg", "aardbeien", "frambozen", "edamame"],
 }

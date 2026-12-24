@@ -121,6 +121,7 @@ UI={
 "alg_soja":{"nl":"soja","de":"Soja","en":"soy","fr":"soja"},
 "alg_selderij":{"nl":"selderij","de":"Sellerie","en":"celery","fr":"céleri"},
 "alg_mosterd":{"nl":"mosterd","de":"Senf","en":"mustard","fr":"moutarde"},
+"alg_weekdieren":{"nl":"weekdieren","de":"Weichtiere","en":"molluscs","fr":"mollusques"},
 "alg_schaaldieren":{"nl":"schaaldieren","de":"Krebstiere","en":"shellfish","fr":"crustacés"},
 "alg_sesam":{"nl":"sesam","de":"Sesam","en":"sesame","fr":"sésame"},
 "bio":{"nl":"bio","de":"bio","en":"organic","fr":"bio"},
@@ -344,7 +345,7 @@ UI["edited_how"]=_t("uitgesneden, warmer gekleurd en op een vaste ondergrond gez
 
 UI.update({
 "nums_label":_t("In cijfers","In Zahlen","In numbers","En chiffres"),
-"nums_dinners":_t("gerechten met recept","Gerichte mit Rezept","dinners with recipe","plats avec recette"),
+"nums_dinners":_t("recepten","Rezepte","recipes","recettes"),
 "nums_shops":_t("supermarkten vergeleken","Supermärkte verglichen","supermarkets compared","supermarchés comparés"),
 "nums_products":_t("producten met prijs","Produkte mit Preis","products with a price","produits avec prix"),
 "nums_date":_t("prijzen bijgewerkt","Preise aktualisiert","prices updated","prix mis à jour"),
@@ -374,7 +375,7 @@ UI.update({
 "eyebrow":_t("Biologisch · prijs per portie · in balans","Bio · Preis pro Portion · ausgewogen","Organic · price per portion · balanced","Bio · prix par portion · équilibré"),
 "q_bio":_t("90%+ bio","90 %+ bio","90%+ organic","90 %+ bio"),
 "bio_def":_t("Minstens 90% van het gewicht aan ingrediënten is biologisch, bij de winkel met het meeste bio.","Mindestens 90 % des Zutatengewichts ist bio, im Laden mit dem meisten Bio.","At least 90% of the ingredients by weight are organic, at the shop with the most organic.","Au moins 90 % du poids des ingrédients est bio, dans le magasin le plus bio."),
-"nums_bio":_t("gerechten voor minstens 90% bio","Gerichte zu mindestens 90 % bio","dinners at least 90% organic","plats bio à 90 % au moins"),
+"nums_bio":_t("gerechten voor minstens 90% bio","Gerichte zu mindestens 90 % bio","dishes at least 90% organic","plats bio à 90 % au moins"),
 "ct_down":_t("▼ {x} goedkoper","▼ {x} günstiger","▼ {x} cheaper","▼ {x} moins cher"),
 "ct_up":_t("▲ {x} duurder","▲ {x} teurer","▲ {x} dearer","▲ {x} plus cher"),
 "trend_down":_t("▼ {x} goedkoper dan vorige week ({date})","▼ {x} günstiger als letzte Woche ({date})","▼ {x} cheaper than last week ({date})","▼ {x} moins cher que la semaine dernière ({date})"),
