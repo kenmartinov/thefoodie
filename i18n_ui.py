@@ -1,6 +1,7 @@
-"""Page texts in four languages. {x} parts are filled in by build_site.py or by the page itself."""
-LANGS=["nl","de","en","fr"]
-LABEL={"nl":"NL","de":"DE","en":"EN","fr":"FR"}
+"""Page texts in Dutch, German, English and French; Turkish is in i18n_tr.py and added at the bottom. {x} parts are filled in by build_site.py or by the page itself."""
+import i18n_tr
+LANGS=["nl","de","en","fr","tr"]
+LABEL={"nl":"NL","de":"DE","en":"EN","fr":"FR","tr":"TR"}
 UI={
 "locale":{"nl":"nl-NL","de":"de-DE","en":"en-GB","fr":"fr-FR"},
 "and":{"nl":" en ","de":" und ","en":" and ","fr":" et "},
@@ -128,6 +129,7 @@ MONTHS={"nl":["januari","februari","maart","april","mei","juni","juli","augustus
 "de":["Januar","Februar","März","April","Mai","Juni","Juli","August","September","Oktober","November","Dezember"],
 "en":["January","February","March","April","May","June","July","August","September","October","November","December"],
 "fr":["janvier","février","mars","avril","mai","juin","juillet","août","septembre","octobre","novembre","décembre"]}
+MONTHS["tr"]=i18n_tr.MONTHS
 def date_txt(lang,iso):
     y,m,d=map(int,iso.split('-'))
     if lang=="de": return f"{d}. {MONTHS[lang][m-1]} {y}"
@@ -814,3 +816,7 @@ for _l,_x in {
  "en": "<p>When you scan a barcode, the camera picture stays on your phone. If we don't know the code yet, your phone asks Open Food Facts, a free product list from France, for the product name. They see the code and your IP address, not your list.</p>",
  "fr": "<p>Quand vous scannez un code-barres, l'image de la caméra reste sur votre téléphone. Si nous ne connaissons pas encore le code, votre téléphone demande le nom du produit à Open Food Facts, une liste de produits libre basée en France. Ils voient le code et votre adresse IP, pas votre liste.</p>"
 }.items(): UI["privacy_body"][_l]+=_x
+# Only for the page itself: "min" after a cooking time, and two-letter day names where the first two letters are not unique.
+UI["min"]=_t("min","min","min","min")
+UI["days2"]={l:"|".join(d[:2] for d in v.split("|")) for l,v in UI["days"].items()}
+for _k,_v in UI.items(): _v["tr"]=i18n_tr.pick(i18n_tr.UI,_k,_v["en"])

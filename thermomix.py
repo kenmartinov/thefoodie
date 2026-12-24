@@ -11,6 +11,7 @@ In the steps:
 Settings are based on Vorwerk's own tables and test recipes for TM5/TM6 (chopping, steaming, mash, risotto, mince);
 simmering times follow the normal recipe, plus a few minutes to heat up. Not yet cooked in a real machine."""
 import re
+import i18n_tr
 SAY={
 "rice":{"nl":"Kook intussen de rijst in een pan volgens de verpakking.","de":"Inzwischen den Reis in einem Topf nach Packungsangabe kochen.","en":"Meanwhile, cook the rice in a pan as the pack says.","fr":"Pendant ce temps, faites cuire le riz dans une casserole selon l'emballage."},
 "lid":{"nl":"Zet het kookmandje op het deksel in plaats van de maatbeker.","de":"Statt des Messbechers den Gareinsatz auf den Deckel stellen.","en":"Put the simmering basket on the lid instead of the measuring cup.","fr":"Posez le panier de cuisson sur le couvercle à la place du gobelet doseur."},
@@ -122,7 +123,9 @@ TM={
 "en":["Preheat the oven to 200 °C. Peel the sweet potato, dice it, toss with half the oil, salt and pepper and roast for 25 minutes.","Hummus: put the drained chickpeas, garlic, lemon juice, the rest of the oil, salt and 2 tablespoons of water in the mixing bowl and blend <20s 8>. Scrape down the sides and blend for another <20s 8>. Too thick? Add a tablespoon of water.","Heat the drained black beans for 5 minutes in a pan with the taco seasoning and a splash of water. Dice the tomatoes.","Briefly warm the wraps in a dry frying pan. Spread them with hummus and top with the beans, sweet potato, spinach and tomato. Roll up and serve."],
 "fr":["Préchauffez le four à 200 °C. Épluchez la patate douce, coupez-la en dés, mélangez-la avec la moitié de l'huile, du sel et du poivre et faites rôtir 25 minutes.","Houmous : mettez les pois chiches égouttés, l'ail, le jus de citron, le reste de l'huile, du sel et 2 cuillères à soupe d'eau dans le bol et mixez <20s 8>. Raclez les parois et mixez encore <20s 8>. Trop épais ? Ajoutez une cuillère à soupe d'eau.","Réchauffez les haricots noirs égouttés 5 minutes dans une casserole avec les épices à tacos et un peu d'eau. Coupez les tomates en dés.","Réchauffez brièvement les wraps dans une poêle sèche. Tartinez-les de houmous et répartissez les haricots, la patate douce, les épinards et la tomate. Roulez et servez."]},
 }
-WORD={"nl":("sec","min","linksom","snelheid"),"de":("Sek.","Min.","Linkslauf","Stufe"),"en":("sec","min","reverse","speed"),"fr":("sec","min","sens inverse","vitesse")}
+WORD={"nl":("sec","min","linksom","snelheid"),"de":("Sek.","Min.","Linkslauf","Stufe"),"en":("sec","min","reverse","speed"),"fr":("sec","min","sens inverse","vitesse"),"tr":i18n_tr.TM_WORD}
+for _k,_v in SAY.items(): _v["tr"]=i18n_tr.SAY[_k]
+for _k,_v in TM.items(): _v["tr"]=i18n_tr.pick(i18n_tr.TM,_k,_v["en"])
 _SET=re.compile(r'<(\d+)([sm])(?: (\d+|V))? (r?)(\d+)>')
 def _setting(lang):
     s,m,rev,sp=WORD[lang]

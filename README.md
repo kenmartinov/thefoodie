@@ -9,11 +9,12 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
   1. downloads AH, Jumbo and Lidl prices (checkjebon open price file),
   2. reads Aldi prices from aldi.nl (`aldi_prices.py`),
   3. updates `data.json` (`fetch_prices.py`),
-  4. builds the site in Dutch, German, English and French: `site/index.html`, `site/de/`, `site/en/`, `site/fr/` (`build_site.py` + `template.html`; page texts in `i18n_ui.py`, dinner translations in `i18n_de.py`, `i18n_en.py`, `i18n_fr.py`),
+  4. builds the site in Dutch, German, English, French and Turkish: `site/index.html`, `site/de/`, `site/en/`, `site/fr/`, `site/tr/` (`build_site.py` + `template.html`; page texts in `i18n_ui.py`, dinner translations in `i18n_de.py`, `i18n_en.py`, `i18n_fr.py`; everything Turkish in `i18n_tr.py`),
   5. commits and pushes, so Cloudflare publishes the new week.
 
 ## Where to change things
 
+- Turkish: one file, `i18n_tr.py`, for all texts, dinners, ingredients, day meals, sides and Thermomix steps. A text that is missing there shows in English and the build prints its key, so new work never has to wait for Turkish. A text that *changes* in the other languages must be changed there by hand (the privacy page above all).
 - Dinners, grams per portion, chosen products, cooking steps, affiliate links: `foodie_data.py`
 - Vegetable sides on the dish page (names, steps, which side goes with which dinner): `sides.py`
 - Thermomix steps ("I have a Thermomix" on the dish page, 21 dinners, four languages): `thermomix.py`. The build stops if the languages do not match.
