@@ -727,6 +727,9 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 .wdays{font-style:normal;display:block;color:var(--leaf);font-weight:700}.lo-t{color:var(--leaf);font-weight:700}
 @media(max-width:820px){.dlo:not([hidden]){grid-template-columns:minmax(0,1fr)}}
 .box[hidden]{display:none}.syl{display:flex;gap:12px;align-items:flex-start;font-weight:700;cursor:pointer;padding:8px 0}.syl input{flex:none;width:24px;height:24px;margin:2px 0 0;accent-color:var(--leaf)}
+/* the account menu: a drop-down under the button that opened it, never a window over the page */
+#dlg{z-index:4;margin:0;width:min(400px,calc(100vw - 24px));max-width:none;padding:20px;border:1px solid var(--line);border-radius:6px;background:var(--card);box-shadow:0 14px 34px rgba(0,0,0,.24);scroll-margin:12px}
+#dlg h2{margin-bottom:14px}#dlg p{margin:0 0 10px}#dlg .gor{margin:12px 0 8px}#dlg .stack2{margin-top:0}#dlg #lmsg:empty{display:none}#dlg-mine{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none}body.v-mine #dlg .dlg-p{display:none}#dlg[open]~.ck{visibility:hidden}.mdd{display:inline-flex;align-items:center;justify-content:center}.mdd::after{content:"";width:8px;height:8px;margin:-4px 0 0 10px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}.mdd[aria-expanded=true]::after{margin-top:4px;transform:rotate(225deg)}
 /* sign in with Google (shows only when it is switched on in Supabase) and the cookie note */
 .gbtn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:48px;border:1px solid #747775;border-radius:10px;background:#fff;color:#1f1f1f;font:700 17px Atkinson,system-ui,sans-serif;cursor:pointer}.gbtn:hover{background:#f3f4f3}
 .gor{display:flex;align-items:center;gap:12px;margin:14px 0 10px;color:var(--soft);font-size:15px}.gor::before,.gor::after{content:"";flex:1;border-top:1px solid var(--line)}
@@ -737,12 +740,16 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 @media(max-width:820px){.ck{left:12px;right:12px;width:auto;max-width:440px;margin:0 auto;bottom:calc(12px + env(safe-area-inset-bottom))}body.v-home .ck,body.v-day .ck,body.v-diets .ck{bottom:calc(74px + env(safe-area-inset-bottom))}}
 @media(max-width:600px){.ck{padding:10px 12px;gap:10px}.ck-c{width:40px;height:40px}.ck h2{font-size:18px}.ck-a{gap:0 12px;margin-top:6px}.ck-a .pri{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){.ck,.ck.eat{transition:none}}
+/* own icons: thin ink lines with one red-pen mark (.rp) */
+.ic{flex:none}.ic .rp{stroke:var(--red);stroke-width:1.7}
+.bl-pill .ic .rp,.round.yes .ic .rp,.btn:not(.o) .ic .rp{stroke:#f09a85}
+.heart{display:inline-flex;align-items:center;justify-content:center}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="#">thefoodie<span>.nl</span></a>
-<nav><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#goedkoper" class="navdrop" hidden>{{nav_cheaper}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-label="{{acct}}" title="{{acct}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></button><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div><nav class="ptabs" aria-label="{{nav_sections}}"><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#goedkoper" class="navdrop" hidden>{{nav_cheaper}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#winkel">{{sm_nav}}</a><a href="#mail">{{nav_news}}</a><a href="#hoe">{{nav_how}}</a></nav></header>
+<nav><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#goedkoper" class="navdrop" hidden>{{nav_cheaper}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-haspopup="dialog" aria-expanded="false" aria-label="{{acct}}" title="{{acct}}"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5.2 19c.7-3.4 3.4-5.2 6.8-5.2s6.1 1.8 6.8 5.2"/><path class="rp" d="M4.2 21.3c4.6-.9 10.3-1 15.6-.3"/></svg></button><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div><nav class="ptabs" aria-label="{{nav_sections}}"><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#goedkoper" class="navdrop" hidden>{{nav_cheaper}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#winkel">{{sm_nav}}</a><a href="#mail">{{nav_news}}</a><a href="#hoe">{{nav_how}}</a></nav></header>
 
 <main id="home">
 <section class="band hero"><div class="wrap">
@@ -751,13 +758,13 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 <h1>{{h1}}</h1>
 <p class="sub">{{hero_p}} <b>{{prices_of}}.</b></p>
 <div class="heroMe" id="heroMe"></div>
-<label class="search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="{{search_ph}}" data-short="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off"></label>
+<label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input id="q" type="search" placeholder="{{search_ph}}" data-short="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off"></label>
 <div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
 <div class="pp"><label for="pers">{{persons_label}}</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
 </div>
 <div class="tip"><div class="stack3" aria-live="polite"><a class="tipcard" id="tipcard" href="#"></a></div>
-<div class="tipbtns" id="tipbtns"><button class="round" id="tipno" aria-label="{{tip_no}}" title="{{tip_no}}"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><span class="meta" id="tipday"></span><button class="round yes" id="tipyes" aria-label="{{tip_yes}}" title="{{tip_yes}}"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></button></div>
+<div class="tipbtns" id="tipbtns"><button class="round" id="tipno" aria-label="{{tip_no}}" title="{{tip_no}}"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button><span class="meta" id="tipday"></span><button class="round yes" id="tipyes" aria-label="{{tip_yes}}" title="{{tip_yes}}"><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.9"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></button></div>
 <a class="twk" id="tipweek" href="#week"></a>
 <p class="meta tipmsg" id="tipmsg" aria-live="polite"></p>
 <div class="tipact" id="tipact"></div></div>
@@ -802,10 +809,10 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 
 <section class="band"><div class="wrap two">
 <div class="box"><p class="eyebrow" style="margin:0">{{bal_eyebrow}}</p><h2 style="margin:0">{{bal_h}}</h2>
-<div class="chk"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><span><b>{{bal_veg_h}}</b><br><span class="meta">{{bal_veg_p}}</span></span></div>
-<div class="chk"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><span><b>{{bal_prot_h}}</b><br><span class="meta">{{bal_prot_p}}</span></span></div>
-<div class="chk"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><span><b>{{bal_kcal_h}}</b><br><span class="meta">{{bal_kcal_p}}</span></span></div>
-<div class="chk"><span class="i"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></span><span><b>{{bal_bio_h}}</b><br><span class="meta">{{bal_bio_p}}</span></span></div>
+<div class="chk"><span class="i"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:2"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></span><span><b>{{bal_veg_h}}</b><br><span class="meta">{{bal_veg_p}}</span></span></div>
+<div class="chk"><span class="i"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:2"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></span><span><b>{{bal_prot_h}}</b><br><span class="meta">{{bal_prot_p}}</span></span></div>
+<div class="chk"><span class="i"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:2"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></span><span><b>{{bal_kcal_h}}</b><br><span class="meta">{{bal_kcal_p}}</span></span></div>
+<div class="chk"><span class="i"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:2"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></span><span><b>{{bal_bio_h}}</b><br><span class="meta">{{bal_bio_p}}</span></span></div>
 </div>
 <div class="box dark"><p class="eyebrow" style="margin:0">{{x_eyebrow}}</p><h2 style="margin:0">{{x_h}}</h2><div id="xlist"></div></div>
 </div></section>
@@ -967,12 +974,12 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl{display:block}body.v-home footer
 
 <dialog id="dlg" aria-labelledby="dlg-h">
 <button class="xbtn" id="dlg-x" type="button" aria-label="{{close}}">✕</button>
-<div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p>{{login_p}}</p><p><a href="#mijn" style="color:inherit;font-weight:700">{{prof_open}}</a></p>
+<div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p class="dlg-p">{{login_p}}</p><p class="dlg-p"><a href="#mijn" style="color:inherit;font-weight:700">{{prof_open}}</a></p>
 <div id="lgoo" hidden><button type="button" class="gbtn" id="lgoo-b"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>{{login_google}}</button><p class="gor">{{login_or}}</p></div>
 <form id="lform" class="stack2" novalidate><label class="meta" for="lemail">{{email_label}}</label><input class="inp" id="lemail" type="email" autocomplete="email" placeholder="{{email_ph}}"><button class="pri" type="submit">{{login_btn}}</button><p class="meta" id="lmsg" aria-live="polite"></p></form>
 <p class="meta">{{login_priv}} <a href="#privacy">{{privacy}}</a></p></div>
 <div id="dlg-in" hidden><h2>{{acct}}</h2><p id="dlg-who"></p>
-<div class="stack2"><a class="pri sbtn" href="#mijn" id="dlg-mine" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none;color:#fff">{{my_h}}</a><button class="ghost" id="dlg-out-btn" type="button">{{logout}}</button><button class="danger" id="dlg-del" type="button">{{delete_acct}}</button><p class="meta" id="dlg-msg" aria-live="polite"></p></div></div>
+<div class="stack2"><a class="pri dlg-p" href="#mijn" id="dlg-mine">{{my_h}}</a><button class="ghost" id="dlg-out-btn" type="button">{{logout}}</button><button class="danger" id="dlg-del" type="button">{{delete_acct}}</button><p class="meta" id="dlg-msg" aria-live="polite"></p></div></div>
 </dialog>
 
 <div class="bl" id="bl"><button type="button" class="bl-pill" id="bl-pill" aria-expanded="false" aria-controls="bl-panel" title="{{bl_h}}"></button>
@@ -1156,11 +1163,12 @@ const cardBadge=b=>`<span class="biob"${b.share>0.004?'':' hidden'}>${pcs(Math.r
 /* beside the price: the regular price, or the organic one when the slider is not at "most organic" */
 const besides=x=>st.bio===10?tr('reg_from',{price:eur(cheapest(x))}):tr('org_from',{price:eur(bioBest(x).cost)});
 const cardPrice=(x,b)=>`<b>${bioPrice(x)}</b><small>${besides(x)}</small>${cardTrend(x,b)}${b.extra>=0.2&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}`;
+const HEART='<svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.5s-7.5-4.4-7.5-9.7A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 2.2c0 5.3-7.5 9.7-7.5 9.7z"/></svg>',HEARTF=HEART.replace('<path ','<path fill="currentColor" ');
 function card(x){
   const b=shown(x),v=vegG(x),fo=foc(),mp=(qf.has('prot')||qf.has('meat'))&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?protEur(x):0;
   return `<div class="cw"><a class="card" href="#${x.id}">${cardBadge(b)}${img(x,'cimg')}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
 <div class="bp">${cardPrice(x,b)}</div>
-<div class="vg"><b>${focLab(x)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}</span></div>${fo?(pe?`<span class="redn ppe">${ap(unsure(x,b.shop,b.on),tr('me_ppe',{n:Math.round(pe)}))}</span>`:''):`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?'♥':'♡'}</button></div>`;
+<div class="vg"><b>${focLab(x)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}</span></div>${fo?(pe?`<span class="redn ppe">${ap(unsure(x,b.shop,b.on),tr('me_ppe',{n:Math.round(pe)}))}</span>`:''):`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?HEARTF:HEART}</button></div>`;
 }
 /* ---------- the swipe card: fills the evenings of "Mijn week". st.sw = dinners swiped yes / no, kept on this device ----------
    No = never suggested again (undo, or the profile page, brings it back). Both also teach which kinds of dinner come first. */
@@ -1950,7 +1958,7 @@ ${sm.own.length?grp(T.sm_own_h,sm.own.map((o,i)=>`<li class="${o.ok?'got':''}"><
 <form class="sm-set" id="sm-form"><b><label for="sm-own">${T.sm_own_l}</label></b><div class="sm-own"><input class="inp" id="sm-own" maxlength="60" autocomplete="off" enterkeyhint="done" placeholder="${T.sm_own_ph}"><button class="btn o" type="submit">${T.sm_add}</button></div><p class="meta" style="margin:0">${T.sm_own_p}</p></form>
 <div class="sm-opt">${'wakeLock' in navigator?`<label><input type="checkbox" id="sm-awake"${sm.awake?' checked':''}>${T.sm_awake}</label>`:''}${navigator.mediaDevices?`<label><input type="checkbox" id="sm-beep"${sm.beep?' checked':''}>${T.sc_beep}</label>`:''}</div>
 <p class="meta">${B.items.length?tr('sm_price',{date:new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'long'}).format(new Date(D.date))}):''} <span id="sm-off"></span></p>
-<div class="sm-bar" id="sm-bar"${smL.length||sm.own.length?'':' hidden'}><i></i><div><p aria-live="polite"><b></b><span class="meta"></span></p><button type="button" class="btn" id="sm-scan"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7V4h4M17 4h4v3M21 17v3h-4M7 20H3v-3M7 8v8M10.5 8v8M13.5 8v8M17 8v8"/></svg>${T.sc_btn}</button><button type="button" class="btn o" id="sm-fin">${T.sm_fin}</button></div></div>`;
+<div class="sm-bar" id="sm-bar"${smL.length||sm.own.length?'':' hidden'}><i></i><div><p aria-live="polite"><b></b><span class="meta"></span></p><button type="button" class="btn" id="sm-scan"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16"/><path class="rp" d="M3.2 12.3c3-.6 6.4-.5 9.4-.2 2.8.3 5.4.2 8.2-.4"/></svg>${T.sc_btn}</button><button type="button" class="btn o" id="sm-fin">${T.sm_fin}</button></div></div>`;
   smCount();smAwake(sm.awake);smOffline();
 }
 /* only the counters change on a tick, so the list never jumps under a thumb */
@@ -2314,7 +2322,7 @@ function bioBar(){
   const B=has?basket(ws):null,now=has?B.tot:avg(st.bio),val=l=>has?tot(l):avg(l);
   const share=has?bioShare(B):D.dinners.reduce((a,x)=>a+shown(x).share,0)/D.dinners.length;
   const price=has?ap(rough(B),eur(now)):'≈ '+eur(now),pct=PCT.format(share);
-  blEl('pill').innerHTML=`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 8h8M17 8h4M3 16h3M12 16h9"/><circle cx="14" cy="8" r="3"/><circle cx="9" cy="16" r="3"/></svg><span><b>${price}</b> ${has?T.bl_pw:T.bl_pp} · ${pct} ${T.bio}</span>`;
+  blEl('pill').innerHTML=`<svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h7.4M16.6 8H20M4 16h3.4M12.6 16H20"/><path class="rp" d="M14 5.3c1.6-.1 2.8 1.2 2.8 2.7 0 1.6-1.3 2.8-2.9 2.8-1.5-.1-2.7-1.3-2.6-2.9.1-1.5 1.2-2.5 2.7-2.6"/><circle cx="10" cy="16" r="2.6"/></svg><span><b>${price}</b> ${has?T.bl_pw:T.bl_pp} · ${pct} ${T.bio}</span>`;
   blEl('r').value=st.bio;blEl('r').setAttribute('aria-valuetext',`${eur(now)}, ${pct} ${T.bio}`);
   blEl('sum').innerHTML=`<b>${price}</b><span class="meta">${has?tr('bl_week',{n:plan.length,persons:per(st.pers)}):T.bl_avg}<br>${pct} ${T.bio}</span>`;
   const save=val(10)-now,more=now-val(0),was=has&&save>=0.01?atWeek(ws,10).items.filter(e=>e.buy&&e.bio):[],bioNow=new Set(has?B.items.filter(e=>e.bio).map(e=>e.id):[]),reg=[...new Map(was.filter(e=>!bioNow.has(e.id)).sort((a,b)=>b.cost-a.cost).map(e=>[e.id,inText(e.name)])).values()];
@@ -2396,14 +2404,14 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden&&SBu&&Date
 /* the account box on the profile page; the tick box is only for people who are signed in, off until they tick it */
 function syncUI(){const b=document.getElementById('psync');b.hidden=!(D.supa&&D.supa.url);if(b.hidden)return;
   /* not signed in: say what an account is good for, with the sign-in button */
-  if(!SBu){b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.login_p}</p><div><button type="button" class="btn" id="sy-in">${T.login_h}</button></div>`;document.getElementById('sy-in').addEventListener('click',()=>document.getElementById('acct').click());return}
+  if(!SBu){b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.login_p}</p><div><button type="button" class="btn mdd" id="sy-in" aria-haspopup="dialog" aria-expanded="false">${T.login_h}</button></div>`;document.getElementById('sy-in').addEventListener('click',()=>acctMenu('sy-in'));return}
   b.innerHTML=`<h2>${T.sy_h}</h2><p>${T.sy_p}</p><label class="syl"><input type="checkbox" id="sy-on"${st.sync?' checked':''}><span>${T.sy_box}</span></label><p class="meta" aria-live="polite">${st.sync?T.sy_on:T.sy_off}</p>`;
   document.getElementById('sy-on').addEventListener('change',e=>{st.sync=e.target.checked;save();syncUI();document.getElementById('sy-on').focus()})}
 if(D.supa&&D.supa.url&&D.supa.key){
   document.getElementById('acct').hidden=false;
   const authErr=new URLSearchParams(location.search);
   if(authErr.has('error')){history.replaceState(null,'',location.pathname);
-    if(authErr.get('error')!=='access_denied'||authErr.get('error_code')==='otp_expired')setTimeout(()=>{document.getElementById('acct').click();document.getElementById('lmsg').textContent=T.login_err},0)}
+    if(authErr.get('error')!=='access_denied'||authErr.get('error_code')==='otp_expired')setTimeout(()=>{acctMenu('acct');document.getElementById('lmsg').textContent=T.login_err},0)}
   sbReady=new Promise((ok,no)=>{const s=document.createElement('script');s.src=(D.lang==='nl'?'':'../')+'vendor/supabase-2.120.1.js';s.onload=ok;s.onerror=no;document.head.append(s)}).then(()=>{
     SBc=window.supabase.createClient(D.supa.url,D.supa.key,{auth:{flowType:'pkce',detectSessionInUrl:true,persistSession:true}});
     SBc.auth.onAuthStateChange((ev,session)=>{const u=session?session.user:null,was=SBu;SBu=u;
@@ -2412,13 +2420,27 @@ if(D.supa&&D.supa.url&&D.supa.key){
     return SBc;
   }).catch(()=>null);
 }
-document.getElementById('acct').addEventListener('click',()=>{document.getElementById('lmsg').textContent='';document.getElementById('dlg-msg').textContent='';delArm=false;document.getElementById('dlg-del').textContent=T.delete_acct;dlg.showModal()});
+/* opens as a drop-down under the button with this id; the same button, Escape, or a tap next to it closes it */
+let menuBy='';
+function menuPlace(){const b=document.getElementById(menuBy);if(!b||!b.offsetWidth)return;const r=b.getBoundingClientRect(),w=dlg.offsetWidth,W=document.documentElement.clientWidth;
+  /* the person icon sits in the sticky header, so start below the whole header */
+  dlg.style.top=Math.round((menuBy==='acct'?document.querySelector('header').getBoundingClientRect().bottom:r.bottom)+scrollY+8)+'px';dlg.style.left=Math.round(Math.max(12,Math.min(menuBy==='acct'?r.right-w:r.left,W-w-12)))+'px'}
+function menuClose(focus){if(!dlg.open)return;dlg.close();for(const b of document.querySelectorAll('[aria-expanded=true][aria-haspopup=dialog]'))b.setAttribute('aria-expanded',false);
+  if(focus)(document.getElementById(menuBy)||document.getElementById('acct')).focus({preventScroll:true})}
+function acctMenu(id){
+  if(dlg.open){const same=menuBy===id;menuClose(same);if(same)return}
+  document.getElementById('lmsg').textContent='';document.getElementById('dlg-msg').textContent='';delArm=false;document.getElementById('dlg-del').textContent=T.delete_acct;
+  menuBy=id;document.getElementById(id).setAttribute('aria-expanded',true);dlg.style.top=scrollY+'px';dlg.show();menuPlace();dlg.scrollIntoView({block:'nearest'});gooAsk()}
+document.getElementById('acct').addEventListener('click',()=>acctMenu('acct'));
+document.addEventListener('pointerdown',e=>{if(dlg.open&&!dlg.contains(e.target)&&!e.target.closest('#acct,#sy-in,#m-login'))menuClose()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dlg.open)menuClose(true)});
+addEventListener('hashchange',()=>menuClose());addEventListener('resize',()=>{if(dlg.open)menuPlace()});
 /* the Google button shows once Google is switched on in Supabase (Authentication, Sign In / Providers) */
 let gooAsked=false;
-document.getElementById('acct').addEventListener('click',async()=>{
+async function gooAsk(){
   if(gooAsked||SBu||!(D.supa&&D.supa.url))return;gooAsked=true;
-  try{const r=await fetch(D.supa.url+'/auth/v1/settings',{headers:{apikey:D.supa.key}});if(!r.ok)throw 0;const j=await r.json();document.getElementById('lgoo').hidden=!(j.external&&j.external.google)}catch(e){gooAsked=false}
-});
+  try{const r=await fetch(D.supa.url+'/auth/v1/settings',{headers:{apikey:D.supa.key}});if(!r.ok)throw 0;const j=await r.json();document.getElementById('lgoo').hidden=!(j.external&&j.external.google);if(dlg.open)dlg.scrollIntoView({block:'nearest'})}catch(e){gooAsked=false}
+}
 document.getElementById('lgoo-b').addEventListener('click',async()=>{
   const m=document.getElementById('lmsg'),c=await sbReady;if(!c){m.textContent=T.login_err;return}
   const {error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
@@ -2428,9 +2450,8 @@ document.getElementById('lgoo-b').addEventListener('click',async()=>{
 {const ck=document.getElementById('ck');let seen=null;try{seen=localStorage.getItem('foodie-ck')}catch(e){}
   if(!seen)ck.hidden=false;
   document.getElementById('ck-ok').addEventListener('click',()=>{try{localStorage.setItem('foodie-ck','1')}catch(e){}ck.classList.add('eat');setTimeout(()=>{ck.hidden=true},matchMedia('(prefers-reduced-motion:reduce)').matches?0:1000)})}
-document.getElementById('dlg-x').addEventListener('click',()=>dlg.close());
-dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-for(const a of dlg.querySelectorAll('a[href^="#"]'))a.addEventListener('click',()=>dlg.close());
+document.getElementById('dlg-x').addEventListener('click',()=>menuClose(true));
+for(const a of dlg.querySelectorAll('a[href^="#"]'))a.addEventListener('click',()=>menuClose());
 document.getElementById('lform').addEventListener('submit',async e=>{
   e.preventDefault();const v=document.getElementById('lemail').value.trim(),m=document.getElementById('lmsg');
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent=T.mail_bad;return}
@@ -2438,7 +2459,7 @@ document.getElementById('lform').addEventListener('submit',async e=>{
   const {error}=await c.auth.signInWithOtp({email:v,options:{emailRedirectTo:location.origin+location.pathname}});
   m.textContent=error?T.login_err:T.login_sent;
 });
-document.getElementById('dlg-out-btn').addEventListener('click',async()=>{await SBc.auth.signOut();dlg.close()});
+document.getElementById('dlg-out-btn').addEventListener('click',async()=>{await SBc.auth.signOut();menuClose(true)});
 let delArm=false;
 document.getElementById('dlg-del').addEventListener('click',async()=>{
   const b=document.getElementById('dlg-del');
@@ -2446,9 +2467,7 @@ document.getElementById('dlg-del').addEventListener('click',async()=>{
   const {error}=await SBc.rpc('delete_my_account');
   if(error){document.getElementById('dlg-msg').textContent=T.save_err;return}
   clearTimeout(pushT);st.sync=false;st.acc='';st.at={};store();await SBc.auth.signOut({scope:'local'});delArm=false;b.textContent=T.delete_acct;
-  document.getElementById('dlg-out').hidden=true;document.getElementById('dlg-msg').textContent='';
-  document.getElementById('dlg-in').hidden=false;document.getElementById('dlg-who').textContent=T.deleted;
-  for(const id of ['dlg-mine','dlg-out-btn','dlg-del'])document.getElementById(id).hidden=true;
+  document.getElementById('lmsg').textContent=T.deleted;
 });
 /* ---------- my recipes ---------- */
 const ingSorted=Object.entries(D.ing).sort((a,b)=>a[1].name.localeCompare(b[1].name,T.locale));
@@ -2500,7 +2519,7 @@ async function renderMine(msg){
   const b=document.getElementById('mbody');if(!document.getElementById('rform').hidden)return;
   if(!(D.supa&&D.supa.url)){b.innerHTML='';return}
   await sbReady;
-  if(!SBu){b.innerHTML=`<p>${T.my_login}</p><button class="pri" id="m-login">${T.login_h}</button>`;document.getElementById('m-login').addEventListener('click',()=>document.getElementById('acct').click());return}
+  if(!SBu){b.innerHTML=`<p>${T.my_login}</p><button type="button" class="pri mdd" id="m-login" aria-haspopup="dialog" aria-expanded="false">${T.login_h}</button>`;document.getElementById('m-login').addEventListener('click',()=>acctMenu('m-login'));return}
   b.innerHTML=`<p>${T.loading}</p>`;
   const {data,error}=await SBc.from('recipes').select('*').eq('owner',SBu.id).order('updated_at',{ascending:false});
   if(!document.getElementById('rform').hidden)return;
