@@ -1,281 +1,281 @@
 # English: dinner name, short description, cooking steps (same number of steps as the Dutch).
 DISH={
-"Hutspot met klapstuk":("Hutspot with braised beef","Mashed carrot, onion and potato, with tender slow-cooked beef.",[
+"Hutspot met klapstuk":("Hutspot with braised beef","Carrot, onion and potato mashed together, with tender stewed beef. Not pretty, but good.",[
 "Brown the meat on all sides in a knob of butter in a casserole. Add a pinch of salt and pepper.",
 "Just cover the meat with water and let it simmer gently with the lid on for 2 to 2.5 hours, until it falls apart.",
 "Peel the potatoes, carrots and onions and cut them into chunks.",
 "Boil the potatoes, carrots and onion together for 20 to 25 minutes until tender. Drain and keep a cup of the cooking water.",
 "Mash everything roughly with the rest of the butter and the milk. Season with salt and pepper.",
 "Pull the meat apart and serve it on the hutspot, with some of the cooking juices as gravy."]),
-"Boerenkool met rookworst":("Kale stamppot with smoked sausage","The winter favourite, with bacon bits and a big smoked sausage.",[
+"Boerenkool met rookworst":("Kale stamppot with smoked sausage","With bacon bits and a big smoked sausage. Best eaten when the weather is awful.",[
 "Peel the potatoes, cut them into chunks and boil them with the kale on top for about 20 minutes until tender.",
 "Heat the smoked sausage for 15 minutes in hot, not boiling, water.",
 "Fry the bacon bits in a dry frying pan until crispy.",
 "Drain the potatoes and kale. Mash them with the butter and warm milk into a smooth stamppot.",
 "Stir in the bacon, season with pepper and salt and serve with slices of smoked sausage."]),
-"Spaghetti bolognese":("Spaghetti bolognese","Weekday classic with minced beef and tomato.",[
+"Spaghetti bolognese":("Spaghetti bolognese","Minced beef, tomato and patience. Don't wear a white shirt.",[
 "Chop the onion, finely chop the garlic and grate or finely chop the carrot.",
 "Brown the mince in a deep frying pan. Add the onion, garlic and carrot and fry for 5 more minutes.",
 "Add the chopped tomatoes, season with salt, pepper and Italian herbs if you like, and simmer gently for 20 minutes.",
 "Meanwhile, cook the spaghetti as the pack says.",
 "Spoon the sauce over the spaghetti and grate the Parmigiano on top."]),
-"Nasi goreng":("Nasi goreng","Fried rice with chicken, vegetables and a fried egg.",[
+"Nasi goreng":("Nasi goreng","Fried rice with chicken, veg and an egg on top. The egg is not up for discussion.",[
 "Cook the rice, ideally an hour ahead or the day before, and let it cool.",
 "Dice the chicken and chop the onion.",
 "Fry the chicken golden in a wok with a splash of oil. Add the onion and vegetables and stir-fry for 4 minutes.",
 "Add the cold rice and stir-fry on high heat until everything is hot. Pour the ketjap over it.",
 "Fry the eggs sunny side up and put one on each plate."]),
-"Macaroni met ham en kaas":("Macaroni with ham and cheese","Kid-friendly, quick and always finished.",[
+"Macaroni met ham en kaas":("Macaroni with ham and cheese","Ham, cheese, pepper and done in 25 minutes. Nobody is too old for this.",[
 "Cook the macaroni as the pack says.",
 "Chop the onion and dice the pepper.",
 "Fry the onion and pepper for 5 minutes in a deep frying pan. Add the ham and tomato paste and fry for 2 more minutes.",
 "Stir in the drained macaroni with a splash of the cooking water.",
 "Sprinkle the grated cheese on top, put the lid on and let the cheese melt."]),
-"Erwtensoep":("Dutch pea soup (erwtensoep)","Thick split pea soup with smoked sausage and bacon. A meal in itself.",[
+"Erwtensoep":("Dutch pea soup (erwtensoep)","Thick pea soup with smoked sausage and bacon. If the spoon stands up, it's right.",[
 "Rinse the split peas and put them on with 1.25 litres of water per 4 people. Bring to the boil and skim off the foam.",
 "Simmer gently for 1 hour, stirring now and then so it doesn't catch.",
 "Cut the carrot, leek, celeriac, potato and onion small and add them with the bacon.",
 "Let it cook for another 45 to 60 minutes, until the soup is thick. Add a little water if needed.",
 "Heat the smoked sausage in the soup for the last 10 minutes. Slice it and season with salt and pepper.",
 "Pea soup is even better the next day, so feel free to make a big pot."]),
-"Kip kerrie met rijst":("Chicken curry with rice","Creamy curry with coconut milk and pepper.",[
+"Kip kerrie met rijst":("Chicken curry with rice","Creamy, with coconut milk and pepper. Not authentic, just tasty.",[
 "Cook the rice as the pack says.",
 "Dice the chicken, chop the onion and cut the pepper into strips.",
 "Brown the chicken in a deep frying pan. Add the onion and fry for 3 minutes.",
 "Sprinkle the curry powder over it and fry for 1 minute until fragrant.",
 "Add the pepper and coconut milk and simmer gently for 10 minutes. Season with salt.",
 "Serve the chicken curry with the rice."]),
-"Pannenkoeken":("Dutch pancakes","The cheapest dinner in the Netherlands, with syrup.",[
+"Pannenkoeken":("Dutch pancakes","Flour, milk, egg and syrup. The first one always fails, that's normal.",[
 "Put the flour in a bowl with a pinch of salt and make a well in the middle.",
 "Crack the eggs into the well and whisk in the milk bit by bit until the batter is smooth.",
 "Let the batter rest for 15 minutes.",
 "Melt a knob of butter in a frying pan, pour in a thin layer of batter and swirl the pan.",
 "Cook until the top is dry, flip it and briefly cook the other side.",
 "Serve with syrup. Also nice with bacon, apple or cheese cooked in."]),
-"Chili con carne":("Chili con carne","Mince, beans and sweetcorn, with rice.",[
+"Chili con carne":("Chili con carne","Mince, beans and sweetcorn, with rice. Even better tomorrow.",[
 "Cook the rice as the pack says.",
 "Chop the onion, finely chop the garlic and dice the pepper.",
 "Brown the mince. Add the onion, garlic and pepper and fry for 5 more minutes.",
 "Add the chopped tomatoes, drained kidney beans and sweetcorn. Season with chilli powder, cumin, salt and pepper.",
 "Simmer gently for 15 to 20 minutes and serve with the rice."]),
-"Zalm met broccoli en krieltjes":("Salmon with broccoli and baby potatoes","Fish on the table, with greens and fried baby potatoes.",[
+"Zalm met broccoli en krieltjes":("Salmon with broccoli and baby potatoes","Salmon, broccoli and fried baby potatoes. Looks expensive and, honestly, salmon isn't cheap.",[
 "Halve the baby potatoes and fry them golden in 20 minutes in a pan with some oil, or in the air fryer.",
 "Cut the broccoli into florets and boil or steam them for 5 minutes until just tender.",
 "Season the salmon with salt and pepper. Fry it skin side down for 4 minutes in a knob of butter, turn it and fry 2 more minutes.",
 "Serve the salmon, broccoli and potatoes together, with a wedge of lemon if you have one."]),
-"Zuurkoolstamppot met spek":("Sauerkraut stamppot with bacon","Sour and savoury, with crispy bacon bits.",[
+"Zuurkoolstamppot met spek":("Sauerkraut stamppot with bacon","Sauerkraut mash with crispy bacon bits. You love it, or you're not there yet.",[
 "Peel the potatoes and cut them into chunks. Put them in a pan with the sauerkraut on top and just cover with water.",
 "Boil for 20 minutes until tender.",
 "Meanwhile, fry the bacon bits crispy in a dry frying pan.",
 "Drain and mash with the butter and warm milk.",
 "Stir in the bacon and season with pepper."]),
-"Andijviestamppot met gehaktbal":("Endive stamppot with meatball","Fresh raw endive stirred through mash, with a homemade meatball.",[
+"Andijviestamppot met gehaktbal":("Endive stamppot with meatball","Raw endive stirred through mash, with a homemade meatball. Leave a well for the gravy.",[
 "Knead the mince with salt, pepper and, if you like, some breadcrumbs and an egg. Shape into balls, one per person.",
 "Brown the meatballs all over in a knob of butter. Add a splash of water and cook them with the lid on for 20 minutes.",
 "Boil the potatoes until tender. Fry the bacon bits crispy.",
 "Drain the potatoes and mash with the rest of the butter and warm milk.",
 "Stir in the raw endive and the bacon only at the very end, so the endive stays fresh.",
 "Serve with the meatball and the gravy from the pan."]),
-"Aardappelen, sperziebonen en slavink":("Potatoes, green beans and slavink","The old-fashioned Dutch plate: potato, veg, meat.",[
+"Aardappelen, sperziebonen en slavink":("Potatoes, green beans and slavink","Potato, veg, meat. Your gran ate like this, and she had a point.",[
 "Peel the potatoes and boil them for 20 minutes until tender.",
 "Top the green beans and boil them for 8 minutes until just tender.",
 "Fry the slavinken in a knob of butter for 15 to 20 minutes on medium heat until browned and cooked through.",
 "Pour a splash of water into the pan for gravy and serve everything together."]),
-"Bami goreng":("Bami goreng","Noodles with chicken, vegetables and ketjap. Quick to make.",[
+"Bami goreng":("Bami goreng","Noodles with chicken, veg and ketjap. Done while you'd still be choosing a takeaway.",[
 "Cook the noodles as the pack says, rinse with cold water and drain.",
 "Cut the chicken into strips and chop the onion.",
 "Fry the chicken golden in a wok with a splash of oil. Add the onion and vegetables and stir-fry for 4 minutes.",
 "Add the noodles and stir-fry on high heat until everything is hot.",
 "Pour the ketjap over, toss well and serve straight away."]),
-"Wraps met kip":("Chicken wraps","Chicken, pepper and lettuce in a wrap. Everyone fills their own.",[
+"Wraps met kip":("Chicken wraps","Chicken, pepper and lettuce in a wrap. Everyone fills their own, always too full.",[
 "Cut the chicken into strips, the pepper into slices and the onion into half rings.",
 "Fry the chicken golden. Add the onion and pepper and fry for 5 more minutes. Season with paprika, salt and pepper.",
 "Warm the wraps for a few seconds on each side in a dry frying pan.",
 "Put everything on the table: wraps, chicken mix, lettuce, crème fraîche and grated cheese. Everyone fills and rolls their own wrap."]),
-"Ovenschotel met gehakt en aardappel":("Mince and potato bake","Into the oven and done. With melted cheese on top.",[
+"Ovenschotel met gehakt en aardappel":("Mince and potato bake","Mince and potato with melted cheese. The oven does the work, you get the credit.",[
 "Preheat the oven to 200 °C. Peel the potatoes, slice them thinly and parboil them for 8 minutes.",
 "Brown the mince with the chopped onion. Add the chopped tomatoes and season with salt, pepper and herbs.",
 "In an oven dish, layer potato, then the mince, then the rest of the potato.",
 "Sprinkle the grated cheese on top and bake for 25 minutes, until the cheese is golden."]),
-"Groentesoep met balletjes":("Vegetable soup with meatballs","Clear soup with little meatballs and baguette on the side.",[
+"Groentesoep met balletjes":("Vegetable soup with meatballs","Clear soup with little meatballs and baguette. Everyone secretly counts the meatballs.",[
 "Bring 400 ml of water per person to the boil and dissolve the stock cubes in it.",
 "Chop the onion and add it with the soup vegetables. Simmer gently for 15 minutes.",
 "Add the meatballs and let them cook for 8 more minutes.",
 "Season with pepper and serve with baguette."]),
-"Tomatensoep met brood":("Tomato soup with bread","Homemade tomato soup, creamy with crème fraîche.",[
+"Tomatensoep met brood":("Tomato soup with bread","Homemade and creamy with crème fraîche. The tinned soup can stay in the cupboard.",[
 "Chop the onion and soften it in a knob of butter in a soup pan.",
 "Add the chopped tomatoes, 200 ml of water per person and the stock cube. Simmer gently for 15 minutes.",
 "Blend the soup smooth with a stick blender.",
 "Stir in the crème fraîche and season with pepper, salt and a pinch of sugar if you like.",
 "Serve with baguette and butter."]),
-"Kibbeling met friet":("Kibbeling with chips","Friday night fish and chips, but from the oven.",[
+"Kibbeling met friet":("Kibbeling with chips","Fish and chips from the oven. Like the fish stall, without the seagulls.",[
 "Preheat the oven or air fryer as the chips pack says.",
 "Bake the chips for 20 to 25 minutes until golden and crispy. Turn them halfway.",
 "Bake the kibbeling along for the last 10 to 12 minutes, or fry it in a pan with some oil.",
 "Serve with lettuce and a sauce of your choice, such as ravigote or garlic sauce."]),
-"Linzencurry":("Lentil curry","Vegan, creamy and filling, with red lentils and spinach.",[
+"Linzencurry":("Lentil curry","Vegan and creamy, with red lentils and spinach. Costs little, fills a lot.",[
 "Cook the rice as the pack says.",
 "Chop the onion and finely chop the garlic. Soften them for 3 minutes in a pan with some oil.",
 "Add the curry powder and fry for 1 minute.",
 "Add the rinsed red lentils, chopped tomatoes, coconut milk and 150 ml of water per person. Simmer gently for 15 minutes until the lentils are soft.",
 "Stir in the spinach until wilted and season with salt.",
 "Serve with the rice."]),
-"Lasagne":("Lasagne","Layers of pasta, meat sauce and white sauce, with cheese from the oven.",[
+"Lasagne":("Lasagne","Pasta, meat sauce, white sauce, cheese. Then again. It's work, I won't lie.",[
 "Preheat the oven to 200 °C. Chop the onion and garlic.",
 "Brown the mince in a deep frying pan. Fry the onion and garlic briefly with it, add the chopped tomatoes and simmer for 10 minutes. Season with salt, pepper and Italian herbs.",
 "White sauce: melt the butter, stir in the flour and cook for 1 minute. Pour in the milk bit by bit, stirring until you have a thick sauce. Season with salt, pepper and nutmeg.",
 "Layer in an oven dish: meat sauce, lasagne sheets, white sauce. Repeat until everything is used, ending with white sauce.",
 "Sprinkle the cheese on top and bake the lasagne for 35 to 40 minutes, until the sheets are soft and the cheese is golden."]),
-"Hachee met rode kool":("Dutch beef and onion stew (hachee) with red cabbage","Slow-cooked beef with lots of onion. Real winter food.",[
+"Hachee met rode kool":("Dutch beef and onion stew (hachee) with red cabbage","Beef and lots of onion, slowly stewed. Your house will smell of it tomorrow, and that's a plus.",[
 "Cut the meat into large chunks and sprinkle with salt, pepper and the flour.",
 "Brown the meat all over in the butter in a casserole. Take it out.",
 "Slice the onions into half rings and fry them in the same pan for 10 minutes until soft and brown.",
 "Put the meat back, just cover with water and add a bay leaf, a clove and a splash of vinegar if you have them. Simmer gently with the lid on for 2 to 2.5 hours.",
 "For the last 25 minutes, boil the potatoes and warm the red cabbage. Serve the hachee with the potatoes and red cabbage."]),
-"Witlofschotel met ham en kaas":("Chicory bake with ham and cheese","Chicory, ham and cheese sauce over potatoes, from the oven.",[
+"Witlofschotel met ham en kaas":("Chicory bake with ham and cheese","Chicory, ham and cheese sauce from the oven. A little bitter, like some guests.",[
 "Preheat the oven to 200 °C. Peel the potatoes and boil them for 20 minutes until tender. Mash them with a splash of the milk.",
 "Cut off the base of the chicory and remove the bitter core. Boil the heads for 8 minutes and drain well.",
 "Cheese sauce: melt the butter, stir in the flour, pour in the rest of the milk and stir until smooth. Stir in half the cheese.",
 "Put the mash in an oven dish, lay the chicory on top and scatter the ham over it. Pour the sauce over and sprinkle with the rest of the cheese.",
 "Bake for 20 minutes until golden on top."]),
-"Gehaktballen met doperwten":("Meatballs with peas","Meatball, potatoes and peas. Kids always eat it.",[
+"Gehaktballen met doperwten":("Meatballs with peas","Meatball, potatoes and peas. Half the peas will roll off your fork.",[
 "Mix the mince with the egg and a pinch of salt, pepper and nutmeg. Shape into firm balls.",
 "Brown the balls all over in the butter. Add a good splash of water and cook gently with the lid on for 20 minutes. That gives you gravy too.",
 "Peel the potatoes and boil them for 20 minutes until tender.",
 "Warm the peas in a small pan. Serve everything together, with the gravy over the potatoes."]),
-"Kippenpootjes met appelmoes en friet":("Chicken drumsticks with apple sauce and chips","Crispy drumsticks from the oven, with chips and apple sauce.",[
+"Kippenpootjes met appelmoes en friet":("Chicken drumsticks with apple sauce and chips","Crispy drumsticks from the oven, with chips and apple sauce. Cutlery is optional.",[
 "Preheat the oven to 200 °C. Season the drumsticks with salt, pepper and paprika and rub them with a little oil.",
 "Put them on a baking tray and roast for 40 to 45 minutes, until the skin is crispy and the meat by the bone is no longer pink.",
 "Bake the chips in the oven or air fryer for the last 20 minutes, as the pack says.",
 "Serve the drumsticks with the chips and a big spoonful of apple sauce."]),
-"Shakshuka":("Shakshuka","Eggs poached in tomato and pepper, with bread for dipping.",[
+"Shakshuka":("Shakshuka","Eggs poached in tomato and pepper, with bread for dipping. Hard name, easy dish.",[
 "Chop the onion, slice the pepper into strips and finely chop the garlic.",
 "Soften the onion and pepper for 8 minutes in a little oil in a frying pan. Fry the garlic and a teaspoon of cumin or paprika briefly with them.",
 "Add the chopped tomatoes, season with salt and pepper and cook down for 10 minutes into a thick sauce.",
 "Make little hollows in the sauce and crack an egg into each one. Put the lid on and cook the eggs for 6 to 8 minutes, until the whites are set.",
 "Serve from the pan with baguette for dipping."]),
-"Boerenomelet":("Farmer's omelette","A big omelette with potato, bacon and vegetables. Ready in half an hour.",[
+"Boerenomelet":("Farmer's omelette","Egg with potato, bacon and veg. Saves any evening without a plan.",[
 "Boil the potatoes in their skins for 15 minutes until almost done. Let them cool and slice them.",
 "Fry the bacon bits in a large frying pan. Add the onion, pepper and sliced leek and fry for 5 minutes.",
 "Add the butter and potato slices and fry everything golden.",
 "Beat the eggs with salt and pepper and pour them over the vegetables. Let it set on low heat with the lid on for 8 to 10 minutes.",
 "Cut the omelette into wedges and serve straight away."]),
-"Risotto met champignons":("Mushroom risotto","Creamy rice with mushrooms and Parmesan.",[
+"Risotto met champignons":("Mushroom risotto","Creamy rice with mushrooms and Parmesan. You have to keep stirring, so put your phone down.",[
 "Dissolve the stock in about 300 ml of hot water per person. Chop the onion and slice the mushrooms.",
 "Fry the mushrooms golden in half the butter. Take them out of the pan.",
 "Soften the onion in the rest of the butter, add the rice and fry for 1 minute until the grains turn glassy.",
 "Add a ladle of stock at a time and stir until it's absorbed. Keep going for 18 to 20 minutes, until the rice is creamy and just cooked.",
 "Stir in the mushrooms and Parmesan. Season with salt and pepper."]),
-"Pasta carbonara":("Pasta carbonara","Bacon, egg and cheese through spaghetti. Quick and cheap.",[
+"Pasta carbonara":("Pasta carbonara","Bacon, egg and cheese through spaghetti. No cream, or Italy will call.",[
 "Cook the spaghetti in plenty of salted water. Keep a cup of the cooking water before draining.",
 "Meanwhile, fry the bacon bits crispy in a dry frying pan.",
 "Beat the eggs with the grated cheese and plenty of black pepper.",
 "Take the pan off the heat. Add the spaghetti to the bacon, pour the egg mix over and toss quickly. Add a splash of cooking water until creamy. The egg shouldn't scramble.",
 "Serve straight away with extra pepper."]),
-"Prei-ovenschotel met kaas":("Leek and cheese bake","Soft leek in cheese sauce over mashed potato, from the oven.",[
+"Prei-ovenschotel met kaas":("Leek and cheese bake","Soft leek in cheese sauce over mash. Leek sounds dull until there's cheese on it.",[
 "Preheat the oven to 200 °C. Peel the potatoes, boil them until tender and mash with a splash of the milk.",
 "Slice the leek into rings and fry for 5 minutes in half the butter.",
 "Cheese sauce: melt the rest of the butter, stir in the flour, pour in the milk and stir until smooth. Stir in half the cheese and season with salt, pepper and nutmeg.",
 "Put the mash in an oven dish with the leek on top. Pour the sauce over and sprinkle with the rest of the cheese.",
 "Bake for 20 minutes until golden on top."]),
-"Kipsaté met rijst":("Chicken satay with rice","Chicken with peanut sauce and rice, with fresh lettuce on the side.",[
+"Kipsaté met rijst":("Chicken satay with rice","Chicken with peanut sauce, rice and fresh lettuce. We all know it's about the sauce.",[
 "Dice the chicken and mix it with the ketjap. Leave for 10 minutes. Thread onto skewers if you like.",
 "Cook the rice as the pack says.",
 "Fry the chicken in a little oil for 8 to 10 minutes until browned and cooked through.",
 "Warm the satay sauce with a splash of water.",
 "Serve the chicken with rice, satay sauce on top and the lettuce on the side."]),
-"Pasta met zalm en rucola":("Pasta with salmon and rocket","Creamy pasta with salmon, fresh rocket and pine nuts in 25 minutes.",[
+"Pasta met zalm en rucola":("Pasta with salmon and rocket","Creamy pasta with salmon, rocket and pine nuts in 25 minutes. Looks harder than it is.",[
 "Cook the fusilli according to the packet.",
 "Toast the pine nuts for 2 minutes in a dry frying pan until golden. Set aside.",
 "Fry the salmon for 3 minutes per side in a little oil. Remove from the pan and flake into pieces.",
 "Briefly fry the chopped garlic, stir in the crème fraîche and lemon juice and season with salt and pepper.",
 "Toss the pasta through the sauce, then the rocket so it just wilts. Top with the salmon and pine nuts and serve straight away."]),
-"Kip met sperziebonen en krieltjes":("Chicken with green beans and baby potatoes","Simply good: chicken, beans and fried baby potatoes.",[
+"Kip met sperziebonen en krieltjes":("Chicken with green beans and baby potatoes","Chicken, green beans and fried baby potatoes. Not exciting, just good.",[
 "Wash the baby potatoes and fry them in half the butter in a frying pan with a lid for 20 to 25 minutes until golden and cooked. Shake the pan now and then.",
 "Top the green beans and boil them for 8 minutes until just tender.",
 "Season the chicken with salt, pepper and paprika and fry in the rest of the butter for 5 to 6 minutes per side until cooked.",
 "Slice the chicken and serve with the beans and potatoes."]),
-"Gevulde paprika":("Stuffed peppers","Peppers filled with mince and rice, cheese on top.",[
+"Gevulde paprika":("Stuffed peppers","Peppers filled with mince and rice, cheese on top. You get to eat the bowl.",[
 "Preheat the oven to 200 °C. Cook the rice as the pack says.",
 "Fry the chopped onion and the mince until browned. Stir in the tomato paste and fry for 2 minutes. Season with salt, pepper and paprika.",
 "Mix the mince with the rice.",
 "Halve the peppers lengthways and remove the seeds. Fill them with the mince mix and sprinkle the cheese on top.",
 "Bake the peppers for 25 to 30 minutes, until soft and the cheese has melted."]),
-"Couscous met kip en groente":("Couscous with chicken and vegetables","Quick couscous with chicken, courgette and pepper.",[
+"Couscous met kip en groente":("Couscous with chicken and vegetables","Couscous with chicken, courgette and pepper. The couscous cooks itself, almost.",[
 "Cut the chicken into strips and the courgette, pepper and onion into cubes. Finely chop the garlic.",
 "Fry the chicken with a little oil, salt, pepper and a teaspoon of cumin or ras el hanout for 6 minutes until cooked. Take it out of the pan.",
 "Fry the vegetables in the same pan for 6 to 8 minutes. Fry the garlic briefly with them.",
 "Pour boiling water over the couscous (the same amount as the couscous, with a pinch of salt), cover and leave for 5 minutes. Fluff it up with a fork.",
 "Stir the chicken and vegetables through the couscous."]),
-"Broccoli-aardappelgratin met garnalen":("Broccoli and potato gratin with shrimp","Sliced potato, broccoli and shrimp under a golden cheese crust.",[
+"Broccoli-aardappelgratin met garnalen":("Broccoli and potato gratin with shrimp","Potato, broccoli and shrimp under a cheese crust. People will fight over the crust.",[
 "Preheat the oven to 200 °C. Peel the potatoes, slice them thinly and boil for 5 minutes. Boil the broccoli florets for 3 minutes. Drain everything.",
 "Mix the crème fraîche with the milk, salt, pepper and a pinch of nutmeg.",
 "Put the potato, broccoli and shrimp in an oven dish and pour the cream mixture over.",
 "Sprinkle the cheese on top and bake for 25 minutes until golden."]),
-"Bloemkool met kaassaus en gehaktbal":("Cauliflower cheese with meatball","Cauliflower with cheese sauce, potatoes and a meatball.",[
+"Bloemkool met kaassaus en gehaktbal":("Cauliflower cheese with meatball","Cauliflower, potatoes and a meatball. The cheese sauce does the talking.",[
 "Shape the mince, salt and pepper into one ball per person. Brown them all over in half the butter, add water and cook for 20 minutes.",
 "Peel the potatoes and boil them for 20 minutes until tender.",
 "Cut the cauliflower into florets and boil for 8 minutes until just tender.",
 "Cheese sauce: melt the rest of the butter, stir in the flour, pour in the milk and stir until smooth. Stir in the cheese until melted.",
 "Serve the cauliflower with the cheese sauce over it, with the potatoes and the meatball with gravy."]),
-"Vissticks met puree en spinazie":("Fish fingers with mash and spinach","Fish fingers with mash and spinach. Quick and familiar.",[
+"Vissticks met puree en spinazie":("Fish fingers with mash and spinach","Fish fingers, mash and spinach. Don't pretend it's only for the kids.",[
 "Peel the potatoes and boil them for 20 minutes until tender. Mash with the milk, butter and a pinch of nutmeg.",
 "Thaw the spinach and heat it in a pan. Let the liquid evaporate and season with salt and pepper.",
 "Cook the fish fingers in the oven, air fryer or frying pan as the pack says.",
 "Serve with the mash and spinach, and a wedge of lemon if you like."]),
-"Pasta pesto met kip en courgette":("Pesto pasta with chicken and courgette","Pasta with green pesto, chicken and courgette in 20 minutes.",[
+"Pasta pesto met kip en courgette":("Pesto pasta with chicken and courgette","Green pesto, chicken and courgette in 20 minutes. So no excuses.",[
 "Cook the penne as the pack says.",
 "Cut the chicken into strips and the courgette into half slices.",
 "Fry the chicken in a little oil with salt and pepper for 6 minutes until cooked. Fry the courgette with it for 4 minutes.",
 "Toss the pasta and pesto through the chicken and courgette and serve straight away."]),
-"Kapucijners met spek en ui":("Marrowfat peas with bacon and onion","Kapucijners with fried bacon and onion, with potatoes.",[
+"Kapucijners met spek en ui":("Marrowfat peas with bacon and onion","Marrowfat peas with bacon, onion and potatoes. Old-fashioned, and nothing wrong with that.",[
 "Peel the potatoes and boil them for 20 minutes until tender.",
 "Fry the bacon bits in a frying pan. Slice the onion into rings and fry with it for 8 minutes until brown and soft.",
 "Drain the peas and warm them in a small pan.",
 "Serve the peas with the bacon and onion on top and the potatoes on the side. Nice with a gherkin or some piccalilli."]),
-"Chili sin carne":("Chilli sin carne","Chilli with two kinds of beans, sweetcorn and pepper. No meat.",[
+"Chili sin carne":("Chilli sin carne","Two kinds of beans, sweetcorn and pepper. No meat, and you don't have to tell anyone.",[
 "Cook the rice as the pack says.",
 "Chop the onion, finely chop the garlic and dice the pepper. Fry everything for 5 minutes in a pan with some oil.",
 "Add the cumin and fry for 1 minute.",
 "Add the chopped tomatoes and the drained beans and sweetcorn. Simmer gently for 15 minutes.",
 "Season with salt, pepper and a little chilli powder if you like. Serve with the rice."]),
-"Kikkererwtencurry met bloemkool":("Chickpea and cauliflower curry","Mild curry with coconut milk, cauliflower and chickpeas.",[
+"Kikkererwtencurry met bloemkool":("Chickpea and cauliflower curry","Mild curry with coconut milk, cauliflower and chickpeas. Want it hotter? Your call.",[
 "Cook the rice as the pack says.",
 "Cut the cauliflower into small florets. Chop the onion and finely chop the garlic.",
 "Soften the onion and garlic for 3 minutes in some oil. Add the curry powder and fry for 1 minute.",
 "Add the cauliflower, chopped tomatoes, coconut milk and a splash of water. Cook with the lid on for 12 minutes.",
 "Stir in the drained chickpeas and warm through for 3 minutes. Season with salt and serve with the rice."]),
-"Tofu uit de wok met broccoli":("Tofu stir-fry with broccoli","Crispy tofu with broccoli and pepper, and a small portion of rice.",[
+"Tofu uit de wok met broccoli":("Tofu stir-fry with broccoli","Crispy tofu with broccoli, pepper and a little rice. Tofu tastes of nothing until you fry it properly.",[
 "Cook the rice as the pack says.",
 "Pat the tofu dry and cut it into cubes. Cut the broccoli into small florets and the pepper into strips.",
 "Fry the tofu in half the oil for 8 minutes until crisp all over. Take it out of the wok.",
 "Stir-fry the broccoli and pepper for 5 minutes in the rest of the oil. Add the finely chopped garlic and grated ginger and fry for 1 minute.",
 "Add the tofu and soy sauce, toss and serve with the rice."]),
-"Pasta met rode linzensaus":("Pasta with red lentil sauce","Fusilli with a thick tomato sauce of red lentils, topped with a few bean sprouts.",[
+"Pasta met rode linzensaus":("Pasta with red lentil sauce","Fusilli in a thick tomato sauce of red lentils, with bean sprouts on top. Odd, but it works.",[
 "Chop the onion, finely chop the garlic and coarsely grate the carrot.",
 "Soften the onion and carrot in the oil for 5 minutes. Add the garlic and fry for 1 minute.",
 "Rinse the red lentils. Add them with the chopped tomatoes, Italian herbs and 150 ml water per person. Simmer gently for 15 to 20 minutes until the lentils fall apart, stirring now and then.",
 "Meanwhile cook the fusilli according to the packet.",
 "Season the sauce with salt and pepper, toss through the pasta and top with the bean sprouts."]),
-"Boerenkoolstamppot met tempeh":("Kale stamppot with tempeh","Kale mash without the sausage, with fried tempeh, onion and mustard.",[
+"Boerenkoolstamppot met tempeh":("Kale stamppot with tempeh","Kale mash with fried tempeh, onion and mustard. No sausage, and the kale isn't complaining.",[
 "Peel the potatoes and cut them into chunks. Put them in a pan of water and lay the kale on top. Boil everything for 20 minutes until tender.",
 "Cut the tempeh into cubes and the onion into rings.",
 "Fry the tempeh and onion in half the oil for 8 minutes until brown. Season with salt and pepper.",
 "Drain the potatoes and kale and keep a cup of the cooking water.",
 "Mash with the rest of the oil, the mustard and a splash of cooking water. Spoon the tempeh and onion on top."]),
-"Couscous met geroosterde groente":("Couscous with roasted vegetables","Oven-roasted vegetables with chickpeas, lemon and cumin.",[
+"Couscous met geroosterde groente":("Couscous with roasted vegetables","Oven-roasted veg with chickpeas, lemon and cumin. Chop, slide in, wait.",[
 "Preheat the oven to 200°C.",
 "Cut the courgette and pepper into chunks and the red onion into wedges. Mix on a baking tray with the drained chickpeas, oil, cumin, salt and pepper.",
 "Roast for 25 minutes and turn everything halfway.",
 "Prepare the couscous as the pack says and fluff it with a fork.",
 "Fold the vegetables into the couscous and squeeze over the lemon juice."]),
-"Erwtensoep zonder vlees":("Meat-free Dutch pea soup","Thick pea soup with plenty of veg, without sausage or bacon.",[
+"Erwtensoep zonder vlees":("Meat-free Dutch pea soup","Thick pea soup with plenty of veg, no sausage or bacon. The spoon stands up in this one too.",[
 "Rinse the split peas. Bring them to the boil with 500 ml of water per person and the stock cube. Skim off the foam.",
 "Dice the celeriac and carrot, slice the leek into rings and chop the onion.",
 "Simmer the peas gently for 30 minutes, stirring now and then.",
 "Add all the vegetables and cook for another 30 minutes, until the soup is thick and the peas fall apart.",
 "Season with salt and pepper. Too thick? Add a splash of water."]),
-"Wraps met zwarte bonen en hummus":("Black bean and hummus wraps","Homemade hummus, spiced black beans and roasted sweet potato in a wrap.",[
+"Wraps met zwarte bonen en hummus":("Black bean and hummus wraps","Homemade hummus, black beans and roasted sweet potato in a wrap. Have napkins ready.",[
 "Preheat the oven to 200 °C. Peel the sweet potato, cut into cubes, toss with half the oil, salt and pepper and roast for 25 minutes.",
 "Hummus: blend the drained chickpeas with the garlic, lemon juice, the rest of the oil, salt and 2 to 3 tablespoons of water until smooth.",
 "Warm the drained black beans for 5 minutes in a pan with the taco spices and a splash of water. Dice the tomatoes.",
