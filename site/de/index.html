@@ -1194,7 +1194,7 @@ function wizard(n){
   else if(n===4){h=T.wz_4;const v=k=>b[k]!=null?b[k]:'',num=(k,t,lo,hi)=>`<label${k==='age'?'':' data-ad'}>${t}<input class="inp" type="number" inputmode="numeric" id="wz-${k}" min="${lo}" max="${hi}" step="${k==='kg'?'any':1}" value="${v(k)}"></label>`;
     body=`<p class="lead">${T.wz_4p}</p><div class="bodyf"><label class="wide">${T.prof_name_ph}<input class="inp" id="wz-name" maxlength="40" value="${esc(st.name)}" autocomplete="off"></label><label>${T.bd_sex}<select class="inp" id="wz-sex">${opt([['',T.bd_pick],...sexes],v('sex'))}</select></label>${num('age',T.bd_age,4,110)}${num('cm',T.bd_cm,130,220)}${num('kg',T.bd_kg,35,250)}<p class="meta wide" id="wz-young" hidden>${T.bd_young}</p></div>
 <h2>${T.bd_act}</h2><div class="chips" role="group" aria-label="${T.bd_act}">${ACT.map((a,i)=>chip('act',a,(wzAct||b.act||1.6)===a,T.bd_acts.split('|')[i])).join('')}</div><p class="need" id="wz-need" aria-live="polite"></p><p class="meta" id="wz-res" hidden>${T.bd_res}</p><p class="meta">${T.bd_src}</p>`}
-  else{st.me.made=true;save();h=esc(tr('wz_end',{name:st.name||T.fa_you}));const plan=st.dy.days.some(isPlan);
+  else{st.me.made=true;save();{const z=st.name?tr('wz_end',{name:st.name}):T.wz_end.replace(/^\{name\}, /,'');h=esc(z[0].toUpperCase()+z.slice(1))}const plan=st.dy.days.some(isPlan);
     body=`<p class="lead">${T.wz_endp}</p><h2>${T.wz_three}</h2><div class="wz-3">${bestFor(3).map(x=>`<a href="#${x.id}">${img(x,'')}<span><b>${esc(x.name)}</b><small>${focLab(x)} · ${bioPrice(x)}</small></span></a>`).join('')||`<p>${T.dy_none}</p>`}</div><div class="wz-nav"><button type="button" class="btn" data-go="week">${plan?T.nav_week:T.wz_week}</button><a class="btn o" href="#gerechten">${T.me_go}</a><a href="#mijn" style="color:inherit">${T.me_change}</a></div><p class="meta">${T.me_saved}</p>`}
   const end=n>WZN;
   el.innerHTML=`<div class="wz${end?' end':''}"><div class="wzin">${end?'':`<ol class="wz-bar" aria-hidden="true">${[...Array(WZN)].map((_,i)=>`<li${i<n?' class="on"':''}></li>`).join('')}</ol><p class="eyebrow" style="margin:0">${tr('wz_step',{a:n,b:WZN})}</p>`}<h1 tabindex="-1">${h}</h1>${body}${end?'':`<p class="meta" id="wz-msg" role="alert"></p><div class="wz-nav">${n>1?`<a class="btn o" href="#start-${n-1}">${T.wz_back}</a>`:''}<button type="button" class="btn" data-next>${n===WZN?T.wz_done:T.wz_next}</button>${n===WZN?`<button type="button" class="small" data-skip>${T.wz_skip}</button>`:''}</div>`}</div><div id="wz-sheet">${sheet()}</div></div>`;
@@ -1238,7 +1238,7 @@ document.getElementById('wz').addEventListener('input',e=>{
   row.querySelector('[data-s]').textContent=tr('fa_eats',{n:nTxt(portOf(avgNeed(p.sex,p.age)))});save();wzSheet();
 });
 function heroMe(){
-  const m=st.me.made;document.getElementById('heroMe').innerHTML=m?`<span>${esc(tr('wz_hi',{name:st.name||T.fa_you,cl:className()}))}</span><a class="btn" href="#mijn">${T.my_h}</a>`:`<span>${T.wz_hero}</span><a class="btn" href="#start">${T.wz_btn}</a>`;
+  const m=st.me.made;document.getElementById('heroMe').innerHTML=m?`<span>${esc(st.name?tr('wz_hi',{name:st.name,cl:className()}):className())}</span><a class="btn" href="#mijn">${T.my_h}</a>`:`<span>${T.wz_hero}</span><a class="btn" href="#start">${T.wz_btn}</a>`;
 }
 /* profile page: who eats along */
 function famUI(){
