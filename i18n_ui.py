@@ -563,6 +563,7 @@ UI.update({
 "me_no":_t("Wat eet je niet?","Was isst du nicht?","What don't you eat?","Que ne mangez-vous pas ?"),
 "me_fit":_t("{a} van de {b} avondmaaltijden passen bij jou.","{a} von {b} Abendessen passen zu dir.","{a} of {b} dinners fit you.","{a} dîners sur {b} vous conviennent."),
 "me_go":_t("Bekijk je gerechten","Deine Gerichte ansehen","See your dishes","Voir vos plats"),
+"opt_h":_t("Opties","Optionen","Options","Options"),
 "sy_h_off":_t("Je voorkeuren staan alleen op dit apparaat","Deine Vorlieben sind nur auf diesem Gerät","Your preferences are only on this device","Vos préférences sont seulement sur cet appareil"),
 "sy_h_none":_t("Mis je hier je voorkeuren?","Fehlen hier deine Vorlieben?","Missing your preferences here?","Vos préférences manquent ici ?"),
 "sy_none":_t("Zet hier het vinkje. Open daarna de site één keer op het apparaat waar je ze hebt ingevuld, dan komen ze vanzelf deze kant op.","Setz hier den Haken. Öffne die Seite danach einmal auf dem Gerät, auf dem du sie eingegeben hast, dann kommen sie von selbst hierher.","Tick the box here. Then open the site once on the device where you filled them in, and they will find their own way over.","Cochez la case ici. Ouvrez ensuite le site une fois sur l'appareil où vous les avez saisies, et elles arriveront toutes seules."),

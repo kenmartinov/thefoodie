@@ -126,6 +126,7 @@ UI={
 "sy_p":"Favorilerin, haftan, kaydırdığın yemekler ve marketin zaten hesabınla birlikte geliyor.",
 "sy_box":"Evet, beslenme biçimimi, alerjenlerimi, günlük hedefimi, yaşımı, cinsiyetimi, boyumu ve kilomu, benim için önemli olanı ve benimle kimlerin yediğini (onların beslenme biçimi ve alerjileri dahil) de hesabımda sakla.",
 "sy_off":"Şu an kapalı: bunlar bu cihazda kalır. Sağlığın veya inancın hakkında bir şey söyleyebilir, bu yüzden kararı sen verirsin.",
+"opt_h":"Seçenekler",
 "sy_h_off":"Tercihlerin sadece bu cihazda",
 "sy_h_none":"Tercihlerin burada yok mu?",
 "sy_none":"Buradaki kutuyu işaretle. Sonra siteyi, tercihlerini girdiğin cihazda bir kez aç, buraya kendiliğinden gelirler.",
