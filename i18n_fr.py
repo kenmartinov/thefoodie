@@ -349,6 +349,50 @@ DISH={
 "Houmous : mixez les pois chiches égouttés avec l'ail, le jus de citron, le reste de l'huile, du sel et 2 à 3 cuillères à soupe d'eau jusqu'à obtenir une texture onctueuse.",
 "Faites chauffer les haricots noirs égouttés 5 minutes dans une casserole avec les épices à tacos et un filet d'eau. Coupez les tomates en dés.",
 "Réchauffez les wraps brièvement dans une poêle sèche. Tartinez de houmous et garnissez de haricots, patate douce, épinards et tomate. Roulez et servez."]),
+"Biefstuk uit de grillpan":("Steak au gril","Steak rosé, marqué par la poêle-gril. Cinq minutes de repos, et oui, c'est long.",[
+"Sortez le steak du réfrigérateur une demi-heure avant et épongez-le.",
+"Faites fondre le beurre avec l'ail pressé et badigeonnez-en la viande.",
+"Chauffez fortement une poêle-gril. Faites cuire le steak 2 à 3 minutes par face pour une cuisson rosée.",
+"Laissez reposer la viande 5 minutes sous une feuille d'aluminium. Salez et poivrez."]),
+"Karbonade uit de pan":("Côte de porc à la poêle","Côte d'échine dorée au beurre, jus à la moutarde. Il n'y a rien d'autre dans l'assiette, et c'est voulu.",[
+"Épongez la côte de porc, salez et poivrez.",
+"Chauffez le beurre et faites dorer la viande 3 minutes par face.",
+"Baissez le feu et poursuivez la cuisson 10 à 12 minutes. Retournez à mi-cuisson.",
+"Mélangez la moutarde et un filet d'eau au jus de cuisson, puis nappez la viande."]),
+"Krokante speklappen uit de oven":("Poitrine de porc croustillante au four","Poitrine de porc au sel et au paprika, croustillante au four. On s'entend mâcher.",[
+"Préchauffez le four à 200 degrés. Épongez bien les tranches de poitrine.",
+"Frottez-les de sel, de poivre et de paprika, puis posez-les sur une grille au-dessus d'une plaque.",
+"Faites cuire 35 à 40 minutes jusqu'à ce qu'elles croustillent. Retournez à mi-cuisson.",
+"Égouttez-les un instant sur du papier absorbant."]),
+"Kippendijen uit de oven":("Hauts de cuisse de poulet au four","Hauts de cuisse au paprika et à l'ail, au four. Le blanc de poulet est jaloux.",[
+"Préchauffez le four à 200 degrés.",
+"Mélangez l'huile, le paprika, l'ail pressé, du poivre et du sel. Frottez-en le poulet.",
+"Disposez le poulet dans un plat et faites cuire 25 à 30 minutes. La viande ne doit plus être rosée à l'intérieur.",
+"Arrosez le poulet du jus de cuisson."]),
+"Drumsticks uit de oven":("Pilons de poulet au four","Pilons de poulet au paprika, peau croustillante. Le manche est fourni.",[
+"Préchauffez le four à 200 degrés. Épongez les pilons.",
+"Mélangez l'huile, le paprika, l'ail pressé, du poivre et du sel, puis frottez-en les pilons.",
+"Disposez-les sur une plaque et faites cuire 40 à 45 minutes jusqu'à ce qu'ils soient dorés et cuits. Retournez à mi-cuisson.",
+"Piquez la partie la plus épaisse : le jus doit être clair."]),
+"Varkenshaas met mosterdboter":("Filet mignon de porc, beurre à la moutarde","Filet de porc en tranches, beurre et moutarde. Un air de dimanche, possible un mardi.",[
+"Épongez le filet, salez et poivrez.",
+"Chauffez le beurre dans une poêle et faites dorer la viande 5 minutes de tous les côtés.",
+"Baissez le feu, couvrez à moitié et poursuivez la cuisson 10 à 12 minutes. Retournez de temps en temps.",
+"Laissez reposer 5 minutes, puis coupez en tranches. Mélangez la moutarde et un filet d'eau au beurre et nappez la viande."]),
+"Hamburgers zonder broodje":("Steaks hachés sans pain","Deux steaks hachés à la poêle, avec de la moutarde. Le pain n'est pas oublié, il n'était pas invité.",[
+"Chauffez le beurre dans une poêle.",
+"Faites cuire les steaks hachés 4 à 5 minutes par face, bien dorés et cuits à cœur. Ne les écrasez pas, ils resteront juteux.",
+"Poivrez et servez avec la moutarde."]),
+"Braadworst uit de pan":("Saucisse à la poêle","Saucisse de porc à la poêle, avec de la moutarde. Mettez le couvercle, votre cuisinière dira merci.",[
+"Chauffez le beurre dans une poêle et faites dorer la saucisse de tous les côtés.",
+"Ajoutez un filet d'eau, couvrez et laissez cuire 15 minutes à feu doux. Retournez de temps en temps.",
+"Retirez le couvercle et laissez l'eau s'évaporer, jusqu'à ce que la saucisse soit de nouveau bien dorée.",
+"Servez avec la moutarde."]),
+"Gehaktballetjes met mosterd":("Petites boulettes à la moutarde","Petites boulettes sans chapelure, cuites au beurre. Comptez-les avant, sinon il en manquera.",[
+"Pétrissez la viande hachée avec l'œuf battu, la moitié de la moutarde, du poivre et du sel. Formez de petites boulettes.",
+"Chauffez le beurre et faites dorer les boulettes 5 minutes de tous les côtés.",
+"Baissez le feu et poursuivez la cuisson 8 à 10 minutes, à cœur. Secouez la poêle de temps en temps.",
+"Servez avec le reste de la moutarde."]),
 }
 ING={"aardappelen":"Pommes de terre","krieltjes":"Grenailles","winterpeen":"Carottes","uien":"Oignons","runderlappen":"Bœuf à braiser","boter":"Beurre","boerenkool":"Chou frisé","rookworst":"Saucisse fumée","melk":"Lait demi-écrémé","spekjes":"Lardons","spaghetti":"Spaghetti","rundergehakt":"Bœuf haché","tomatenblokjes":"Tomates concassées","knoflook":"Ail","parmigiano":"Parmigiano Reggiano","rijst":"Riz blanc","kipfilet":"Blanc de poulet","eieren":"Œufs","wokgroente":"Légumes pour wok","ketjap":"Ketjap (sauce soja sucrée)","macaroni":"Macaronis","hamblokjes":"Dés de jambon","geraspte kaas":"Fromage râpé","tomatenpuree":"Concentré de tomate","paprika":"Poivron rouge","spliterwten":"Pois cassés","prei":"Poireau","knolselderij":"Céleri-rave","kokosmelk":"Lait de coco","kerrie":"Curry en poudre","bloem":"Farine de blé","stroop":"Sirop","kidneybonen":"Haricots rouges","mais":"Maïs","zalmfilet":"Filet de saumon","broccoli":"Brocoli","zuurkool":"Choucroute","andijvie":"Scarole","hoh gehakt":"Haché mixte (bœuf/porc)","sperziebonen":"Haricots verts","slavink":"Slavink (haché entouré de lard)","mie":"Nouilles aux œufs","bamigroente":"Légumes pour wok","soepgroente":"Légumes à soupe","soepballetjes":"Boulettes pour soupe","bouillon":"Cubes de bouillon de légumes","stokbrood":"Baguette","creme fraiche":"Crème fraîche","kibbeling":"Kibbeling (poisson frit)","friet":"Frites au four","ijsbergsla":"Laitue iceberg","rode linzen":"Lentilles corail","spinazie":"Épinards","wraps":"Wraps de tortilla","lasagne":"Feuilles de lasagne","rode kool":"Chou rouge aux pommes","witlof":"Endives","doperwten":"Petits pois","drumsticks":"Pilons de poulet","appelmoes":"Compote de pommes","risottorijst":"Riz à risotto","champignons":"Champignons","satesaus":"Sauce saté","penne":"Penne","couscous":"Semoule de couscous","courgette":"Courgette","bloemkool":"Chou-fleur","vissticks":"Bâtonnets de poisson","pesto":"Pesto vert","kapucijners":"Pois capucins"}
 ING.update({"tomaten": "Tomates", "cherrytomaten": "Tomates cerises", "komkommer": "Concombre", "rucola": "Roquette", "verse spinazie": "Épinards frais", "rode ui": "Oignons rouges", "sjalotten": "Échalotes", "aubergine": "Aubergine", "pompoen": "Courge", "zoete aardappel": "Patates douces", "bleekselderij": "Céleri branche", "venkel": "Fenouil", "spruitjes": "Choux de Bruxelles", "rode bieten": "Betteraves (cuites)", "peultjes": "Pois gourmands", "tauge": "Pousses de soja", "paksoi": "Pak-choï", "spitskool": "Chou pointu", "avocado": "Avocat", "lente-ui": "Oignons nouveaux", "gember": "Gingembre frais", "rode peper": "Piments rouges", "citroen": "Citrons", "limoen": "Citrons verts", "verse kruiden": "Herbes fraîches (persil/coriandre)", "appels": "Pommes", "diepvries groente": "Petits pois-carottes surgelés", "fusilli": "Fusilli", "tagliatelle": "Tagliatelles", "volkoren pasta": "Pâtes complètes", "zilvervliesrijst": "Riz complet", "basmatirijst": "Riz basmati", "bulgur": "Boulgour", "quinoa": "Quinoa", "havermout": "Flocons d'avoine", "rijstnoedels": "Nouilles de riz", "gnocchi": "Gnocchis", "tortellini": "Tortellini", "bladerdeeg": "Pâte feuilletée", "paneermeel": "Chapelure", "maizena": "Maïzena", "suiker": "Sucre", "pita": "Pains pita", "naan": "Pain naan", "hamburgerbroodjes": "Pains à burger", "tortillachips": "Chips tortilla", "taco schelpen": "Coquilles à tacos", "kookroom": "Crème de cuisson", "slagroom": "Crème fraîche liquide", "griekse yoghurt": "Yaourt grec", "kwark": "Fromage blanc (quark)", "roomkaas": "Fromage frais (à tartiner)", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Fromage gouda", "yoghurt": "Yaourt", "kippendijen": "Haut de cuisse de poulet", "kipshoarma": "Poulet shawarma", "kipgehakt": "Haché de poulet", "speklappen": "Tranches de poitrine de porc", "varkenshaas": "Filet mignon de porc", "karbonade": "Côtes de porc", "braadworst": "Saucisse fraîche", "hamplakjes": "Jambon (tranches)", "chorizo": "Chorizo", "hamburgers": "Burgers de bœuf", "biefstuk": "Bifteck", "kalkoenfilet": "Filet de dinde", "kabeljauw": "Filet de cabillaud", "witvis": "Filet de poisson blanc", "tonijn blik": "Thon (boîte)", "garnalen": "Crevettes (décortiquées)", "gerookte zalm": "Saumon fumé", "bacon": "Bacon", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Pois chiches", "zwarte bonen": "Haricots noirs", "witte bonen": "Haricots blancs", "bonen in tomatensaus": "Haricots à la sauce tomate", "vegagehakt": "Haché végétarien", "groene linzen": "Lentilles (vertes/brunes)", "olijfolie": "Huile d'olive", "zonnebloemolie": "Huile de tournesol", "sojasaus": "Sauce soja", "sambal": "Sambal (pâte de piment)", "mosterd": "Moutarde", "mayonaise": "Mayonnaise", "ketchup": "Ketchup", "honing": "Miel", "passata": "Passata", "pastasaus": "Sauce pour pâtes", "currypasta": "Pâte de curry (rouge/verte)", "pindakaas": "Beurre de cacahuète", "pijnboompitten": "Pignons de pin", "cashewnoten": "Noix de cajou", "walnoten": "Noix", "kippenbouillon": "Bouillon de poule (cubes)", "runderbouillon": "Bouillon de bœuf (cubes)", "paprikapoeder": "Paprika en poudre", "komijn": "Cumin moulu", "italiaanse kruiden": "Herbes italiennes", "kaneel": "Cannelle", "tacokruiden": "Épices tacos / fajitas", "olijven": "Olives", "augurken": "Cornichons", "azijn": "Vinaigre", "tomatensoep": "Soupe à la tomate", "sesamzaad": "Graines de sésame"})
