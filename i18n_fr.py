@@ -393,6 +393,86 @@ DISH={
 "Chauffez le beurre et faites dorer les boulettes 5 minutes de tous les côtés.",
 "Baissez le feu et poursuivez la cuisson 8 à 10 minutes, à cœur. Secouez la poêle de temps en temps.",
 "Servez avec le reste de la moutarde."]),
+# dishes from other kitchens (2026-12-24)
+"Gado-gado":("Gado-gado","Pommes de terre, légumes et œuf sous une sauce cacahuète chaude. Le nom veut dire « méli-mélo », et c'est un compliment.",[
+"Faites cuire les petites pommes de terre 15 minutes à l'eau. Faites cuire les œufs 8 minutes, puis passez-les sous l'eau froide.",
+"Coupez le chou et la carotte en lanières. Faites cuire les haricots 8 minutes et ajoutez le chou et la carotte pour les 2 dernières.",
+"Versez de l'eau bouillante sur les pousses de soja dans une passoire. Égouttez bien tous les légumes.",
+"Réchauffez la sauce saté avec un peu d'eau. Répartissez légumes, pommes de terre et œufs coupés en deux, puis nappez de sauce."]),
+"Soto ajam":("Soto ayam","Soupe de poulet jaune aux nouilles, pousses de soja et œuf. Le bouillon de poule indonésien, rhume non obligatoire.",[
+"Hachez finement l'oignon, l'ail et le gingembre et faites-les revenir 3 minutes dans l'huile. Ajoutez brièvement le curry.",
+"Ajoutez 400 ml d'eau par personne et le cube de bouillon. Plongez-y le poulet et laissez frémir 20 minutes.",
+"Faites cuire les œufs 8 minutes. Faites tremper les nouilles selon l'emballage.",
+"Sortez le poulet et effilochez-le avec deux fourchettes. Faites cuire le poireau en rondelles et la carotte en lanières 5 minutes dans la soupe.",
+"Répartissez nouilles, pousses de soja, poulet et œuf dans des bols. Versez la soupe bouillante et pressez un peu de citron vert."]),
+"Rendang met rijst":("Rendang et riz","Bœuf mijoté des heures dans le lait de coco et les épices, avec riz et haricots verts. Le seul ingrédient à éviter, c'est la hâte.",[
+"Coupez la viande en dés et faites-la dorer dans l'huile. Ajoutez l'oignon et l'ail hachés et faites revenir 3 minutes.",
+"Incorporez la pâte d'épices et faites cuire 1 minute. Ajoutez le lait de coco et 100 ml d'eau par personne.",
+"Laissez mijoter 2 h 30 à couvert, couvercle entrouvert. Remuez de temps en temps et ajoutez de l'eau si besoin.",
+"Quand la viande est tendre, retirez le couvercle et laissez réduire jusqu'à ce que la sauce enrobe la viande.",
+"Faites cuire le riz selon l'emballage et les haricots verts 8 à 10 minutes. Servez le tout ensemble."]),
+"Roti met kip en sperziebonen":("Roti au poulet et haricots verts","Roti surinamais, poulet au curry, pommes de terre, haricots et œuf. Laissez les couverts au tiroir, la galette fait le travail.",[
+"Coupez le poulet en morceaux. Faites revenir la moitié de l'oignon et l'ail dans la moitié de l'huile, ajoutez le poulet et le curry et faites cuire 5 minutes.",
+"Ajoutez les pommes de terre en morceaux, le cube de bouillon et 150 ml d'eau par personne. Laissez mijoter 25 minutes à couvert.",
+"Faites cuire les œufs 8 minutes, écalez-les et ajoutez-les au poulet pour les 10 dernières minutes.",
+"Faites revenir le reste de l'oignon dans le reste de l'huile. Ajoutez les haricots, la tomate et un peu d'eau et laissez cuire 12 minutes.",
+"Réchauffez les galettes selon l'emballage. Déchirez-les et servez-vous-en pour tout ramasser."]),
+"Kapsalon":("Kapsalon","Frites, chawarma, fromage fondu et salade. Inventé par un coiffeur de Rotterdam, d'où son nom : salon de coiffure.",[
+"Faites cuire les frites au four selon l'emballage.",
+"Mélangez le yaourt, la mayonnaise et l'ail pressé pour faire une sauce.",
+"Faites cuire le chawarma dans l'huile 6 à 8 minutes, jusqu'à ce qu'il soit bien cuit.",
+"Mettez les frites dans un plat, ajoutez la viande et parsemez de fromage. Passez 4 minutes sous le gril chaud, jusqu'à ce que le fromage fonde.",
+"Garnissez de salade, de tomate et de concombre coupés. Terminez avec la sauce à l'ail et le sambal."]),
+"Kofte met bulgur en yoghurt":("Köfte, boulgour et yaourt","Boulettes turques, boulgour à la tomate, salade et yaourt. La cousine de la boulette, en plus voyageuse.",[
+"Faites revenir la moitié de l'oignon haché et le poivron en dés dans un tiers de l'huile. Incorporez le concentré de tomate et le boulgour.",
+"Ajoutez 150 ml d'eau par personne et un peu de sel. Laissez mijoter 12 minutes à couvert, puis reposer 5 minutes.",
+"Pétrissez la viande avec le reste de l'oignon, l'ail, le cumin, le paprika, du sel et du poivre. Formez des boulettes plates et allongées.",
+"Faites-les cuire dans un tiers de l'huile 10 minutes, jusqu'à ce qu'elles soient dorées et bien cuites.",
+"Coupez la tomate, le concombre et l'oignon rouge et mélangez avec les herbes, le jus de citron et le reste de l'huile. Servez avec le yaourt."]),
+"Cevapcici met ajvar en brood":("Ćevapčići, ajvar et pain","Petits rouleaux de viande grillés des Balkans, purée de poivrons maison, pain et oignon cru. Pas de rendez-vous galant après.",[
+"Préchauffez le four à 220 °C. Coupez le poivron et l'aubergine en deux et rôtissez-les 30 minutes, peau vers le haut, jusqu'à ce qu'elle noircisse par endroits.",
+"Pétrissez la viande avec la moitié de l'ail, le paprika, du sel et du poivre. Formez des rouleaux épais comme un doigt et gardez-les au frais.",
+"Pelez le poivron et prélevez la chair de l'aubergine. Écrasez ou mixez avec le reste de l'ail, le vinaigre et deux tiers de l'huile : voilà l'ajvar.",
+"Faites cuire les rouleaux dans le reste de l'huile 10 minutes, jusqu'à ce qu'ils soient dorés et bien cuits.",
+"Réchauffez le pain. Servez avec l'ajvar, la tomate et l'oignon rouge haché."]),
+"Sarma met aardappelpuree":("Sarma et purée","Feuilles de chou des Balkans farcies de viande et de riz, sauce tomate et purée. Un paquet cadeau, mais le contenu plaît toujours.",[
+"Détachez 2 ou 3 grandes feuilles de chou par personne, faites-les cuire 4 minutes à l'eau et égouttez-les. Coupez le reste du chou en lanières.",
+"Faites revenir l'oignon et l'ail hachés 4 minutes dans l'huile. Mélangez-en la moitié avec la viande, le riz cru, le paprika, du sel et du poivre.",
+"Déposez une cuillerée de farce sur chaque feuille, rabattez les côtés et roulez.",
+"Ajoutez les lanières de chou, les tomates, le cube de bouillon et 100 ml d'eau par personne au reste de l'oignon. Posez les rouleaux dessus et laissez mijoter 1 heure à couvert.",
+"Faites cuire les pommes de terre 20 minutes et écrasez-les avec le lait et le beurre. Servez avec de la crème fraîche."]),
+"Borsjt met roggebrood":("Bortsch et pain de seigle","Soupe de betterave venue d'Ukraine, aimée dans toute l'Europe de l'Est, avec chou, haricots et pain de seigle. Évitez le blanc aujourd'hui.",[
+"Hachez l'oignon et râpez la carotte. Faites-les revenir 5 minutes dans l'huile. Ajoutez le concentré de tomate et l'ail et faites cuire 1 minute.",
+"Ajoutez la pomme de terre en dés, le cube de bouillon et 350 ml d'eau par personne. Faites cuire 10 minutes.",
+"Ajoutez le chou en lanières et poursuivez la cuisson 10 minutes.",
+"Râpez la betterave ou coupez-la en lanières. Ajoutez-la avec les haricots et le vinaigre et réchauffez 5 minutes à feu doux, la soupe restera bien rouge.",
+"Ajoutez une cuillerée de crème fraîche et servez avec le pain de seigle."]),
+"Biefstuk stroganoff met rijst":("Bœuf Stroganoff et riz","Lamelles de bœuf et champignons dans une sauce crémeuse à la moutarde, avec du riz. La noblesse russe, un mardi ordinaire.",[
+"Faites cuire le riz selon l'emballage.",
+"Coupez le steak en lamelles. Saisissez-les 2 minutes à feu vif dans la moitié du beurre, puis retirez-les.",
+"Faites revenir l'oignon en rondelles et les champignons émincés 8 minutes dans le reste du beurre.",
+"Incorporez le paprika et le concentré de tomate. Ajoutez le cube de bouillon et 75 ml d'eau par personne et laissez bouillir 4 minutes.",
+"Baissez le feu, ajoutez la crème fraîche et la moutarde et réchauffez la viande 1 minute. Servez avec le riz et les cornichons."]),
+"Mac and cheese met broccoli":("Mac and cheese au brocoli","Macaronis américains en sauce au fromage, gratinés au four. Le brocoli, c'est mon idée, les Américains n'y sont pour rien.",[
+"Préchauffez le four à 200 °C. Faites cuire les macaronis 2 minutes de moins qu'indiqué. Ajoutez les fleurettes de brocoli pour les 3 dernières minutes.",
+"Faites fondre le beurre, incorporez la farine et faites cuire 1 minute. Versez le lait petit à petit en remuant jusqu'à ce que la sauce épaississe.",
+"Retirez du feu. Incorporez les trois quarts du fromage, la moutarde et un peu de poivre.",
+"Mélangez les macaronis et le brocoli avec la sauce dans un plat à four. Parsemez de chapelure et du reste de fromage et faites gratiner 15 minutes."]),
+"Cottage pie":("Cottage pie","Le hachis parmentier des Anglais : viande et légumes sous un toit de purée. Une tourte sans pâte, et personne ne se plaint.",[
+"Préchauffez le four à 200 °C. Faites cuire les pommes de terre 20 minutes et écrasez-les avec le lait et le beurre.",
+"Faites dorer la viande hachée dans l'huile. Ajoutez l'oignon, la carotte et le céleri en petits dés et faites revenir 8 minutes.",
+"Incorporez le concentré de tomate et la farine. Ajoutez le cube de bouillon et 100 ml d'eau par personne et laissez mijoter 10 minutes. Ajoutez les petits pois et carottes.",
+"Versez la viande dans un plat à four et étalez la purée dessus. Tracez des stries à la fourchette, elles deviendront croustillantes. Enfournez 25 minutes."]),
+"Tajine met kip, citroen en olijven":("Tajine de poulet au citron et aux olives","Mijoté marocain de poulet, légumes, citron et olives, avec de la semoule. Pas de tajine ? Une cocotte et son couvercle sauront se taire.",[
+"Coupez l'oignon en rondelles et faites-le revenir avec l'ail 4 minutes dans l'huile. Ajoutez le poulet en gros morceaux et le ras el hanout et faites cuire 4 minutes.",
+"Ajoutez la carotte en gros bâtonnets, le cube de bouillon et 150 ml d'eau par personne. Laissez mijoter 20 minutes à couvert.",
+"Ajoutez la courgette en morceaux, les olives, quelques rondelles de citron et les pois chiches égouttés et poursuivez 12 minutes, jusqu'à ce que le poulet soit bien cuit.",
+"Préparez la semoule selon l'emballage. Servez avec les herbes et le reste du jus de citron sur le tajine."]),
+"Harira met brood":("Harira et pain","Soupe marocaine aux lentilles, pois chiches et tomate, avec du pain. Connue pour le ramadan, parfaite aussi un lundi de pluie.",[
+"Coupez finement l'oignon, la carotte, le céleri et le gingembre et faites-les revenir 6 minutes dans l'huile. Ajoutez le ras el hanout et le concentré de tomate.",
+"Ajoutez les tomates, le cube de bouillon et 350 ml d'eau par personne et faites cuire 20 minutes.",
+"Égouttez les lentilles et les pois chiches, ajoutez-les et réchauffez 8 minutes.",
+"Incorporez les herbes hachées et le jus de citron et servez avec du pain."]),
 }
 ING={"aardappelen":"Pommes de terre","krieltjes":"Grenailles","winterpeen":"Carottes","uien":"Oignons","runderlappen":"Bœuf à braiser","boter":"Beurre","boerenkool":"Chou frisé","rookworst":"Saucisse fumée","melk":"Lait demi-écrémé","spekjes":"Lardons","spaghetti":"Spaghetti","rundergehakt":"Bœuf haché","tomatenblokjes":"Tomates concassées","knoflook":"Ail","parmigiano":"Parmigiano Reggiano","rijst":"Riz blanc","kipfilet":"Blanc de poulet","eieren":"Œufs","wokgroente":"Légumes pour wok","ketjap":"Ketjap (sauce soja sucrée)","macaroni":"Macaronis","hamblokjes":"Dés de jambon","geraspte kaas":"Fromage râpé","tomatenpuree":"Concentré de tomate","paprika":"Poivron rouge","spliterwten":"Pois cassés","prei":"Poireau","knolselderij":"Céleri-rave","kokosmelk":"Lait de coco","kerrie":"Curry en poudre","bloem":"Farine de blé","stroop":"Sirop","kidneybonen":"Haricots rouges","mais":"Maïs","zalmfilet":"Filet de saumon","broccoli":"Brocoli","zuurkool":"Choucroute","andijvie":"Scarole","hoh gehakt":"Haché mixte (bœuf/porc)","sperziebonen":"Haricots verts","slavink":"Slavink (haché entouré de lard)","mie":"Nouilles aux œufs","bamigroente":"Légumes pour wok","soepgroente":"Légumes à soupe","soepballetjes":"Boulettes pour soupe","bouillon":"Cubes de bouillon de légumes","stokbrood":"Baguette","creme fraiche":"Crème fraîche","kibbeling":"Kibbeling (poisson frit)","friet":"Frites au four","ijsbergsla":"Laitue iceberg","rode linzen":"Lentilles corail","spinazie":"Épinards","wraps":"Wraps de tortilla","lasagne":"Feuilles de lasagne","rode kool":"Chou rouge aux pommes","witlof":"Endives","doperwten":"Petits pois","drumsticks":"Pilons de poulet","appelmoes":"Compote de pommes","risottorijst":"Riz à risotto","champignons":"Champignons","satesaus":"Sauce saté","penne":"Penne","couscous":"Semoule de couscous","courgette":"Courgette","bloemkool":"Chou-fleur","vissticks":"Bâtonnets de poisson","pesto":"Pesto vert","kapucijners":"Pois capucins"}
 ING.update({"tomaten": "Tomates", "cherrytomaten": "Tomates cerises", "komkommer": "Concombre", "rucola": "Roquette", "verse spinazie": "Épinards frais", "rode ui": "Oignons rouges", "sjalotten": "Échalotes", "aubergine": "Aubergine", "pompoen": "Courge", "zoete aardappel": "Patates douces", "bleekselderij": "Céleri branche", "venkel": "Fenouil", "spruitjes": "Choux de Bruxelles", "rode bieten": "Betteraves (cuites)", "peultjes": "Pois gourmands", "tauge": "Pousses de soja", "paksoi": "Pak-choï", "spitskool": "Chou pointu", "avocado": "Avocat", "lente-ui": "Oignons nouveaux", "gember": "Gingembre frais", "rode peper": "Piments rouges", "citroen": "Citrons", "limoen": "Citrons verts", "verse kruiden": "Herbes fraîches (persil/coriandre)", "appels": "Pommes", "diepvries groente": "Petits pois-carottes surgelés", "fusilli": "Fusilli", "tagliatelle": "Tagliatelles", "volkoren pasta": "Pâtes complètes", "zilvervliesrijst": "Riz complet", "basmatirijst": "Riz basmati", "bulgur": "Boulgour", "quinoa": "Quinoa", "havermout": "Flocons d'avoine", "rijstnoedels": "Nouilles de riz", "gnocchi": "Gnocchis", "tortellini": "Tortellini", "bladerdeeg": "Pâte feuilletée", "paneermeel": "Chapelure", "maizena": "Maïzena", "suiker": "Sucre", "pita": "Pains pita", "naan": "Pain naan", "hamburgerbroodjes": "Pains à burger", "tortillachips": "Chips tortilla", "taco schelpen": "Coquilles à tacos", "kookroom": "Crème de cuisson", "slagroom": "Crème fraîche liquide", "griekse yoghurt": "Yaourt grec", "kwark": "Fromage blanc (quark)", "roomkaas": "Fromage frais (à tartiner)", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Fromage gouda", "yoghurt": "Yaourt", "kippendijen": "Haut de cuisse de poulet", "kipshoarma": "Poulet shawarma", "kipgehakt": "Haché de poulet", "speklappen": "Tranches de poitrine de porc", "varkenshaas": "Filet mignon de porc", "karbonade": "Côtes de porc", "braadworst": "Saucisse fraîche", "hamplakjes": "Jambon (tranches)", "chorizo": "Chorizo", "hamburgers": "Burgers de bœuf", "biefstuk": "Bifteck", "kalkoenfilet": "Filet de dinde", "kabeljauw": "Filet de cabillaud", "witvis": "Filet de poisson blanc", "tonijn blik": "Thon (boîte)", "garnalen": "Crevettes (décortiquées)", "gerookte zalm": "Saumon fumé", "bacon": "Bacon", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Pois chiches", "zwarte bonen": "Haricots noirs", "witte bonen": "Haricots blancs", "bonen in tomatensaus": "Haricots à la sauce tomate", "vegagehakt": "Haché végétarien", "groene linzen": "Lentilles (vertes/brunes)", "olijfolie": "Huile d'olive", "zonnebloemolie": "Huile de tournesol", "sojasaus": "Sauce soja", "sambal": "Sambal (pâte de piment)", "mosterd": "Moutarde", "mayonaise": "Mayonnaise", "ketchup": "Ketchup", "honing": "Miel", "passata": "Passata", "pastasaus": "Sauce pour pâtes", "currypasta": "Pâte de curry (rouge/verte)", "pindakaas": "Beurre de cacahuète", "pijnboompitten": "Pignons de pin", "cashewnoten": "Noix de cajou", "walnoten": "Noix", "kippenbouillon": "Bouillon de poule (cubes)", "runderbouillon": "Bouillon de bœuf (cubes)", "paprikapoeder": "Paprika en poudre", "komijn": "Cumin moulu", "italiaanse kruiden": "Herbes italiennes", "kaneel": "Cannelle", "tacokruiden": "Épices tacos / fajitas", "olijven": "Olives", "augurken": "Cornichons", "azijn": "Vinaigre", "tomatensoep": "Soupe à la tomate", "sesamzaad": "Graines de sésame"})
@@ -400,3 +480,5 @@ ING.update({"tomaten": "Tomates", "cherrytomaten": "Tomates cerises", "komkommer
 ING.update({"volkorenbrood": "Pain complet", "muesli": "Muesli (complet)", "banaan": "Bananes", "blauwe bessen": "Myrtilles", "mandarijn": "Mandarines", "peer": "Poires", "cottage cheese": "Cottage cheese", "knackebrod": "Pain croustillant complet", "hummus": "Houmous"})
 # 100+ recipes round
 ING.update({"sinaasappel": "Oranges", "kiwi": "Kiwis", "druiven": "Raisin frais", "aardbeien": "Fraises", "frambozen": "Framboises", "dadels": "Dattes (séchées)", "rozijnen": "Raisins secs", "amandelen": "Amandes", "chiazaad": "Graines de chia", "sojadrink": "Boisson au soja (non sucrée)", "sojayoghurt": "Yaourt au soja", "edamame": "Edamame (fèves de soja)", "roggebrood": "Pain de seigle", "rijstwafels": "Galettes de riz", "witte bollen": "Petits pains blancs moelleux", "haring": "Hareng salé", "mosselen": "Moules", "geitenkaas": "Fromage de chèvre frais", "radijs": "Radis", "pompoenpitten": "Graines de courge", "kappertjes": "Câpres"})
+# dishes from other kitchens (2026-12-24)
+ING.update({"boemboe rendang": "Pâte d'épices rendang", "rotivellen": "Galettes roti", "ras el hanout": "Ras el hanout"})
