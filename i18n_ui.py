@@ -564,6 +564,13 @@ UI.update({
 
 UI["search_ph_s"]=_t("Bijv. linzen, spinazie","Z. B. Linsen, Spinat","E.g. lentils, spinach","Ex. lentilles, épinards")
 
+UI["se_n"]=_t("Gevonden: {n}. De beste eerst.","Gefunden: {n}. Die besten zuerst.","Found: {n}. Best ones first.","Trouvé : {n}. Les meilleurs d'abord.")
+UI["se_all"]=_t("Alles erin: {n}.","Alles drin: {n}.","Uses all of it: {n}.","Avec tout : {n}.")
+UI["se_all0"]=_t("Niets waar alles in zit.","Nichts, wo alles drin ist.","Nothing that uses all of it.","Rien qui utilise tout.")
+UI["se_some"]=_t("Een deel erin: {n}.","Ein Teil drin: {n}.","Uses some of it: {n}.","Avec une partie : {n}.")
+UI["se_go"]=_t("Bekijk alle {n}","Alle {n} ansehen","See all {n}","Voir les {n}")
+UI["se_every"]=_t("Alles","Alle","All","Tout")
+UI["se_none"]=_t("Met {q} heb ik nog niets. Probeer een ander ingrediënt.","Mit {q} habe ich noch nichts. Versuch eine andere Zutat.","I have nothing with {q} yet. Try another ingredient.","Je n'ai encore rien avec {q}. Essayez un autre ingrédient.")
 UI["course_label"]=_t("Soort maaltijd","Art der Mahlzeit","Kind of meal","Type de repas")
 UI["dy_cost_note"]=_t("Prijs per maaltijd = alleen het deel van het pak dat je gebruikt. Voorbeeld: 200 g uit een emmer yoghurt van 1 kg à € 1,50 kost € 0,30. Op de boodschappenlijst staan hele pakken; wat overblijft gebruik je later in de week.","Preis pro Mahlzeit = nur der Teil der Packung, den du verbrauchst. Beispiel: 200 g aus einem 1-kg-Eimer Joghurt für 1,50 € kosten 0,30 €. Auf der Einkaufsliste stehen ganze Packungen; den Rest verbrauchst du später in der Woche.","Price per meal = only the part of the pack you use. Example: 200 g from a 1 kg tub of yoghurt at € 1.50 costs € 0.30. The shopping list has whole packs; the rest gets used later in the week.","Prix par repas = seulement la part de l'emballage utilisée. Exemple : 200 g d'un pot de yaourt de 1 kg à 1,50 € coûtent 0,30 €. La liste de courses compte des emballages entiers ; le reste sert plus tard dans la semaine.")
 UI["credits_sum"]=_t("Fotobronnen en licenties ({n})","Fotoquellen und Lizenzen ({n})","Photo sources and licences ({n})","Sources et licences des photos ({n})")

@@ -64,6 +64,10 @@ nav a:hover,nav a:focus-visible{color:var(--leaf)}
 :root[data-theme=dark] .search{border-color:var(--leaf)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .search{border-color:var(--leaf)}}
 .search input{flex:1;border:0;outline:0;font:inherit;font-size:18px;min-height:48px;background:transparent;color:var(--ink)}
 .search svg{flex:none}
+.found{margin-top:10px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow)}.found p{margin:0;font-weight:700}.found ul{list-style:none;margin:8px 0 0;padding:0}.found li{border-top:1px solid var(--line)}
+.found a{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:68px;padding:6px 0;color:inherit;text-decoration:none}.found a:hover span>b{text-decoration:underline}.found img,.found .ph{width:56px;height:56px;border-radius:4px;object-fit:cover}.found .ph{overflow:hidden;font-size:0}.found li b{line-height:1.3}.found .btn{width:100%;min-height:46px;margin-top:6px;font-size:16px}
+@media(max-width:600px){#course:has([data-c=a]){flex-wrap:wrap!important}#course:has([data-c=a]) .chip{flex:0 0 auto!important;padding:0 12px!important}}
+.has{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:15px;font-weight:700;color:var(--leaf)}.card .has{margin:4px 0}
 .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.quick a.chip{display:inline-flex;align-items:center;justify-content:center;color:var(--ink);text-decoration:underline}
 .pp{display:flex;align-items:center;gap:10px;margin-top:18px;flex-wrap:wrap}
 .pp label{font-weight:700}
@@ -837,7 +841,8 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <h1>{{h1}}</h1>
 <p class="sub">{{hero_p}} <b>{{prices_of}}.</b></p>
 <div class="heroMe" id="heroMe"></div>
-<label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input id="q" type="search" placeholder="{{search_ph}}" data-short="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off"></label>
+<label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input id="q" type="search" placeholder="{{search_ph}}" data-short="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off" enterkeyhint="search"></label>
+<div class="found" id="found" hidden></div>
 <div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="halal" aria-pressed="false" title="{{halal_def}}">{{di_halal_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
 <div class="pp"><label for="pers">{{persons_label}}</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
@@ -1119,8 +1124,8 @@ const T=D.t,tr=(k,o={})=>T[k].replace(/\{(\w+)\}/g,(m,x)=>x in o?o[x]:m);
 const low=s=>s.toLocaleLowerCase(T.locale);
 /* Turkish puts the sign first: %90 */
 const pcs=n=>D.lang==='tr'?'%'+n:n+'%';
-/* for searching: ı and i count as the same letter, many people type Turkish without the dots */
-const sfold=s=>low(s).replace(/ı/g,'i');
+/* for searching: accents and dots do not count, many people type "epinards", "oeuf" or Turkish without them */
+const sfold=s=>low(s).replace(/ı/g,'i').replace(/œ/g,'oe').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 const NF=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR'});const eur=v=>NF.format(v);
 const per=n=>n===1?T.person1:tr('personsN',{n});
 const U=D.units||{};
@@ -1274,15 +1279,51 @@ function shown(x){
 const bioPrice=x=>{const b=shown(x);return ap(unsure(x,b.shop,b.on),eur(b.cost))};
 const img=(x,cls)=>x.img?`<img class="${cls}" src="${esc(x.img.file)}" alt="${esc(x.name)}" loading="lazy" width="800" height="800">`:`<div class="${cls} ph" role="img" aria-label="${T.photo_soon}"><i class="plate" aria-hidden="true"></i><small>${T.photo_soon}</small></div>`;
 let qf=new Set(),sortBy='veg',query='';
-const words=x=>sfold(x.name+' '+x.lines.map(([id])=>D.ing[id].name).join(' '));
+/* ---------- search: "what is in your fridge". A dish needs one of the things typed, not all; the dishes that use most of them come first ----------
+   A comma (or "and") separates the things, so "rode linzen, ui" is two. Without a comma every word is one thing, unless the words together are one ingredient. */
+const SAND={nl:'en|met|of',de:'und|mit|oder',en:'and|with|or',fr:'et|avec|ou',tr:'ve|ile|veya'}[D.lang],SSEP=new RegExp(`[,;+&/]|\\s(?:${SAND})(?=\\s)`);
+const one2=s=>s.replace(/(.)\1/g,'$1'),toks=s=>sfold(s).split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+/* Dutch and German glue words together (roomkaas), so there a word may also be found inside another one; in French that would find "oeuf" in "boeuf" */
+const GLUE=['nl','de'].includes(D.lang),inTok=(t,w)=>GLUE?t.includes(w):t.startsWith(w);
+/* does the typed word w fit the word t? Two letters ("ui", "ei") only as a whole word or its plural, three at the start or end; longer ones also as singular or plural (tomaat, tomaten) */
+function wordFits(t,w){
+  if(w==='ham')return /^ham(?!bur)/.test(t); /* not boterham, not hamburger */
+  if(D.lang==='de'&&w==='huhn')w='hahnchen';
+  if(w.length<3)return t===w||(t.startsWith(w)&&/^(en|er|eren|ern|tjes|jes|s|i|u)$/.test(t.slice(w.length)));
+  if(w.length===3)return t.startsWith(w)||(GLUE&&t.endsWith(w));
+  if(inTok(t,w))return true;
+  const c=one2(t);return [w,w.replace(/s$/,''),w.replace(/(e|je)s$/,''),w.replace(/(er)?en$/,''),w.replace(/n$/,'')].some(v=>{v=one2(v);return v.length>=4&&inTok(c,v)});
+}
+const ingT={},ingToks=id=>ingT[id]||(ingT[id]=toks(D.ing[id].name)),nameT=new Map(),nameToks=x=>nameT.get(x.id)||nameT.set(x.id,toks(x.name)).get(x.id);
+const allIn=(ts,ws)=>ws.every(w=>ts.some(t=>wordFits(t,w)));
+/* what was typed, as a list of {t: the text, w: its words} */
+let sqFor=null,sqList=[];
+function sq(){
+  if(sqFor===query)return sqList;sqFor=query;
+  const thing=t=>({t:t.trim(),w:toks(t).filter(w=>w.length>1)}),parts=(' '+low(query)+' ').split(SSEP).map(thing).filter(g=>g.w.length);
+  /* no comma typed: words that are not one ingredient together are separate things */
+  const loose=!/[,;+&/]/.test(query),each=g=>loose&&g.w.length>1&&!Object.keys(D.ing).some(id=>allIn(ingToks(id),g.w))?g.t.split(/\s+/).map(thing).filter(h=>h.w.length):[g];
+  return sqList=parts.flatMap(each).filter((g,i,a)=>a.findIndex(h=>h.t===g.t)===i);
+}
+const sqHits=x=>sq().filter(g=>allIn(nameToks(x),g.w)||x.lines.some(([id])=>allIn(ingToks(id),g.w)));
+const sqTicks=x=>sq().length>1?`<span class="has">${sqHits(x).map(g=>`<span>✓ ${esc(g.t)}</span>`).join(' ')}</span>`:'';
+/* why nothing came up: a filter is in the way, or the dishes do not use it */
+const sqNone=()=>sq().length&&!ALLD().some(x=>sqHits(x).length)?tr('se_none',{q:esc(sq().map(g=>g.t).join(', '))}):T.nomatch;
+/* the best three right under the search bar, because the list itself is far down the page */
+function found(){
+  const el=document.getElementById('found'),g=sq();el.hidden=!g.length;if(!g.length){el.innerHTML='';return}
+  const a=pick(ALLD()).filter(x=>!st.onlyfav||isFav(x)),full=a.filter(x=>sqHits(x).length===g.length).length;
+  el.innerHTML=a.length?`<p role="status">${g.length>1?[full?tr('se_all',{n:full}):T.se_all0,a.length>full?tr('se_some',{n:a.length-full}):''].filter(Boolean).join(' '):tr('se_n',{n:a.length})}</p><ul>${a.slice(0,3).map(x=>`<li><a href="#${x.id}">${img(x,'')}<span><b>${esc(x.name)}</b>${sqTicks(x)}</span><b>${bioPrice(x)}</b></a></li>`).join('')}</ul>${a.length>3?`<button type="button" class="btn" id="foundgo">${tr('se_go',{n:a.length})}</button>`:''}`:`<p role="status">${sqNone()}</p>`;
+}
+function toFound(){document.getElementById('course').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 function pick(pool=coursePool()){
-  const terms=sfold(query).split(/[,\s]+/).filter(w=>w.length>=3);
-  let a=pool.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('pesc')||isPesc(x))&&(!qf.has('meat')||isMeat(x))&&(!qf.has('halal')||isHalal(x))&&(!qf.has('prot')||hiProt(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('few')||isFew(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&terms.every(w=>words(x).includes(w)));
+  const hit=new Map(sq().length?pool.map(x=>[x,sqHits(x).length]):[]);
+  let a=pool.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('pesc')||isPesc(x))&&(!qf.has('meat')||isMeat(x))&&(!qf.has('halal')||isHalal(x))&&(!qf.has('prot')||hiProt(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('few')||isFew(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&(!sq().length||hit.get(x)));
   const fg=new Map(foc()?a.map(x=>[x,focG(x)]):[]),dir=foc()==='prot'?-1:1;
   const by={veg:foc()?(a,b)=>(fg.get(a)==null)-(fg.get(b)==null)||dir*(fg.get(a)-fg.get(b))||shown(a).cost-shown(b).cost:(a,b)=>vegG(b)-vegG(a)||shown(a).cost-shown(b).cost,
     /* high-protein dishes first: pancakes are cheap protein per euro, but hold little of it */
     ppe:(a,b)=>hiProt(b)-hiProt(a)||protEur(b)-protEur(a),bio:(a,b)=>bioBest(b).share-bioBest(a).share||shown(a).cost-shown(b).cost,price:(a,b)=>shown(a).cost-shown(b).cost,time:(a,b)=>(a.min||999)-(b.min||999)};
-  return a.sort((p,q)=>(p.img?0:1)-(q.img?0:1)||by[sortBy](p,q));
+  return a.sort((p,q)=>(hit.get(q)||0)-(hit.get(p)||0)||(p.img?0:1)-(q.img?0:1)||by[sortBy](p,q));
 }
 function cardTrend(x,b){const pc=prevCost(x,b.shop,b.on);if(pc==null)return'';const df=b.cost-pc;if(Math.abs(df)<0.05)return'';const o={x:eur(Math.abs(df))};return `<span class="ctr ${df<0?'dn':'up'}" title="${esc(tr(df<0?'trend_down':'trend_up',{x:eur(Math.abs(df)),date:PV.txt}))}">${tr(df<0?'ct_down':'ct_up',o)}</span>`}
 const cardBadge=b=>`<span class="biob"${b.share>0.004?'':' hidden'}>${pcs(Math.round(b.share*100))} ${T.bio}</span>`;
@@ -1292,7 +1333,7 @@ const cardPrice=(x,b)=>`<b>${bioPrice(x)}</b><small>${besides(x)}</small>${cardT
 const HEART='<svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.5s-7.5-4.4-7.5-9.7A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 2.2c0 5.3-7.5 9.7-7.5 9.7z"/></svg>',HEARTF=HEART.replace('<path ','<path fill="currentColor" ');
 function card(x){
   const b=shown(x),v=vegG(x),fo=foc(),mp=(qf.has('prot')||qf.has('meat'))&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?protEur(x):0;
-  return `<div class="cw"><a class="card" href="#${x.id}">${cardBadge(b)}${img(x,'cimg')}<h3>${esc(x.name)}</h3><p>${esc(x.blurb)}</p>
+  return `<div class="cw"><a class="card" href="#${x.id}">${cardBadge(b)}${img(x,'cimg')}<h3>${esc(x.name)}</h3>${sqTicks(x)}<p>${esc(x.blurb)}</p>
 <div class="bp">${cardPrice(x,b)}</div>
 <div class="vg"><b>${focLab(x)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}</span></div>${fo?(pe?`<span class="redn ppe">${ap(unsure(x,b.shop,b.on),tr('me_ppe',{n:Math.round(pe)}))}</span>`:''):`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?HEARTF:HEART}</button></div>`;
 }
@@ -1320,7 +1361,7 @@ function deck(all){
 const dayName=i=>{const n=T.days.split('|')[i];return ['nl','fr','tr'].includes(D.lang)?low(n):n};
 function tip(){
   dyInit();
-  const all=pick(D.dinners),withPic=all.filter(x=>x.img),fit=withPic.length?withPic:all,el=document.getElementById('tipcard'),q=i=>document.getElementById(i);
+  const all0=pick(D.dinners),top=sq().length&&all0.length?sqHits(all0[0]).length:0,all=top?all0.filter(x=>sqHits(x).length===top):all0,withPic=all.filter(x=>x.img),fit=withPic.length?withPic:all,el=document.getElementById('tipcard'),q=i=>document.getElementById(i);
   const days=st.dy.days,nx=nextOpen(),full=nx===undefined,got=days.filter(d=>d.d).length,open=days.filter(d=>!d.d&&!d.off.d).length,x=full?null:deck(fit)[0];
   el.classList.toggle('end',!x);q('tipbtns').hidden=!x;el.dataset.id=x?x.id:'';
   if(x){const b=shown(x);el.href='#'+x.id;q('tipday').textContent=tr('tip_day',{day:dayName(nx)});
@@ -1803,9 +1844,9 @@ function home(){
   document.getElementById('carbnote').hidden=!qf.has('carb');document.getElementById('protnote').hidden=!qf.has('prot');document.getElementById('meatnote').hidden=!qf.has('meat');document.getElementById('halalnote').hidden=!qf.has('halal');
   for(const b of document.querySelectorAll('[data-s]'))b.setAttribute('aria-pressed',b.dataset.s===sortBy);
   document.getElementById('count').textContent=tr('count',{a:sorted.length,b:coursePool().length});
-  document.getElementById('course').innerHTML=COURSES.map(c=>`<button class="chip" data-c="${c}" aria-pressed="${c===course}">${T['dy_'+c]} <small>${c==='d'?D.dinners.length:D.meals.filter(m=>m.t===c).length}</small></button>`).join('');
-  document.getElementById('cards').innerHTML=sorted.map(card).join('')||`<p class="meta">${st.onlyfav&&!st.fav.length?T.nofav:T.nomatch}</p>`;
-  tip();ticker();extras();week();nums();drops();
+  document.getElementById('course').innerHTML=(sq().length?['a',...COURSES]:COURSES).map(c=>`<button class="chip" data-c="${c}" aria-pressed="${c===course}">${c==='a'?T.se_every:T['dy_'+c]} <small>${sq().length?pick(poolOf(c)).filter(x=>!st.onlyfav||isFav(x)).length:poolOf(c).length}</small></button>`).join('');
+  document.getElementById('cards').innerHTML=sorted.map(card).join('')||`<p class="meta">${st.onlyfav&&!st.fav.length?T.nofav:sqNone()}</p>`;
+  found();tip();ticker();extras();week();nums();drops();
 }
 
 /* dish page: nutrition ring, share of the day, veg sides, also try */
@@ -2050,7 +2091,7 @@ function diets(){
   document.getElementById('di-rows').innerHTML=rows.map(([x,m])=>`<tr><td><a href="#${x.id}">${esc(x.name)}</a></td>${m.miss?`<td class="num" colspan="3">${T.di_unknown}</td>`:`<td class="num">${g(m.c)}</td><td class="num">${g(m.s)}</td><td class="num">${g(m.b)}</td>`}</tr>`).join('');
 }
 document.getElementById('di-sort').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){diSort=b.dataset.k;diets()}});
-document.getElementById('di-cards').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;qf.clear();query='';document.getElementById('q').value='';st.onlyfav=false;DIETS.find(d=>d[0]===b.dataset.d)[2]();location.hash='gerechten'});
+document.getElementById('di-cards').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;qf.clear();setQuery('');document.getElementById('q').value='';st.onlyfav=false;DIETS.find(d=>d[0]===b.dataset.d)[2]();location.hash='gerechten'});
 /* ---------- day planner (#mijn-dag): whole days against a calorie goal. Kept on this device only. ---------- */
 const FRUIT=new Set(D.fruit||[]),DYT=['b','l','d'];
 const goal=()=>st.goal||need()||2000;
@@ -2087,7 +2128,9 @@ const halDish=x=>halOn&&(!isHalal(x)||x.lines.some(([id])=>HALI.some(h=>h[0]===i
 /* breakfasts, lunches and snacks get the same recipe page and cards as dinners */
 const MX=new Map(D.meals.map(m=>[m.id,{...m,blurb:T['dy_'+m.t],steps:m.how?m.how.split(/(?<=[.!?])\s+/).filter(Boolean):[]}]));
 const COURSES=['d','b','l','s'];let course='d';
-const coursePool=()=>course==='d'?D.dinners:[...MX.values()].filter(m=>m.t===course);
+const ALLD=()=>[...D.dinners,...MX.values()],poolOf=c=>c==='a'?ALLD():c==='d'?D.dinners:[...MX.values()].filter(m=>m.t===c),coursePool=()=>poolOf(course);
+/* a search looks in all meals ('a'); an empty search bar goes back to dinners */
+function setQuery(v){const was=sq().length;query=v;const n=sq().length;if(n&&!was)course='a';else if(!n&&course==='a')course='d'}
 const dyShop=()=>st.wshop;
 const dySize=m=>[T.dy_one,T.dy_big,T.dy_two][m.big];
 /* st.dy.eat = the meals this person eats (letters b, l, d, s); d.off = left out on one day only */
@@ -2548,7 +2591,9 @@ document.getElementById('dcook').addEventListener('click',()=>{document.getEleme
 document.getElementById('cards').addEventListener('click',e=>{const b=e.target.closest('.heart');if(!b)return;e.preventDefault();toggleFav(byId(b.dataset.f));home()});
 document.getElementById('algs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const a=b.dataset.a;st.no=st.no.includes(a)?st.no.filter(z=>z!==a):[...st.no,a];save();home()});
 document.getElementById('onlyfav').addEventListener('click',()=>{st.onlyfav=!st.onlyfav;home()});
-document.getElementById('q').addEventListener('input',e=>{query=e.target.value;home()});
+document.getElementById('q').addEventListener('input',e=>{setQuery(e.target.value);home()});
+document.getElementById('q').addEventListener('keydown',e=>{if(e.key!=='Enter'||e.isComposing||!sq().length)return;e.preventDefault();e.target.blur();toFound()});
+document.getElementById('found').addEventListener('click',e=>{if(e.target.closest('#foundgo'))toFound()});
 document.getElementById('course').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;course=b.dataset.c;home()});
 document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);if(q==='bio'&&qf.has(q)&&st.bio<10){st.bio=10;save()} /* this filter is about the most organic version */home()});
 document.querySelector('.seg2').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sortBy=b.dataset.s;home()});
