@@ -498,6 +498,7 @@ UI={
 "dy_trace":"Alışılmış malzemelere bakıyorum. İz miktarda bulunabilir, bu yüzden her zaman etiketi oku.",
 "dy_note":"2000 kcal ve 260 g karbonhidratla başlıyorum, bu AB'nin ortalama yetişkin için referans değeri. Karbonhidrat hedefinle birlikte değişir. Sebze (250 g) ve meyve (200 g) Hollanda önerisine göredir. Senin ihtiyacın farklı olabilir. Bu bir beslenme tavsiyesi değildir.",
 "search_ph_s":"Örn. mercimek, ıspanak",
+"se_btn":"Yemek ara",
 "se_n":"Bulunan: {n}. En iyiler önde.",
 "se_all":"Hepsi içinde: {n}.",
 "se_all0":"Hepsini kullanan yemek yok.",
