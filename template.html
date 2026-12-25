@@ -67,6 +67,7 @@ nav a:hover,nav a:focus-visible{color:var(--leaf)}
 .found{margin-top:10px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow)}.found p{margin:0;font-weight:700}.found ul{list-style:none;margin:8px 0 0;padding:0}.found li{border-top:1px solid var(--line)}
 .found a{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:12px;align-items:center;min-height:68px;padding:6px 0;color:inherit;text-decoration:none}.found a:hover span>b{text-decoration:underline}.found img,.found .ph{width:56px;height:56px;border-radius:4px;object-fit:cover}.found .ph{overflow:hidden;font-size:0}.found li b{line-height:1.3}.found .btn{width:100%;min-height:46px;margin-top:6px;font-size:16px}
 @media(max-width:600px){#course:has([data-c=a]){flex-wrap:wrap!important}#course:has([data-c=a]) .chip{flex:0 0 auto!important;padding:0 12px!important}}
+.sg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.sg:last-child{margin-bottom:0}.found .sg .chip{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:0 14px;font-size:16px;white-space:nowrap}@media(max-width:600px){.sg{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}.sg::-webkit-scrollbar{display:none}}
 .has{display:flex;flex-wrap:wrap;gap:2px 10px;font-size:15px;font-weight:700;color:var(--leaf)}.card .has{margin:4px 0}
 .quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.quick a.chip{display:inline-flex;align-items:center;justify-content:center;color:var(--ink);text-decoration:underline}
 .pp{display:flex;align-items:center;gap:10px;margin-top:18px;flex-wrap:wrap}
@@ -1293,7 +1294,8 @@ const one2=s=>s.replace(/(.)\1/g,'$1'),toks=s=>sfold(s).split(/[^\p{L}\p{N}]+/u)
 /* Dutch and German glue words together (roomkaas), so there a word may also be found inside another one; in French that would find "oeuf" in "boeuf" */
 const GLUE=['nl','de'].includes(D.lang),inTok=(t,w)=>GLUE?t.includes(w):t.startsWith(w);
 /* does the typed word w fit the word t? Two letters ("ui", "ei") only as a whole word or its plural, three at the start or end; longer ones also as singular or plural (tomaat, tomaten) */
-function wordFits(t,w){
+const fitMemo=new Map(),wordFits=(t,w)=>{const k=t+' '+w;let v=fitMemo.get(k);if(v===undefined)fitMemo.set(k,v=wordFits1(t,w));return v};
+function wordFits1(t,w){
   if(w==='ham')return /^ham(?!bur)/.test(t); /* not boterham, not hamburger */
   if(D.lang==='de'&&w==='huhn')w='hahnchen';
   if(w.length<3)return t===w||(t.startsWith(w)&&/^(en|er|eren|ern|tjes|jes|s|i|u)$/.test(t.slice(w.length)));
@@ -1309,20 +1311,67 @@ function sq(){
   if(sqFor===query)return sqList;sqFor=query;
   const thing=t=>({t:t.trim(),w:toks(t).filter(w=>w.length>1)}),parts=(' '+low(query)+' ').split(SSEP).map(thing).filter(g=>g.w.length);
   /* no comma typed: words that are not one ingredient together are separate things */
-  const loose=!/[,;+&/]/.test(query),each=g=>loose&&g.w.length>1&&!Object.keys(D.ing).some(id=>allIn(ingToks(id),g.w))?g.t.split(/\s+/).map(thing).filter(h=>h.w.length):[g];
-  return sqList=parts.flatMap(each).filter((g,i,a)=>a.findIndex(h=>h.t===g.t)===i);
+  const loose=!/[,;+&/]/.test(query),each=g=>loose&&toks(g.t).length>1&&Object.keys(D.ing).some(id=>starts(ingToks(id),toks(g.t)))?[{t:g.t,w:toks(g.t)}]:loose&&g.w.length>1&&!Object.keys(D.ing).some(id=>allIn(ingToks(id),g.w))?g.t.split(/\s+/).map(thing).filter(h=>h.w.length):[g];
+  sqList=parts.flatMap(each).filter((g,i,a)=>a.findIndex(h=>h.t===g.t)===i);
+  /* the last word is still being typed ("spi"): it does not count until it means something, so it cannot spoil the results */
+  const z=sqList[sqList.length-1];
+  /* and three letters or more already find what they can become: "spi" also bladspinazie, through "spinazie" */
+  if(z&&z.w.length===1&&z.w[0].length>2&&!/[,;+&/\s]$/.test(query)){const k=[...new Set(Object.keys(D.ing).flatMap(ingToks))];if(!k.includes(z.w[0]))z.alt=k.filter(t=>t.startsWith(z.w[0]))}
+  if(z&&!ALLD().some(x=>fits(x,z))&&sgWord(z.w))sqList=sqList.slice(0,-1);
+  return sqList;
 }
-const sqHits=x=>sq().filter(g=>allIn(nameToks(x),g.w)||x.lines.some(([id])=>allIn(ingToks(id),g.w)));
+const fit1=(x,w)=>allIn(nameToks(x),w)||x.lines.some(([id])=>allIn(ingToks(id),w)),fits=(x,g)=>fit1(x,g.w)||!!g.alt&&g.alt.some(a=>fit1(x,[a]));
+const sqHits=x=>sq().filter(g=>fits(x,g));
 const sqTicks=x=>sq().length>1?`<span class="has">${sqHits(x).map(g=>`<span>✓ ${esc(g.t)}</span>`).join(' ')}</span>`:'';
 /* why nothing came up: a filter is in the way, or the dishes do not use it */
 const sqNone=()=>sq().length&&!ALLD().some(x=>sqHits(x).length)?tr('se_none',{q:esc(sq().map(g=>g.t).join(', '))}):T.nomatch;
+/* ---------- suggestions while typing: ingredients to tap, also for the second and third one ----------
+   Only ingredients of dishes that pass the diet, allergies and filters, the most used first. After a comma: what is often in the same dishes. */
+const starts=(ts,ws)=>ws.every((w,i)=>ts.some(t=>i===ws.length-1&&t.startsWith(w)||w.length>2&&wordFits(t,w)||t===w));
+const sgWord=ws=>ALLD().some(x=>starts(nameToks(x),ws)||x.lines.some(([id])=>starts(ingToks(id),ws)));
+const noQuery=f=>{const q=query;query='';try{return f()}finally{query=q}};
+/* an ingredient as people type it: no brackets, and one of the two in "winterpeen / wortelen" */
+const sgNames=id=>(' '+low(D.ing[id].name.replace(/\u00ad/g,'').replace(/\(.*?\)/g,''))+' ').split(SSEP).map(t=>t.replace(/^[\s-]+|[\s-]+$/g,'')).filter(Boolean);
+/* the text before the word being typed, and that word */
+function sgSplit(){
+  const v=low(query),loose=!/[,;+&/]/.test(v),parts=(' '+v+' ').split(SSEP),end=/[,;+&/]\s*$/.test(v)?'':parts.pop().trim(),head=v.slice(0,v.length-v.trimStart().length+v.trim().length-end.length),ws=toks(end);
+  if(loose&&ws.length>1&&!Object.keys(D.ing).some(id=>starts(ingToks(id),ws)))return [head+end.replace(/\S+$/,''),ws.slice(-1)];
+  return [head,ws];
+}
+function suggest(){
+  if(!query.trim())return[];
+  const [head,ws]=sgSplit(),pool=noQuery(()=>pick(ALLD())),q=query;let have;query=head;have=sq();query=q;
+  const n=new Map(),add=(id,k)=>n.set(id,(n.get(id)||0)+k);
+  if(ws.length)for(const x of pool)for(const id of new Set(x.lines.map(l=>l[0]))){if(starts(ingToks(id),ws))add(id,1)}
+  else for(const x of pool){const h=have.filter(g=>fits(x,g)).length;if(h)for(const id of new Set(x.lines.map(l=>l[0])))if(!STOCK.has(id)&&!NOTIP.has(id))add(id,h*h)}
+  const names=new Set(),raw=low(query).trim().split(/[\s,;]+/).pop();
+  for(const id of n.keys()){
+    if(have.some(g=>allIn(ingToks(id),g.w)))continue;
+    if(!ws.length){names.add(sgNames(id)[0]);continue}
+    const t=sgNames(id).find(t=>starts(toks(t),ws));if(!t)continue;names.add(t);
+    /* "gele uien" and "rode uien" also give plain "uien"; not in French (main word first) or Turkish ("eti") */
+    const l=t.split(/[\s-]+/).pop();if(!['fr','tr'].includes(D.lang)&&ws.length===1&&l!==t&&toks(t).length<3&&toks(l).length===1&&toks(l)[0].startsWith(ws[0]))names.add(l);
+  }
+  const score=t=>{const w=toks(t);return ws.length?pool.filter(x=>fits(x,{w})).length+(w[0].startsWith(ws[0])?1000:0)+(t.split(/[\s-]+/).some(p=>p.startsWith(raw))?500:0):0};
+  if(!ws.length)return [...new Set([...n].sort((a,b)=>b[1]-a[1]).map(([id])=>sgNames(id)[0]).filter(t=>names.has(t)))].slice(0,8);
+  return [...names].filter(t=>sfold(t)!==ws.join(' ')).map(t=>[t,score(t)]).sort((a,b)=>b[1]-a[1]).slice(0,8).map(([t])=>t);
+}
+function sgTake(t,q){
+  const [head]=sgSplit();setQuery(head);const v=[...sq().map(g=>g.t),t].join(', ')+', ';setQuery(v);
+  q.focus({preventScroll:true});q.value=v;q.setSelectionRange(v.length,v.length);qSync();home();
+}
 /* the best three right under the search bar, because the list itself is far down the page */
 /* the same results under every search field: hero, search button, person icon */
-function found(){for(const el of document.querySelectorAll('.found'))foundIn(el);const b=document.getElementById('bl-s');b.classList.toggle('on',sq().length>0)}
-function foundIn(el){
-  const g=sq();el.hidden=!g.length;if(!g.length){el.innerHTML='';return}
+function found(){const h=foundHtml();for(const el of document.querySelectorAll('.found')){el.hidden=!h;el.innerHTML=h}const b=document.getElementById('bl-s');b.classList.toggle('on',sq().length>0)}
+const fRow=x=>`<li><a href="#${x.id}">${img(x,'')}<span><b>${esc(x.name)}</b>${sqTicks(x)}</span><b>${bioPrice(x)}</b></a></li>`;
+function foundHtml(){
+  const g=sq(),sg=suggest(),chips=sg.length?`<div class="sg" role="group" aria-label="${T.se_sug}">${sg.map(t=>`<button type="button" class="chip" data-sg="${esc(t)}">+ ${esc(t)}</button>`).join('')}</div>`:'';
+  if(!g.length){ /* one or two letters: ingredients, and dishes whose name starts like that */
+    const ws=query.trim()?sgSplit()[1]:[],a=ws.length&&ws[0].length>1?pick(ALLD()).filter(x=>(!st.onlyfav||isFav(x))&&starts(nameToks(x),ws)).slice(0,3):[];
+    return chips+(a.length?`<ul>${a.map(fRow).join('')}</ul>`:'');
+  }
   const a=pick(ALLD()).filter(x=>!st.onlyfav||isFav(x)),full=a.filter(x=>sqHits(x).length===g.length).length;
-  el.innerHTML=a.length?`<p role="status">${g.length>1?[full?tr('se_all',{n:full}):T.se_all0,a.length>full?tr('se_some',{n:a.length-full}):''].filter(Boolean).join(' '):tr('se_n',{n:a.length})}</p><ul>${a.slice(0,3).map(x=>`<li><a href="#${x.id}">${img(x,'')}<span><b>${esc(x.name)}</b>${sqTicks(x)}</span><b>${bioPrice(x)}</b></a></li>`).join('')}</ul>${a.length>3?`<button type="button" class="btn" data-foundgo>${tr('se_go',{n:a.length})}</button>`:''}`:`<p role="status">${sqNone()}</p>`;
+  return chips+(a.length?`<p role="status">${g.length>1?[full?tr('se_all',{n:full}):T.se_all0,a.length>full?tr('se_some',{n:a.length-full}):''].filter(Boolean).join(' '):tr('se_n',{n:a.length})}</p><ul>${a.slice(0,3).map(fRow).join('')}</ul>${a.length>3?`<button type="button" class="btn" data-foundgo>${tr('se_go',{n:a.length})}</button>`:''}`:`<p role="status">${sqNone()}</p>`);
 }
 function toFound(){document.getElementById('course').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 function pick(pool=coursePool()){
@@ -2601,6 +2650,7 @@ document.getElementById('cards').addEventListener('click',e=>{const b=e.target.c
 document.getElementById('algs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const a=b.dataset.a;st.no=st.no.includes(a)?st.no.filter(z=>z!==a):[...st.no,a];save();home()});
 document.getElementById('onlyfav').addEventListener('click',()=>{st.onlyfav=!st.onlyfav;home()});
 const QS=[document.getElementById('q'),...document.querySelectorAll('[data-sb]')];
+const boxOf=q=>q.id==='q'?document.getElementById('found'):q.closest('[role=search]').querySelector('.found');
 const qSync=()=>{for(const q of QS)if(q!==document.activeElement||q.value!==query)q.value=query};
 /* to the list with everything found, from whatever page this is */
 function foundAll(){spOpen(false);menuClose();if(document.body.classList.contains('v-home'))return toFound();addEventListener('hashchange',()=>setTimeout(toFound,60),{once:true});location.hash='gerechten'}
@@ -2613,7 +2663,14 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.getElemen
 document.addEventListener('pointerdown',e=>{if(!e.target.closest('#sp,#bl-s'))spOpen(false)});addEventListener('hashchange',()=>spOpen(false));
 document.getElementById('sp').addEventListener('click',e=>{if(e.target.closest('a'))spOpen(false)});
 for(const q of QS)q.addEventListener('input',e=>{setQuery(e.target.value);qSync();home()});
-for(const q of QS)q.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.isComposing||!sq().length)return;e.preventDefault();e.target.blur();foundAll()});
+for(const q of QS)q.addEventListener('keydown',e=>{if(e.isComposing)return;
+  const sg=boxOf(q).querySelector('[data-sg]');if(e.key==='ArrowDown'&&sg){e.preventDefault();return sg.focus()}
+  if(e.key!=='Enter')return;e.preventDefault();if(sq().length){e.target.blur();foundAll()}else if(sg)sgTake(sg.dataset.sg,q)});
+/* a tap keeps the keyboard open, so the next ingredient can be typed right away */
+for(const q of QS){const el=boxOf(q);
+  el.addEventListener('mousedown',e=>{if(e.target.closest('[data-sg]'))e.preventDefault()});
+  el.addEventListener('click',e=>{const b=e.target.closest('[data-sg]');if(b)sgTake(b.dataset.sg,q)});
+  el.addEventListener('keydown',e=>{const b=e.target.closest('[data-sg]'),k={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!b||!k)return;e.preventDefault();(k>0?b.nextElementSibling||b:b.previousElementSibling||q).focus()})}
 document.addEventListener('click',e=>{if(e.target.closest('[data-foundgo]'))foundAll()});
 document.getElementById('course').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;course=b.dataset.c;home()});
 document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);if(q==='bio'&&qf.has(q)&&st.bio<10){st.bio=10;save()} /* this filter is about the most organic version */home()});

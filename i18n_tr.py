@@ -504,6 +504,7 @@ UI={
 "se_all0":"Hepsini kullanan yemek yok.",
 "se_some":"Bir kısmı içinde: {n}.",
 "se_go":"{n} yemeğin hepsine bak",
+"se_sug":"Öneriler",
 "se_every":"Hepsi",
 "se_none":"{q} ile henüz bir yemeğim yok. Başka bir malzeme dene.",
 "course_label":"Öğün türü",
