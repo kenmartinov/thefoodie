@@ -393,6 +393,86 @@ DISH={
 "Die Butter erhitzen und die Bällchen in 5 Minuten rundum braun braten.",
 "Die Hitze reduzieren und in 8 bis 10 Minuten ganz durchbraten. Die Pfanne ab und zu rütteln.",
 "Mit dem restlichen Senf servieren."]),
+# dishes from other kitchens (2026-12-24)
+"Gado-gado":("Gado-Gado","Kartoffeln, Gemüse und Ei unter warmer Erdnusssauce. Heißt wörtlich 'Mischmasch' und ist als Lob gemeint.",[
+"Die Drillinge in 15 Minuten gar kochen. Die Eier 8 Minuten kochen und kalt abschrecken.",
+"Spitzkohl und Möhre in Streifen schneiden. Die Bohnen 8 Minuten kochen, in den letzten 2 Minuten Spitzkohl und Möhre dazugeben.",
+"Die Mungbohnensprossen im Sieb mit kochendem Wasser übergießen. Das Gemüse gut abtropfen lassen.",
+"Die Satésauce mit einem Schuss Wasser erwärmen. Gemüse, Kartoffeln und halbierte Eier anrichten und die Sauce darübergeben."]),
+"Soto ajam":("Soto Ayam","Gelbe Hühnersuppe mit Nudeln, Sprossen und Ei. Indonesiens Hühnersuppe, hilft auch ohne Erkältung.",[
+"Zwiebel, Knoblauch und Ingwer fein hacken und 3 Minuten im Öl braten. Das Currypulver kurz unterrühren.",
+"Pro Person 400 ml Wasser und den Brühwürfel dazugeben. Das Hähnchenfilet hineinlegen und 20 Minuten sanft kochen.",
+"Die Eier 8 Minuten kochen. Die Nudeln nach Packungsangabe einweichen.",
+"Das Hähnchen herausnehmen und mit zwei Gabeln zerzupfen. Lauch in Ringen und Möhre in Streifen 5 Minuten in der Suppe mitkochen.",
+"Nudeln, Sprossen, Hähnchen und Ei auf tiefe Schalen verteilen. Die kochend heiße Suppe darübergießen und Limette darüber auspressen."]),
+"Rendang met rijst":("Rendang mit Reis","Rindfleisch, stundenlang in Kokosmilch und Gewürzen geschmort, mit Reis und Bohnen. Die einzige falsche Zutat ist Eile.",[
+"Das Fleisch würfeln und im Öl braun anbraten. Zwiebel und Knoblauch gehackt dazugeben und 3 Minuten mitbraten.",
+"Die Würzpaste unterrühren und 1 Minute braten. Kokosmilch und 100 ml Wasser pro Person dazugeben.",
+"2,5 Stunden mit schräg aufgelegtem Deckel sanft schmoren. Ab und zu umrühren und Wasser nachgießen, wenn es trocken wird.",
+"Wenn das Fleisch zart ist, den Deckel abnehmen und die Sauce einkochen, bis sie am Fleisch haftet.",
+"Den Reis nach Packungsangabe und die Bohnen in 8 bis 10 Minuten gar kochen. Dazu servieren."]),
+"Roti met kip en sperziebonen":("Roti mit Hähnchen und grünen Bohnen","Surinamisches Roti mit Curryhähnchen, Kartoffeln, Bohnen und Ei. Besteck kann liegen bleiben, das Fladenbrot übernimmt.",[
+"Das Hähnchen in Stücke schneiden. Die Hälfte der Zwiebel mit dem Knoblauch in der Hälfte des Öls braten, Hähnchen und Currypulver dazugeben und 5 Minuten braten.",
+"Kartoffelstücke, Brühwürfel und 150 ml Wasser pro Person dazugeben. Zugedeckt 25 Minuten schmoren.",
+"Die Eier 8 Minuten kochen, pellen und die letzten 10 Minuten zum Hähnchen legen.",
+"Die restliche Zwiebel im restlichen Öl braten. Bohnen, Tomate und einen Schuss Wasser dazugeben und 12 Minuten dünsten.",
+"Die Rotifladen nach Packungsangabe erwärmen. Stücke abreißen und damit alles aufnehmen."]),
+"Kapsalon":("Kapsalon","Pommes, Schawarma, geschmolzener Käse und Salat. Erfunden von einem Friseur in Rotterdam, daher der Name: Friseursalon.",[
+"Die Pommes nach Packungsangabe im Ofen backen.",
+"Joghurt, Mayonnaise und gepressten Knoblauch zu einer Sauce verrühren.",
+"Das Schawarma im Öl in 6 bis 8 Minuten durchbraten.",
+"Die Pommes in eine Auflaufform geben, das Fleisch darauf verteilen und mit Käse bestreuen. 4 Minuten unter den heißen Grill, bis der Käse geschmolzen ist.",
+"Geschnittenen Salat, Tomate und Gurke darübergeben. Mit Knoblauchsauce und Sambal abrunden."]),
+"Kofte met bulgur en yoghurt":("Köfte mit Bulgur und Joghurt","Türkische Hackbällchen mit Tomatenbulgur, Salat und Joghurt. Der Cousin der Frikadelle, nur weiter gereist.",[
+"Die Hälfte der fein gehackten Zwiebel mit der gewürfelten Paprika in einem Drittel des Öls anschwitzen. Tomatenmark und Bulgur unterrühren.",
+"150 ml Wasser pro Person und etwas Salz dazugeben. Zugedeckt 12 Minuten sanft kochen und 5 Minuten ruhen lassen.",
+"Das Hackfleisch mit der restlichen Zwiebel, Knoblauch, Kreuzkümmel, Paprikapulver, Salz und Pfeffer verkneten. Flache, längliche Bällchen formen.",
+"In einem Drittel des Öls in 10 Minuten rundum braun und gar braten.",
+"Tomate, Gurke und rote Zwiebel klein schneiden und mit Kräutern, Zitronensaft und dem restlichen Öl mischen. Mit dem Joghurt servieren."]),
+"Cevapcici met ajvar en brood":("Ćevapčići mit Ajvar und Brot","Gegrillte Hackröllchen vom Balkan mit selbst gemachtem Ajvar, Brot und roher Zwiebel. Danach besser kein Date.",[
+"Den Ofen auf 220 °C vorheizen. Paprika und Aubergine halbieren und mit der Haut nach oben 30 Minuten rösten, bis die Haut schwarze Stellen hat.",
+"Das Hackfleisch mit der Hälfte des Knoblauchs, Paprikapulver, Salz und Pfeffer verkneten. Fingerdicke Röllchen formen und bis zum Braten kühl stellen.",
+"Die Paprika häuten und die Aubergine aus der Schale lösen. Mit dem restlichen Knoblauch, dem Essig und zwei Dritteln des Öls zerdrücken oder pürieren: Das ist dein Ajvar.",
+"Die Röllchen im restlichen Öl in 10 Minuten rundum braun und gar braten.",
+"Das Brot aufwärmen. Mit Ajvar, Tomate und gehackter roter Zwiebel servieren."]),
+"Sarma met aardappelpuree":("Sarma mit Kartoffelpüree","Kohlrouladen vom Balkan mit Hack und Reis in Tomatensauce, dazu Püree. Einpacken kannst du, Weihnachten hast du geübt.",[
+"Pro Person 2 oder 3 große Blätter vom Spitzkohl lösen, 4 Minuten kochen und abtropfen lassen. Den restlichen Kohl in Streifen schneiden.",
+"Zwiebel und Knoblauch gehackt 4 Minuten im Öl anschwitzen. Die Hälfte mit Hackfleisch, rohem Reis, Paprikapulver, Salz und Pfeffer mischen.",
+"Auf jedes Blatt einen Löffel Füllung geben, die Seiten einschlagen und aufrollen.",
+"Kohlstreifen, Tomaten, Brühwürfel und 100 ml Wasser pro Person zur restlichen Zwiebel geben. Die Rollen darauflegen und zugedeckt 1 Stunde sanft schmoren.",
+"Die Kartoffeln in 20 Minuten gar kochen und mit Milch und Butter stampfen. Mit Crème fraîche servieren."]),
+"Borsjt met roggebrood":("Borschtsch mit Roggenbrot","Rote-Bete-Suppe aus der Ukraine, beliebt in ganz Osteuropa, mit Kohl, Bohnen und Roggenbrot. Heute bitte nichts Weißes tragen.",[
+"Die Zwiebel fein hacken und die Möhre raspeln. 5 Minuten im Öl braten. Tomatenmark und Knoblauch unterrühren und 1 Minute mitbraten.",
+"Kartoffelwürfel, Brühwürfel und 350 ml Wasser pro Person dazugeben. 10 Minuten kochen.",
+"Den Spitzkohl in Streifen dazugeben und weitere 10 Minuten kochen.",
+"Die Rote Bete raspeln oder in Streifen schneiden. Mit Bohnen und Essig dazugeben und 5 Minuten sanft erwärmen, so bleibt die Suppe schön rot.",
+"Einen Löffel Crème fraîche daraufgeben und Roggenbrot dazu essen."]),
+"Biefstuk stroganoff met rijst":("Bœuf Stroganoff mit Reis","Rindersteakstreifen und Champignons in cremiger Senfsauce, mit Reis. Russischer Adel an einem ganz normalen Dienstag.",[
+"Den Reis nach Packungsangabe kochen.",
+"Das Steak in Streifen schneiden. In der Hälfte der Butter 2 Minuten bei starker Hitze braten und herausnehmen.",
+"Zwiebelringe und Champignonscheiben 8 Minuten in der restlichen Butter braten.",
+"Paprikapulver und Tomatenmark unterrühren. Brühwürfel und 75 ml Wasser pro Person dazugeben und 4 Minuten kochen.",
+"Die Hitze reduzieren, Crème fraîche und Senf unterrühren und das Fleisch 1 Minute mit erwärmen. Mit Reis und Gewürzgurke servieren."]),
+"Mac and cheese met broccoli":("Mac and Cheese mit Brokkoli","Amerikanische Makkaroni in Käsesauce aus dem Ofen. Der Brokkoli war meine Idee, die Amerikaner sind unschuldig.",[
+"Den Ofen auf 200 °C vorheizen. Die Makkaroni 2 Minuten kürzer kochen als auf der Packung steht. Die Brokkoliröschen die letzten 3 Minuten mitkochen.",
+"Die Butter in einem Topf schmelzen, das Mehl einrühren und 1 Minute anschwitzen. Die Milch nach und nach zugeben und rühren, bis die Sauce dick ist.",
+"Vom Herd nehmen. Drei Viertel des Käses, den Senf und etwas Pfeffer unterrühren.",
+"Makkaroni und Brokkoli in einer Auflaufform mit der Sauce mischen. Paniermehl und restlichen Käse darüberstreuen und 15 Minuten goldbraun backen."]),
+"Cottage pie":("Cottage Pie","Englischer Auflauf aus Hack und Gemüse unter einem Dach aus Püree. Ein Pie ohne Teig, und keiner beschwert sich.",[
+"Den Ofen auf 200 °C vorheizen. Die Kartoffeln in 20 Minuten gar kochen und mit Milch und Butter stampfen.",
+"Das Hackfleisch im Öl krümelig braten. Zwiebel, Möhre und Sellerie in kleinen Würfeln dazugeben und 8 Minuten braten.",
+"Tomatenmark und Mehl unterrühren. Brühwürfel und 100 ml Wasser pro Person dazugeben und 10 Minuten sanft kochen. Erbsen und Möhrchen unterrühren.",
+"Das Hack in eine Auflaufform geben und das Püree darauf verteilen. Mit einer Gabel Rillen ziehen, die werden knusprig. 25 Minuten backen."]),
+"Tajine met kip, citroen en olijven":("Tajine mit Hähnchen, Zitrone und Oliven","Marokkanischer Schmortopf mit Hähnchen, Gemüse, Zitrone und Oliven, dazu Couscous. Keine Tajine im Haus? Ein Topf mit Deckel verrät nichts.",[
+"Die Zwiebel in Ringe schneiden und mit dem Knoblauch 4 Minuten im Öl braten. Das Hähnchen in großen Stücken und Ras el Hanout dazugeben und 4 Minuten braten.",
+"Möhre in dicken Streifen, Brühwürfel und 150 ml Wasser pro Person dazugeben. Zugedeckt 20 Minuten sanft schmoren.",
+"Zucchini in Stücken, Oliven, ein paar Zitronenscheiben und abgetropfte Kichererbsen dazugeben und weitere 12 Minuten schmoren, bis das Hähnchen gar ist.",
+"Den Couscous nach Packungsangabe quellen lassen. Mit den Kräutern und dem restlichen Zitronensaft über dem Schmortopf servieren."]),
+"Harira met brood":("Harira mit Brot","Marokkanische Suppe mit Linsen, Kichererbsen und Tomate, dazu Brot. Bekannt aus dem Ramadan, taugt aber auch für nasse Montage.",[
+"Zwiebel, Möhre, Sellerie und Ingwer klein schneiden und 6 Minuten im Öl braten. Ras el Hanout und Tomatenmark unterrühren.",
+"Tomaten, Brühwürfel und 350 ml Wasser pro Person dazugeben und 20 Minuten kochen.",
+"Linsen und Kichererbsen abtropfen lassen, dazugeben und 8 Minuten erwärmen.",
+"Die gehackten Kräuter und den Zitronensaft unterrühren und Brot dazu essen."]),
 }
 ING={"aardappelen":"Kartoffeln","krieltjes":"Drillinge","winterpeen":"Möhren","uien":"Zwiebeln","runderlappen":"Rinderschmorfleisch","boter":"Butter","boerenkool":"Grünkohl","rookworst":"Räucherwurst","melk":"Fettarme Milch","spekjes":"Speckwürfel","spaghetti":"Spaghetti","rundergehakt":"Rinderhack","tomatenblokjes":"Gehackte Tomaten","knoflook":"Knoblauch","parmigiano":"Parmigiano Reggiano","rijst":"Weißer Reis","kipfilet":"Hähnchenbrust","eieren":"Eier","wokgroente":"Wokgemüse","ketjap":"Ketjap (süße Sojasoße)","macaroni":"Makkaroni","hamblokjes":"Schinkenwürfel","geraspte kaas":"Geriebener Käse","tomatenpuree":"Tomatenmark","paprika":"Rote Paprika","spliterwten":"Schälerbsen","prei":"Lauch","knolselderij":"Knollensellerie","kokosmelk":"Kokosmilch","kerrie":"Currypulver","bloem":"Weizenmehl","stroop":"Sirup","kidneybonen":"Kidneybohnen","mais":"Mais","zalmfilet":"Lachsfilet","broccoli":"Brokkoli","zuurkool":"Sauerkraut","andijvie":"Endivie","hoh gehakt":"Gemischtes Hack","sperziebonen":"Grüne Bohnen","slavink":"Slavink (Hack im Speckmantel)","mie":"Eiernudeln","bamigroente":"Wokgemüse","soepgroente":"Suppengemüse","soepballetjes":"Suppenklößchen","bouillon":"Gemüsebrühwürfel","stokbrood":"Baguette","creme fraiche":"Crème fraîche","kibbeling":"Kibbeling (Backfisch)","friet":"Ofen-Pommes","ijsbergsla":"Eisbergsalat","rode linzen":"Rote Linsen","spinazie":"Spinat","wraps":"Tortilla-Wraps","lasagne":"Lasagneplatten","rode kool":"Rotkohl mit Apfel","witlof":"Chicorée","doperwten":"Erbsen","drumsticks":"Hähnchenunterschenkel","appelmoes":"Apfelmus","risottorijst":"Risottoreis","champignons":"Champignons","satesaus":"Satésoße","penne":"Penne","couscous":"Couscous","courgette":"Zucchini","bloemkool":"Blumenkohl","vissticks":"Fischstäbchen","pesto":"Grünes Pesto","kapucijners":"Kapuzinererbsen"}
 ING.update({"tomaten": "Tomaten", "cherrytomaten": "Kirschtomaten", "komkommer": "Gurke", "rucola": "Rucola", "verse spinazie": "Frischer Spinat", "rode ui": "Rote Zwiebeln", "sjalotten": "Schalotten", "aubergine": "Aubergine", "pompoen": "Kürbis", "zoete aardappel": "Süßkartoffeln", "bleekselderij": "Staudensellerie", "venkel": "Fenchel", "spruitjes": "Rosenkohl", "rode bieten": "Rote Bete (gekocht)", "peultjes": "Zuckerschoten", "tauge": "Sojasprossen", "paksoi": "Pak Choi", "spitskool": "Spitzkohl", "avocado": "Avocado", "lente-ui": "Frühlingszwiebeln", "gember": "Frischer Ingwer", "rode peper": "Rote Chilischoten", "citroen": "Zitronen", "limoen": "Limetten", "verse kruiden": "Frische Kräuter (Petersilie/Koriander)", "appels": "Äpfel", "diepvries groente": "TK Erbsen & Möhren", "fusilli": "Fusilli", "tagliatelle": "Tagliatelle", "volkoren pasta": "Vollkornnudeln", "zilvervliesrijst": "Naturreis", "basmatirijst": "Basmatireis", "bulgur": "Bulgur", "quinoa": "Quinoa", "havermout": "Haferflocken", "rijstnoedels": "Reisnudeln", "gnocchi": "Gnocchi", "tortellini": "Tortellini", "bladerdeeg": "Blätterteig", "paneermeel": "Paniermehl", "maizena": "Speisestärke", "suiker": "Zucker", "pita": "Pitabrot", "naan": "Naan-Brot", "hamburgerbroodjes": "Burgerbrötchen", "tortillachips": "Tortilla-Chips", "taco schelpen": "Taco-Schalen", "kookroom": "Kochsahne", "slagroom": "Schlagsahne", "griekse yoghurt": "Griechischer Joghurt", "kwark": "Quark", "roomkaas": "Frischkäse", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Gouda-Käse", "yoghurt": "Joghurt", "kippendijen": "Hähnchenschenkel­filet", "kipshoarma": "Hähnchen-Schawarma", "kipgehakt": "Hähnchenhack", "speklappen": "Schweinebauchscheiben", "varkenshaas": "Schweinefilet", "karbonade": "Schweinekoteletts", "braadworst": "Bratwurst", "hamplakjes": "Kochschinken (Scheiben)", "chorizo": "Chorizo", "hamburgers": "Rindfleisch-Burger", "biefstuk": "Rindersteak", "kalkoenfilet": "Putenbrust", "kabeljauw": "Kabeljaufilet", "witvis": "Weißfischfilet", "tonijn blik": "Thunfisch (Dose)", "garnalen": "Garnelen (geschält)", "gerookte zalm": "Räucherlachs", "bacon": "Frühstücksspeck", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Kichererbsen", "zwarte bonen": "Schwarze Bohnen", "witte bonen": "Weiße Bohnen", "bonen in tomatensaus": "Bohnen in Tomatensoße", "vegagehakt": "Vegetarisches Hack", "groene linzen": "Linsen (grün/braun)", "olijfolie": "Olivenöl", "zonnebloemolie": "Sonnenblumenöl", "sojasaus": "Sojasoße", "sambal": "Sambal (Chilipaste)", "mosterd": "Senf", "mayonaise": "Mayonnaise", "ketchup": "Tomatenketchup", "honing": "Honig", "passata": "Passata", "pastasaus": "Pastasoße (Glas)", "currypasta": "Currypaste (rot/grün)", "pindakaas": "Erdnussbutter", "pijnboompitten": "Pinienkerne", "cashewnoten": "Cashewnüsse", "walnoten": "Walnüsse", "kippenbouillon": "Hühnerbrühe (Würfel)", "runderbouillon": "Rinderbrühe (Würfel)", "paprikapoeder": "Paprikapulver", "komijn": "Kreuzkümmel (gemahlen)", "italiaanse kruiden": "Italienische Kräuter", "kaneel": "Zimt", "tacokruiden": "Taco-/Fajita-Gewürz", "olijven": "Oliven", "augurken": "Gewürzgurken", "azijn": "Essig", "tomatensoep": "Tomatensuppe (fertig)", "sesamzaad": "Sesamsamen"})
@@ -400,3 +480,5 @@ ING.update({"tomaten": "Tomaten", "cherrytomaten": "Kirschtomaten", "komkommer":
 ING.update({"volkorenbrood": "Vollkornbrot", "muesli": "Müsli (Vollkorn)", "banaan": "Bananen", "blauwe bessen": "Blaubeeren", "mandarijn": "Mandarinen", "peer": "Birnen", "cottage cheese": "Hüttenkäse", "knackebrod": "Knäckebrot (Vollkorn)", "hummus": "Hummus"})
 # 100+ recipes round
 ING.update({"sinaasappel": "Orangen", "kiwi": "Kiwis", "druiven": "Trauben", "aardbeien": "Erdbeeren", "frambozen": "Himbeeren", "dadels": "Datteln (getrocknet)", "rozijnen": "Rosinen", "amandelen": "Mandeln", "chiazaad": "Chiasamen", "sojadrink": "Sojadrink (ungesüßt)", "sojayoghurt": "Sojajoghurt", "edamame": "Edamame (Sojabohnen)", "roggebrood": "Roggenbrot", "rijstwafels": "Reiswaffeln", "witte bollen": "Weiche weiße Brötchen", "haring": "Matjes (Salzhering)", "mosselen": "Muscheln", "geitenkaas": "Ziegenweichkäse", "radijs": "Radieschen", "pompoenpitten": "Kürbiskerne", "kappertjes": "Kapern"})
+# dishes from other kitchens (2026-12-24)
+ING.update({"boemboe rendang": "Rendang-Würzpaste", "rotivellen": "Roti-Fladen", "ras el hanout": "Ras el Hanout"})

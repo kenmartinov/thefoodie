@@ -498,6 +498,14 @@ UI={
 "dy_trace":"Alışılmış malzemelere bakıyorum. İz miktarda bulunabilir, bu yüzden her zaman etiketi oku.",
 "dy_note":"2000 kcal ve 260 g karbonhidratla başlıyorum, bu AB'nin ortalama yetişkin için referans değeri. Karbonhidrat hedefinle birlikte değişir. Sebze (250 g) ve meyve (200 g) Hollanda önerisine göredir. Senin ihtiyacın farklı olabilir. Bu bir beslenme tavsiyesi değildir.",
 "search_ph_s":"Örn. mercimek, ıspanak",
+"se_btn":"Yemek ara",
+"se_n":"Bulunan: {n}. En iyiler önde.",
+"se_all":"Hepsi içinde: {n}.",
+"se_all0":"Hepsini kullanan yemek yok.",
+"se_some":"Bir kısmı içinde: {n}.",
+"se_go":"{n} yemeğin hepsine bak",
+"se_every":"Hepsi",
+"se_none":"{q} ile henüz bir yemeğim yok. Başka bir malzeme dene.",
 "course_label":"Öğün türü",
 "dy_cost_note":"Öğün fiyatı = paketin yalnızca kullandığın kısmı. Örnek: 1,50 € tutan 1 kg yoğurttan 200 g, 0,30 € eder. Alışveriş listesinde tam paketler vardır; kalanı hafta içinde kullanılır.",
 "credits_sum":"Fotoğraf kaynakları ve lisanslar ({n})",
@@ -574,7 +582,7 @@ UI={
 "pm_every":"Hepsi ({n})",
 "pm_price":"Fiyat",
 "pm_src":"Hepsi tahmin. Kaynaklar: NEVO (RIVM), Hollanda Beslenme Merkezi ve Hollanda Sağlık Konseyi. Tıbbi tavsiye değildir.",
-"me_h":"Senin için ne önemli?",
+"me_h":"Ne yersin, ne yemezsin?",
 "me_p":"Söyle, uyum sağlayayım: yemekler, tarif sayfası, Günüm ve Haftam.",
 "me_q":"En çok neye bakıyorsun?",
 "me_x_veg":"Her yemekte ne kadar sebze olduğu görünür. En çok sebzeli yemekler önce gelir.",
@@ -636,6 +644,10 @@ UI={
 "bd_back":"Tahminine dön: {n} kcal",
 "bd_pct":"günlük payı {p}",
 "bd_note":"Hedefin, profiline göre bir tahmindir. Karbonhidrat hedefinle birlikte değişir. Sebze ve meyve, yaşın için Hollanda önerisine göredir. Senin ihtiyacın farklı olabilir. Bu bir beslenme tavsiyesi değildir.",
+"ch_food":"Ne yiyorsun",
+"ch_first":"Önce {x}",
+"ps_now":"Şu an {persons} için hesaplıyorum.",
+"ps_use":"{persons} için hesapla",
 "ch_h":"Karakterin",
 "ch_cm":"Boy",
 "ch_kg":"Kilo",
@@ -1400,6 +1412,97 @@ TM={
 "zalm-met-broccoli-en-krieltjes":["Burada her şey kızartılmak yerine buharda pişer. Karıştırma kabına 500 g su koy, pişirme sepetini yerleştir ve ikiye bölünmüş bebek patatesleri ekle. Buharda pişir: <15m V 2>.","Çiçeklerine ayrılmış brokoliyi Varoma'ya, tuz ve karabiberli somonu Varoma tepsisine koy. Buhar için her yerde birkaç deliği açık bırak.","Varoma'yı kapağın üzerine koy ve buharda pişir: <15m V 2>. Açarken sıcak buhara dikkat et. Somon kolayca ayrılıyor ve artık cam gibi görünmüyorsa pişmiştir. Değilse 3 dakika daha buharda pişir.","Tereyağını patates ve brokolinin üzerinde erit ve somonla, varsa bir dilim limonla servis et."],
 "wraps-met-zwarte-bonen-en-hummus":["Fırını 200 °C'ye ısıt. Tatlı patatesi soy, küp küp kes, yağın yarısı, tuz ve karabiberle karıştır ve 25 dakika fırınla.","Humus: süzülmüş nohutu, sarımsağı, limon suyunu, kalan yağı, tuzu ve 2 yemek kaşığı suyu karıştırma kabına koy ve çek: <20s 8>. Kenarları sıyır ve tekrar çek: <20s 8>. Çok mu koyu? Bir yemek kaşığı su ekle.","Süzülmüş siyah fasulyeyi tencerede taco baharatı ve biraz suyla 5 dakika ısıt. Domatesleri küp küp kes.","Tortillaları kuru tavada kısaca ısıt. Humus sür ve üzerine fasulye, tatlı patates, ıspanak ve domatesi koy. Sar ve servis et."],
 }
+
+# dishes from other kitchens (2026-12-24)
+ING.update({"boemboe rendang": "Rendang baharat ezmesi", "rotivellen": "Roti ekmeği", "ras el hanout": "Ras el hanout"})
+DISH.update({
+"Gado-gado":("Gado-gado","Patates, sebze ve yumurta, üstünde ılık fıstık sosu. Adı 'karman çorman' demek, tadı gayet düzenli.",[
+"Bebek patatesleri 15 dakika haşla. Yumurtaları 8 dakika haşla ve soğuk sudan geçir.",
+"Lahanayı ve havucu şerit şerit kes. Taze fasulyeyi 8 dakika haşla, son 2 dakikada lahanayı ve havucu ekle.",
+"Soya filizini süzgeçte kaynar sudan geçir. Bütün sebzeleri iyice süz.",
+"Satay sosunu biraz suyla ısıt. Sebzeleri, patatesleri ve ikiye bölünmüş yumurtaları tabaklara paylaştır, sosu üstüne dök."]),
+"Soto ajam":("Soto ayam","Erişteli, yumurtalı, sarı tavuk çorbası. Anne çorbasının Endonezyalı kuzeni, limonu bile var.",[
+"Soğanı, sarımsağı ve zencefili ince doğra, yağda 3 dakika kavur. Köriyi ekleyip kısaca karıştır.",
+"Kişi başı 400 ml su ve bulyonu ekle. Tavuğu içine koy ve 20 dakika kısık ateşte pişir.",
+"Yumurtaları 8 dakika haşla. Erişteyi paketteki tarife göre suda beklet.",
+"Tavuğu çıkar ve iki çatalla didikle. Halka doğranmış pırasayı ve şerit havucu çorbada 5 dakika pişir.",
+"Erişteyi, soya filizini, tavuğu ve yumurtayı derin kâselere paylaştır. Kaynar çorbayı üstüne dök, misket limonu sık."]),
+"Rendang met rijst":("Pilavlı rendang","Hindistan cevizi sütünde saatlerce pişen dana eti, yanında pilav ve taze fasulye. Bir demlik çay biter, o hâlâ pişer.",[
+"Eti kuşbaşı doğra ve yağda kızart. Doğranmış soğanı ve sarımsağı ekle, 3 dakika kavur.",
+"Baharat ezmesini ekle ve 1 dakika çevir. Hindistan cevizi sütünü ve kişi başı 100 ml suyu ekle.",
+"Kapağı aralık bırakıp 2,5 saat kısık ateşte pişir. Ara sıra karıştır, suyu çekerse su ekle.",
+"Et yumuşayınca kapağı aç ve sos ete yapışana kadar koyulaştır.",
+"Pirinci paketteki tarife göre, taze fasulyeyi 8 ila 10 dakikada pişir. Yanında servis et."]),
+"Roti met kip en sperziebonen":("Tavuklu ve taze fasulyeli roti","Surinam usulü körili tavuk, patates, fasulye ve yumurta, yanında yufka gibi roti. Ekmeğini banan herkes bu işi bilir.",[
+"Tavuğu parçalara böl. Soğanın yarısını sarımsakla yağın yarısında kavur, tavuğu ve köriyi ekle, 5 dakika çevir.",
+"Parça patatesi, bulyonu ve kişi başı 150 ml suyu ekle. Kapağı kapalı 25 dakika pişir.",
+"Yumurtaları 8 dakika haşla, soy ve son 10 dakikada tavuğun yanına koy.",
+"Kalan soğanı kalan yağda kavur. Fasulyeyi, domatesi ve biraz suyu ekle, 12 dakika pişir.",
+"Rotileri paketteki tarife göre ısıt. Parça kopar ve her şeyi onunla al."]),
+"Kapsalon":("Kapsalon","Patates, tavuk şavurma, erimiş kaşar ve salata. Rotterdam'da bir kuaför istedi, dönerci yaptı, adı da 'kuaför' kaldı.",[
+"Patatesleri paketteki tarife göre fırında pişir.",
+"Yoğurdu, mayonezi ve ezilmiş sarımsağı karıştırıp sos yap.",
+"Şavurmayı yağda 6 ila 8 dakika, içi pişene kadar kavur.",
+"Patatesi fırın kabına koy, üstüne eti ve peyniri yay. Kızgın ızgaranın altında 4 dakika, peynir eriyene kadar tut.",
+"Doğranmış marulu, domatesi ve salatalığı üstüne koy. Sarımsaklı sos ve samballa bitir."]),
+"Kofte met bulgur en yoghurt":("Köfte, bulgur pilavı ve yoğurt","Köfte, domatesli bulgur, çoban salata, yoğurt. Annenin köftesi kadar iyi olmaz, bunu ikimiz de biliyoruz.",[
+"İnce doğranmış soğanın yarısını küp biberle yağın üçte birinde kavur. Salçayı ve bulguru ekleyip karıştır.",
+"Kişi başı 150 ml su ve biraz tuz ekle. Kapağı kapalı 12 dakika kısık ateşte pişir, 5 dakika demlensin.",
+"Kıymayı kalan soğan, sarımsak, kimyon, toz biber, tuz ve karabiberle yoğur. Yassı, uzun köfteler yap.",
+"Yağın üçte birinde 10 dakika, her yanı kızarıp içi pişene kadar kızart.",
+"Domatesi, salatalığı ve kırmızı soğanı küçük doğra, otlar, limon suyu ve kalan yağla karıştır. Yoğurtla servis et."]),
+"Cevapcici met ajvar en brood":("Ajvarlı ve ekmekli ćevapi","Balkan usulü parmak köfte, ev yapımı közlenmiş biber ezmesi, ekmek ve soğan. İnegöl'e selam söyle, akraba sayılırlar.",[
+"Fırını 220 °C'ye ısıt. Biberi ve patlıcanı ikiye böl, kabukları üste gelecek şekilde 30 dakika, yer yer kararana kadar közle.",
+"Kıymayı sarımsağın yarısı, toz biber, tuz ve karabiberle yoğur. Parmak kalınlığında köfteler yap ve pişirene kadar buzdolabında tut.",
+"Biberin kabuğunu soy, patlıcanın içini kaşıkla al. Kalan sarımsak, sirke ve yağın üçte ikisiyle ez ya da çek: ajvar hazır.",
+"Köfteleri kalan yağda 10 dakika, her yanı kızarıp içi pişene kadar kızart.",
+"Ekmeği ısıt. Ajvar, domates ve doğranmış kırmızı soğanla servis et."]),
+"Sarma met aardappelpuree":("Patates püreli lahana sarması","Etli lahana sarması, domates sosunda, yanında püre. Kalem gibi saramazsan üzülme, tencerede kimse ölçmüyor.",[
+"Kişi başı 2 ya da 3 büyük lahana yaprağı ayır, 4 dakika haşla ve süz. Kalan lahanayı şerit şerit kes.",
+"Doğranmış soğanı ve sarımsağı yağda 4 dakika kavur. Yarısını kıyma, çiğ pirinç, toz biber, tuz ve karabiberle karıştır.",
+"Her yaprağa bir kaşık harç koy, kenarlarını içe katla ve sar.",
+"Lahana şeritlerini, domatesi, bulyonu ve kişi başı 100 ml suyu kalan soğana ekle. Sarmaları üstüne diz ve kapağı kapalı 1 saat kısık ateşte pişir.",
+"Patatesleri 20 dakikada haşla, süt ve tereyağıyla ez. Crème fraîche ile servis et."]),
+"Borsjt met roggebrood":("Çavdar ekmekli borş çorbası","Ukrayna'dan pancar çorbası, bütün Doğu Avrupa sever; içinde lahana ve fasulye, yanında çavdar ekmeği. Beyaz gömlek bugün dolapta kalsın.",[
+"Soğanı ince doğra, havucu rendele. Yağda 5 dakika kavur. Salçayı ve sarımsağı ekle, 1 dakika çevir.",
+"Küp patatesi, bulyonu ve kişi başı 350 ml suyu ekle. 10 dakika pişir.",
+"Şerit doğranmış lahanayı ekle ve 10 dakika daha pişir.",
+"Pancarı rendele ya da şerit kes. Fasulye ve sirkeyle ekle, 5 dakika kısık ateşte ısıt, çorbanın rengi böyle kırmızı kalır.",
+"Üstüne bir kaşık crème fraîche koy, çavdar ekmeğiyle ye."]),
+"Biefstuk stroganoff met rijst":("Pilavlı dana stroganof","Hardallı kremalı sosta dana şeritleri ve mantar, yanında pilav. Rus soylusu gelmiş, salı akşamı mutfağında oturuyor.",[
+"Pirinci paketteki tarife göre pişir.",
+"Bifteği şerit şerit kes. Tereyağının yarısında yüksek ateşte 2 dakika çevir ve tavadan al.",
+"Halka soğanı ve dilimlenmiş mantarı kalan tereyağında 8 dakika kavur.",
+"Toz biberi ve salçayı ekle. Bulyonu ve kişi başı 75 ml suyu ekleyip 4 dakika kaynat.",
+"Ateşi kıs, crème fraîche ve hardalı karıştır, eti 1 dakika ısıt. Pilav ve turşuyla servis et."]),
+"Mac and cheese met broccoli":("Brokolili mac and cheese","Amerikan usulü peynir soslu fırın makarna. Brokoliyi ben ekledim, Amerikalıların bundan haberi yok.",[
+"Fırını 200 °C'ye ısıt. Makarnayı pakette yazandan 2 dakika az haşla. Brokoli çiçeklerini son 3 dakikada ekle.",
+"Tereyağını tencerede erit, unu ekle ve 1 dakika kavur. Sütü azar azar ekle, sos koyulaşana kadar karıştır.",
+"Ocaktan al. Peynirin dörtte üçünü, hardalı ve biraz karabiberi karıştır.",
+"Makarnayı ve brokoliyi fırın kabında sosla karıştır. Üstüne galeta unu ve kalan peyniri serp, 15 dakika kızart."]),
+"Cottage pie":("Cottage pie","İngiliz usulü: altta sebzeli kıyma, üstte patates püresi. Adı börek, içinde hamur yok, İngilizler böyle işte.",[
+"Fırını 200 °C'ye ısıt. Patatesleri 20 dakika haşla, süt ve tereyağıyla ez.",
+"Kıymayı yağda kavur. Küçük küp doğranmış soğanı, havucu ve kereviz sapını ekle, 8 dakika çevir.",
+"Salçayı ve unu karıştır. Bulyonu ve kişi başı 100 ml suyu ekle, 10 dakika kısık ateşte pişir. Bezelye ve havucu karıştır.",
+"Kıymayı fırın kabına koy, üstüne püreyi yay. Çatalla çizgiler çek, oraları çıtır olur. 25 dakika pişir."]),
+"Tajine met kip, citroen en olijven":("Limonlu ve zeytinli tavuk tajin","Fas usulü tavuk yahnisi: sebze, limon ve zeytin, yanında kuskus. Tajin kabın yoksa kapaklı tencere de olur, zeytin itiraz etmez.",[
+"Soğanı halka doğra ve sarımsakla yağda 4 dakika kavur. Tavuğu iri parçalar hâlinde ve ras el hanout'u ekle, 4 dakika çevir.",
+"Kalın şerit havucu, bulyonu ve kişi başı 150 ml suyu ekle. Kapağı kapalı 20 dakika kısık ateşte pişir.",
+"Parça kabağı, zeytinleri, birkaç dilim limonu ve süzülmüş nohutu ekle, tavuk pişene kadar 12 dakika daha pişir.",
+"Kuskusu paketteki tarife göre hazırla. Üstüne otları serp, kalan limon suyunu gezdir ve servis et."]),
+"Harira met brood":("Ekmekli harira çorbası","Mercimekli, nohutlu, domatesli Fas çorbası, yanında ekmek. İftar sofrasından tanınır, yağmurlu pazartesiye de yakışır.",[
+"Soğanı, havucu, kereviz sapını ve zencefili küçük doğra, yağda 6 dakika kavur. Ras el hanout'u ve salçayı karıştır.",
+"Domatesi, bulyonu ve kişi başı 350 ml suyu ekle, 20 dakika pişir.",
+"Mercimeği ve nohutu süz, ekle ve 8 dakika ısıt.",
+"Kıyılmış otları ve limon suyunu karıştır, ekmekle ye."]),
+})
+MEALS.update({
+"menemen":("Soğanlı menemen","Küp soğanı ve biberi yağda 5 dakika kavur. Evet, soğanlı; tartışmayı kahvaltıdan sonra yaparız. Doğranmış domatesi ve toz biberi ekle, 6 dakika pişir. Yumurtaları karıştır, tam tutunca ocaktan al. Ekmeği tavaya ban."),
+"syrniki":("Yaban mersinli sırniki","Kuarkı süzgeçte süz. Yumurta, şeker ve unun dörtte üçüyle karıştır. Kalın küçük köfteler yap ve kalan una bula. Tereyağında kısık ateşte her yüzünü 4 dakika kızart. Crème fraîche ve yaban mersiniyle ye."),
+"engels-ontbijt":("İngiliz kahvaltısı","Domuz sosisini yağda 12 dakika, içi pişene kadar kızart, yarısında domuz pastırmasını ekle. Mantarı ve yarım domatesi aynı tavada 5 dakika çevir. Fasulyeyi ısıt, yumurtayı kır, ekmeği kızart. Serpme değil, tek tabak; adamların acelesi var."),
+"broodje-doner":("Ekmek arası tavuk döner","Eti yağda 6 ila 8 dakika, içi pişene kadar çevir. Yoğurdu ezilmiş sarımsak ve biraz tuzla karıştır. Ekmeği ısıt, aç, marul, domates, salatalık, soğan, et ve sosla doldur. Ustanın sorusuna cevap: evet, soğan olsun."),
+"sjopska-salade":("Ekmekli şopska salatası","Domatesi, salatalığı, biberi ve soğanı küp küp doğra. Yağ, sirke, otlar ve biraz tuzla karıştır. Üstüne bolca beyaz peynir rendele ya da ufala. Çoban salatası peynirle evlenmiş, Bulgaristan'a taşınmış. Ekmekle ye."),
+})
 
 MISSING=[]
 def pick(table,key,english):

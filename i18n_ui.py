@@ -564,6 +564,14 @@ UI.update({
 
 UI["search_ph_s"]=_t("Bijv. linzen, spinazie","Z. B. Linsen, Spinat","E.g. lentils, spinach","Ex. lentilles, épinards")
 
+UI["se_btn"]=_t("Zoek een gerecht","Gericht suchen","Search dishes","Chercher un plat")
+UI["se_n"]=_t("Gevonden: {n}. De beste eerst.","Gefunden: {n}. Die besten zuerst.","Found: {n}. Best ones first.","Trouvé : {n}. Les meilleurs d'abord.")
+UI["se_all"]=_t("Alles erin: {n}.","Alles drin: {n}.","Uses all of it: {n}.","Avec tout : {n}.")
+UI["se_all0"]=_t("Niets waar alles in zit.","Nichts, wo alles drin ist.","Nothing that uses all of it.","Rien qui utilise tout.")
+UI["se_some"]=_t("Een deel erin: {n}.","Ein Teil drin: {n}.","Uses some of it: {n}.","Avec une partie : {n}.")
+UI["se_go"]=_t("Bekijk alle {n}","Alle {n} ansehen","See all {n}","Voir les {n}")
+UI["se_every"]=_t("Alles","Alle","All","Tout")
+UI["se_none"]=_t("Met {q} heb ik nog niets. Probeer een ander ingrediënt.","Mit {q} habe ich noch nichts. Versuch eine andere Zutat.","I have nothing with {q} yet. Try another ingredient.","Je n'ai encore rien avec {q}. Essayez un autre ingrédient.")
 UI["course_label"]=_t("Soort maaltijd","Art der Mahlzeit","Kind of meal","Type de repas")
 UI["dy_cost_note"]=_t("Prijs per maaltijd = alleen het deel van het pak dat je gebruikt. Voorbeeld: 200 g uit een emmer yoghurt van 1 kg à € 1,50 kost € 0,30. Op de boodschappenlijst staan hele pakken; wat overblijft gebruik je later in de week.","Preis pro Mahlzeit = nur der Teil der Packung, den du verbrauchst. Beispiel: 200 g aus einem 1-kg-Eimer Joghurt für 1,50 € kosten 0,30 €. Auf der Einkaufsliste stehen ganze Packungen; den Rest verbrauchst du später in der Woche.","Price per meal = only the part of the pack you use. Example: 200 g from a 1 kg tub of yoghurt at € 1.50 costs € 0.30. The shopping list has whole packs; the rest gets used later in the week.","Prix par repas = seulement la part de l'emballage utilisée. Exemple : 200 g d'un pot de yaourt de 1 kg à 1,50 € coûtent 0,30 €. La liste de courses compte des emballages entiers ; le reste sert plus tard dans la semaine.")
 UI["credits_sum"]=_t("Fotobronnen en licenties ({n})","Fotoquellen und Lizenzen ({n})","Photo sources and licences ({n})","Sources et licences des photos ({n})")
@@ -579,7 +587,7 @@ UI.update({
 
 # Profile page: "what matters to you"; the site follows these choices
 UI.update({
-"me_h":_t("Wat vind jij belangrijk?","Was ist dir wichtig?","What matters to you?","Qu'est-ce qui compte pour vous ?"),
+"me_h":_t("Wat eet je wel en niet?","Was isst du und was nicht?","What do you eat, and what don't you?","Que mangez-vous, et que ne mangez-vous pas ?"),
 "me_p":_t("Zeg het maar, ik pas me aan: de gerechten, de receptpagina, Mijn dag en Mijn week.","Sag es ruhig, ich passe mich an: die Gerichte, die Rezeptseite, Mein Tag und Meine Woche.","Just tell me and I'll adapt: the dishes, the recipe page, My day and My week.","Dites-le-moi, je m'adapte : les plats, la page recette, Ma journée et Ma semaine."),
 "me_q":_t("Waar let je het meest op?","Worauf achtest du am meisten?","What do you look at most?","À quoi faites-vous le plus attention ?"),
 "me_x_veg":_t("Je ziet bij elk gerecht hoeveel groente erin zit. Gerechten met de meeste groente staan bovenaan.","Du siehst bei jedem Gericht, wie viel Gemüse drin ist. Gerichte mit dem meisten Gemüse stehen oben.","Every dish shows how much veg is in it. Dishes with the most veg come first.","Chaque plat indique sa quantité de légumes. Les plats avec le plus de légumes sont en haut."),
@@ -1001,6 +1009,10 @@ UI.update({
 })
 # character card (menu under the person icon and top of the profile page)
 UI.update({
+"ch_food":_t("Wat je eet","Was du isst","What you eat","Ce que vous mangez"),
+"ch_first":_t("{x} eerst","{x} zuerst","{x} first","{x} d'abord"),
+"ps_now":_t("Ik reken nu voor {persons}.","Ich rechne gerade für {persons}.","Right now I count for {persons}.","Je compte pour {persons} en ce moment."),
+"ps_use":_t("Reken voor {persons}","Für {persons} rechnen","Count for {persons}","Compter pour {persons}"),
 "ch_h":_t("Je personage","Dein Charakter","Your character","Votre personnage"),
 "ch_cm":_t("Lengte","Größe","Height","Taille"),
 "ch_kg":_t("Gewicht","Gewicht","Weight","Poids"),
