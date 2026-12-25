@@ -1,6 +1,6 @@
-"""Weekly price update for thefoodie.nl.
+"""Daily price update for thefoodie.nl.
 Usage: python3 fetch_prices.py <checkjebon supermarkets.json> <data.json to write> [previous data.json]
-Looks up every chosen product by exact name. If a product is gone, keeps last week's price and marks it 'stale'."""
+Looks up every chosen product by exact name. If a product is gone, keeps the last known price and marks it 'stale'."""
 import json,sys,datetime,re
 from foodie_data import ING,REC,BLURB,KEYS,STEPS,IMG,ALLERGENS,HALAL
 src={s['n']:s for s in json.load(open(sys.argv[1]))}

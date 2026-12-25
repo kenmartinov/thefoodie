@@ -10,7 +10,7 @@ robots.txt (checked 14 Dec 2026) allows /producten/ and /product/.
 """
 import json, re, sys, time, urllib.request
 
-UA = "thefoodie-price-check/0.1 (personal, weekly)"
+UA = "thefoodie-price-check/0.1 (personal, daily)"
 BASE = "https://www.aldi.nl"
 # Leave empty to read every category from /producten.html
 CATEGORIES = []
