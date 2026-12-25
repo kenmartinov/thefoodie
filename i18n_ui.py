@@ -586,7 +586,7 @@ UI.update({
 
 # Profile page: "what matters to you"; the site follows these choices
 UI.update({
-"me_h":_t("Wat vind jij belangrijk?","Was ist dir wichtig?","What matters to you?","Qu'est-ce qui compte pour vous ?"),
+"me_h":_t("Wat eet je wel en niet?","Was isst du und was nicht?","What do you eat, and what don't you?","Que mangez-vous, et que ne mangez-vous pas ?"),
 "me_p":_t("Zeg het maar, ik pas me aan: de gerechten, de receptpagina, Mijn dag en Mijn week.","Sag es ruhig, ich passe mich an: die Gerichte, die Rezeptseite, Mein Tag und Meine Woche.","Just tell me and I'll adapt: the dishes, the recipe page, My day and My week.","Dites-le-moi, je m'adapte : les plats, la page recette, Ma journée et Ma semaine."),
 "me_q":_t("Waar let je het meest op?","Worauf achtest du am meisten?","What do you look at most?","À quoi faites-vous le plus attention ?"),
 "me_x_veg":_t("Je ziet bij elk gerecht hoeveel groente erin zit. Gerechten met de meeste groente staan bovenaan.","Du siehst bei jedem Gericht, wie viel Gemüse drin ist. Gerichte mit dem meisten Gemüse stehen oben.","Every dish shows how much veg is in it. Dishes with the most veg come first.","Chaque plat indique sa quantité de légumes. Les plats avec le plus de légumes sont en haut."),
@@ -1008,6 +1008,10 @@ UI.update({
 })
 # character card (menu under the person icon and top of the profile page)
 UI.update({
+"ch_food":_t("Wat je eet","Was du isst","What you eat","Ce que vous mangez"),
+"ch_first":_t("{x} eerst","{x} zuerst","{x} first","{x} d'abord"),
+"ps_now":_t("Ik reken nu voor {persons}.","Ich rechne gerade für {persons}.","Right now I count for {persons}.","Je compte pour {persons} en ce moment."),
+"ps_use":_t("Reken voor {persons}","Für {persons} rechnen","Count for {persons}","Compter pour {persons}"),
 "ch_h":_t("Je personage","Dein Charakter","Your character","Votre personnage"),
 "ch_cm":_t("Lengte","Größe","Height","Taille"),
 "ch_kg":_t("Gewicht","Gewicht","Weight","Poids"),

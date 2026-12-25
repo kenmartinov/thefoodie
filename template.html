@@ -763,6 +763,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl,body.v-mine:not(:has(#rform:not(
 /* the profile card on top of the account menu */
 #dlg .xbtn{z-index:1;position:absolute;top:14px;right:14px;float:none}.mcard{padding-bottom:16px;margin-bottom:16px;border-bottom:1.5px dashed var(--line)}.mcard .btn{display:flex;min-height:46px;margin-top:12px;font-size:17px}.mcard .btn.o{background:transparent!important;color:var(--leaf)!important;border-color:var(--leaf)!important}
 /* character card */
+.ch-f{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.ch-f .pill{border:1px solid var(--line);font-size:16px}.ch-f a{color:var(--ink);font-weight:700;font-size:16px;padding:10px 6px}.ch-fo{margin:0 0 12px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;font-size:16px;color:var(--soft)}.ch h3.ch-ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 12px}.ch-ph b{font:700 17px Atkinson,system-ui,sans-serif}#me{scroll-margin-top:16px}
 .ch{background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .ch-top{background:var(--kale);color:#fff;padding:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 16px;align-items:center}
 .ch-face{position:relative;width:84px;height:84px;border-radius:50%;padding:6px;background:conic-gradient(var(--gold) var(--xp),rgba(255,255,255,.2) 0)}
@@ -998,9 +999,9 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div class="pacc" id="pacc" hidden><button class="ghost" id="p-out" type="button">{{logout}}</button><button class="dlg-del" id="dlg-del" type="button">{{delete_acct}}</button></div><p class="meta" id="dlg-msg" aria-live="polite"></p></section>
 <section id="pchar" aria-label="{{ch_h}}"></section>
 <p class="meta">{{prof_how}}</p>
+<section class="box mebox" id="me" aria-label="{{me_h}}"></section>
 <section class="box mebox pw" id="pweek" aria-label="{{pw_h}}"></section>
 <section class="pmean" id="pmean" aria-label="{{pm_h}}"></section>
-<section class="box mebox" id="me" aria-label="{{me_h}}"></section>
 <div class="pcols"><section class="box mebox" id="body" aria-label="{{bd_h}}"></section>
 <div><section class="box mebox" id="fam" aria-label="{{fa_h}}"></section></div></div>
 <h2 class="psec">{{prof_badges_h}}</h2>
@@ -1613,18 +1614,22 @@ const QUEST=[['week1','#week'],['fav1','#gerechten'],['cook1','#gerechten'],['sh
 const face=(n,c='')=>`<span class="pav${c}" aria-hidden="true">${esc(([...n][0]||'?').toUpperCase())}</span>`;
 /* the picture of the Google account, shown straight from Google; the first letter stays underneath in case it doesn't load */
 const gPic=()=>{const m=SBu&&SBu.user_metadata||{},u=String(m.avatar_url||m.picture||'');return /^https:\/\/[a-z0-9-]+\.googleusercontent\.com\//.test(u)?u.replace(/=s\d+(-c)?$/,'=s256-c'):''};
+/* the number of people is you plus who is added to the team; says so when the site counts for another number */
+const teamN=()=>1+st.me.fam.length,teamOff=()=>st.pers===teamN()?'':`<p class="ch-fo"><span>${tr('ps_now',{persons:per(st.pers)})}</span><button type="button" class="small" data-team>${tr('ps_use',{persons:per(teamN())})}</button></p>`;
 function charCard(){
   const s=score(),S=st.stats,li=LEV.filter(v=>s.pts>=v).length-1,lo=LEV[li],hi=LEV[li+1],names=T.prof_levels.split('|'),pc=hi?Math.round((s.pts-lo)/(hi-lo)*100):100,who=myName(),b=st.me.b;
   const n={cook:s.cookN,plan:s.weekN,find:Object.keys(S.cook).length,shop:S.found||0};
   const val=b?[[T.bd_age,b.age],b.cm?[T.ch_cm,b.cm+' cm']:0,b.kg?[T.ch_kg,nTxt(b.kg)+' kg']:0,[T.wz_r_day,`≈ ${need()} kcal`]].filter(Boolean):[];
   /* no veg or veggie tasks for who eats only meat or little veg */
   const plain=few()||dyHas('meat'),todo=QUEST.find(([k])=>!(plain&&(k==='veg'||k==='vega'))&&!s.B.find(q=>q[0]===k)[2]);
+  const di=[...(st.me.f?[st.me.f==='prot'?T.rp_prot:T.rp_carb]:[]).map(t=>tr('ch_first',{x:t})),...MEQ.filter(ownHas).map(k=>T['di_'+k+'_h']),...(few()?[T.me_few]:[]),...st.no.map(a=>tr('fa_wo',{list:T['alg_'+a]}))],food=di.length?di:[T.wz_all];
   const party=st.me.fam.map(p=>{const w=leaves(p.di?[p.di]:[],p.no),nm=famName(p);return `<li>${face(nm)}<span><b>${esc(nm)}</b><small>${tr('fa_port',{n:nTxt(portOf(avgNeed(p.sex,p.age)))})}${w?' · '+w:''}</small></span></li>`}).join('');
   return `<div class="ch"><div class="ch-top"><div class="ch-face" style="--xp:${pc}%">${face(who)}${gPic()?`<img src="${esc(gPic())}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`:''}<b class="ch-lv" aria-hidden="true">${li+1}</b></div><div class="ch-id"><b class="ch-n">${esc(who)}</b>${st.me.made||meSet()?`<span class="ch-cl">${className()}</span>`:`<a class="ch-cl" href="#start">${T.wz_btn}</a>`}<span class="ch-t">${tr('prof_level',{n:li+1,name:names[li]||''})}</span></div>
 <div class="ch-xp"><p><b>${s.pts} ${T.prof_pts}</b><span>${hi?tr('prof_next',{n:hi-s.pts,name:names[li+1]||''}):T.prof_top}</span></p><div aria-hidden="true"><i style="width:${pc}%"></i></div></div></div>
 <div class="ch-b">${val.length?`<dl class="ch-v">${val.map(([k,v])=>`<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl>`:`<a class="ch-slot" href="#start-4">${T.ch_fill}</a>`}
+<h3>${T.ch_food}</h3><div class="ch-f">${food.map(t=>`<span class="pill">${t}</span>`).join('')}<a href="#eten">${T.me_change}</a></div>
+<h3 class="ch-ph"><span>${T.ch_party}</span><b>${per(teamN())}</b></h3>${teamOff()}<ul class="ch-p"><li>${face(who)}<span><b>${esc(st.name||T.fa_you)}</b><small>${st.name?T.fa_you+' · ':''}${tr('fa_port',{n:nTxt(portOf(myK()))})}</small></span></li>${party}${st.me.fam.length<5?`<li><a class="ch-slot" href="#start-2">${T.ch_add}</a></li>`:''}</ul>
 <h3>${T.ch_sk}</h3><ul class="ch-s">${SKILL.map(([k,g])=>{const l=g.filter(v=>n[k]>=v).length;return `<li><p><b>${T['ch_'+k]}</b><span>${tr('ch_'+k+'_n',{n:n[k]})}</span></p><div aria-hidden="true">${g.map((_,i)=>`<i${i<l?' class="on"':''}></i>`).join('')}</div></li>`}).join('')}</ul>
-<h3>${T.ch_party}</h3><ul class="ch-p">${party}${st.me.fam.length<5?`<li><a class="ch-slot" href="#start-2">${T.ch_add}</a></li>`:''}</ul>
 ${todo?`<a class="ch-q" href="${todo[1]}"><small>${T.ch_quest}</small><b>${T['badge_'+todo[0]]}</b><span>${T['badge_'+todo[0]+'_how']}</span></a>`:''}</div></div>`;
 }
 function acctCard(){document.getElementById('dlg-card').innerHTML=charCard()+`<div class="mc-a"><a class="btn o" href="#mijn">${T.prof_go}</a><a class="gear" href="#opties" title="${T.opt_h}" aria-label="${gearSay()}">${document.querySelector('#gear svg').outerHTML}<i${syAsk()?'':' hidden'}></i></a></div>`}
@@ -2465,7 +2470,7 @@ function eatUI(){
   document.getElementById('wgoal').textContent=goal();
   for(const q of document.querySelectorAll('[data-diets]'))q.innerHTML=DIETS.map(([k])=>tabChip('diet',k,T[k==='glu'||k==='milk'?'dy_no_'+k:'di_'+k+'_h'],ownHas(k),famHas(k))).join('');
   const own=noAll().filter(a=>!Object.values(DYNO).includes(a)),nd=new Set(dyAll('d').map(m=>m.base)).size,few=[dyHas('glu')||dyHas('milk')?T.dy_trace:'',own.length?tr('di_no',{list:own.map(a=>T['alg_'+a]).join(', ')}):'',st.dy.eat.includes('d')&&nd<7?tr('dy_few',{n:nd}):''].filter(Boolean).join(' ');
-  for(const q of document.querySelectorAll('[data-few]')){q.textContent=few;q.hidden=!few}
+  for(const q of document.querySelectorAll('p[data-few]')){q.textContent=few;q.hidden=!few}
   const e=st.dy.eat,one=DYT.filter(t=>e.includes(t)).length===1;
   for(const q of document.querySelectorAll('[data-eats]'))q.innerHTML=[...DYT,'s'].map(t=>`<button type="button" class="chip" style="--c:var(--dy${t})" data-eat="${t}" aria-pressed="${e.includes(t)}"${one&&t!=='s'&&e.includes(t)?' disabled':''}>${T['dy_'+t]}</button>`).join('');
 }
@@ -2567,6 +2572,7 @@ function route(){
   const h=location.hash.slice(1),x=D.dinners.find(z=>z.id===h)||MX.get(h);
   if(x)showDish(x);
   else if(h==='mijn'||h==='profiel'){setView('mine');profile();renderMine();window.scrollTo(0,0)}
+  else if(h==='eten'){setView('mine');profile();renderMine();document.getElementById('me').scrollIntoView()}
   else if(h==='opties'){setView('mine');profile();renderMine();optOpen(true);document.getElementById('opties').scrollIntoView()}
   else if(h==='mijn-recepten'){setView('mine');profile();renderMine();recOpen();document.getElementById('mrec').scrollIntoView()}
   else if(/^start(-\d)?$/.test(h)){setView('start');wizard(+h.split('-')[1]||1);window.scrollTo(0,0)}
@@ -2643,6 +2649,9 @@ document.getElementById('week').addEventListener('click',async e=>{const b=e.tar
   if(e.target.id==='wcopy'){const m=document.getElementById('wmsg');try{await navigator.clipboard.writeText(weekList());m.textContent=T.copied}catch(_){m.textContent=T.copy_fail}}});
 
 const setP=v=>{st.pers=+v;document.getElementById('pers').value=v;document.getElementById('pers2').value=v;save();home();if(cur&&document.body.classList.contains('dish'))dish();if(document.body.classList.contains('v-day'))dayView()};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-team]');if(!b)return;const w=b.closest('#dlg-card,#pchar').id;
+  setP(teamN());if(document.body.classList.contains('v-mine')){famUI();sumUI()}else bioBar();if(dlg.open)acctCard();
+  const n=document.querySelector(`#${w} .ch-p a`)||document.querySelector(`#${w} .ch-f a`);if(n)n.focus({preventScroll:true})});
 document.getElementById('pers').addEventListener('change',e=>setP(e.target.value));
 document.getElementById('pers2').addEventListener('change',e=>setP(e.target.value));
 document.getElementById('slide').addEventListener('input',()=>{slOwn=true;dish()});
@@ -2846,7 +2855,7 @@ document.getElementById('lgoo-b').addEventListener('click',async()=>{
   if(!seen)ck.hidden=false;
   document.getElementById('ck-ok').addEventListener('click',()=>{try{localStorage.setItem('foodie-ck','1')}catch(e){}ck.classList.add('eat');setTimeout(()=>{ck.hidden=true},matchMedia('(prefers-reduced-motion:reduce)').matches?0:1000)})}
 document.getElementById('dlg-x').addEventListener('click',()=>menuClose(true));
-dlg.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;menuClose();if(a.hash===location.hash)scrollTo(0,0)});
+dlg.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;menuClose();if(a.hash===location.hash){if(a.hash==='#eten')document.getElementById('me').scrollIntoView();else scrollTo(0,0)}});
 document.getElementById('lform').addEventListener('submit',async e=>{
   e.preventDefault();const v=document.getElementById('lemail').value.trim(),m=document.getElementById('lmsg');
   if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent=T.mail_bad;return}
