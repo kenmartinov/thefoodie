@@ -1,5 +1,23 @@
 [
  {
+  "file": "kapsalon-1.jpg",
+  "key": "kapsalon",
+  "title": "File:Plaza Het Station Kapsalon, Deventer (2023) 01 (cropped).jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Plaza_Het_Station_Kapsalon,_Deventer_(2023)_01_(cropped).jpg",
+  "author": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International . ( Want to use this image? ) Original publication 📤: -- Donald Trung 『徵國單』 ( No Fake News 💬 ) ( WikiProject Numismatics 💴) ( Articles 📚 ) 09:44, 14 June 2023 (UTC)",
+  "license": "CC BY-SA 4.0",
+  "description": "A Kapsalon made by the Plaza Het Station restaurant, that is located in the Transisalanian city of Deventer, Salland."
+ },
+ {
+  "file": "kapsalon-2.jpg",
+  "key": "kapsalon",
+  "title": "File:Kapsalon in Indonesia.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Kapsalon_in_Indonesia.jpg",
+  "author": "Crisco 1492",
+  "license": "CC BY-SA 3.0",
+  "description": "Kapsalon (a Dutch fry dish) at Roti Papi, Yogyakarta, Indonesia"
+ },
+ {
   "file": "kofte-1.jpg",
   "key": "kofte",
   "title": "File:Izgara köfte.jpg",
@@ -117,13 +135,103 @@
   "description": "Moroccan food-Chicken tagine with preserved lemons and olives"
  },
  {
+  "file": "harira-1.jpg",
+  "key": "harira",
+  "title": "File:Liat Portal for Foodie Disorder - Harira soup prepared at home.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Harira_soup_prepared_at_home.jpg",
+  "author": "HaJunkiyada",
+  "license": "CC BY-SA 4.0",
+  "description": "High-quality photograph by Liat Portal showing a bowl of homemade harira soup with visible chickpeas, lentils, vegetables, herbs, and noodles in broth. This image documents everyday home cooking, cultural food continuity, food literacy, and repetition as confidence-building as part of the Foodie Disorder global food culture archive."
+ },
+ {
+  "file": "harira-2.jpg",
+  "key": "harira",
+  "title": "File:Harira..JPG",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Harira..JPG",
+  "author": "Miansari66",
+  "license": "CC0",
+  "description": "Soupe marocaine traditionnelle"
+ },
+ {
+  "file": "harira-3.jpg",
+  "key": "harira",
+  "title": "File:حريرة.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:%D8%AD%D8%B1%D9%8A%D8%B1%D8%A9.jpg",
+  "author": "إيان",
+  "license": "CC BY-SA 4.0",
+  "description": "A bowl of ḥarīra soup."
+ },
+ {
   "file": "roti-1.jpg",
+  "key": "roti",
+  "title": "File:Roti Masala Trafasie.JPG",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Roti_Masala_Trafasie.JPG",
+  "author": "Laig",
+  "license": "CC BY-SA 3.0",
+  "description": "Roti Masala Trafasie (ook wel kip masala genoemd) is het populairst bijgerecht voor roti, bestaande uit kip in Hindoestaanse masala saus met verse groenten en ei."
+ },
+ {
+  "file": "roti-2.jpg",
   "key": "roti",
   "title": "File:Roti kipfilet.jpg",
   "page_url": "https://commons.wikimedia.org/wiki/File:Roti_kipfilet.jpg",
   "author": "Grizlyy",
   "license": "CC BY-SA 4.0",
   "description": "Een bord met roti, kipfilet blokjes en sambal in een Surinaams-Hindoestaanse restaurant in Amsterdam."
+ },
+ {
+  "file": "cevapcici-1.jpg",
+  "key": "cevapcici",
+  "title": "File:Bosnian-cevapi-with-kajmak-and-onion.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Bosnian-cevapi-with-kajmak-and-onion.jpg",
+  "author": "Bartape2",
+  "license": "CC BY-SA 4.0",
+  "description": "Traditional Bosnian Ćevapi with kajmak, onion and somun"
+ },
+ {
+  "file": "cevapcici-2.jpg",
+  "key": "cevapcici",
+  "title": "File:Cevapcici in somun.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Cevapcici_in_somun.jpg",
+  "author": "ZlatanBratovic at English Wikipedia",
+  "license": "Public domain",
+  "description": "A portion of ćevapčići in a Somun with onions, from the ćevabdžinica Petica in en:Sarajevo"
+ },
+ {
+  "file": "cevapcici-3.jpg",
+  "key": "cevapcici",
+  "title": "File:Original Bosnian Cevapcici.JPG",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Original_Bosnian_Cevapcici.JPG",
+  "author": "Raffaello",
+  "license": "CC BY-SA 3.0",
+  "description": "Original Bosnian ćevapčići with ajvar and lepinja (somun) bread."
+ },
+ {
+  "file": "sarma-1.jpg",
+  "key": "sarma",
+  "title": "File:Голубці з сметаною.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D0%BB%D1%83%D0%B1%D1%86%D1%96_%D0%B7_%D1%81%D0%BC%D0%B5%D1%82%D0%B0%D0%BD%D0%BE%D1%8E.jpg",
+  "author": "Berser25",
+  "license": "CC BY-SA 4.0",
+  "description": "Голубці з сметаною домашнього приготування"
+ },
+ {
+  "file": "sarma-2.jpg",
+  "key": "sarma",
+  "title": "File:Lithuanian balandėliai with mashed potatoes.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Lithuanian_baland%C4%97liai_with_mashed_potatoes.jpg",
+  "author": "Bdx",
+  "license": "CC0",
+  "description": "Lithuanian cabbage rolls (\"balandėliai\") and mashed potatoes."
+ },
+ {
+  "file": "sarma-3.jpg",
+  "key": "sarma",
+  "title": "File:Golubtci 025.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Golubtci_025.jpg",
+  "author": "Kagor",
+  "license": "CC BY-SA 3.0",
+  "description": "Cabbage rolls ( Golubtsi ) stuffed with buckwheat groats, served with smetana"
  },
  {
   "file": "borsjt-1.jpg",
@@ -166,7 +274,7 @@
   "key": "stroganoff",
   "title": "File:-2020-09-14 Beef stroganoff, Trimingham.JPG",
   "page_url": "https://commons.wikimedia.org/wiki/File:-2020-09-14_Beef_stroganoff,_Trimingham.JPG",
-  "author": "Kolforn ( Kolforn ) I'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wikimedia project scope. This file is licensed under the Creative Commons Attribution-Share Alike 4.0 International license. You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use. share alike – If you remix, transform, or build upon the material, you must distribute your contributions under the same or compatible license as the original. https://creativecommons.org/licenses/by-sa/4.0 CC BY-SA 4.0 Creative Commons Attribution-Share Alike 4.0 true true",
+  "author": "Kolforn",
   "license": "CC BY-SA 4.0",
   "description": "A dish of beef stroganoff served on a bed of rice prepared and served in the village of Trimingham , Norfolk, England."
  },
@@ -178,6 +286,33 @@
   "author": "Alpha @ Flickr",
   "license": "CC BY-SA 2.0",
   "description": "Beef Stroganoff with unpolished red rice"
+ },
+ {
+  "file": "mac-and-cheese-1.jpg",
+  "key": "mac-and-cheese",
+  "title": "File:Brie mac and cheese (4354349201).jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Brie_mac_and_cheese_(4354349201).jpg",
+  "author": "Karen and Brad Emerson",
+  "license": "CC BY 2.0",
+  "description": "<a href=\" http://www.thekitchn.com/thekitchn/recipe-briestyle-mac-and-cheese-107192 \" rel=\"nofollow\">www.thekitchn.com/thekitchn/recipe-briestyle-mac-and-chee...</a>"
+ },
+ {
+  "file": "mac-and-cheese-2.jpg",
+  "key": "mac-and-cheese",
+  "title": "File:Mac and cheese - Morelli Zorelli 2024-08-29.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mac_and_cheese_-_Morelli_Zorelli_2024-08-29.jpg",
+  "author": "Andy Li",
+  "license": "CC0",
+  "description": "mac and cheese"
+ },
+ {
+  "file": "mac-and-cheese-3.jpg",
+  "key": "mac-and-cheese",
+  "title": "File:Mac and cheese (3498405296).jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Mac_and_cheese_(3498405296).jpg",
+  "author": "Karen and Brad Emerson",
+  "license": "CC BY 2.0",
+  "description": "with broccoli - yum"
  },
  {
   "file": "cottage-pie-1.jpg",
@@ -234,6 +369,33 @@
   "description": "Turkish egg and tomato dish \"menemen\", served in the individual \"sahan\" in which it was cooked."
  },
  {
+  "file": "syrniki-1.jpg",
+  "key": "syrniki",
+  "title": "File:Ukrainian syrnyky.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Ukrainian_syrnyky.jpg",
+  "author": "Evil linnka",
+  "license": "CC BY-SA 4.0",
+  "description": "Три сирники на тарліці лежать поруч із ягодами лохини. Страва посипана цукровою пудрою. Поруч лежить виделка."
+ },
+ {
+  "file": "syrniki-2.jpg",
+  "key": "syrniki",
+  "title": "File:RusSyrnikiKissel.JPG",
+  "page_url": "https://commons.wikimedia.org/wiki/File:RusSyrnikiKissel.JPG",
+  "author": "Kunetskiy",
+  "license": "CC BY-SA 3.0",
+  "description": "Russian Syrniki with forest berries Kissel'"
+ },
+ {
+  "file": "syrniki-3.jpg",
+  "key": "syrniki",
+  "title": "File:Syrniki with fruits.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Syrniki_with_fruits.jpg",
+  "author": "Off-shell",
+  "license": "CC BY-SA 4.0",
+  "description": "Syrniki served with sour cream, candied fruits (mango, kumquat) and raspberry. Green tea with mango and bergamot flavour"
+ },
+ {
   "file": "engels-ontbijt-1.jpg",
   "key": "engels-ontbijt",
   "title": "File:Full English breakfast (cropped).jpg",
@@ -259,5 +421,50 @@
   "author": "Acabashi",
   "license": "CC BY-SA 4.0",
   "description": "Full English breakfast lunch (the Bigger breakfast) of double egg, double sausage, bacon, beans, grilled mushroom and tomato, and hash browns, in the restaurant of Sainsbury's Low Hall supermarket, Walthamstow Avenue, Chingford , London, England. Mobile device view : Wikimedia (as at July 2019) makes it difficult to immediately view photo groups related to this image. To see its most relevant allied photos, click on Sainsbury's, Low Hall, Chingford , and this uploader's Food and drink photos . You can add a click-through 'categories' button to the very bottom of photo-pages you view by going to settings... three-bar icon top left. Desktop view : Wikimedia (as at July 2019) makes it difficult to immediately view the helpful category links where you can find images related to this one in a variety of ways; for these go to the very bottom of the page. This image is one of a series of date and/or subject allied consecutive photographs kept in progression or location by file name number and/or time marking. Camera : Panasonic Lumix DMC-TZ90 Software : File lens-corrected, optimized, perhaps cropped, with DxO PhotoLab 2 Elite , and likely further optimized with Adobe Photoshop CS2 ."
+ },
+ {
+  "file": "broodje-doner-1.jpg",
+  "key": "broodje-doner",
+  "title": "File:Döner Kebab.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_Kebab.jpg",
+  "author": "Tim Reckmann",
+  "license": "CC BY 2.0",
+  "description": "This picture by Tim Reckmann can be freely accessed under the specified address Creative Commons. You can also find thousands of other photos at www.ccnull.de. Additional licenses are offered at www.a59.de."
+ },
+ {
+  "file": "broodje-doner-2.jpg",
+  "key": "broodje-doner",
+  "title": "File:Döner kebab Kent Wang.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_kebab_Kent_Wang.jpg",
+  "author": "Kent Wang",
+  "license": "CC BY-SA 2.0",
+  "description": "Döner kebab"
+ },
+ {
+  "file": "sjopska-salade-1.jpg",
+  "key": "sjopska-salade",
+  "title": "File:Шопска салата со овчо сирење.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%BE%D0%BF%D1%81%D0%BA%D0%B0_%D1%81%D0%B0%D0%BB%D0%B0%D1%82%D0%B0_%D1%81%D0%BE_%D0%BE%D0%B2%D1%87%D0%BE_%D1%81%D0%B8%D1%80%D0%B5%D1%9A%D0%B5.jpg",
+  "author": "Gordana Adzieva",
+  "license": "CC BY 4.0",
+  "description": "Shopska salad with white sheep cheese"
+ },
+ {
+  "file": "sjopska-salade-2.jpg",
+  "key": "sjopska-salade",
+  "title": "File:Shopska Salad at Happy.jpg",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Shopska_Salad_at_Happy.jpg",
+  "author": "Fred Cherrygarden",
+  "license": "CC BY-SA 4.0",
+  "description": "Shopska salad as served at Happy Bar & Grill in Sofia."
+ },
+ {
+  "file": "sjopska-salade-3.jpg",
+  "key": "sjopska-salade",
+  "title": "File:Shopska salad bg.JPG",
+  "page_url": "https://commons.wikimedia.org/wiki/File:Shopska_salad_bg.JPG",
+  "author": "Biso",
+  "license": "CC BY 3.0",
+  "description": "Shopska salad"
  }
 ]
