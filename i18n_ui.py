@@ -570,6 +570,7 @@ UI["se_all"]=_t("Alles erin: {n}.","Alles drin: {n}.","Uses all of it: {n}.","Av
 UI["se_all0"]=_t("Niets waar alles in zit.","Nichts, wo alles drin ist.","Nothing that uses all of it.","Rien qui utilise tout.")
 UI["se_some"]=_t("Een deel erin: {n}.","Ein Teil drin: {n}.","Uses some of it: {n}.","Avec une partie : {n}.")
 UI["se_go"]=_t("Bekijk alle {n}","Alle {n} ansehen","See all {n}","Voir les {n}")
+UI["se_sug"]=_t("Suggesties","Vorschläge","Suggestions","Suggestions")
 UI["se_every"]=_t("Alles","Alle","All","Tout")
 UI["se_none"]=_t("Met {q} heb ik nog niets. Probeer een ander ingrediënt.","Mit {q} habe ich noch nichts. Versuch eine andere Zutat.","I have nothing with {q} yet. Try another ingredient.","Je n'ai encore rien avec {q}. Essayez un autre ingrédient.")
 UI["course_label"]=_t("Soort maaltijd","Art der Mahlzeit","Kind of meal","Type de repas")
