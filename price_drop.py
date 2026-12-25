@@ -23,12 +23,15 @@ def previous(cur_date):
     return None
 
 def same_weights(prev,cur):
-    """Pack weights are set by hand. If we corrected one, use it for last week too, so a correction never looks like a price change."""
+    """Only a shop changing its price may look like a price change. Pack weights are set by hand: if we corrected one, use it for last week too.
+    Another product, or a price that was or is borrowed from another shop, counts as unchanged."""
     for iid,i in (prev or {}).get('ing',{}).items():
         for k in SHOP_ORDER:
             for t in ('r','b'):
                 a=(i.get(k) or {}).get(t); c=((cur['ing'].get(iid) or {}).get(k) or {}).get(t)
-                if a and c and a.get('n')==c.get('n') and c.get('g'): a['g']=c['g']
+                if not a or not c: continue
+                if a.get('n')!=c.get('n') or a.get('est') or c.get('est'): a.update(p=c['p'],g=c.get('g'))
+                elif c.get('g'): a['g']=c['g']
     return prev
 
 def _full_bio(data,dish,shop):
@@ -75,6 +78,39 @@ def prices(prev,shops):
             if any(x is not None for x in v): row[k]=v
         if row: out[iid]=row
     return {'date':prev['date'],'ing':out}
+
+def _pack(data,iid,shop,t,name):
+    """the shop's own price of this product in a data.json, or None"""
+    p=((data['ing'].get(iid) or {}).get(shop) or {}).get(t)
+    return p['p'] if p and p.get('n')==name and not p.get('est') else None
+
+FROZEN_DAYS,FROZEN_MIN=7,50
+def history(cur,shops,keep=26):
+    """for the prices page (#prijzen): every price date we have (the newest `keep`), and per shop
+    ix     what 100 euros of the same products on the first date cost on each date. Each step compares only products known on both dates.
+    n      number of products in the last step
+    frozen date since which not one price moved, when that is so long that the source must be standing still (no shop does that), else None
+    items  the products that changed: [ingredient, 'r' or 'b', price on each date (None = unknown)]"""
+    by={cur['date']:cur}
+    for s in _snapshots():
+        if s.get('date','9')<cur['date']: by.setdefault(s['date'],s)
+    dates=sorted(by)[-keep:]; snaps=[by[d] for d in dates]; out={'dates':dates,'shops':{}}
+    for k in shops:
+        rows={}
+        for iid,i in cur['ing'].items():
+            for t in ('r','b'):
+                p=(i.get(k) or {}).get(t)
+                if p and not p.get('est') and p['n'] not in rows: rows[p['n']]=[iid,t,[_pack(s,iid,k,t,p['n']) for s in snaps]]
+        ix,n,since=[100.0],0,dates[0]
+        for j in range(1,len(dates)):
+            both=[(v[j-1],v[j]) for _,_,v in rows.values() if v[j-1] is not None and v[j] is not None]
+            n=len(both); a,b=sum(x for x,_ in both),sum(y for _,y in both)
+            ix.append(ix[-1]*b/a if a else ix[-1])
+            if any(x!=y for x,y in both): since=dates[j]
+        days=(datetime.date.fromisoformat(dates[-1])-datetime.date.fromisoformat(since)).days
+        out['shops'][k]={'ix':[round(x,2) for x in ix],'n':n,'frozen':since if days>=FROZEN_DAYS and n>=FROZEN_MIN else None,
+            'items':[r for r in rows.values() if len({x for x in r[2] if x is not None})>1]}
+    return out
 
 def drops(cur,shops,min_pct=3,min_eur=0.05,prev=False):
     if prev is False: prev=previous(cur['date'])

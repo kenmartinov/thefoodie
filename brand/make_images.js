@@ -1,6 +1,7 @@
 // Makes the pictures people see outside the site:
 //   site/share-<lang>.jpg      preview card for shared links (1200x630)
-//   site/apple-touch-icon.png  icon on a phone home screen
+//   site/apple-touch-icon.png  icon on a phone home screen (iPhone)
+//   site/icon-192.png, icon-512.png, icon-512-round.png  the same icon for Android and computers (app.webmanifest)
 //   site/favicon.ico           browser tab logo for older browsers
 // The tab logo itself is site/favicon.svg. The headline comes from "h1" in i18n_ui.py.
 // Only needed after changing the logo, the headline or the photo. Run from the repo root,
@@ -48,6 +49,11 @@ p{font:700 24px/1.4 Atkinson;color:#2F5D3A}
     return p.screenshot({ omitBackground: !square });
   };
   fs.writeFileSync(path.join(site, 'apple-touch-icon.png'), await png(180, true));
+  // Android may cut the icon into a circle: same background, the letter smaller so nothing falls off
+  await p.setViewportSize({ width: 512, height: 512 });
+  await p.setContent(`<style>*{margin:0}body{background:#2F5D3A}svg{display:block;width:512px;height:512px;transform:scale(.74)}</style>${svg}`);
+  fs.writeFileSync(path.join(site, 'icon-512-round.png'), await p.screenshot());
+  for (const s of [192, 512]) fs.writeFileSync(path.join(site, `icon-${s}.png`), await png(s, true));
   // .ico = small header + one PNG per size
   const sizes = [16, 32, 48], imgs = [];
   for (const s of sizes) imgs.push(await png(s, false));

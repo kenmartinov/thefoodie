@@ -2,7 +2,7 @@
 Usage: python3 build_site.py data.json template.html site/index.html
 Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/, site/tr/ index.html next to it."""
 import sys,json,os,copy,html,hashlib,subprocess
-from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,WITHMEAT,STEP_ALLERGENS,FRUIT,EAT_SOON,FREEZE,AISLE
+from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,WITHMEAT,NOTHALAL,HALAL,STEP_ALLERGENS,FRUIT,EAT_SOON,FREEZE,AISLE,ALT,PORK
 from day_data import MEALS
 from i18n_ui import UI,LANGS,LABEL,date_txt
 import i18n_de,i18n_en,i18n_fr,i18n_tr
@@ -18,7 +18,9 @@ out_nl=sys.argv[3]; root=os.path.dirname(out_nl)
 own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get('est')) or i[k].get('b')) for i in base['ing'].values())]
 PREV=price_drop.same_weights(price_drop.previous(base['date']),base)
 DROP=price_drop.drops(base,own,prev=PREV)
-PREVP=price_drop.prices(PREV,own)
+HIST=price_drop.history(base,own)
+# a shop whose source stands still gets no "same price as last week": we do not know
+PREVP=price_drop.prices(PREV,[k for k in own if not HIST['shops'][k]['frozen']])
 # protein, fat, carbs, sugar, fibre per 100 g from NEVO-online 2025/9.0 (RIVM, CC BY 4.0), via nevo/map.csv
 import csv
 def _num(v):
@@ -33,16 +35,23 @@ try:
         if v and None not in v and _r['ingredient_id'] in base['ing']: base['ing'][_r['ingredient_id']]['nv']=[round(x,1) for x in v]
 except FileNotFoundError: pass
 thermomix.check(base['dinners'])
+assert not set(NOTHALAL)&set(HALAL) and set(NOTHALAL)|set(HALAL)==set(MEAT),('every meat belongs in NOTHALAL or HALAL',set(MEAT)^(set(NOTHALAL)|set(HALAL)))
 assert not set(EAT_SOON)&set(FREEZE) and set(EAT_SOON)|set(FREEZE)<=set(base['ing']),'EAT_SOON and FREEZE: unknown or double ingredient'
 _ai=[i for a in AISLE.values() for i in a]
 assert sorted(_ai)==sorted(base['ing']),('AISLE: missing, unknown or double',set(base['ing'])^set(_ai),{i for i in _ai if _ai.count(i)>1})
+for _k,_v in ALT.items():
+    assert {_k,*_v}<=set(base['ing']) and _k not in _v,('ALT: unknown ingredient',_k,_v)
+    for _s,_n in ((PORK,'pork'),(MEAT,'meat'),(set(MEAT)|set(FISH)|set(NOTVEGA),'not vegetarian')):
+        assert _k in _s or not set(_v)&set(_s),('ALT: swap is '+_n,_k,_v)
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
-    d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['withmeat']=WITHMEAT;d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE};d['aisle']=AISLE
+    d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['withmeat']=WITHMEAT;d['nothalal']=NOTHALAL+NOTVEGA;d['halal']=sorted(HALAL);d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE};d['aisle']=AISLE;d['alt']=ALT
     d['meals']=[dict(m,name=m['name'][lang],how=m['how'][lang],img=dict(m['img'],file=('' if lang=='nl' else '../')+m['img']['file']) if m['img'] and os.path.exists(os.path.join('site',m['img']['file'])) else None) for m in MEALS]
     d['sides']={k:{'parts':v['parts'],'min':v['min'],'name':v[lang][0],'step':v[lang][1]} for k,v in SIDES.items()}; d['fit']=FIT; d['fit0']=DEFAULT
     d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))
     if PREVP: d['prev']=dict(PREVP,txt=date_txt(lang,PREVP['date']))
+    d['date_txt']=date_txt(lang,base['date']); d['old_txt']={k:date_txt(lang,v['frozen']) for k,v in HIST['shops'].items() if v['frozen']}
+    d['hist']=dict(HIST,base=PREV['date'] if PREV else None)
     d['feedback']=FEEDBACK
     if SUPA.get('url') and SUPA.get('key') and CONTACT: d['supa']=SUPA
     for iid,i in d['ing'].items():
@@ -58,11 +67,20 @@ for lang in LANGS:
     names=[SHOPS[k] for k in own]
     shops=names[0] if len(names)==1 else ', '.join(names[:-1])+u['and']+names[-1]
     date=date_txt(lang,d['date'])
-    prices=u['prices_of'].replace('{date}',date)
+    # one date when every shop is fresh, else a date per group; same rule as priceTxt() on the page
+    join=lambda ks:', '.join(ks[:-1])+u['and']+ks[-1] if len(ks)>1 else ks[0]
+    old={}
+    for k in own:
+        if HIST['shops'][k]['frozen']: old.setdefault(HIST['shops'][k]['frozen'],[]).append(SHOPS[k])
+    new=[SHOPS[k] for k in own if not HIST['shops'][k]['frozen']]
+    prices='; '.join(([u['pd_new'].replace('{shops}',join(new)).replace('{date}',date)] if new else [])+[u['pd_old'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(old.items())]) if old else u['prices_of'].replace('{date}',date)
     fill={k:html.escape(v,quote=True) for k,v in u.items()}
+    for k in u:
+        if k.startswith('hs_'): fill[k]=u[k] # these have <b> around button names
+    fill['hs_i1']=u['hs_i1'].replace('</b>','</b> <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9.5H5.5v11h13v-11H16"/><path class="rp" d="M12 14.5V3.2M8.4 6.6L12 3l3.6 3.6"/></svg>',1) # the share icon, next to its name
     fill['hero_p']=html.escape(u['hero_p']).replace('{shops}',shops)
     fill['prices_of']=html.escape(prices)
-    fill['all_lead']=html.escape(u['all_lead']).replace('{prices}',prices[0].lower()+prices[1:] if lang in('nl','en','fr') else prices)
+    fill['all_lead']=html.escape(u['all_lead']).replace('{prices}',prices[0].lower()+prices[1:] if lang in('nl','en','fr') and prices.startswith(u['prices_of'].split(' ')[0]) else prices)
     fill['sources']=html.escape(u['sources']).replace('{link}','<a href="https://github.com/supermarkt/checkjebon">checkjebon</a>').replace('{date}',date)
     fill['lang']=lang
     fill['root']='' if lang=='nl' else '../'
@@ -87,6 +105,12 @@ for lang in LANGS:
     out=out_nl if lang=='nl' else os.path.join(root,lang,'index.html')
     os.makedirs(os.path.dirname(out),exist_ok=True)
     open(out,'w').write(page)
+    # the shortcut on a phone or computer (see "shortcut on the home screen" in template.html); starts in the language it was made in
+    icon=lambda n,p='any':{"src":f"/icon-{n}{'-round' if p=='maskable' else ''}.png","sizes":f"{n}x{n}","type":"image/png","purpose":p}
+    json.dump({"id":"/","name":"thefoodie.nl","short_name":"thefoodie","description":u['meta_desc'],"lang":lang,"start_url":"./","scope":"/",
+      "display":"standalone","background_color":"#F7F3EA","theme_color":"#2F5D3A","icons":[icon(192),icon(512),icon(512,'maskable')],
+      "shortcuts":[{"name":u['sm_week'],"url":"./#week"},{"name":u['sm_go'],"url":"./#winkel"}]},
+      open(os.path.join(os.path.dirname(out),'app.webmanifest'),'w'),ensure_ascii=False,indent=1)
     print('built',out,date,shops)
 if i18n_tr.MISSING: print('Turkish missing, English shown (add to i18n_tr.py):',', '.join(i18n_tr.MISSING))
 # The weekly run that first pulls Turkish still has the old update.sh in memory, which does not add site/tr.
