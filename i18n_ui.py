@@ -564,6 +564,7 @@ UI.update({
 
 UI["search_ph_s"]=_t("Bijv. linzen, spinazie","Z. B. Linsen, Spinat","E.g. lentils, spinach","Ex. lentilles, épinards")
 
+UI["se_btn"]=_t("Zoek een gerecht","Gericht suchen","Search dishes","Chercher un plat")
 UI["se_n"]=_t("Gevonden: {n}. De beste eerst.","Gefunden: {n}. Die besten zuerst.","Found: {n}. Best ones first.","Trouvé : {n}. Les meilleurs d'abord.")
 UI["se_all"]=_t("Alles erin: {n}.","Alles drin: {n}.","Uses all of it: {n}.","Avec tout : {n}.")
 UI["se_all0"]=_t("Niets waar alles in zit.","Nichts, wo alles drin ist.","Nothing that uses all of it.","Rien qui utilise tout.")

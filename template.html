@@ -705,14 +705,19 @@ body.v-shop>header,body.v-shop>footer,body.v-shop .bl,body.v-shop .ck{display:no
 .sm-rec{background:var(--mustard-bg);border-radius:4px;padding:14px 16px;margin:14px 0}.sm-rec p{margin:0}.sm-rec p+p{margin-top:4px}
 /* floating slider for every price on the site */
 .bl{display:none;position:fixed;z-index:4;right:max(20px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));max-width:calc(100vw - 24px)}
-body.v-home .bl,body.v-day .bl,body.v-diets .bl,body.v-mine:not(:has(#rform:not([hidden]))) .bl{display:block}body.v-home footer,body.v-day footer,body.v-diets footer,body.v-mine footer{padding-bottom:96px}
+body.v-home .bl,body.v-day .bl,body.v-diets .bl,body.v-dish .bl,body.v-prices .bl,body.v-mine:not(:has(#rform:not([hidden]))) .bl{display:flex;justify-content:flex-end;align-items:flex-end;gap:8px}body.v-home footer,body.v-day footer,body.v-diets footer,body.v-dish footer,body.v-prices footer,body.v-mine footer{padding-bottom:96px}body.v-dish .bl-pill,body.v-prices .bl-pill{display:none}
+.bl-s{flex:none;width:52px;height:52px;display:grid;place-items:center;padding:0;border-radius:50%;border:1px solid light-dark(transparent,#4a6a54);background:var(--kale);color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.28);cursor:pointer}.bl-s .ic{--pen:#FF7A66}.bl-s.on::after{content:"";position:absolute;width:12px;height:12px;border-radius:50%;background:var(--mustard);transform:translate(18px,-18px)}
+/* search from anywhere: the field sits at the top of the screen on a phone, so the keyboard doesn't cover it */
+.sp{position:fixed;z-index:6;right:max(20px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));width:min(440px,calc(100vw - 24px));max-height:var(--vh,calc(100dvh - 36px));overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:6px solid var(--mustard);border-radius:6px;box-shadow:0 14px 40px rgba(0,0,0,.32);padding:12px 16px 14px}.sp[hidden]{display:none}.sp-t{display:flex;align-items:center;gap:4px}.sp .search,.dlg-s .search{margin:0;flex:1;box-shadow:none;padding:2px 6px 2px 12px}.sp-t button{flex:none;width:44px;height:44px;margin-right:-10px;border:0;background:none;color:var(--ink);font-size:18px}.sp .found,.dlg-s .found{border:0;box-shadow:none;padding:0;margin-top:12px;background:none}
+@media(max-width:600px){.sp{left:12px;right:12px;width:auto;bottom:auto;top:calc(10px + env(safe-area-inset-top))}}
+.dlg-s{padding:0 44px 16px 0}.dlg-s .found{margin-right:-44px}#dlg.only-in .dlg-s{display:none}#dlg .mcard .ch{border-radius:0;margin-top:0}#dlg .found p{margin:0}
 .bl [hidden]{display:none}.bl-pill{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 20px;border-radius:999px;border:1px solid light-dark(transparent,#4a6a54);background:var(--kale);color:#fff;font-size:16px;box-shadow:0 8px 24px rgba(0,0,0,.28);white-space:nowrap}.bl-pill b{font-size:18px;font-variant-numeric:tabular-nums}.bl-pill svg{flex:none}
 .bl-panel{width:min(400px,calc(100vw - 24px));max-height:calc(100dvh - 90px);overflow:auto;background:var(--card);color:var(--ink);border:1px solid var(--line);border-top:6px solid var(--mustard);border-radius:6px;box-shadow:0 14px 40px rgba(0,0,0,.32);padding:14px 18px 16px}
 .bl-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.bl-top h2{margin:0;font-size:20px}#bl-x{width:44px;height:44px;margin-right:-10px;border:0;background:none;color:var(--ink);font-size:18px}
 .bl-sum{display:flex;align-items:center;gap:14px}.bl-sum b{flex:none;font-size:30px;font-variant-numeric:tabular-nums;white-space:nowrap}.bl-sum .meta{font-size:14px;line-height:1.35}#bl-r{accent-color:var(--leaf);margin:4px 0 0}
 .bl-msg{margin:10px 0 0;font-size:15px;line-height:1.4;min-height:2.8em}#bl-sh>.meta{margin:10px 0 4px}.bl-shops{display:grid;grid-template-columns:1fr 1fr;gap:4px 8px}.bl-shops .chip{white-space:nowrap;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:0 10px;font-size:15px}.bl-shops b{font-variant-numeric:tabular-nums}.bl-shops .lo{color:var(--leaf)}
 .bl-shops [data-sh=mix]{grid-column:1/-1}.tots .small[data-bl]{display:block;margin-top:10px}.bl-shops .chip>*{flex:none}.biob[hidden]{display:none}
-@media(max-width:600px){.bl{right:12px;left:12px;bottom:calc(12px + env(safe-area-inset-bottom))}.bl-pill{margin:0 auto}.bl-panel{width:100%}}@media(max-width:380px){.bl-pill{padding:0 14px;gap:8px;font-size:14px}}
+@media(max-width:600px){.bl{right:12px;left:12px;bottom:calc(12px + env(safe-area-inset-bottom))}body .bl.bl{justify-content:center!important}body.v-dish .bl.bl,body.v-prices .bl.bl{left:auto}.bl-pill{padding:0 16px}.bl-panel{width:100%}}@media(max-width:400px){.bl-pill{padding:0 12px;gap:8px;font-size:15px}.bl-pill b{font-size:17px}}@media(max-width:375px){.bl-pill .bb{display:none}}
 /* hero motion: the tip card hints a swipe, flies off on X / tick, and can be dragged */
 .stack3::before,.stack3::after{transform-origin:50% 100%}
 .stack3::before{animation:stkA 7s ease-in-out infinite}.stack3::after{animation:stkB 7s ease-in-out infinite}
@@ -796,7 +801,7 @@ body.v-home .bl,body.v-day .bl,body.v-diets .bl,body.v-mine:not(:has(#rform:not(
 .ck[hidden]{display:none}.ck h2{font-size:19px;margin:0 0 4px}.ck p{margin:0;font-size:15px;line-height:1.4}.ck-c{flex:none;margin-top:2px}.ck-a{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin-top:10px}.ck-a .pri{min-height:44px;padding:0 18px;border:0;border-radius:6px;font-size:16px;cursor:pointer}.ck-a a{font-size:15px;padding:10px 0}
 .ck .b2,.ck .b3{opacity:0}.ck.eat .b2{animation:ckb 0s .15s forwards}.ck.eat .b3{animation:ckb 0s .45s forwards}.ck.eat{opacity:0;transform:translateY(8px);transition-delay:.7s}@keyframes ckb{to{opacity:1}}
 .bl:has(#bl-panel:not([hidden]))~.ck{visibility:hidden}
-@media(max-width:820px){.ck{left:12px;right:12px;width:auto;max-width:440px;margin:0 auto;bottom:calc(12px + env(safe-area-inset-bottom))}body.v-home .ck,body.v-day .ck,body.v-diets .ck{bottom:calc(74px + env(safe-area-inset-bottom))}}
+@media(max-width:820px){.ck{left:12px;right:12px;width:auto;max-width:440px;margin:0 auto;bottom:calc(12px + env(safe-area-inset-bottom))}body.v-home .ck,body.v-day .ck,body.v-diets .ck,body.v-mine .ck,body.v-dish .ck,body.v-prices .ck{bottom:calc(74px + env(safe-area-inset-bottom))}}
 @media(max-width:600px){.ck{padding:10px 12px;gap:10px}.ck-c{width:40px;height:40px}.ck h2{font-size:18px}.ck-a{gap:0 12px;margin-top:6px}.ck-a .pri{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){.ck,.ck.eat{transition:none}}
 /* shortcut on the home screen: card under the week, link in the footer */
@@ -1085,6 +1090,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 
 <dialog id="dlg" aria-label="{{my_h}}">
 <button class="xbtn" id="dlg-x" type="button" aria-label="{{close}}">✕</button>
+<div class="dlg-s" id="dlg-s" role="search"><label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input type="search" data-sb placeholder="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off" enterkeyhint="search"></label><div class="found" hidden></div></div>
 <div id="dlg-card" class="mcard"></div>
 <div id="dlg-out"><h2 id="dlg-h">{{login_h}}</h2><p class="meta dlg-p">{{prof_device}}</p>
 <div id="lgoo"><button type="button" class="gbtn" id="lgoo-b"><svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>{{login_google}}</button><button type="button" class="lmail" id="lmail" aria-expanded="false" aria-controls="lform">{{login_or}}</button></div>
@@ -1095,7 +1101,8 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div class="stack2"><button class="ghost" id="dlg-out-btn" type="button">{{logout}}</button></div></div>
 </dialog>
 
-<div class="bl" id="bl"><button type="button" class="bl-pill" id="bl-pill" aria-expanded="false" aria-controls="bl-panel" title="{{bl_h}}"></button>
+<div class="sp" id="sp" role="search" hidden><div class="sp-t"><label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input type="search" data-sb placeholder="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off" enterkeyhint="search"></label><button type="button" id="sp-x" aria-label="{{close}}">✕</button></div><div class="found" hidden></div></div>
+<div class="bl" id="bl"><button type="button" class="bl-s" id="bl-s" aria-expanded="false" aria-controls="sp" aria-label="{{se_btn}}" title="{{se_btn}}"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg></button><button type="button" class="bl-pill" id="bl-pill" aria-expanded="false" aria-controls="bl-panel" title="{{bl_h}}"></button>
 <section class="bl-panel" id="bl-panel" aria-labelledby="bl-h" hidden><div class="bl-top"><h2 id="bl-h">{{bl_h}}</h2><button type="button" id="bl-x" aria-label="{{close}}">✕</button></div>
 <div class="bl-sum" id="bl-sum"></div>
 <input type="range" id="bl-r" min="0" max="10" step="1" aria-label="{{slider}}"><div class="ends"><span>{{cheapest}}</span><span>{{mostbio}}</span></div>
@@ -1310,10 +1317,12 @@ const sqTicks=x=>sq().length>1?`<span class="has">${sqHits(x).map(g=>`<span>✓ 
 /* why nothing came up: a filter is in the way, or the dishes do not use it */
 const sqNone=()=>sq().length&&!ALLD().some(x=>sqHits(x).length)?tr('se_none',{q:esc(sq().map(g=>g.t).join(', '))}):T.nomatch;
 /* the best three right under the search bar, because the list itself is far down the page */
-function found(){
-  const el=document.getElementById('found'),g=sq();el.hidden=!g.length;if(!g.length){el.innerHTML='';return}
+/* the same results under every search field: hero, search button, person icon */
+function found(){for(const el of document.querySelectorAll('.found'))foundIn(el);const b=document.getElementById('bl-s');b.classList.toggle('on',sq().length>0)}
+function foundIn(el){
+  const g=sq();el.hidden=!g.length;if(!g.length){el.innerHTML='';return}
   const a=pick(ALLD()).filter(x=>!st.onlyfav||isFav(x)),full=a.filter(x=>sqHits(x).length===g.length).length;
-  el.innerHTML=a.length?`<p role="status">${g.length>1?[full?tr('se_all',{n:full}):T.se_all0,a.length>full?tr('se_some',{n:a.length-full}):''].filter(Boolean).join(' '):tr('se_n',{n:a.length})}</p><ul>${a.slice(0,3).map(x=>`<li><a href="#${x.id}">${img(x,'')}<span><b>${esc(x.name)}</b>${sqTicks(x)}</span><b>${bioPrice(x)}</b></a></li>`).join('')}</ul>${a.length>3?`<button type="button" class="btn" id="foundgo">${tr('se_go',{n:a.length})}</button>`:''}`:`<p role="status">${sqNone()}</p>`;
+  el.innerHTML=a.length?`<p role="status">${g.length>1?[full?tr('se_all',{n:full}):T.se_all0,a.length>full?tr('se_some',{n:a.length-full}):''].filter(Boolean).join(' '):tr('se_n',{n:a.length})}</p><ul>${a.slice(0,3).map(x=>`<li><a href="#${x.id}">${img(x,'')}<span><b>${esc(x.name)}</b>${sqTicks(x)}</span><b>${bioPrice(x)}</b></a></li>`).join('')}</ul>${a.length>3?`<button type="button" class="btn" data-foundgo>${tr('se_go',{n:a.length})}</button>`:''}`:`<p role="status">${sqNone()}</p>`;
 }
 function toFound(){document.getElementById('course').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 function pick(pool=coursePool()){
@@ -2091,7 +2100,7 @@ function diets(){
   document.getElementById('di-rows').innerHTML=rows.map(([x,m])=>`<tr><td><a href="#${x.id}">${esc(x.name)}</a></td>${m.miss?`<td class="num" colspan="3">${T.di_unknown}</td>`:`<td class="num">${g(m.c)}</td><td class="num">${g(m.s)}</td><td class="num">${g(m.b)}</td>`}</tr>`).join('');
 }
 document.getElementById('di-sort').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){diSort=b.dataset.k;diets()}});
-document.getElementById('di-cards').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;qf.clear();setQuery('');document.getElementById('q').value='';st.onlyfav=false;DIETS.find(d=>d[0]===b.dataset.d)[2]();location.hash='gerechten'});
+document.getElementById('di-cards').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;qf.clear();setQuery('');qSync();st.onlyfav=false;DIETS.find(d=>d[0]===b.dataset.d)[2]();location.hash='gerechten'});
 /* ---------- day planner (#mijn-dag): whole days against a calorie goal. Kept on this device only. ---------- */
 const FRUIT=new Set(D.fruit||[]),DYT=['b','l','d'];
 const goal=()=>st.goal||need()||2000;
@@ -2591,9 +2600,21 @@ document.getElementById('dcook').addEventListener('click',()=>{document.getEleme
 document.getElementById('cards').addEventListener('click',e=>{const b=e.target.closest('.heart');if(!b)return;e.preventDefault();toggleFav(byId(b.dataset.f));home()});
 document.getElementById('algs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const a=b.dataset.a;st.no=st.no.includes(a)?st.no.filter(z=>z!==a):[...st.no,a];save();home()});
 document.getElementById('onlyfav').addEventListener('click',()=>{st.onlyfav=!st.onlyfav;home()});
-document.getElementById('q').addEventListener('input',e=>{setQuery(e.target.value);home()});
-document.getElementById('q').addEventListener('keydown',e=>{if(e.key!=='Enter'||e.isComposing||!sq().length)return;e.preventDefault();e.target.blur();toFound()});
-document.getElementById('found').addEventListener('click',e=>{if(e.target.closest('#foundgo'))toFound()});
+const QS=[document.getElementById('q'),...document.querySelectorAll('[data-sb]')];
+const qSync=()=>{for(const q of QS)if(q!==document.activeElement||q.value!==query)q.value=query};
+/* to the list with everything found, from whatever page this is */
+function foundAll(){spOpen(false);menuClose();if(document.body.classList.contains('v-home'))return toFound();addEventListener('hashchange',()=>setTimeout(toFound,60),{once:true});location.hash='gerechten'}
+function spOpen(on,focus){const p=document.getElementById('sp'),b=document.getElementById('bl-s');if(p.hidden===!on)return;if(on)bioOpen(false,true);p.hidden=!on;document.getElementById('bl').style.visibility=on?'hidden':'';b.setAttribute('aria-expanded',on);if(on){spFit();const q=p.querySelector('input');qSync();q.focus({preventScroll:true});q.select()}else if(focus)b.focus({preventScroll:true})}
+/* as high as what the keyboard leaves free */
+function spFit(){const v=window.visualViewport;document.getElementById('sp').style.setProperty('--vh',Math.round((v?v.height:innerHeight)-24)+'px')}
+if(window.visualViewport)visualViewport.addEventListener('resize',spFit);
+document.getElementById('bl-s').addEventListener('click',()=>spOpen(true));document.getElementById('sp-x').addEventListener('click',()=>spOpen(false,true));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.getElementById('sp').hidden)spOpen(false,true)});
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('#sp,#bl-s'))spOpen(false)});addEventListener('hashchange',()=>spOpen(false));
+document.getElementById('sp').addEventListener('click',e=>{if(e.target.closest('a'))spOpen(false)});
+for(const q of QS)q.addEventListener('input',e=>{setQuery(e.target.value);qSync();home()});
+for(const q of QS)q.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.isComposing||!sq().length)return;e.preventDefault();e.target.blur();foundAll()});
+document.addEventListener('click',e=>{if(e.target.closest('[data-foundgo]'))foundAll()});
 document.getElementById('course').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;course=b.dataset.c;home()});
 document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);if(q==='bio'&&qf.has(q)&&st.bio<10){st.bio=10;save()} /* this filter is about the most organic version */home()});
 document.querySelector('.seg2').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sortBy=b.dataset.s;home()});
@@ -2663,7 +2684,7 @@ function bioBar(){
   const B=has?basket(ws):null,now=has?B.tot:avg(st.bio),val=l=>has?tot(l):avg(l);
   const share=has?bioShare(B):D.dinners.reduce((a,x)=>a+shown(x).share,0)/D.dinners.length;
   const price=has?ap(rough(B),eur(now)):'≈ '+eur(now),pct=PCT.format(share);
-  blEl('pill').innerHTML=`<svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h7.4M16.6 8H20M4 16h3.4M12.6 16H20"/><path class="rp" d="M14 5.3c1.6-.1 2.8 1.2 2.8 2.7 0 1.6-1.3 2.8-2.9 2.8-1.5-.1-2.7-1.3-2.6-2.9.1-1.5 1.2-2.5 2.7-2.6"/><circle cx="10" cy="16" r="2.6"/></svg><span><b>${price}</b> ${has?T.bl_pw:T.bl_pp} · ${pct} ${T.bio}</span>`;
+  blEl('pill').innerHTML=`<svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h7.4M16.6 8H20M4 16h3.4M12.6 16H20"/><path class="rp" d="M14 5.3c1.6-.1 2.8 1.2 2.8 2.7 0 1.6-1.3 2.8-2.9 2.8-1.5-.1-2.7-1.3-2.6-2.9.1-1.5 1.2-2.5 2.7-2.6"/><circle cx="10" cy="16" r="2.6"/></svg><span><b>${price}</b> ${has?T.bl_pw:T.bl_pp}<span class="bb"> · ${pct} ${T.bio}</span></span>`;
   blEl('r').value=st.bio;blEl('r').setAttribute('aria-valuetext',`${eur(now)}, ${pct} ${T.bio}`);
   blEl('sum').innerHTML=`<b>${price}</b><span class="meta">${has?tr('bl_week',{n:plan.length,persons:per(st.pers)}):T.bl_avg}<br>${pct} ${T.bio}</span>`;
   const save=val(10)-now,more=now-val(0),was=has&&save>=0.01?atWeek(ws,10).items.filter(e=>e.buy&&e.bio):[],bioNow=new Set(has?B.items.filter(e=>e.bio).map(e=>e.id):[]),reg=[...new Map(was.filter(e=>!bioNow.has(e.id)).sort((a,b)=>b.cost-a.cost).map(e=>[e.id,inText(e.name)])).values()];
@@ -2677,7 +2698,7 @@ function bioView(){
   if(c.contains('v-mine')){const a=[...document.querySelectorAll('#mine .wrap>*')].find(q=>q.getBoundingClientRect().bottom>innerHeight/2),y=a&&a.getBoundingClientRect().top;sumUI();if(a)scrollBy({top:a.getBoundingClientRect().top-y,behavior:'instant'});return}
   const a=[...document.querySelectorAll('#home>section')].find(q=>q.getBoundingClientRect().bottom>innerHeight/2),y=a&&a.getBoundingClientRect().top;home();if(a)scrollBy({top:a.getBoundingClientRect().top-y,behavior:'instant'});
 }
-function bioOpen(on){blEl('panel').hidden=!on;blEl('pill').hidden=on;blEl('pill').setAttribute('aria-expanded',on);(on?blEl('r'):blEl('pill')).focus({preventScroll:true})}
+function bioOpen(on,quiet){if(!on&&blEl('panel').hidden)return;blEl('panel').hidden=!on;blEl('pill').hidden=on;blEl('pill').setAttribute('aria-expanded',on);blEl('s').hidden=on;if(!quiet)(on?blEl('r'):blEl('pill')).focus({preventScroll:true})}
 blEl('pill').addEventListener('click',()=>bioOpen(true));blEl('x').addEventListener('click',()=>bioOpen(false));
 document.getElementById('bl').addEventListener('keydown',e=>{if(e.key==='Escape'&&!blEl('panel').hidden)bioOpen(false)});
 document.addEventListener('click',e=>{if(e.target.closest('[data-bl]'))bioOpen(true)});
