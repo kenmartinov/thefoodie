@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "ing": {
   "aardappelen": {
    "name": "Aardappelen (kruimig)",
@@ -4424,7 +4424,7 @@
   },
   "lente-ui": {
    "name": "Lente-uitjes",
-   "kcal": 32,
+   "kcal": 37,
    "al": [],
    "ah": {
     "r": {
@@ -5131,7 +5131,7 @@
   },
   "rijstnoedels": {
    "name": "Rijstnoedels",
-   "kcal": 360,
+   "kcal": 352,
    "al": [],
    "ah": {
     "r": {
@@ -5962,7 +5962,7 @@
   },
   "halloumi": {
    "name": "Halloumi",
-   "kcal": 320,
+   "kcal": 297,
    "al": [
     "melk"
    ],
@@ -10460,7 +10460,7 @@
     "Laat het beslag 15 minuten rusten.",
     "Smelt een klontje boter in een koekenpan, schenk een laagje beslag erin en draai de pan rond.",
     "Bak de pannenkoek tot de bovenkant droog is, keer hem om en bak de andere kant kort.",
-    "Serveer met stroop. Ook lekker met spekjes, appel of kaas erin."
+    "Serveer met stroop. Ook lekker met appel of kaas erin."
    ],
    "img": {
     "file": "img/pannenkoeken.jpg",
