@@ -60,6 +60,7 @@ M={
 'rozijnen':(33,''),'amandelen':(5049,''),'chiazaad':(3447,''),'sojadrink':(3180,''),'sojayoghurt':(5247,'some shops sell a sweetened one'),
 'edamame':(971,'cooked soya beans'),'roggebrood':(242,''),'rijstwafels':(3325,''),'witte bollen':(2351,'white bread used'),'haring':(350,''),
 'mosselen':(5326,''),'geitenkaas':(1650,''),'radijs':(124,''),'pompoenpitten':(2806,''),'kappertjes':(2402,''),
+'boemboe rendang':(2473, 'kruidenpasta/boemboe'),'rotivellen':(2312, 'sada roti'),'ras el hanout':None,
 }
 N={int(r['nevo_code']):r for r in csv.DictReader(open('nevo/nevo.csv',encoding='utf-8'))}
 ids=[i[0] for i in f.ING];old={i[0]:i[2] for i in f.ING}

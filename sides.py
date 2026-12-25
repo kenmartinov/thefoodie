@@ -65,6 +65,20 @@ DEFAULT=["groene-salade","wortelsalade","tomatensalade"]
 _STEW=["wortelsalade","witlofsalade","komkommersalade"]
 _ASIA=["komkommersalade","spitskool","broccoli"]
 FIT={
+"gado-gado":["komkommersalade", "snackgroente", "broccoli"],
+"soto-ajam":["komkommersalade", "spitskool", "broccoli"],
+"rendang-met-rijst":["komkommersalade", "spitskool", "broccoli"],
+"roti-met-kip-en-sperziebonen":["komkommersalade", "tomatensalade", "wortelsalade"],
+"kapsalon":["wortelsalade", "snackgroente", "komkommersalade"],
+"kofte-met-bulgur-en-yoghurt":["komkommersalade", "wortelsalade", "groene-salade"],
+"cevapcici-met-ajvar-en-brood":["komkommersalade", "tomatensalade", "groene-salade"],
+"sarma-met-aardappelpuree":["komkommersalade", "wortelsalade", "tomatensalade"],
+"borsjt-met-roggebrood":["komkommersalade", "snackgroente", "groene-salade"],
+"biefstuk-stroganoff-met-rijst":["groene-salade", "sperziebonen", "broccoli"],
+"mac-and-cheese-met-broccoli":["tomatensalade", "groene-salade", "wortelsalade"],
+"cottage-pie":["broccoli", "sperziebonen", "groene-salade"],
+"tajine-met-kip-citroen-en-olijven":["komkommersalade", "tomatensalade", "wortelsalade"],
+"harira-met-brood":["snackgroente", "komkommersalade", "wortelsalade"],
 "quiche-met-spinazie-en-feta":["tomatensalade", "wortelsalade", "groene-salade"],
 "pompoensoep-met-kokosmelk":["snackgroente", "groene-salade", "tomatensalade"],
 "moussaka":["groene-salade", "tomatensalade", "komkommersalade"],

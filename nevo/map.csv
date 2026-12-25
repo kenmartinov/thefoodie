@@ -88,7 +88,7 @@ tauge,58,Tauge rauw,25,25,
 paksoi,1892,Paksoi rauw,14,14,
 spitskool,53,Kool spits- rauw,42,42,
 avocado,689,Avocado,186,186,
-lente-ui,63,Ui rauw,37,32,NEVO has no spring onion; raw onion used
+lente-ui,63,Ui rauw,37,37,NEVO has no spring onion; raw onion used
 gember,832,Gemberwortel,81,81,
 rode peper,2524,Peper Spaanse rauw,30,30,
 citroen,158,Citroen,36,36,
@@ -104,7 +104,7 @@ basmatirijst,5,Rijst witte rauw,352,352,white rice
 bulgur,1015,Tarwe gebroken bulgur rauw,340,340,
 quinoa,3153,Quinoa rauw,354,354,
 havermout,213,Vlokken haver-,366,366,
-rijstnoedels,5,Rijst witte rauw,352,360,NEVO has only boiled rice noodles; dry white rice used
+rijstnoedels,5,Rijst witte rauw,352,352,NEVO has only boiled rice noodles; dry white rice used
 gnocchi,5418,Gnocchi onbereid,174,174,
 tortellini,,,270,270,no NEVO match; old kcal kept
 bladerdeeg,,,390,390,no NEVO match; old kcal kept
@@ -123,7 +123,7 @@ kwark,305,Kwark magere,51,51,
 roomkaas,719,Kaas room- zachte Mon Chou,316,316,Mon Chou
 mozzarella,1955,Kaas Mozzarella gemaakt v koemelk,253,253,
 feta,3362,Kaas Feta,274,274,
-halloumi,3045,Kaas schapen-/geiten- Turkse 50+ blik,297,320,NEVO has no halloumi; Turkish sheep/goat cheese used
+halloumi,3045,Kaas schapen-/geiten- Turkse 50+ blik,297,297,NEVO has no halloumi; Turkish sheep/goat cheese used
 goudse kaas,2757,Kaas Goudse 48+ jong belegen,370,370,
 yoghurt,1502,Yoghurt halfvolle,50,50,
 kippendijen,1305,Kip z vel rauw,139,139,NEVO has no thigh fillet; chicken without skin used
@@ -209,3 +209,6 @@ geitenkaas,1650,Kaas geiten- verse,207,207,
 radijs,124,Radijs rauw,22,22,
 pompoenpitten,2806,Pompoenpitten,574,574,
 kappertjes,2402,Kappertjes,43,43,
+boemboe rendang,2473,Pasta kruiden-/boemboe,306,306,kruidenpasta/boemboe
+rotivellen,2312,Roti v bloem (sada roti),307,307,sada roti
+ras el hanout,,,300,300,no NEVO match; old kcal kept

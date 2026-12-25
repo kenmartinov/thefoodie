@@ -215,6 +215,10 @@ ING=[
 ("radijs","Radijs",22,{"ahr":("AH Radijs",0.79,200),"jr":("Jumbo Radijs 200 g",0.85,200),"lr":("Snackradijs",0.89,250)}),
 ("pompoenpitten","Pompoenpitten",574,{"ahr":("AH Pompoenpitten",3.29,100),"ahb":("AH Biologisch Pompoenpitten",6.39,500),"jr":("Jumbo Pompoenpitten Ongeroosterd 125 g",3.49,125),"jb":("Jumbo Pompoenpitten Biologisch 500 g",6.39,500),"lr":("Pompoenpitten",1.99,200)}),
 ("kappertjes","Kappertjes",43,{"ahr":("AH Kappertjes",0.79,60,"uitgelekt gewicht geschat"),"ahb":("AH Biologisch Kappertjes",0.85,60,"uitgelekt gewicht geschat"),"jr":("Jumbo Kappertjes in Azijn 100 g",0.49,60,"uitgelekt gewicht geschat"),"lr":("Kappertjes",0.45,60,"uitgelekt gewicht geschat")}),
+# dishes from other kitchens (2026-12-24)
+("boemboe rendang","Boemboe rendang (kruidenpasta)",306,{"ahr":("AH Boemboe rendang",0.99,95)}),
+("rotivellen","Rotivellen",307,{"ahr":("Faja Lobi Surinaamse sandhia's roti",3.09,200),"jr":("Faja Lobi Sandhia's Roti 4 Stuks 280 g",3.29,280),"lr":("Roti wraps",1.49,370)}),
+("ras el hanout","Ras el hanout",300,{"ahr":("Euroma Ras el hanout by Jonnie Boer",3.29,49),"jr":("Verstegen World Spice Blend Ras El Hanout 34g",2.99,34)}),
 ]
 REC=[
 ("Hutspot met klapstuk",[("aardappelen",250),("winterpeen",150),("uien",75),("runderlappen",125),("boter",10),("melk",30)]),
@@ -289,6 +293,21 @@ REC=[
 ("Hamburgers zonder broodje",[("hamburgers",200),("boter",5),("mosterd",10)]),
 ("Braadworst uit de pan",[("braadworst",200),("boter",10),("mosterd",10)]),
 ("Gehaktballetjes met mosterd",[("hoh gehakt",150),("eieren",15),("mosterd",10),("boter",15)]),
+# dishes from other kitchens (2026-12-24)
+("Gado-gado",[("krieltjes",150),("sperziebonen",100),("spitskool",75),("tauge",60),("winterpeen",50),("eieren",60),("satesaus",75)]),
+("Soto ajam",[("kipfilet",100),("rijstnoedels",50),("tauge",75),("eieren",60),("prei",60),("winterpeen",50),("uien",40),("gember",5),("knoflook",4),("kerrie",2),("bouillon",5),("limoen",15),("zonnebloemolie",5)]),
+("Rendang met rijst",[("runderlappen",125),("boemboe rendang",25),("kokosmelk",100),("uien",60),("knoflook",4),("basmatirijst",75),("sperziebonen",125),("zonnebloemolie",5)]),
+("Roti met kip en sperziebonen",[("rotivellen",70),("kippendijen",110),("aardappelen",150),("sperziebonen",125),("eieren",60),("tomaten",50),("uien",50),("knoflook",4),("kerrie",5),("bouillon",3),("zonnebloemolie",8)]),
+("Kapsalon",[("friet",200),("kipshoarma",100),("geraspte kaas",30),("ijsbergsla",50),("tomaten",75),("komkommer",75),("yoghurt",30),("mayonaise",10),("knoflook",2),("sambal",5),("zonnebloemolie",4)]),
+("Kofte met bulgur en yoghurt",[("rundergehakt",110),("bulgur",70),("tomaten",100),("komkommer",75),("paprika",60),("uien",40),("rode ui",15),("knoflook",3),("komijn",1),("paprikapoeder",1),("tomatenpuree",10),("yoghurt",60),("verse kruiden",4),("citroen",15),("olijfolie",10)]),
+("Cevapcici met ajvar en brood",[("rundergehakt",125),("pita",80),("paprika",150),("aubergine",80),("rode ui",30),("tomaten",75),("knoflook",5),("paprikapoeder",1),("azijn",3),("olijfolie",10)]),
+("Sarma met aardappelpuree",[("spitskool",200),("rundergehakt",100),("rijst",20),("tomatenblokjes",150),("uien",50),("knoflook",3),("paprikapoeder",2),("bouillon",3),("aardappelen",200),("melk",30),("boter",5),("zonnebloemolie",5),("creme fraiche",15)]),
+("Borsjt met roggebrood",[("rode bieten",175),("spitskool",75),("aardappelen",100),("winterpeen",60),("uien",50),("witte bonen",60),("tomatenpuree",15),("knoflook",4),("bouillon",5),("azijn",5),("zonnebloemolie",7),("creme fraiche",25),("roggebrood",50)]),
+("Biefstuk stroganoff met rijst",[("biefstuk",110),("champignons",125),("uien",60),("creme fraiche",40),("mosterd",5),("paprikapoeder",2),("bouillon",3),("tomatenpuree",8),("rijst",75),("boter",10),("augurken",25)]),
+("Mac and cheese met broccoli",[("macaroni",85),("geraspte kaas",60),("melk",150),("bloem",10),("boter",10),("mosterd",4),("broccoli",150),("paneermeel",8)]),
+("Cottage pie",[("rundergehakt",110),("aardappelen",250),("winterpeen",75),("uien",60),("bleekselderij",40),("diepvries groente",60),("tomatenpuree",15),("bouillon",4),("bloem",4),("melk",35),("boter",10),("zonnebloemolie",4)]),
+("Tajine met kip, citroen en olijven",[("kippendijen",110),("couscous",70),("winterpeen",100),("courgette",100),("uien",60),("kikkererwten",50),("olijven",25),("citroen",20),("ras el hanout",2),("knoflook",4),("bouillon",3),("olijfolie",8),("verse kruiden",3)]),
+("Harira met brood",[("groene linzen",60),("kikkererwten",60),("tomatenblokjes",150),("bleekselderij",50),("winterpeen",50),("uien",60),("tomatenpuree",10),("ras el hanout",2),("gember",3),("bouillon",5),("verse kruiden",4),("citroen",15),("olijfolie",8),("stokbrood",75)]),
 ]
 
 BLURB={
@@ -362,6 +381,21 @@ BLURB={
 "Hamburgers zonder broodje":"Twee hamburgers uit de pan, met mosterd. Het broodje is niet vergeten, het was niet uitgenodigd.",
 "Braadworst uit de pan":"Braadworst uit de pan, met mosterd. Doe de deksel erop, dan blijft je fornuis ook te redden.",
 "Gehaktballetjes met mosterd":"Kleine gehaktballetjes zonder paneermeel, gebakken in boter. Tel ze vooraf, anders klopt het straks niet.",
+# dishes from other kitchens (2026-12-24)
+"Gado-gado":"Aardappel, groente en ei onder een warme pindasaus. Letterlijk 'mengelmoes', en dat bedoelen ze goed.",
+"Soto ajam":"Gele kippensoep met noedels, taugé en ei. Indonesische kippensoep, dus ook goed als je níét ziek bent.",
+"Rendang met rijst":"Rundvlees, uren gestoofd in kokosmelk en kruiden, met rijst en boontjes. Haast is hier het enige verkeerde ingrediënt.",
+"Roti met kip en sperziebonen":"Surinaamse roti met kerriekip, aardappel, boontjes en ei. Bestek mag blijven liggen, je roti ís het bestek.",
+"Kapsalon":"Friet, shoarma, gesmolten kaas en sla. Bedacht door een Rotterdamse kapper, en nee, hij knipte er niets af.",
+"Kofte met bulgur en yoghurt":"Turkse gehaktballetjes met tomatenbulgur, salade en yoghurt. De neef van je gehaktbal, maar dan bereisd.",
+"Cevapcici met ajvar en brood":"Gegrilde gehaktrolletjes van de Balkan, met zelfgemaakte paprikasaus, brood en rauwe ui. Plan geen date erna.",
+"Sarma met aardappelpuree":"Koolrolletjes van de Balkan met gehakt en rijst in tomatensaus, puree erbij. Inpakken kun je al, het was net Sinterklaas.",
+"Borsjt met roggebrood":"Bietensoep uit Oekraïne, geliefd in heel Oost-Europa, met kool, bonen en roggebrood. Draag vandaag geen wit.",
+"Biefstuk stroganoff met rijst":"Reepjes biefstuk en champignons in romige mosterdsaus, met rijst. Russische adel op een doordeweekse dinsdag.",
+"Mac and cheese met broccoli":"Amerikaanse macaroni in kaassaus uit de oven. De broccoli is mijn idee, de Amerikanen kun je hier niets verwijten.",
+"Cottage pie":"Engelse ovenschotel van gehakt en groente onder een dak van puree. Een pie zonder deeg, en niemand die klaagt.",
+"Tajine met kip, citroen en olijven":"Marokkaanse stoof met kip, groente, citroen en olijven, met couscous. Geen tajine in huis? Een pan met een deksel houdt ook zijn mond.",
+"Harira met brood":"Marokkaanse soep met linzen, kikkererwten en tomaat, met brood. Bekend van de ramadan, maar ook op een natte maandag prima.",
 }
 SHOPS={"ah":"Albert Heijn","jumbo":"Jumbo","lidl":"Lidl","aldi":"Aldi"}
 KEYS={"ah":("ahr","ahb"),"jumbo":("jr","jb"),"lidl":("lr","lb"),"aldi":("ar","ab")}
@@ -775,6 +809,86 @@ STEPS={
 "Verhit de boter en bak de balletjes in 5 minuten rondom bruin.",
 "Zet het vuur lager en bak ze in 8 tot 10 minuten door en door gaar. Schud de pan af en toe.",
 "Serveer met de rest van de mosterd."]),
+# dishes from other kitchens (2026-12-24)
+"Gado-gado":(35,[
+"Kook de krieltjes in 15 minuten gaar. Kook de eieren 8 minuten en laat ze schrikken onder koud water.",
+"Snijd de spitskool en wortel in reepjes. Kook de sperziebonen 8 minuten en doe de laatste 2 minuten de spitskool en wortel erbij.",
+"Overgiet de taugé in een vergiet met kokend water. Laat alle groente goed uitlekken.",
+"Warm de satésaus op met een scheutje water. Verdeel groente, krieltjes en gehalveerde eieren over de borden en schenk de saus erover."]),
+"Soto ajam":(45,[
+"Snijd ui, knoflook en gember fijn en bak ze 3 minuten in de olie. Roer de kerrie er kort door.",
+"Voeg per persoon 400 ml water en het bouillonblokje toe. Leg de kipfilet erin en laat 20 minuten zacht koken.",
+"Kook de eieren 8 minuten. Week de noedels volgens de verpakking.",
+"Haal de kip eruit en trek hem met twee vorken uit elkaar. Kook de prei in ringen en de wortel in reepjes 5 minuten mee in de soep.",
+"Verdeel noedels, taugé, kip en een half ei over diepe kommen. Schenk de kokendhete soep erover en knijp er limoen boven uit."]),
+"Rendang met rijst":(180,[
+"Snijd het vlees in blokjes en bak het bruin in de olie. Voeg de gesneden ui en knoflook toe en bak 3 minuten mee.",
+"Roer de boemboe erdoor en bak 1 minuut. Voeg de kokosmelk en 100 ml water per persoon toe.",
+"Laat 2,5 uur zacht stoven met het deksel schuin op de pan. Roer af en toe en voeg water toe als het droog kookt.",
+"Haal het deksel eraf als het vlees zacht is en laat de saus indikken tot hij aan het vlees plakt.",
+"Kook de rijst volgens de verpakking en de sperziebonen in 8 tot 10 minuten gaar. Eet ze erbij."]),
+"Roti met kip en sperziebonen":(60,[
+"Snijd de kip in stukken. Bak de helft van de ui met de knoflook in de helft van de olie, voeg de kip en de kerrie toe en bak 5 minuten.",
+"Voeg de aardappel in stukken, het bouillonblokje en 150 ml water per persoon toe. Laat 25 minuten stoven met het deksel op de pan.",
+"Kook de eieren 8 minuten, pel ze en leg ze de laatste 10 minuten bij de kip.",
+"Bak de rest van de ui in de rest van de olie. Voeg de boontjes, de tomaat en een scheut water toe en stoof 12 minuten.",
+"Verwarm de rotivellen volgens de verpakking. Scheur er stukken af en schep daar alles mee op."]),
+"Kapsalon":(35,[
+"Bak de friet in de oven volgens de verpakking.",
+"Roer de yoghurt, mayonaise en geperste knoflook tot een saus.",
+"Bak de shoarma in de olie in 6 tot 8 minuten gaar.",
+"Leg de friet in een ovenschaal, schep de shoarma erop en strooi de kaas erover. Zet 4 minuten onder de hete grill, tot de kaas gesmolten is.",
+"Verdeel de gesneden sla, tomaat en komkommer erover. Maak af met knoflooksaus en sambal."]),
+"Kofte met bulgur en yoghurt":(35,[
+"Fruit de helft van de fijngesneden ui met de paprika in blokjes in een derde van de olie. Roer de tomatenpuree en bulgur erdoor.",
+"Voeg 150 ml water per persoon en wat zout toe. Laat 12 minuten zacht koken met het deksel op de pan en dan 5 minuten rusten.",
+"Kneed het gehakt met de rest van de ui, de knoflook, komijn, paprikapoeder, zout en peper. Vorm er platte, langwerpige balletjes van.",
+"Bak ze in een derde van de olie in 10 minuten rondom bruin en gaar.",
+"Snijd de tomaat, komkommer en rode ui klein en meng met de kruiden, het citroensap en de rest van de olie. Serveer met de yoghurt."]),
+"Cevapcici met ajvar en brood":(50,[
+"Verwarm de oven voor op 220 °C. Halveer de paprika en aubergine en rooster ze 30 minuten met het vel naar boven, tot het vel zwarte plekken heeft.",
+"Kneed het gehakt met de helft van de knoflook, het paprikapoeder, zout en peper. Rol er vingerdikke worstjes van en leg ze tot het bakken in de koelkast.",
+"Trek het vel van de paprika en schep de aubergine uit de schil. Prak of pureer met de rest van de knoflook, de azijn en twee derde van de olie: dat is je ajvar.",
+"Bak de rolletjes in de rest van de olie in 10 minuten rondom bruin en gaar.",
+"Warm het brood op. Serveer met de ajvar, tomaat en gesnipperde rode ui."]),
+"Sarma met aardappelpuree":(100,[
+"Haal 2 of 3 grote bladeren per persoon van de spitskool, kook ze 4 minuten en laat ze uitlekken. Snijd de rest van de kool in reepjes.",
+"Fruit de gesneden ui en knoflook 4 minuten in de olie. Meng de helft met het gehakt, de ongekookte rijst, het paprikapoeder, zout en peper.",
+"Leg op elk blad een schep vulling, vouw de zijkanten naar binnen en rol op.",
+"Doe de koolreepjes, tomaat, het bouillonblokje en 100 ml water per persoon bij de rest van de ui. Leg de rolletjes erop en laat met het deksel op de pan 1 uur zacht stoven.",
+"Kook de aardappelen in 20 minuten gaar en stamp ze met de melk en boter. Serveer met crème fraîche."]),
+"Borsjt met roggebrood":(50,[
+"Snijd de ui fijn en rasp de wortel. Bak ze 5 minuten in de olie. Roer de tomatenpuree en knoflook erdoor en bak 1 minuut mee.",
+"Voeg de aardappel in blokjes, het bouillonblokje en 350 ml water per persoon toe. Kook 10 minuten.",
+"Doe de spitskool in reepjes erbij en kook nog 10 minuten.",
+"Rasp de bieten of snijd ze in reepjes. Voeg ze met de bonen en azijn toe en warm 5 minuten zacht door, dan blijft de soep mooi rood.",
+"Schep er een lepel crème fraîche op en eet er roggebrood bij."]),
+"Biefstuk stroganoff met rijst":(30,[
+"Kook de rijst volgens de verpakking.",
+"Snijd de biefstuk in reepjes. Bak ze in de helft van de boter 2 minuten op hoog vuur en haal ze uit de pan.",
+"Bak de ui in ringen en de champignons in plakjes 8 minuten in de rest van de boter.",
+"Roer het paprikapoeder en de tomatenpuree erdoor. Voeg het bouillonblokje en 75 ml water per persoon toe en laat 4 minuten koken.",
+"Zet het vuur laag, roer de crème fraîche en mosterd erdoor en warm het vlees 1 minuut mee. Serveer met rijst en augurk."]),
+"Mac and cheese met broccoli":(40,[
+"Verwarm de oven voor op 200 °C. Kook de macaroni 2 minuten korter dan op de verpakking staat. Kook de broccoliroosjes de laatste 3 minuten mee.",
+"Smelt de boter in een pan, roer de bloem erdoor en bak 1 minuut. Voeg beetje bij beetje de melk toe en blijf roeren tot de saus dik is.",
+"Haal de pan van het vuur. Roer driekwart van de kaas, de mosterd en wat peper erdoor.",
+"Meng de macaroni en broccoli met de saus in een ovenschaal. Strooi het paneermeel en de rest van de kaas erover en bak 15 minuten goudbruin."]),
+"Cottage pie":(70,[
+"Verwarm de oven voor op 200 °C. Kook de aardappelen in 20 minuten gaar en stamp ze met de melk en de boter.",
+"Bak het gehakt rul in de olie. Voeg de ui, wortel en selderij in kleine blokjes toe en bak 8 minuten.",
+"Roer de tomatenpuree en bloem erdoor. Voeg het bouillonblokje en 100 ml water per persoon toe en laat 10 minuten zacht koken. Roer de erwtjes en worteltjes erdoor.",
+"Schep het gehakt in een ovenschaal en verdeel de puree erover. Trek er met een vork ribbels in, die worden knapperig. Bak 25 minuten."]),
+"Tajine met kip, citroen en olijven":(60,[
+"Snijd de ui in ringen en bak ze met de knoflook 4 minuten in de olie. Voeg de kip in grote stukken en de ras el hanout toe en bak 4 minuten.",
+"Voeg de wortel in dikke repen, het bouillonblokje en 150 ml water per persoon toe. Laat 20 minuten zacht stoven met het deksel op de pan.",
+"Doe de courgette in stukken, de olijven, een paar schijven citroen en de uitgelekte kikkererwten erbij en stoof nog 12 minuten, tot de kip gaar is.",
+"Wel de couscous volgens de verpakking. Serveer met de kruiden en de rest van het citroensap over de stoof."]),
+"Harira met brood":(50,[
+"Snijd ui, wortel, selderij en gember klein en bak ze 6 minuten in de olie. Roer de ras el hanout en tomatenpuree erdoor.",
+"Voeg de tomaat, het bouillonblokje en 350 ml water per persoon toe en kook 20 minuten.",
+"Laat de linzen en kikkererwten uitlekken, doe ze erbij en warm 8 minuten door.",
+"Roer de fijngesneden kruiden en het citroensap erdoor en eet er brood bij."]),
 }
 
 # Lidl picks (prices via boodschaapje.nl in the checkjebon file). Merged into ING picks below.
@@ -819,6 +933,20 @@ for _iid,_nm,_k,_picks in ING:
 # Photos per dinner (free licences from Wikimedia Commons). Files live in site/img/.
 # name: {"file": "img/<slug>.jpg", "author": "...", "license": "CC BY-SA 4.0", "url": "<Commons file page>"}
 IMG={
+"Gado-gado": {"file": "img/gado-gado.jpg", "author": "Takeaway", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:2016_0421_Gado_gado_NL.jpg"},
+"Soto ajam": {"file": "img/soto-ajam.jpg", "author": "Takeaway", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:2016_0421_Soto_ayam_lontong_NL.jpg"},
+"Rendang met rijst": {"file": "img/rendang-met-rijst.jpg", "author": "ZhengZhou", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Rendang_Beef_curry_served_with_coconut_milk_braised_vegetables_and_rice.jpg"},
+"Roti met kip en sperziebonen": {"file": "img/roti-met-kip-en-sperziebonen.jpg", "author": "Laig", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Roti_Masala_Trafasie.JPG"},
+"Kapsalon": {"file": "img/kapsalon.jpg", "author": "Donald Trung Quoc Don", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Plaza_Het_Station_Kapsalon,_Deventer_(2023)_01_(cropped).jpg"},
+"Kofte met bulgur en yoghurt": {"file": "img/kofte-met-bulgur-en-yoghurt.jpg", "author": "E4024", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Izgara_k%C3%B6fte.jpg"},
+"Cevapcici met ajvar en brood": {"file": "img/cevapcici-met-ajvar-en-brood.jpg", "author": "Raffaello", "license": "CC BY-SA 3.0", "url": "https://commons.wikimedia.org/wiki/File:Original_Bosnian_Cevapcici.JPG"},
+"Sarma met aardappelpuree": {"file": "img/sarma-met-aardappelpuree.jpg", "author": "Bdx", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Lithuanian_baland%C4%97liai_with_mashed_potatoes.jpg"},
+"Borsjt met roggebrood": {"file": "img/borsjt-met-roggebrood.jpg", "author": "liz west from Boxborough, MA", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Borscht_served.jpg"},
+"Biefstuk stroganoff met rijst": {"file": "img/biefstuk-stroganoff-met-rijst.jpg", "author": "sherrymain", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Beef_Stroganoff_Pyramid_Restaurant,_Moscow.jpg"},
+"Mac and cheese met broccoli": {"file": "img/mac-and-cheese-met-broccoli.jpg", "author": "Karen and Brad Emerson", "license": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Mac_and_cheese_(3498405296).jpg"},
+"Cottage pie": {"file": "img/cottage-pie.jpg", "author": "Simon Speed", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:ShepherdsPieAndPeas.JPG"},
+"Tajine met kip, citroen en olijven": {"file": "img/tajine-met-kip-citroen-en-olijven.jpg", "author": "Solima arizo", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Tajine_de_poulet_et_olives.jpg"},
+"Harira met brood": {"file": "img/harira-met-brood.jpg", "author": "Miansari66", "license": "CC0", "url": "https://commons.wikimedia.org/wiki/File:Harira..JPG"},
 "Quiche met spinazie en feta": {"file": "img/quiche-met-spinazie-en-feta.jpg", "author": "E4024", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:Chard_quiche.jpg"},
 "Pompoensoep met kokosmelk": {"file": "img/pompoensoep-met-kokosmelk.jpg", "author": "Schnobby", "license": "CC BY-SA 4.0", "url": "https://commons.wikimedia.org/wiki/File:K%C3%BCrbissuppe.jpg"},
 "Moussaka": {"file": "img/moussaka.jpg", "author": "Willis Lam", "license": "CC BY-SA 2.0", "url": "https://commons.wikimedia.org/wiki/File:Lamb_Moussaka_(20610440690).jpg"},
@@ -1217,6 +1345,9 @@ ALLERGENS.update({"volkorenbrood":["gluten"],"muesli":["gluten","noten"],"cottag
 
 UNITS.update({"sinaasappel":{"st":150},"kiwi":{"st":75},"dadels":{"st":8},"chiazaad":{"el":12},"sojadrink":{"ml":1.03},"sojayoghurt":{"el":20},"rozijnen":{"el":12},"roggebrood":{"st":50},"rijstwafels":{"st":8},"witte bollen":{"st":50},"haring":{"st":75},"pompoenpitten":{"el":10},"kappertjes":{"el":10}})
 ALLERGENS.update({"amandelen":["noten"],"sojadrink":["soja"],"sojayoghurt":["soja"],"edamame":["soja"],"roggebrood":["gluten"],"witte bollen":["gluten"],"haring":["vis"],"mosselen":["weekdieren"],"geitenkaas":["melk"]})
+# dishes from other kitchens (2026-12-24)
+UNITS.update({"boemboe rendang":{"el":18},"rotivellen":{"st":70},"ras el hanout":{"tl":3}})
+ALLERGENS.update({"boemboe rendang":["soja"],"rotivellen":["gluten"]})
 
 # Food groups for the balance check (veg grams, main protein). Vegetables as the Voedingscentrum counts them; potatoes, pulses and fruit are not veg.
 VEG=["andijvie","aubergine","bamigroente","bleekselderij","bloemkool","boerenkool","broccoli","champignons","cherrytomaten","courgette","diepvries groente","doperwten","ijsbergsla","knolselderij","komkommer","lente-ui","mais","paksoi","paprika","passata","peultjes","pompoen","prei","radijs","rode bieten","rode kool","rode ui","rucola","sjalotten","soepgroente","sperziebonen","spinazie","spitskool","spruitjes","tauge","tomaten","tomatenblokjes","uien","venkel","verse spinazie","winterpeen","witlof","wokgroente","zuurkool"]
@@ -1253,17 +1384,17 @@ for _i,_n,_k,_p in ING:
 # What to do with the rest of an open pack. EAT_SOON = fresh, keeps a few days; FREEZE = goes in the freezer if you do not use it soon.
 # Everything else keeps for weeks or is frozen already. The week planner tries hardest to use up EAT_SOON, then FREEZE.
 EAT_SOON=["andijvie", "appelmoes", "aubergine", "avocado", "bamigroente", "banaan", "blauwe bessen", "bleekselderij", "bloemkool", "boerenkool", "bonen in tomatensaus", "broccoli", "champignons", "cherrytomaten", "cottage cheese", "courgette", "creme fraiche", "doperwten", "feta", "gerookte zalm", "gnocchi", "griekse yoghurt", "groene linzen", "halloumi", "hamplakjes", "hummus", "ijsbergsla", "kapucijners", "kidneybonen", "kikkererwten", "komkommer", "kookroom", "kwark", "lente-ui", "mais", "mandarijn", "melk", "mozzarella", "olijven", "paksoi", "paprika", "peer", "pesto", "peultjes", "prei", "rode bieten", "rode kool", "rode peper", "roomkaas", "rucola", "slagroom", "soepgroente", "sperziebonen", "spitskool", "spruitjes", "tauge", "tofu", "tomaten", "tomatensoep", "tonijn blik", "tortellini", "venkel", "verse kruiden", "verse spinazie", "witlof", "witte bonen", "wokgroente", "yoghurt", "zuurkool", "zwarte bonen", "druiven", "geitenkaas", "haring", "kiwi", "mosselen", "radijs", "sojadrink", "sojayoghurt"]
-FREEZE=["bacon", "biefstuk", "boter", "braadworst", "chorizo", "currypasta", "drumsticks", "garnalen", "geraspte kaas", "hamblokjes", "hamburgerbroodjes", "hamburgers", "hoh gehakt", "kabeljauw", "kalkoenfilet", "karbonade", "kibbeling", "kipfilet", "kipgehakt", "kippendijen", "kipshoarma", "kokosmelk", "naan", "passata", "pastasaus", "pita", "rookworst", "rundergehakt", "runderlappen", "slavink", "soepballetjes", "spekjes", "speklappen", "stokbrood", "tempeh", "tomatenblokjes", "tomatenpuree", "varkenshaas", "vegagehakt", "volkorenbrood", "witvis", "wraps", "zalmfilet", "roggebrood", "witte bollen"]
+FREEZE=["rotivellen", "bacon", "biefstuk", "boter", "braadworst", "chorizo", "currypasta", "drumsticks", "garnalen", "geraspte kaas", "hamblokjes", "hamburgerbroodjes", "hamburgers", "hoh gehakt", "kabeljauw", "kalkoenfilet", "karbonade", "kibbeling", "kipfilet", "kipgehakt", "kippendijen", "kipshoarma", "kokosmelk", "naan", "passata", "pastasaus", "pita", "rookworst", "rundergehakt", "runderlappen", "slavink", "soepballetjes", "spekjes", "speklappen", "stokbrood", "tempeh", "tomatenblokjes", "tomatenpuree", "varkenshaas", "vegagehakt", "volkorenbrood", "witvis", "wraps", "zalmfilet", "roggebrood", "witte bollen"]
 # Where an ingredient is in the shop, in walking order (most Dutch shops start with vegetables and end with frozen).
 # Used by the list for in the shop (#winkel). A product with "diepvries" in its name goes to frozen by itself.
 # Every ingredient belongs in exactly one aisle; the build stops if one is missing.
 AISLE={
  "veg":["aardappelen", "krieltjes", "winterpeen", "uien", "boerenkool", "knoflook", "wokgroente", "paprika", "prei", "knolselderij", "broccoli", "andijvie", "sperziebonen", "bamigroente", "soepgroente", "ijsbergsla", "witlof", "champignons", "courgette", "bloemkool", "tomaten", "cherrytomaten", "komkommer", "rucola", "verse spinazie", "rode ui", "sjalotten", "aubergine", "pompoen", "zoete aardappel", "bleekselderij", "venkel", "spruitjes", "rode bieten", "peultjes", "tauge", "paksoi", "spitskool", "avocado", "lente-ui", "gember", "rode peper", "citroen", "limoen", "verse kruiden", "appels", "zuurkool", "banaan", "blauwe bessen", "mandarijn", "peer", "sinaasappel", "kiwi", "druiven", "radijs"],
- "bread":["stokbrood", "wraps", "pita", "naan", "hamburgerbroodjes", "volkorenbrood", "knackebrod", "roggebrood", "witte bollen", "rijstwafels"],
+ "bread":["rotivellen", "stokbrood", "wraps", "pita", "naan", "hamburgerbroodjes", "volkorenbrood", "knackebrod", "roggebrood", "witte bollen", "rijstwafels"],
  "meat":["runderlappen", "rookworst", "spekjes", "rundergehakt", "kipfilet", "hamblokjes", "zalmfilet", "hoh gehakt", "slavink", "soepballetjes", "kibbeling", "drumsticks", "kippendijen", "kipshoarma", "kipgehakt", "speklappen", "varkenshaas", "karbonade", "braadworst", "hamplakjes", "chorizo", "hamburgers", "biefstuk", "kalkoenfilet", "kabeljauw", "witvis", "garnalen", "gerookte zalm", "bacon", "tofu", "tempeh", "vegagehakt", "haring", "mosselen"],
  "chill":["boter", "melk", "parmigiano", "eieren", "geraspte kaas", "creme fraiche", "kookroom", "slagroom", "griekse yoghurt", "kwark", "roomkaas", "mozzarella", "feta", "halloumi", "goudse kaas", "yoghurt", "cottage cheese", "gnocchi", "tortellini", "hummus", "geitenkaas", "sojayoghurt"],
  "dry":["spaghetti", "tomatenblokjes", "rijst", "macaroni", "tomatenpuree", "spliterwten", "kokosmelk", "kidneybonen", "mais", "mie", "rode linzen", "lasagne", "rode kool", "doperwten", "appelmoes", "risottorijst", "penne", "couscous", "pesto", "kapucijners", "fusilli", "tagliatelle", "volkoren pasta", "zilvervliesrijst", "basmatirijst", "bulgur", "quinoa", "rijstnoedels", "tortillachips", "taco schelpen", "tonijn blik", "kikkererwten", "zwarte bonen", "witte bonen", "bonen in tomatensaus", "groene linzen", "passata", "pastasaus", "olijven", "augurken", "tomatensoep", "sojadrink", "dadels", "rozijnen"],
- "jar":["ketjap", "kerrie", "bloem", "stroop", "bouillon", "satesaus", "paneermeel", "maizena", "suiker", "olijfolie", "zonnebloemolie", "sojasaus", "sambal", "mosterd", "mayonaise", "ketchup", "honing", "currypasta", "pindakaas", "pijnboompitten", "cashewnoten", "walnoten", "kippenbouillon", "runderbouillon", "paprikapoeder", "komijn", "italiaanse kruiden", "kaneel", "tacokruiden", "azijn", "sesamzaad", "havermout", "muesli", "amandelen", "chiazaad", "pompoenpitten", "kappertjes"],
+ "jar":["ras el hanout", "boemboe rendang", "ketjap", "kerrie", "bloem", "stroop", "bouillon", "satesaus", "paneermeel", "maizena", "suiker", "olijfolie", "zonnebloemolie", "sojasaus", "sambal", "mosterd", "mayonaise", "ketchup", "honing", "currypasta", "pindakaas", "pijnboompitten", "cashewnoten", "walnoten", "kippenbouillon", "runderbouillon", "paprikapoeder", "komijn", "italiaanse kruiden", "kaneel", "tacokruiden", "azijn", "sesamzaad", "havermout", "muesli", "amandelen", "chiazaad", "pompoenpitten", "kappertjes"],
  "frozen":["spinazie", "friet", "vissticks", "diepvries groente", "bladerdeeg", "aardbeien", "frambozen", "edamame"],
 }
 # "Can't find it" in the shop: what else works in the same dish, best first. Same amount. The page itself leaves out what clashes

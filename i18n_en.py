@@ -393,6 +393,86 @@ DISH={
 "Heat the butter and brown the meatballs all over in 5 minutes.",
 "Turn the heat down and cook for 8 to 10 minutes until done all the way through. Shake the pan now and then.",
 "Serve with the rest of the mustard."]),
+# dishes from other kitchens (2026-12-24)
+"Gado-gado":("Gado-gado","Potato, vegetables and egg under warm peanut sauce. The name means 'mix-mix', and it's a compliment.",[
+"Boil the baby potatoes for 15 minutes until tender. Boil the eggs for 8 minutes and cool them under cold water.",
+"Cut the cabbage and carrot into strips. Boil the green beans for 8 minutes, adding the cabbage and carrot for the last 2.",
+"Pour boiling water over the bean sprouts in a colander. Drain all the vegetables well.",
+"Warm the satay sauce with a splash of water. Divide the vegetables, potatoes and halved eggs over the plates and pour the sauce on top."]),
+"Soto ajam":("Soto ayam","Yellow chicken soup with noodles, bean sprouts and egg. Indonesia's chicken soup, no cold required.",[
+"Finely chop the onion, garlic and ginger and fry them in the oil for 3 minutes. Briefly stir in the curry powder.",
+"Add 400 ml of water per person and the stock cube. Put in the chicken and simmer gently for 20 minutes.",
+"Boil the eggs for 8 minutes. Soak the noodles following the pack.",
+"Take out the chicken and pull it apart with two forks. Cook the leek in rings and the carrot in strips in the soup for 5 minutes.",
+"Divide the noodles, bean sprouts, chicken and egg over deep bowls. Pour over the boiling hot soup and squeeze some lime on top."]),
+"Rendang met rijst":("Rendang with rice","Beef stewed for hours in coconut milk and spices, with rice and green beans. The only wrong ingredient is hurry.",[
+"Cut the beef into cubes and brown it in the oil. Add the chopped onion and garlic and fry for 3 minutes.",
+"Stir in the spice paste and fry for 1 minute. Add the coconut milk and 100 ml of water per person.",
+"Simmer gently for 2.5 hours with the lid ajar. Stir now and then and add water if it boils dry.",
+"Once the meat is tender, take off the lid and reduce the sauce until it clings to the meat.",
+"Cook the rice following the pack and boil the green beans for 8 to 10 minutes. Serve alongside."]),
+"Roti met kip en sperziebonen":("Roti with chicken and green beans","Surinamese roti with curried chicken, potato, beans and egg. Leave the cutlery in the drawer, the roti is the cutlery.",[
+"Cut the chicken into pieces. Fry half the onion with the garlic in half the oil, add the chicken and curry powder and fry for 5 minutes.",
+"Add the potato in chunks, the stock cube and 150 ml of water per person. Simmer with the lid on for 25 minutes.",
+"Boil the eggs for 8 minutes, peel them and add them to the chicken for the last 10 minutes.",
+"Fry the rest of the onion in the rest of the oil. Add the beans, tomato and a splash of water and cook for 12 minutes.",
+"Warm the roti following the pack. Tear off pieces and use them to scoop everything up."]),
+"Kapsalon":("Kapsalon","Chips, shawarma, melted cheese and salad. Invented by a hairdresser in Rotterdam, hence the name: hair salon.",[
+"Bake the chips in the oven following the pack.",
+"Stir the yoghurt, mayonnaise and crushed garlic into a sauce.",
+"Fry the shawarma in the oil for 6 to 8 minutes until cooked through.",
+"Put the chips in an oven dish, top with the shawarma and scatter over the cheese. Put under a hot grill for 4 minutes, until the cheese has melted.",
+"Top with the sliced lettuce, tomato and cucumber. Finish with garlic sauce and sambal."]),
+"Kofte met bulgur en yoghurt":("Köfte with bulgur and yoghurt","Turkish meatballs with tomato bulgur, salad and yoghurt. A cousin of the meatball, only better travelled.",[
+"Soften half the finely chopped onion with the diced pepper in a third of the oil. Stir in the tomato purée and bulgur.",
+"Add 150 ml of water per person and a little salt. Simmer with the lid on for 12 minutes, then leave to rest for 5.",
+"Knead the mince with the rest of the onion, the garlic, cumin, paprika, salt and pepper. Shape into flat, oblong meatballs.",
+"Fry them in a third of the oil for 10 minutes, until browned all over and cooked through.",
+"Chop the tomato, cucumber and red onion and mix with the herbs, lemon juice and the rest of the oil. Serve with the yoghurt."]),
+"Cevapcici met ajvar en brood":("Ćevapčići with ajvar and bread","Grilled mince rolls from the Balkans with homemade pepper relish, bread and raw onion. Don't plan a date afterwards.",[
+"Heat the oven to 220 °C. Halve the pepper and aubergine and roast them skin side up for 30 minutes, until the skin has black spots.",
+"Knead the mince with half the garlic, the paprika, salt and pepper. Roll into finger-thick sausages and keep them in the fridge until frying.",
+"Peel the skin off the pepper and scoop the aubergine out of its skin. Mash or blend with the rest of the garlic, the vinegar and two thirds of the oil: that's your ajvar.",
+"Fry the rolls in the rest of the oil for 10 minutes, until browned all over and cooked through.",
+"Warm the bread. Serve with the ajvar, tomato and chopped red onion."]),
+"Sarma met aardappelpuree":("Sarma with mashed potato","Balkan cabbage rolls with mince and rice in tomato sauce, mash on the side. It's gift wrapping, only with a better present inside.",[
+"Take 2 or 3 large leaves per person off the cabbage, boil them for 4 minutes and drain. Cut the rest of the cabbage into strips.",
+"Soften the chopped onion and garlic in the oil for 4 minutes. Mix half with the mince, uncooked rice, paprika, salt and pepper.",
+"Put a spoonful of filling on each leaf, fold in the sides and roll up.",
+"Add the cabbage strips, tomatoes, stock cube and 100 ml of water per person to the rest of the onion. Lay the rolls on top and simmer gently with the lid on for 1 hour.",
+"Boil the potatoes for 20 minutes until tender and mash with the milk and butter. Serve with crème fraîche."]),
+"Borsjt met roggebrood":("Borscht with rye bread","Beetroot soup from Ukraine, loved all over Eastern Europe, with cabbage, beans and rye bread. Not a day for white shirts.",[
+"Finely chop the onion and grate the carrot. Fry them in the oil for 5 minutes. Stir in the tomato purée and garlic and fry for 1 minute.",
+"Add the diced potato, stock cube and 350 ml of water per person. Boil for 10 minutes.",
+"Add the cabbage in strips and boil for 10 more minutes.",
+"Grate the beetroot or cut it into strips. Add it with the beans and vinegar and warm through gently for 5 minutes, so the soup stays nice and red.",
+"Top with a spoonful of crème fraîche and eat with rye bread."]),
+"Biefstuk stroganoff met rijst":("Beef stroganoff with rice","Strips of steak and mushrooms in a creamy mustard sauce, with rice. Russian nobility on an ordinary Tuesday.",[
+"Cook the rice following the pack.",
+"Cut the steak into strips. Fry in half the butter over high heat for 2 minutes and take out of the pan.",
+"Fry the onion in rings and the sliced mushrooms in the rest of the butter for 8 minutes.",
+"Stir in the paprika and tomato purée. Add the stock cube and 75 ml of water per person and boil for 4 minutes.",
+"Turn the heat down, stir in the crème fraîche and mustard and warm the meat through for 1 minute. Serve with the rice and gherkin."]),
+"Mac and cheese met broccoli":("Mac and cheese with broccoli","American macaroni in cheese sauce, baked in the oven. The broccoli was my idea, don't blame the Americans.",[
+"Heat the oven to 200 °C. Boil the macaroni for 2 minutes less than the pack says. Add the broccoli florets for the last 3 minutes.",
+"Melt the butter in a pan, stir in the flour and cook for 1 minute. Add the milk little by little, stirring until the sauce is thick.",
+"Take the pan off the heat. Stir in three quarters of the cheese, the mustard and some pepper.",
+"Mix the macaroni and broccoli with the sauce in an oven dish. Scatter over the breadcrumbs and the rest of the cheese and bake for 15 minutes until golden."]),
+"Cottage pie":("Cottage pie","Mince and vegetables under a roof of mash, straight from England. A pie without pastry, and nobody complains.",[
+"Heat the oven to 200 °C. Boil the potatoes for 20 minutes until tender and mash them with the milk and butter.",
+"Brown the mince in the oil. Add the onion, carrot and celery in small cubes and fry for 8 minutes.",
+"Stir in the tomato purée and flour. Add the stock cube and 100 ml of water per person and simmer for 10 minutes. Stir in the peas and carrots.",
+"Spoon the mince into an oven dish and spread the mash on top. Drag a fork across it to make ridges, those go crisp. Bake for 25 minutes."]),
+"Tajine met kip, citroen en olijven":("Chicken tagine with lemon and olives","Moroccan stew of chicken, vegetables, lemon and olives, with couscous. No tagine at home? A pan with a lid won't tell anyone.",[
+"Slice the onion into rings and fry with the garlic in the oil for 4 minutes. Add the chicken in large pieces and the ras el hanout and fry for 4 minutes.",
+"Add the carrot in thick strips, the stock cube and 150 ml of water per person. Simmer gently with the lid on for 20 minutes.",
+"Add the courgette in chunks, the olives, a few slices of lemon and the drained chickpeas and simmer for 12 more minutes, until the chicken is cooked through.",
+"Soak the couscous following the pack. Serve with the herbs and the rest of the lemon juice over the stew."]),
+"Harira met brood":("Harira with bread","Moroccan soup with lentils, chickpeas and tomato, with bread. Known from Ramadan, but just as good on a wet Monday.",[
+"Chop the onion, carrot, celery and ginger and fry them in the oil for 6 minutes. Stir in the ras el hanout and tomato purée.",
+"Add the tomatoes, stock cube and 350 ml of water per person and boil for 20 minutes.",
+"Drain the lentils and chickpeas, add them and warm through for 8 minutes.",
+"Stir in the chopped herbs and lemon juice and eat with bread."]),
 }
 ING={"aardappelen":"Potatoes","krieltjes":"Baby potatoes","winterpeen":"Carrots","uien":"Onions","runderlappen":"Braising beef","boter":"Butter","boerenkool":"Kale","rookworst":"Smoked sausage","melk":"Semi-skimmed milk","spekjes":"Bacon bits","spaghetti":"Spaghetti","rundergehakt":"Minced beef","tomatenblokjes":"Chopped tomatoes","knoflook":"Garlic","parmigiano":"Parmigiano Reggiano","rijst":"White rice","kipfilet":"Chicken breast","eieren":"Eggs","wokgroente":"Stir-fry vegetables","ketjap":"Ketjap (sweet soy sauce)","macaroni":"Macaroni","hamblokjes":"Diced ham","geraspte kaas":"Grated cheese","tomatenpuree":"Tomato paste","paprika":"Red pepper","spliterwten":"Split peas","prei":"Leek","knolselderij":"Celeriac","kokosmelk":"Coconut milk","kerrie":"Curry powder","bloem":"Plain flour","stroop":"Syrup","kidneybonen":"Kidney beans","mais":"Sweetcorn","zalmfilet":"Salmon fillet","broccoli":"Broccoli","zuurkool":"Sauerkraut","andijvie":"Endive","hoh gehakt":"Mixed mince (beef/pork)","sperziebonen":"Green beans","slavink":"Slavink (mince wrapped in bacon)","mie":"Egg noodles","bamigroente":"Stir-fry vegetables","soepgroente":"Soup vegetables","soepballetjes":"Soup meatballs","bouillon":"Vegetable stock cubes","stokbrood":"Baguette","creme fraiche":"Crème fraîche","kibbeling":"Kibbeling (battered fish)","friet":"Oven chips","ijsbergsla":"Iceberg lettuce","rode linzen":"Red lentils","spinazie":"Spinach","wraps":"Tortilla wraps","lasagne":"Lasagne sheets","rode kool":"Red cabbage with apple","witlof":"Chicory","doperwten":"Peas","drumsticks":"Chicken drumsticks","appelmoes":"Apple sauce","risottorijst":"Risotto rice","champignons":"Mushrooms","satesaus":"Satay sauce","penne":"Penne","couscous":"Couscous","courgette":"Courgette","bloemkool":"Cauliflower","vissticks":"Fish fingers","pesto":"Green pesto","kapucijners":"Marrowfat peas"}
 ING.update({"tomaten": "Tomatoes", "cherrytomaten": "Cherry tomatoes", "komkommer": "Cucumber", "rucola": "Rocket", "verse spinazie": "Fresh spinach", "rode ui": "Red onions", "sjalotten": "Shallots", "aubergine": "Aubergine", "pompoen": "Pumpkin / squash", "zoete aardappel": "Sweet potatoes", "bleekselderij": "Celery", "venkel": "Fennel", "spruitjes": "Brussels sprouts", "rode bieten": "Beetroot (cooked)", "peultjes": "Mangetout / sugar snaps", "tauge": "Bean sprouts", "paksoi": "Pak choi", "spitskool": "Pointed cabbage", "avocado": "Avocado", "lente-ui": "Spring onions", "gember": "Fresh ginger", "rode peper": "Red chillies", "citroen": "Lemons", "limoen": "Limes", "verse kruiden": "Fresh herbs (parsley/coriander)", "appels": "Apples", "diepvries groente": "Frozen peas & carrots", "fusilli": "Fusilli", "tagliatelle": "Tagliatelle", "volkoren pasta": "Wholewheat pasta", "zilvervliesrijst": "Brown rice", "basmatirijst": "Basmati rice", "bulgur": "Bulgur", "quinoa": "Quinoa", "havermout": "Rolled oats", "rijstnoedels": "Rice noodles", "gnocchi": "Gnocchi", "tortellini": "Tortellini (filled pasta)", "bladerdeeg": "Puff pastry", "paneermeel": "Breadcrumbs", "maizena": "Cornflour", "suiker": "Sugar", "pita": "Pitta breads", "naan": "Naan bread", "hamburgerbroodjes": "Burger buns", "tortillachips": "Tortilla chips", "taco schelpen": "Taco shells", "kookroom": "Cooking cream", "slagroom": "Whipping cream", "griekse yoghurt": "Greek yoghurt", "kwark": "Quark", "roomkaas": "Cream cheese", "mozzarella": "Mozzarella", "feta": "Feta", "halloumi": "Halloumi", "goudse kaas": "Gouda cheese", "yoghurt": "Yoghurt", "kippendijen": "Chicken thigh fillet", "kipshoarma": "Chicken shawarma strips", "kipgehakt": "Minced chicken", "speklappen": "Pork belly slices", "varkenshaas": "Pork tenderloin", "karbonade": "Pork chops", "braadworst": "Fresh sausage", "hamplakjes": "Sliced ham", "chorizo": "Chorizo", "hamburgers": "Beef burgers", "biefstuk": "Beef steak", "kalkoenfilet": "Turkey breast", "kabeljauw": "Cod fillet", "witvis": "White fish fillet", "tonijn blik": "Tuna (tin)", "garnalen": "Prawns (peeled)", "gerookte zalm": "Smoked salmon", "bacon": "Bacon", "tofu": "Tofu", "tempeh": "Tempeh", "kikkererwten": "Chickpeas", "zwarte bonen": "Black beans", "witte bonen": "White beans", "bonen in tomatensaus": "Baked beans", "vegagehakt": "Vegetarian mince", "groene linzen": "Lentils (green/brown)", "olijfolie": "Olive oil", "zonnebloemolie": "Sunflower / cooking oil", "sojasaus": "Soy sauce", "sambal": "Sambal (chilli paste)", "mosterd": "Mustard", "mayonaise": "Mayonnaise", "ketchup": "Tomato ketchup", "honing": "Honey", "passata": "Passata", "pastasaus": "Pasta sauce (jar)", "currypasta": "Curry paste (red/green)", "pindakaas": "Peanut butter", "pijnboompitten": "Pine nuts", "cashewnoten": "Cashew nuts", "walnoten": "Walnuts", "kippenbouillon": "Chicken stock cubes", "runderbouillon": "Beef stock cubes", "paprikapoeder": "Paprika powder", "komijn": "Ground cumin", "italiaanse kruiden": "Italian herbs", "kaneel": "Cinnamon", "tacokruiden": "Taco / fajita spice mix", "olijven": "Olives", "augurken": "Gherkins", "azijn": "Vinegar", "tomatensoep": "Tomato soup (ready-made)", "sesamzaad": "Sesame seeds"})
@@ -400,3 +480,5 @@ ING.update({"tomaten": "Tomatoes", "cherrytomaten": "Cherry tomatoes", "komkomme
 ING.update({"volkorenbrood": "Wholemeal bread", "muesli": "Muesli (wholegrain)", "banaan": "Bananas", "blauwe bessen": "Blueberries", "mandarijn": "Mandarins", "peer": "Pears", "cottage cheese": "Cottage cheese", "knackebrod": "Crispbread (wholemeal)", "hummus": "Hummus"})
 # 100+ recipes round
 ING.update({"sinaasappel": "Oranges", "kiwi": "Kiwis", "druiven": "Grapes", "aardbeien": "Strawberries", "frambozen": "Raspberries", "dadels": "Dates (dried)", "rozijnen": "Raisins", "amandelen": "Almonds", "chiazaad": "Chia seeds", "sojadrink": "Soya drink (unsweetened)", "sojayoghurt": "Soya yoghurt", "edamame": "Edamame (soya beans)", "roggebrood": "Rye bread", "rijstwafels": "Rice cakes", "witte bollen": "Soft white rolls", "haring": "Salted herring", "mosselen": "Mussels", "geitenkaas": "Soft goat's cheese", "radijs": "Radishes", "pompoenpitten": "Pumpkin seeds", "kappertjes": "Capers"})
+# dishes from other kitchens (2026-12-24)
+ING.update({"boemboe rendang": "Rendang spice paste", "rotivellen": "Roti flatbreads", "ras el hanout": "Ras el hanout"})
