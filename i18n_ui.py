@@ -405,7 +405,7 @@ UI.update({
 # honest prices on own recipes, week-on-week trend per dinner, feedback address
 UI.update({
 "h1":_t("Biologisch koken, en je ziet wat het kost.","Bio kochen, und du siehst, was es kostet.","Cook organic, and see what it costs.","Cuisiner bio, en voyant ce que ça coûte."),
-"hero_p":_t("Ik reken uit wat je avondeten kost bij {shops}, bio en gewoon. Per portie, want niemand eet een heel pak bloem. En ja, ik tel ook de groente.","Ich rechne aus, was dein Abendessen bei {shops} kostet, bio und normal. Pro Portion, denn niemand isst eine ganze Packung Mehl. Und ja, ich zähle auch das Gemüse.","I work out what your dinner costs at {shops}, organic and regular. Per portion, because nobody eats a whole bag of flour. And yes, I count the veg too.","Je calcule le prix de votre dîner chez {shops}, bio et normal. Par portion, car personne ne mange un paquet entier de farine. Et oui, je compte aussi les légumes."),
+"hero_p":_t("Ik reken uit wat je avondeten kost bij {shops}, bio en gewoon. Per portie, want niemand eet een heel pak bloem.","Ich rechne aus, was dein Abendessen bei {shops} kostet, bio und normal. Pro Portion, denn niemand isst eine ganze Packung Mehl.","I work out what your dinner costs at {shops}, organic and regular. Per portion, because nobody eats a whole bag of flour.","Je calcule le prix de votre dîner chez {shops}, bio et normal. Par portion, car personne ne mange un paquet entier de farine."),
 "eyebrow":_t("Biologisch · prijs per portie · in balans","Bio · Preis pro Portion · ausgewogen","Organic · price per portion · balanced","Bio · prix par portion · équilibré"),
 "q_bio":_t("90%+ bio","90 %+ bio","90%+ organic","90 %+ bio"),
 "bio_def":_t("Minstens 90% van het gewicht aan ingrediënten is biologisch, bij de winkel met het meeste bio.","Mindestens 90 % des Zutatengewichts ist bio, im Laden mit dem meisten Bio.","At least 90% of the ingredients by weight are organic, at the shop with the most organic.","Au moins 90 % du poids des ingrédients est bio, dans le magasin le plus bio."),
@@ -610,7 +610,7 @@ UI.update({
 "sy_bad":_t("Gelijkzetten met je account lukt nu niet. Hier is alles gewoon bewaard, ik probeer het straks weer.","Der Abgleich mit deinem Konto klappt gerade nicht. Hier ist alles gespeichert, ich versuche es gleich wieder.","I can't reach your account right now. Everything is saved here, and I'll try again shortly.","Je n'arrive pas à joindre votre compte pour l'instant. Tout est enregistré ici, je réessaie bientôt."),
 "sy_now":_t("Nu gelijkzetten","Jetzt abgleichen","Match now","Mettre à jour"),
 "me_saved":_t("Meteen opgeslagen. Dit blijft op dit apparaat, tenzij je het zelf in je account laat bewaren.","Sofort gespeichert. Das bleibt auf diesem Gerät, außer du lässt es selbst in deinem Konto speichern.","Saved straight away. This stays on this device, unless you choose to keep it in your account.","Enregistré aussitôt. Cela reste sur cet appareil, sauf si vous choisissez de le garder dans votre compte."),
-"me_line":_t("Uit je profiel: {list}.","Aus deinem Profil: {list}.","From your profile: {list}.","D'après votre profil : {list}."),
+"me_line":_t("Omdat je profiel zegt: {list}.","Weil dein Profil sagt: {list}.","Because your profile says: {list}.","Parce que votre profil dit : {list}."),
 "me_first":_t("{x} eerst","{x} zuerst","{x} first","{x} d'abord"),
 "me_off":_t("Uitzetten","Ausschalten","Switch off","Désactiver"),
 "me_on":_t("Aanzetten","Einschalten","Switch on","Activer"),
@@ -621,7 +621,7 @@ UI.update({
 "me_s_prot":_t("Meeste eiwit","Meistes Eiweiß","Most protein","Plus de protéines"),
 "me_s_ppe":_t("Eiwit per euro","Eiweiß pro Euro","Protein per euro","Protéines par euro"),
 "me_s_carb":_t("Minste koolhydraten","Wenigste Kohlenhydrate","Fewest carbs","Moins de glucides"),
-"me_note_prot":_t("Eiwit en calorieën zijn een schatting op basis van de gewone ingrediënten (NEVO). Eiwit per euro is gerekend met de biologische prijs op het kaartje.","Eiweiß und Kalorien sind eine Schätzung anhand der üblichen Zutaten (NEVO). Eiweiß pro Euro ist mit dem Bio-Preis auf der Karte gerechnet.","Protein and calories are estimates based on the usual ingredients (NEVO). Protein per euro uses the organic price on the card.","Protéines et calories sont des estimations d'après les ingrédients habituels (NEVO). Les protéines par euro sont calculées avec le prix bio de la carte."),
+"me_note_prot":_t("Eiwit en calorieën zijn een schatting op basis van de gewone ingrediënten (NEVO). Eiwit per euro is gerekend met de prijs op het kaartje.","Eiweiß und Kalorien sind eine Schätzung anhand der üblichen Zutaten (NEVO). Eiweiß pro Euro ist mit dem Preis auf der Karte gerechnet.","Protein and calories are estimates based on the usual ingredients (NEVO). Protein per euro uses the price on the card.","Protéines et calories sont des estimations d'après les ingrédients habituels (NEVO). Les protéines par euro sont calculées avec le prix de la carte."),
 "me_note_carb":_t("Koolhydraten en calorieën zijn een schatting op basis van de gewone ingrediënten (NEVO), geen medisch advies.","Kohlenhydrate und Kalorien sind eine Schätzung anhand der üblichen Zutaten (NEVO), kein medizinischer Rat.","Carbs and calories are estimates based on the usual ingredients (NEVO), not medical advice.","Glucides et calories sont des estimations d'après les ingrédients habituels (NEVO), pas un avis médical."),
 "me_gprot":_t("{n} g eiwit","{n} g Eiweiß","{n} g protein","{n} g de protéines"),
 "me_gcarb":_t("{n} g koolhydraten","{n} g Kohlenhydrate","{n} g carbs","{n} g de glucides"),
@@ -1031,6 +1031,27 @@ UI.update({
 "ch_add":_t("+ Voeg iemand toe","+ Jemanden hinzufügen","+ Add someone","+ Ajouter quelqu'un"),
 "ch_quest":_t("Volgende opdracht","Nächste Aufgabe","Next quest","Prochaine quête"),
 })
+# The profile decides which number the site talks about; nobody who chose otherwise is told the site is about balance
+UI.update({
+"hero_c":_t("En ja, ik tel ook de groente.","Und ja, ich zähle auch das Gemüse.","And yes, I count the veg too.","Et oui, je compte aussi les légumes."),
+"hero_c_prot":_t("En ja, ik tel ook het eiwit. Over de groente hoor je me niet.","Und ja, ich zähle auch das Eiweiß. Zum Gemüse sage ich nichts.","And yes, I count the protein too. You won't hear me about the veg.","Et oui, je compte aussi les protéines. Sur les légumes, je me tais."),
+"hero_c_carb":_t("En ja, ik tel ook de koolhydraten. Over de groente hoor je me niet.","Und ja, ich zähle auch die Kohlenhydrate. Zum Gemüse sage ich nichts.","And yes, I count the carbs too. You won't hear me about the veg.","Et oui, je compte aussi les glucides. Sur les légumes, je me tais."),
+"hero_c_meat":_t("Over de groente hoor je me niet.","Zum Gemüse sage ich nichts.","You won't hear me about the veg.","Sur les légumes, je me tais."),
+"eyebrow_prot":_t("Biologisch · prijs per portie · eiwit per euro","Bio · Preis pro Portion · Eiweiß pro Euro","Organic · price per portion · protein per euro","Bio · prix par portion · protéines par euro"),
+"eyebrow_carb":_t("Biologisch · prijs per portie · koolhydraten geteld","Bio · Preis pro Portion · Kohlenhydrate gezählt","Organic · price per portion · carbs counted","Bio · prix par portion · glucides comptés"),
+"eyebrow_meat":_t("Biologisch · prijs per portie","Bio · Preis pro Portion","Organic · price per portion","Bio · prix par portion"),
+"bal_eyebrow2":_t("Op je bord","Auf deinem Teller","On your plate","Dans l'assiette"),
+"me_bal_prot":_t("Gram per persoon, uit vis, peulvruchten, ei of vlees. Een schatting met de NEVO-tabel.","Gramm pro Person, aus Fisch, Hülsenfrüchten, Ei oder Fleisch. Eine Schätzung mit der NEVO-Tabelle.","Grams per person, from fish, pulses, egg or meat. An estimate from the NEVO table.","Grammes par personne, de poisson, légumineuses, œuf ou viande. Une estimation d'après la table NEVO."),
+"me_bal_carb":_t("Gram per persoon. Een schatting met de NEVO-tabel.","Gramm pro Person. Eine Schätzung mit der NEVO-Tabelle.","Grams per person. An estimate from the NEVO table.","Grammes par personne. Une estimation d'après la table NEVO."),
+"signup_p3":_t("Vijf avondmaaltijden, met boodschappenlijst. Gratis. Verveel ik je, dan meld je je af.","Fünf Abendessen mit Einkaufsliste. Kostenlos. Langweile ich dich, meldest du dich ab.","Five dinners with a shopping list. Free. If I bore you, unsubscribe.","Cinq dîners avec la liste de courses. Gratuit. Si je vous ennuie, désinscrivez-vous."),
+"no_veg":_t("Geen groente","Kein Gemüse","No veg","Sans légumes"),
+"me_none_p":_t("Laat alleen gerechten zien zonder groente.","Zeigt nur Gerichte ohne Gemüse.","Shows only dishes without veg.","Affiche seulement les plats sans légumes."),
+"pm_none":_t("Zoveel avondmaaltijden hebben geen groente. Ter info: het advies is {v} g per dag.","So viele Abendessen haben kein Gemüse. Zur Info: Empfohlen sind {v} g pro Tag.","That's how many dinners have no veg. For your information: the advice is {v} g a day.","C'est le nombre de dîners sans légumes. Pour info : le conseil est de {v} g par jour."),
+"me_paused":_t("Staat uit: {list}.","Ausgeschaltet: {list}.","Switched off: {list}.","Désactivé : {list}."),
+"me_ask_prot":_t("Eiwit overal eerst? Zet het in je profiel.","Eiweiß überall zuerst? Stell es im Profil ein.","Protein first everywhere? Set it in your profile.","Les protéines d'abord, partout ? Réglez-le dans votre profil."),
+"me_week_meat":_t("Alle maaltijden die je eet, een hele week lang. Laat mij hem vullen (bio, alleen vlees zoals in je profiel, afwisselend) of kies zelf.","Alle Mahlzeiten, die du isst, eine ganze Woche lang. Lass mich sie füllen (bio, nur Fleisch wie in deinem Profil, abwechslungsreich) oder wähle selbst.","Every meal you eat, for a whole week. Let me fill it (organic, meat only as in your profile, varied) or choose yourself.","Tous vos repas, pour toute une semaine. Laissez-moi la remplir (bio, uniquement de la viande selon votre profil, variée) ou choisissez vous-même."),
+})
+
 # Only for the page itself: "min" after a cooking time, and two-letter day names where the first two letters are not unique.
 UI["min"]=_t("min","min","min","min")
 UI["days2"]={l:"|".join(d[:2] for d in v.split("|")) for l,v in UI["days"].items()}
