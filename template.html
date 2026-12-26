@@ -622,7 +622,7 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 #dy-dlg #dy-opts button{display:grid;grid-template-columns:1fr auto;gap:0 14px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 18px;line-height:1.35}#dy-dlg #dy-opts button:hover{background:var(--leaf-bg)}#dy-opts small{grid-column:1/3;color:var(--soft);font-size:15px}#dy-opts b{color:var(--leaf)}#dy-opts p{padding:14px 18px;margin:0}
 @media(max-width:960px){.dy-main{grid-template-columns:minmax(0,1fr)}.dy-sum{position:static;order:-1}}
 @media(max-width:600px){.dy-top .btn{width:100%}.dy-days{gap:5px}.dy-days button{min-height:58px;font-size:15px}.dy-days small{font-size:13px}.dy-set{gap:10px 16px}.dy-step{flex-basis:100%}.dy-meal{grid-template-columns:minmax(0,1fr)}.dy-pic{height:150px;min-height:0}.dy-pic.ph{display:none}.dy-b{padding:8px 14px 12px}.dy-act{gap:6px}.dy-act button{padding:0 8px}.dy-sum{padding:18px 16px}.wbask.dy-w{background-image:linear-gradient(90deg,transparent 34px,rgba(180,70,47,.45) 34px 36px,transparent 36px)}}
-.meline[hidden]{display:none}.meline{margin:14px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}.meline a{color:inherit;font-weight:700}
+.meline[hidden]{display:none}.meline{margin:14px 0 0;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}.meline a{color:inherit;font-weight:700}.hero .meline{margin:0 0 14px}.dppe{margin:2px 0 4px}
 .mebox{margin:18px 0 6px;gap:8px}.mebox h2,.mebox h3{margin:0}.mebox h3{font-size:19px;margin-top:12px}.mebox p{margin:0}.mebox .chips{display:flex;flex-wrap:wrap;gap:8px}.mebox .chip:not([aria-pressed=true]){border-color:var(--line)}.mebox .mefit{margin-top:12px;padding-top:14px;border-top:1.5px dashed var(--line);display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
 #rform[hidden]{display:none}.mrec{background:var(--card);border-radius:4px;box-shadow:var(--shadow);margin:26px 0 0}.mrec summary{display:flex;align-items:center;gap:6px 14px;min-height:64px;padding:12px 22px;cursor:pointer;list-style:none}.mrec summary::-webkit-details-marker{display:none}.mrec summary h2{margin:0;font-size:24px}.mrec summary::after{content:"";flex:none;width:10px;height:10px;margin:-5px 4px 0 auto;border:solid var(--leaf);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}.mrec[open] summary::after{transform:rotate(225deg);margin-top:5px}.mrec-b{padding:0 22px 24px}.mrec-b>.lead{margin-top:0}@media(max-width:600px){.mrec summary{padding:12px 16px}.mrec-b{padding:0 16px 20px}}
 .pfavs>p{grid-column:1/-1;margin:0}
@@ -848,13 +848,14 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <main id="home">
 <section class="band hero"><div class="wrap">
 <div>
-<p class="eyebrow">{{eyebrow}}</p>
+<p class="eyebrow" id="heroe">{{eyebrow}}</p>
 <h1>{{h1}}</h1>
-<p class="sub">{{hero_p}} <b>{{prices_of}}.</b></p>
+<p class="sub">{{hero_p}} <span id="heroc">{{hero_c}}</span> <b>{{prices_of}}.</b></p>
+<div class="meta meline" data-why="home" hidden></div>
 <div class="heroMe" id="heroMe"></div>
 <label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input id="q" type="search" placeholder="{{search_ph}}" data-short="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off" enterkeyhint="search"></label>
 <div class="found" id="found" hidden></div>
-<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="halal" aria-pressed="false" title="{{halal_def}}">{{di_halal_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
+<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="zero" aria-pressed="false">{{no_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="halal" aria-pressed="false" title="{{halal_def}}">{{di_halal_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
 <div class="pp"><label for="pers">{{persons_label}}</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
 </div>
@@ -868,7 +869,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div class="ticker" aria-label="{{ticker_label}}"><div class="in" id="ticker"></div></div>
 
 <section class="band week" id="week"><div class="wrap">
-<div class="headrow"><div><p class="eyebrow">{{week_eyebrow}}</p><h2>{{week_h}}</h2><p class="lead" id="weekp" style="margin:0">{{week_p}}</p></div>
+<div class="headrow"><div><p class="eyebrow">{{week_eyebrow}}</p><h2>{{week_h}}</h2><p class="lead" id="weekp" style="margin:0">{{week_p}}</p><div class="meta meline" data-why="week" hidden></div></div>
 <div class="row"><label class="meta" for="wshop">{{week_shop}}</label><select class="inp wsel" id="wshop"></select><button class="btn" id="wauto" type="button">{{week_auto}}</button><button class="btn o" id="wclear" type="button">{{week_clear}}</button></div></div>
 <div class="dy-eats" role="group" aria-label="{{dy_diet}}"><b>{{dy_diet}}</b><span data-diets></span></div>
 <p class="meta dy-eatp" data-few aria-live="polite" hidden></p>
@@ -898,13 +899,13 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 
 <section class="band" id="gerechten"><div class="wrap">
 <div class="headrow"><div><h2>{{all_h}}</h2><p class="lead" style="margin:0">{{all_lead}}</p></div>
-<div class="seg2" role="group" aria-label="{{sort_label}}"><button data-s="veg" aria-pressed="true">{{sort_veg}}</button><button data-s="ppe" aria-pressed="false" hidden>{{me_s_ppe}}</button><button data-s="bio" aria-pressed="false">{{sort_bio}}</button><button data-s="price" aria-pressed="false">{{sort_price}}</button><button data-s="time" aria-pressed="false">{{sort_time}}</button></div></div>
-<div class="meta meline" id="meline"></div>
+<div class="seg2" role="group" aria-label="{{sort_label}}"><button data-s="veg" aria-pressed="true">{{sort_veg}}</button><button data-s="ppe" aria-pressed="false">{{me_s_ppe}}</button><button data-s="bio" aria-pressed="false">{{sort_bio}}</button><button data-s="price" aria-pressed="false">{{sort_price}}</button><button data-s="time" aria-pressed="false">{{sort_time}}</button></div></div>
+<div class="meta meline" id="meline" data-why="list"></div>
 <div class="ctabs filters" id="course" role="group" aria-label="{{course_label}}"></div>
 <div class="filters" role="group" aria-label="Filter"><span class="fl">{{without}}</span><span id="algs" class="filters" style="margin:0"></span></div>
 <div class="filters"><button class="chip fav" id="onlyfav" aria-pressed="false">{{onlyfav}}</button><span class="meta" id="count" aria-live="polite"></span></div>
 <p class="meta" id="carbnote" hidden>{{carb_def}}</p>
-<p class="meta" id="protnote" hidden>{{prot_def}}</p>
+<p class="meta" id="protnote" hidden>{{prot_def}} <a href="#eten" id="protask" style="color:inherit">{{me_ask_prot}}</a></p>
 <p class="meta" id="meatnote" hidden>{{meat_def}}</p>
 <p class="meta" id="halalnote" hidden>{{halal_def}}</p>
 <p class="meta">{{alg_note}}</p>
@@ -913,9 +914,9 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 </div></section>
 
 <section class="band"><div class="wrap two">
-<div class="box"><p class="eyebrow" style="margin:0">{{bal_eyebrow}}</p><h2 style="margin:0">{{bal_h}}</h2>
-<div class="chk"><span class="i"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:2"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></span><span><b>{{bal_veg_h}}</b><br><span class="meta">{{bal_veg_p}}</span></span></div>
-<div class="chk"><span class="i"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:2"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></span><span><b>{{bal_prot_h}}</b><br><span class="meta">{{bal_prot_p}}</span></span></div>
+<div class="box"><p class="eyebrow" style="margin:0" id="bal-e">{{bal_eyebrow}}</p><h2 style="margin:0">{{bal_h}}</h2>
+<div class="chk"><span class="i"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:2"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></span><span><b id="bal-h1">{{bal_veg_h}}</b><br><span class="meta" id="bal-p1">{{bal_veg_p}}</span></span></div>
+<div class="chk" id="bal-2"><span class="i"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:2"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></span><span><b>{{bal_prot_h}}</b><br><span class="meta">{{bal_prot_p}}</span></span></div>
 <div class="chk"><span class="i"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:2"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></span><span><b>{{bal_kcal_h}}</b><br><span class="meta">{{bal_kcal_p}}</span></span></div>
 <div class="chk"><span class="i"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:2"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></span><span><b>{{bal_bio_h}}</b><br><span class="meta">{{bal_bio_p}}</span></span></div>
 </div>
@@ -928,7 +929,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 
 <section class="band mail" id="mail"><div class="wrap mailw">
 <div><h2>{{signup_h}}</h2>
-<p>{{signup_p2}}</p></div>
+<p id="signp">{{signup_p2}}</p></div>
 <form class="mform" novalidate><label for="email" class="meta">{{email_label}}</label>
 <div class="row"><input id="email" type="email" autocomplete="email" placeholder="{{email_ph}}"><button class="pri" type="submit">{{signup_btn}}</button></div>
 <p class="meta mmsg" aria-live="polite"></p></form>
@@ -948,7 +949,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 
 <main id="dish" class="band"><div class="wrap">
 <a class="back" href="#gerechten">{{back}}</a>
-<div class="dtop"><div><h1 id="dname"></h1><p class="lead" id="dblurb"></p><div class="pills" id="dbal"></div><p class="meta" id="duser" hidden>{{user_recipe}}</p></div>
+<div class="dtop"><div><h1 id="dname"></h1><p class="lead" id="dblurb"></p><div class="pills" id="dbal"></div><div class="meta meline" data-why="dish" hidden></div><p class="meta" id="duser" hidden>{{user_recipe}}</p></div>
 <div class="dact"><button class="dfav" id="dfav" aria-pressed="false">{{fav_save}}</button><button class="dfav" id="dcook" type="button">{{cook_btn}}</button><span class="meta" id="dcookmsg" aria-live="polite"></span></div></div>
 <div class="d3" id="d3">
 <div class="dl"><figure id="dfig" hidden><img id="dimg" alt="" width="800" height="450"><figcaption class="meta" id="dcred"></figcaption></figure>
@@ -1072,6 +1073,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <label for="dy-pers"><b>{{f_people}}</b><select id="dy-pers"></select></label>
 <label for="dy-shop"><b>{{week_shop}}</b><select id="dy-shop"></select></label></div>
 <p class="meta dy-need" id="dy-need"></p>
+<div class="meta meline" data-why="day" hidden></div>
 <div class="dy-eats" role="group" aria-label="{{dy_diet}}"><b>{{dy_diet}}</b><span data-diets></span></div>
 <p class="meta dy-eatp" data-few aria-live="polite" hidden></p>
 <div class="dy-eats" role="group" aria-label="{{dy_eats}}"><b>{{dy_eats}}</b><span data-eats></span></div>
@@ -1176,7 +1178,7 @@ const FDI=['vega','vegan','pesc','meat','halal'],ALG=['gluten','melk','ei','vis'
 const famOk=a=>(Array.isArray(a)?a:[]).filter(p=>p&&['m','v','x'].includes(p.sex)&&p.age>=1&&p.age<=110).slice(0,5).map(p=>({n:String(p.n||'').slice(0,20),sex:p.sex,age:Math.floor(p.age),no:(Array.isArray(p.no)?p.no:[]).filter(a=>ALG.includes(a)),di:FDI.includes(p.di)?p.di:''}));
 const need=()=>needOf(st.me.b),kid=()=>!!st.me.b&&st.me.b.age<18;
 let st={bio:10,tm:false,goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',need:[],name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0},sw:{yes:[],no:[],old:[]},me:{f:'',few:false,off:false,b:null,fam:[],made:false},at:{},sync:false,acc:''};
-function readSt(s){if(s.pers)st.pers=s.pers;st.tm=s.tm===true;if(Number.isInteger(s.bio)&&s.bio>=0&&s.bio<=10)st.bio=s.bio;if(s.goal>=GMIN&&s.goal<=GMAX)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.me&&typeof s.me==='object')st.me={f:['prot','carb'].includes(s.me.f)?s.me.f:'',few:s.me.few===true,off:s.me.off===true,b:bodyOk(s.me.b),fam:famOk(s.me.fam),made:s.me.made===true};if(s.sw&&typeof s.sw==='object')for(const k of ['yes','no','old'])if(Array.isArray(s.sw[k]))st.sw[k]=s.sw[k].filter(i=>D.dinners.some(x=>x.id===i));if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats);if(s.at&&typeof s.at==='object')st.at=s.at;st.sync=s.sync===true;if(typeof s.acc==='string')st.acc=s.acc}
+function readSt(s){if(s.pers)st.pers=s.pers;st.tm=s.tm===true;if(Number.isInteger(s.bio)&&s.bio>=0&&s.bio<=10)st.bio=s.bio;if(s.goal>=GMIN&&s.goal<=GMAX)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(s.shop)st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);if(s.wshop)st.wshop=s.wshop;if(s.dshop&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.me&&typeof s.me==='object')st.me={f:['prot','carb'].includes(s.me.f)?s.me.f:'',few:s.me.few===2?2:s.me.few===true,off:s.me.off===true,b:bodyOk(s.me.b),fam:famOk(s.me.fam),made:s.me.made===true};if(s.sw&&typeof s.sw==='object')for(const k of ['yes','no','old'])if(Array.isArray(s.sw[k]))st.sw[k]=s.sw[k].filter(i=>D.dinners.some(x=>x.id===i));if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats);if(s.at&&typeof s.at==='object')st.at=s.at;st.sync=s.sync===true;if(typeof s.acc==='string')st.acc=s.acc}
 try{readSt(JSON.parse(localStorage.getItem('foodie')||'{}'))}catch(e){}
 const algOf=x=>[...new Set([...x.lines.flatMap(([id])=>D.ing[id].al||[]),...(x.al||[])])];
 /* allergens to leave out for the whole table: your own (st.no) and those of the family */
@@ -1267,17 +1269,20 @@ const CARB_MAX=50,lowCarb=x=>{const m=macOf(x);return !m.miss&&m.c<=CARB_MAX};
 /* Voedingscentrum advice per day: 250 g veg and 200 g fruit; the top of the range for ages 4-8 (150, 150) and 9-13 (200, 200) */
 const vegDay=()=>!st.me.b||st.me.b.age>13?250:st.me.b.age>8?200:150,fruitDay=()=>st.me.b&&st.me.b.age<9?150:200;
 const v250=t=>t.replace('250',vegDay());
-/* choices from the profile page (st.me, this device only): f = the number that comes first ('' = veg, 'prot', 'carb'), few = little or no veg, off = paused */
-const foc=()=>st.me.off?'':st.me.f,FEW_MAX=100,few=()=>!!foc()&&st.me.few,isFew=x=>vegG(x)<=FEW_MAX;
-const focName=()=>T[{prot:'rp_prot',carb:'rp_carb'}[foc()]||'veg_word'];
+/* choices from the profile page (st.me, this device only): f = the number that comes first ('' = veg, 'prot', 'carb'), few = little or no veg (2 = none at all), off = paused */
+const foc=()=>st.me.off?'':st.me.f,FEW_MAX=100,few=()=>!!foc()&&st.me.few,fewMax=()=>st.me.few===2?0:FEW_MAX,isFew=x=>vegG(x)<=fewMax(),fewName=()=>T[st.me.few===2?'no_veg':'me_few'];
+/* meat only without another number first: the site doesn't call that balanced either */
+const meatOnly=()=>!foc()&&!st.me.off&&dyHas('meat');
+const focName=(f=foc())=>T[{prot:'rp_prot',carb:'rp_carb'}[f]||'veg_word'];
 /* grams of the chosen number; null when an ingredient has no nutrition data */
-const focG=x=>{if(!foc())return vegG(x);const m=macOf(x);return m.miss?null:foc()==='prot'?m.p:m.c};
-const focLab=x=>{const g=focG(x);return `${focName()} ${g==null?'?':g+' g'}`};
+const focG=(x,f=foc())=>{if(!f)return vegG(x);const m=macOf(x);return m.miss?null:f==='prot'?m.p:m.c};
+const focLab=(x,f=foc())=>{const g=focG(x,f);return !f&&!g?T.no_veg:`${focName(f)} ${g==null?'?':g+' g'}`};
 const focTxt=g=>tr({prot:'me_gprot',carb:'me_gcarb'}[foc()]||'dy_gveg',{n:Math.round(g)});
 /* the same number on a planner meal or a sum of meals */
 const focOf=m=>foc()==='prot'?m.p:foc()==='carb'?m.c:m.v;
 /* protein for one euro at the organic price on the card */
-const protEur=x=>{const m=macOf(x);return m.miss?0:m.p/shown(x).cost};
+const protEur=(x,cost=shown(x).cost)=>{const m=macOf(x);return m.miss?0:m.p/cost};
+const ppeTxt=(x,rough,cost)=>{const n=Math.round(protEur(x,cost));return n?ap(rough,tr('me_ppe',{n})):''};
 const kcalOf=x=>Math.round(P[x.id][SK[0]].kcal/10)*10;
 /* best organic option over all shops: highest organic share first, then lowest price */
 const BB={};
@@ -1381,7 +1386,7 @@ function foundHtml(){
 function toFound(){document.getElementById('course').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 function pick(pool=coursePool()){
   const hit=new Map(sq().length?pool.map(x=>[x,sqHits(x).length]):[]);
-  let a=pool.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('pesc')||isPesc(x))&&(!qf.has('meat')||isMeat(x))&&(!qf.has('halal')||isHalal(x))&&(!qf.has('prot')||hiProt(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('few')||isFew(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&(!sq().length||hit.get(x)));
+  let a=pool.filter(ok).filter(x=>(!qf.has('bio')||bioBest(x).share>=0.9)&&(!qf.has('veg')||vegG(x)>=200)&&(!qf.has('vega')||isVega(x))&&(!qf.has('vegan')||isVegan(x))&&(!qf.has('pesc')||isPesc(x))&&(!qf.has('meat')||isMeat(x))&&(!qf.has('halal')||isHalal(x))&&(!qf.has('prot')||hiProt(x))&&(!qf.has('carb')||lowCarb(x))&&(!qf.has('few')||isFew(x))&&(!qf.has('zero')||!vegG(x))&&(!qf.has('fast')||(x.min&&x.min<=30))&&(!sq().length||hit.get(x)));
   const fg=new Map(foc()?a.map(x=>[x,focG(x)]):[]),dir=foc()==='prot'?-1:1;
   const by={veg:foc()?(a,b)=>(fg.get(a)==null)-(fg.get(b)==null)||dir*(fg.get(a)-fg.get(b))||shown(a).cost-shown(b).cost:(a,b)=>vegG(b)-vegG(a)||shown(a).cost-shown(b).cost,
     /* high-protein dishes first: pancakes are cheap protein per euro, but hold little of it */
@@ -1397,10 +1402,10 @@ const atShop=b=>`<small class="at">${SHORT[b.shop]}</small>`;
 const cardPrice=(x,b)=>`<b>${bioPrice(x)}</b>${atShop(b)}<small>${besides(x)}</small>${cardTrend(x,b)}${b.extra>=0.2&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}`;
 const HEART='<svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.5s-7.5-4.4-7.5-9.7A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 2.2c0 5.3-7.5 9.7-7.5 9.7z"/></svg>',HEARTF=HEART.replace('<path ','<path fill="currentColor" ');
 function card(x){
-  const b=shown(x),v=vegG(x),fo=foc(),mp=(qf.has('prot')||qf.has('meat'))&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?protEur(x):0;
+  const b=shown(x),v=vegG(x),fo=foc()||(sortBy==='ppe'?'prot':''),mp=(qf.has('prot')||qf.has('meat'))&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?ppeTxt(x,unsure(x,b.shop,b.on)):'';
   return `<div class="cw"><a class="card" href="#${x.id}">${cardBadge(b)}${img(x,'cimg')}<h3>${esc(x.name)}</h3>${sqTicks(x)}<p>${esc(x.blurb)}</p>
 <div class="bp">${cardPrice(x,b)}</div>
-<div class="vg"><b>${focLab(x)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}</span></div>${fo?(pe?`<span class="redn ppe">${ap(unsure(x,b.shop,b.on),tr('me_ppe',{n:Math.round(pe)}))}</span>`:''):`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?HEARTF:HEART}</button></div>`;
+<div class="vg"><b>${focLab(x,fo)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}${fo&&!v&&!x.t?' · '+lc1(T.no_veg):''}</span></div>${fo?(pe?`<span class="redn ppe">${pe}</span>`:''):!v?'':`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?HEARTF:HEART}</button></div>`;
 }
 /* ---------- the swipe card: fills the evenings of "Mijn week". st.sw = dinners swiped yes / no, kept on this device ----------
    No = never suggested again (undo, or the profile page, brings it back). Both also teach which kinds of dinner come first. */
@@ -1430,7 +1435,7 @@ function tip(){
   const days=st.dy.days,nx=nextOpen(),full=nx===undefined,got=days.filter(d=>d.d).length,open=days.filter(d=>!d.d&&!d.off.d).length,x=full?null:deck(fit)[0];
   el.classList.toggle('end',!x);q('tipbtns').hidden=!x;el.dataset.id=x?x.id:'';
   if(x){const b=shown(x);el.href='#'+x.id;q('tipday').textContent=tr('tip_day',{day:dayName(nx)});
-    el.innerHTML=`${img(x,'')}<div class="b"><span class="k">${tr('tip_k',{pct:Math.round(b.share*100)})}</span><h3 style="font-size:28px">${esc(x.name)}</h3><div class="r"><span class="meta">${besides(x)}</span><span class="pa"><b>${bioPrice(x)}</b>${atShop(b)}</span></div><div class="pills"><span class="pill g">${foc()?focLab(x):`${vegG(x)} g ${low(T.veg_word)}`}</span><span class="pill">≈ ${kcalOf(x)} kcal</span>${x.min?`<span class="pill">${x.min} ${T.min}</span>`:''}</div></div>`}
+    el.innerHTML=`${img(x,'')}<div class="b"><span class="k">${tr('tip_k',{pct:Math.round(b.share*100)})}</span><h3 style="font-size:28px">${esc(x.name)}</h3><div class="r"><span class="meta">${besides(x)}</span><span class="pa"><b>${bioPrice(x)}</b>${atShop(b)}</span></div><div class="pills"><span class="pill g">${foc()||!vegG(x)?focLab(x):`${vegG(x)} g ${low(T.veg_word)}`}</span>${foc()==='prot'?`<span class="pill">${ppeTxt(x,unsure(x,b.shop,b.on))}</span>`:''}<span class="pill">≈ ${kcalOf(x)} kcal</span>${x.min?`<span class="pill">${x.min} ${T.min}</span>`:''}</div></div>`}
   else if(full){el.href='#week';el.innerHTML=`<div class="twall">${days.map(d=>dyBy.get(d.d)).filter(Boolean).map(m=>img(m,'')).join('')}</div><div class="b"><h3 style="font-size:28px">${T.tip_full}</h3><p style="margin:0">${T.tip_full_p}</p></div>`}
   else{el.removeAttribute('href');el.innerHTML=`<div class="b"><p>${fit.length?T.tip_seen:T.tip_none}</p></div>`}
   const w=q('tipweek');w.hidden=full;w.setAttribute('aria-label',tr('tip_n',{n:got}));
@@ -1625,7 +1630,7 @@ function week(){
   bioBar();
   dyInit();if(!loMsg)loUndo=null;const n=st.pers,days=T.days.split('|'),plan=st.dy.days.filter(isPlan),ws=plan.flatMap(dyList);
   const sel=document.getElementById('wshop');sel.innerHTML=`<option value="mix">${T.week_mix}</option>`+SK.map(k=>`<option value="${k}"${st.wshop===k?' selected':''}>${SH[k]}</option>`).join('');
-  eatUI();document.getElementById('weekp').textContent=T[{prot:'me_week_prot',carb:'me_week_carb'}[foc()]||'week_p'];
+  eatUI();document.getElementById('weekp').textContent=T[{prot:'me_week_prot',carb:'me_week_carb'}[foc()]||(dyHas('meat')?'me_week_meat':'week_p')];
   document.getElementById('wgrid').innerHTML=plan.length?st.dy.days.map((d,i)=>{
     const a=dyList(d),z=dySum(a),open=`data-w="open" data-i="${i}"`;
     const btn=(w,t,txt,lab)=>`<button type="button" class="ib" data-w="${w}" data-i="${i}" data-t="${t}" aria-label="${lab}" title="${lab}">${txt}</button>`;
@@ -1687,7 +1692,7 @@ function charCard(){
   const val=b?[[T.bd_age,b.age],b.cm?[T.ch_cm,b.cm+' cm']:0,b.kg?[T.ch_kg,nTxt(b.kg)+' kg']:0,[T.wz_r_day,`≈ ${need()} kcal`]].filter(Boolean):[];
   /* no veg or veggie tasks for who eats only meat or little veg */
   const plain=few()||dyHas('meat'),todo=QUEST.find(([k])=>!(plain&&(k==='veg'||k==='vega'))&&!s.B.find(q=>q[0]===k)[2]);
-  const di=[...(st.me.f?[st.me.f==='prot'?T.rp_prot:T.rp_carb]:[]).map(t=>tr('ch_first',{x:t})),...MEQ.filter(ownHas).map(k=>T['di_'+k+'_h']),...(few()?[T.me_few]:[]),...st.no.map(a=>tr('fa_wo',{list:T['alg_'+a]}))],food=di.length?di:[T.wz_all];
+  const di=[...(st.me.f?[st.me.f==='prot'?T.rp_prot:T.rp_carb]:[]).map(t=>tr('ch_first',{x:t})),...MEQ.filter(ownHas).map(k=>T['di_'+k+'_h']),...(few()?[fewName()]:[]),...st.no.map(a=>tr('fa_wo',{list:T['alg_'+a]}))],food=di.length?di:[T.wz_all];
   const party=st.me.fam.map(p=>{const w=leaves(p.di?[p.di]:[],p.no),nm=famName(p);return `<li>${face(nm)}<span><b>${esc(nm)}</b><small>${tr('fa_port',{n:nTxt(portOf(avgNeed(p.sex,p.age)))})}${w?' · '+w:''}</small></span></li>`}).join('');
   return `<div class="ch"><div class="ch-top"><div class="ch-face" style="--xp:${pc}%">${face(who)}${gPic()?`<img src="${esc(gPic())}" alt="" referrerpolicy="no-referrer" onerror="this.remove()">`:''}<b class="ch-lv" aria-hidden="true">${li+1}</b></div><div class="ch-id"><b class="ch-n">${esc(who)}</b>${st.me.made||meSet()?`<span class="ch-cl">${className()}</span>`:`<a class="ch-cl" href="#start">${T.wz_btn}</a>`}<span class="ch-t">${tr('prof_level',{n:li+1,name:names[li]||''})}</span></div>
 <div class="ch-xp"><p><b>${s.pts} ${T.prof_pts}</b><span>${hi?tr('prof_next',{n:hi-s.pts,name:names[li+1]||''}):T.prof_top}</span></p><div aria-hidden="true"><i style="width:${pc}%"></i></div></div></div>
@@ -1721,17 +1726,33 @@ document.getElementById('pswipe').addEventListener('click',e=>{const b=e.target.
 const ONEOF=['vega','vegan','pesc','meat'];
 const MEQ=['vega','vegan','pesc','meat','halal','prot','carb'];
 /* put the saved diet into the filters of the dish list; a filter tapped there itself is not saved */
-function syncMe(){for(const k of MEQ)!st.me.off&&dyHas(k)?qf.add(k):qf.delete(k);few()?qf.add('few'):qf.delete('few');if(sortBy==='ppe'&&foc()!=='prot')sortBy='veg'}
+function syncMe(){for(const k of MEQ)!st.me.off&&dyHas(k)?qf.add(k):qf.delete(k);qf.delete('few');qf.delete('zero');if(few())qf.add(fewQ())}
+const lc1=t=>t[0].toLocaleLowerCase(T.locale)+t.slice(1); /* German: only the first word, not the noun */
+const fewQ=()=>st.me.few===2?'zero':'few';
 const meSet=()=>!!st.me.f||MEQ.some(dyHas);
+/* everything the profile changes says so, names the choice and can be switched off right there (Ken 2026-12-26).
+   At the top of the home page and above the list: all choices. In the planners and on the dish page only what comes first: the diet has its own buttons there. */
 function meLine(){
-  const e=document.getElementById('meline'),l=[foc()?tr('me_first',{x:inText(focName())}):'',...MEQ.filter(k=>dyHas(k)&&qf.has(k)).map(k=>inText(T['di_'+k+'_h'])),qf.has('few')?inText(T.me_few):''].filter(Boolean),set=`<a href="#mijn">${T.me_change}</a>`;
-  e.hidden=!meSet();e.innerHTML=!meSet()?'':st.me.off?`<span>${T.me_is_off}</span><button type="button" class="small" data-me="on">${T.me_on}</button>${set}`:l.length?`<span>${tr('me_line',{list:esc(l.join(', '))})}</span><button type="button" class="small" data-me="off">${T.me_off}</button>${set}`:`<span>${T.me_loose}</span><button type="button" class="small" data-me="on">${T.me_on}</button>${set}`;
+  const btn=on=>`<button type="button" class="small" data-me="${on?'on':'off'}">${on?T.me_on:T.me_off}</button><a href="#eten">${T.me_change}</a>`,
+    foc1=st.me.f?[tr('me_first',{x:inText(focName(st.me.f))})]:[],fw=st.me.f&&st.me.few?[lc1(fewName())]:[],di=k=>inText(T['di_'+k+'_h']);
+  for(const e of document.querySelectorAll('[data-why]')){
+    const w=e.dataset.why,all=w==='home'||w==='list',on=all?[...foc1,...MEQ.filter(k=>dyHas(k)&&(w==='home'||qf.has(k))).map(di),...(w==='home'||qf.has(fewQ())?fw:[])]:[...foc1,...fw],
+      show=w==='list'?meSet():w==='home'?!!st.me.f||dyHas('meat'):!!st.me.f;
+    e.hidden=!show;
+    e.innerHTML=!show?'':st.me.off?`<span>${all?T.me_is_off:tr('me_paused',{list:esc(on.join(', '))})}</span>${btn(true)}`:on.length?`<span>${tr('me_line',{list:esc(on.join(', '))})}</span>${btn(false)}`:`<span>${T.me_loose}</span>${btn(true)}`;
+  }
+}
+/* the top of the home page: which number I count, and no "balanced" for someone who chose otherwise */
+function heroTxt(){
+  const f=foc()||(meatOnly()?'meat':''),t=(i,k)=>{document.getElementById(i).textContent=T[k]};
+  t('heroe','eyebrow'+(f&&'_'+f));t('heroc','hero_c'+(f&&'_'+f));t('signp',f?'signup_p3':'signup_p2');t('bal-e',f?'bal_eyebrow2':'bal_eyebrow');
+  const q=f==='meat'?'prot':f;t('bal-h1',{prot:'rp_prot',carb:'rp_carb'}[q]||'bal_veg_h');t('bal-p1',{prot:'me_bal_prot',carb:'me_bal_carb'}[q]||'bal_veg_p');document.getElementById('bal-2').hidden=q==='prot';
 }
 function meUI(){
   dyInit();const f=st.me.f,b=(a,v,on,t)=>`<button type="button" class="chip" data-${a}="${v}" aria-pressed="${on}">${t}</button>`,n=D.dinners.filter(x=>ok(x)&&dyDiet(x)).length;
   document.getElementById('me').innerHTML=`<h2>${T.me_h}</h2><p>${T.me_p}</p>
 <h3>${T.me_q}</h3><div class="chips" role="group" aria-label="${T.me_q}">${b('f','',!f,T.veg_word)}${b('f','prot',f==='prot',T.rp_prot)}${b('f','carb',f==='carb',T.rp_carb)}</div><p class="meta">${T['me_x_'+(f||'veg')]}</p>
-${f?`<div class="chips">${b('few','1',st.me.few,T.me_few)}</div><p class="meta">${tr('me_few_p',{n:FEW_MAX})}</p>`:''}
+${f?`<div class="chips">${b('few','1',st.me.few===true,T.me_few)}${b('few','2',st.me.few===2,T.no_veg)}</div><p class="meta">${fewP()}</p>`:''}
 <h3>${T.dy_diet}</h3><div class="chips" role="group" aria-label="${T.dy_diet}">${MEQ.map(k=>tabChip('diet',k,T['di_'+k+'_h'],ownHas(k),famHas(k))).join('')}</div>
 <h3>${T.me_no}</h3><div class="chips" role="group" aria-label="${T.me_no}">${ALG.map(a=>noChip('no',a)).join('')}</div>
 <div class="mefit" aria-live="polite"><b>${st.me.off&&meSet()?T.me_is_off:tr('me_fit',{a:n,b:D.dinners.length})}</b>${st.me.off&&meSet()?`<button type="button" class="small" data-me="on">${T.me_on}</button>`:`<a class="btn" href="#gerechten">${T.me_go}</a>`}</div><p class="meta">${syNote()}</p>`;
@@ -1750,7 +1771,7 @@ function bestFor(n){
 function sheet(){
   const a=fitting().length,b=D.dinners.length,t=bestFor(1)[0],di=MEQ.filter(dyHas).map(k=>T['di_'+k+'_h']),no=noAll().map(q=>T['alg_'+q]);
   const row=(k,v)=>`<div><dt>${k}</dt><dd>${v}</dd></div>`;
-  return `<aside class="sheet" aria-label="${T.wz_card}">${t?`<img src="${esc(t.img.file)}" alt="" width="132" height="132">`:''}<h2>${esc(st.name||T.fa_you)}</h2><span class="cls">${className()}</span><dl>${row(T.wz_r_day,need()?`≈ ${need()} kcal`:T.wz_later)}${row(T.wz_r_who,famOn()?table().slice(1).map(p=>esc(p.n)).join(', '):per(st.pers))}${row(T.wz_r_eat,di.length?di.join(', '):T.wz_all)}${no.length||few()?row(T.wz_r_no,[...no,few()?T.wz_noveg:''].filter(Boolean).join(', ')):''}</dl><div class="pbar" aria-hidden="true"><i style="width:${a/b*100}%"></i></div><span class="meta" aria-live="polite">${tr('me_fit',{a,b})}${a<5?' '+T.wz_few:''}</span></aside>`;
+  return `<aside class="sheet" aria-label="${T.wz_card}">${t?`<img src="${esc(t.img.file)}" alt="" width="132" height="132">`:''}<h2>${esc(st.name||T.fa_you)}</h2><span class="cls">${className()}</span><dl>${row(T.wz_r_day,need()?`≈ ${need()} kcal`:T.wz_later)}${row(T.wz_r_who,famOn()?table().slice(1).map(p=>esc(p.n)).join(', '):per(st.pers))}${row(T.wz_r_eat,di.length?di.join(', '):T.wz_all)}${no.length||few()?row(T.wz_r_no,[...no,few()?(st.me.few===2?inText(T.veg_word):T.wz_noveg):''].filter(Boolean).join(', ')):''}</dl><div class="pbar" aria-hidden="true"><i style="width:${a/b*100}%"></i></div><span class="meta" aria-live="polite">${tr('me_fit',{a,b})}${a<5?' '+T.wz_few:''}</span></aside>`;
 }
 function wizard(n){
   dyInit();n=Math.min(WZN+1,n);const el=document.getElementById('wz'),b=st.me.b||{};
@@ -1759,7 +1780,7 @@ function wizard(n){
   const opt=(a,on)=>a.map(([k,t])=>`<option value="${k}"${String(on)===String(k)?' selected':''}>${esc(t)}</option>`).join(''),sexes=[['v',T.bd_v],['m',T.bd_m],['x',T.bd_x]];
   let h='',body='';
   if(n===1){h=T.wz_1;const mg=(x,q)=>{const m=macOf(x);return m.miss?0:m[q]};
-    body=`<p class="lead">${T.wz_1p}</p><div class="wz-os">${card('f','',!st.me.f,pic(x=>1,(x,y)=>vegG(y)-vegG(x)),T.cl_veg,T.wz_veg)}${card('f','prot',st.me.f==='prot',pic(x=>1,(x,y)=>mg(y,'p')-mg(x,'p')),T.cl_prot,T.wz_prot)}${card('f','carb',st.me.f==='carb',pic(x=>!macOf(x).miss,(x,y)=>mg(x,'c')-mg(y,'c')),T.cl_carb,T.wz_carb)}</div>${st.me.f?`<div class="chips">${chip('few','1',st.me.few,T.me_few)}</div><p class="meta">${tr('me_few_p',{n:FEW_MAX})}</p>`:''}`}
+    body=`<p class="lead">${T.wz_1p}</p><div class="wz-os">${card('f','',!st.me.f,pic(x=>1,(x,y)=>vegG(y)-vegG(x)),T.cl_veg,T.wz_veg)}${card('f','prot',st.me.f==='prot',pic(x=>1,(x,y)=>mg(y,'p')-mg(x,'p')),T.cl_prot,T.wz_prot)}${card('f','carb',st.me.f==='carb',pic(x=>!macOf(x).miss,(x,y)=>mg(x,'c')-mg(y,'c')),T.cl_carb,T.wz_carb)}</div>${st.me.f?`<div class="chips">${chip('few','1',st.me.few===true,T.me_few)}${chip('few','2',st.me.few===2,T.no_veg)}</div><p class="meta">${fewP()}</p>`:''}`}
   else if(n===2){h=T.wz_2;
     body=`<p class="lead">${T.wz_2p}</p><div id="wz-f">${st.me.fam.map((p,i)=>`<div class="wz-p" data-i="${i}"><label>${T.fa_name}<input class="inp" data-k="n" maxlength="20" value="${esc(p.n)}"></label><label>${T.bd_sex}<select class="inp" data-k="sex">${opt(sexes,p.sex)}</select></label><label>${T.bd_age}<input class="inp" data-k="age" type="number" inputmode="numeric" min="1" max="110" value="${p.age}"></label><button type="button" class="small" data-rm="${i}" aria-label="${T.remove}: ${esc(famName(p))}">✕</button><small data-s>${tr('fa_eats',{n:nTxt(portOf(avgNeed(p.sex,p.age)))})}</small><details class="wz-d"${wzOpen.has(i)?' open':''}><summary><b>${T.fa_more}</b><span data-l>${leaves(p.di?[p.di]:[],p.no)||T.wz_all}</span></summary><label>${T.fa_diet}<select class="inp" data-k="di">${opt([['',T.wz_all],...FDI.map(k=>[k,T['di_'+k+'_h']])],p.di)}</select></label><p id="wz-n${i}">${T.fa_no}</p><div class="chips" role="group" aria-labelledby="wz-n${i}">${ALG.map(a=>chip('fno',a,p.no.includes(a),T['alg_'+a])).join('')}</div><p class="meta">${T.wz_alg}</p></details></div>`).join('')||`<p class="meta">${T.fa_alone}</p>`}</div>
 <div class="chips">${st.me.fam.length<5?`<button type="button" class="btn o" data-add="kid">${T.fa_addkid}</button><button type="button" class="btn o" data-add="adu">${T.fa_addadu}</button>`:''}</div><p class="meta">${T.fa_why}</p>`}
@@ -1793,7 +1814,7 @@ function famSync(){st.pers=1+st.me.fam.length;document.getElementById('pers').va
 document.getElementById('wz').addEventListener('click',e=>{
   const t=e.target.closest('button');if(!t)return;const d=t.dataset,n=+e.currentTarget.dataset.n;
   if('f' in d){st.me.f=d.f;st.me.off=false;sortBy='veg';syncMe();dyInit();save();wzStay(`[data-f="${d.f}"]`)}
-  else if('few' in d){st.me.few=!st.me.few;st.me.off=false;syncMe();dyInit();save();wzStay('[data-few]')}
+  else if('few' in d){setFew(d.few);st.me.off=false;syncMe();dyInit();save();wzStay(`[data-few="${d.few}"]`)}
   else if('eat' in d){const had=ONEOF.find(ownHas),k=d.eat||had;if(k&&d.eat!==had)setDiet(k);st.me.off=false;syncMe();save();wzStay(`[data-eat="${d.eat}"]`)}
   else if('diet' in d){setDiet(d.diet);st.me.off=false;syncMe();save();wzStay(`[data-diet="${d.diet}"]`)}
   else if('fno' in d){const row=t.closest('.wz-p'),p=st.me.fam[+row.dataset.i];p.no=p.no.includes(d.fno)?p.no.filter(a=>a!==d.fno):[...p.no,d.fno];t.setAttribute('aria-pressed',p.no.includes(d.fno));refit();save();wzLeaves(row,p);wzSheet()}
@@ -1816,6 +1837,7 @@ document.getElementById('wz').addEventListener('input',e=>{
   if(k==='age'){if(!(+v>=1&&+v<=110))return;p.age=Math.floor(+v)}else if(k==='n')p.n=v.trim().slice(0,20);else if(k==='di'){p.di=v;refit();wzLeaves(row,p)}else p.sex=v;
   row.querySelector('[data-s]').textContent=tr('fa_eats',{n:nTxt(portOf(avgNeed(p.sex,p.age)))});save();wzSheet();
 });
+const fewP=()=>st.me.few===2?T.me_none_p:tr('me_few_p',{n:FEW_MAX}),setFew=v=>{const n=v==='2'?2:true;st.me.few=st.me.few===n?false:n};
 function heroMe(){
   const m=st.me.made;document.getElementById('heroMe').innerHTML=m?`<span>${esc(st.name?tr('wz_hi',{name:st.name,cl:className()}):className())}</span><a class="btn" href="#mijn">${T.my_h}</a>`:`<span>${T.wz_hero}</span><a class="btn" href="#start">${T.wz_btn}</a>`;
 }
@@ -1852,7 +1874,7 @@ function meanings(){
   if(!F)o.push(card(T.dy_veg,tr('pm_perday',{n:vegDay()}).replace('≈ ',''),[some&&tr('pm_veg',{v:vegDay(),a:R(avg(mine,vegG))}),tr('pm_vegn',{n:mine.filter(x=>vegG(x)>=vegDay()).length})],'me'));
   else if(F==='prot'){const g=protDay(),a=nut(mine,'p');if(some)o.push(card(T.rp_prot,g?tr('pm_perday',{n:g}):tr('pm_avg',{n:a}),kid()?[tr('pm_protk',{a})]:[g?tr('pm_prot',{f:N(protKg()),a,p:PCT.format(a/g)}):tr('pm_prot0',{f:N(protKg()),a}),T.pm_sport],g||kid()?'me':'body'))}
   else if(some){const c=mine.map(macOf).filter(m=>!m.miss).map(m=>m.c);if(c.length)o.push(card(T.rp_carb,tr('pm_avg',{n:nut(mine,'c')}),[tr('pm_carb',{lo:Math.min(...c)})],'me'))}
-  if(few())o.push(card(T.me_few,tr('pm_of',{a:all.filter(isFew).length,b:all.length}),[tr('pm_few',{n:FEW_MAX,v:vegDay()})],'me'));
+  if(few())o.push(card(fewName(),tr('pm_of',{a:all.filter(isFew).length,b:all.length}),[tr(st.me.few===2?'pm_none':'pm_few',{n:FEW_MAX,v:vegDay()})],'me'));
   const di=MEQ.filter(ownHas),na=noAll();
   for(const k of di){const a=all.filter((DIETS.find(d=>d[0]===k)||[0,()=>true])[1]);
     o.push(card(T['di_'+k+'_h'],tr('pm_of',{a:a.length,b:all.length}),[T['pm_d_'+k]?tr('pm_d_'+k,{fib:tr('pw_rng',{lo,hi}),a:nut(a,k==='prot'?'p':'c'),b:nut(all,k==='prot'?'p':'c'),fa:nut(a,'b'),fb:nut(all,'b')}):T['di_'+k+'_p']],'me'))}
@@ -1892,21 +1914,25 @@ function bodyUI(msg=''){
 }
 document.getElementById('me').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const {f,few,diet,no,me}=b.dataset;
-  if(f!=null){st.me.f=f;sortBy='veg'}else if(few)st.me.few=!st.me.few;else if(diet)setDiet(diet);
+  if(f!=null){st.me.f=f;sortBy='veg'}else if(few)setFew(few);else if(diet)setDiet(diet);
   else if(no)st.no=st.no.includes(no)?st.no.filter(a=>a!==no):[...st.no,no];
   if(!no||me)st.me.off=false;
   syncMe();dyInit();save();meUI();sumUI();
-  const n=me?null:document.querySelector(f!=null?`#me [data-f="${f}"]`:few?'#me [data-few]':diet?`#me [data-diet="${diet}"]`:`#me [data-no="${no}"]`);(n||document.querySelector('#me .btn')).focus({preventScroll:true});
+  const n=me?null:document.querySelector(f!=null?`#me [data-f="${f}"]`:few?`#me [data-few="${few}"]`:diet?`#me [data-diet="${diet}"]`:`#me [data-no="${no}"]`);(n||document.querySelector('#me .btn')).focus({preventScroll:true});
 });
-document.getElementById('meline').addEventListener('click',e=>{const b=e.target.closest('[data-me]');if(!b)return;st.me.off=b.dataset.me==='off';syncMe();save();home();const n=document.querySelector('#meline button');if(n)n.focus({preventScroll:true})});
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.meline [data-me]');if(!b)return;const w=b.closest('.meline'),y=w.getBoundingClientRect().top,v=document.body.classList;
+  st.me.off=b.dataset.me==='off';syncMe();dyInit();save();
+  if(v.contains('v-day'))dayView();else if(v.contains('dish')){dishPills(cur);dish()}else home();
+  scrollBy({top:w.getBoundingClientRect().top-y,behavior:'instant'});const n=w.querySelector('button');if(n)n.focus({preventScroll:true})});
 function home(){
   halSync();
   const sorted0=pick(),sorted=st.onlyfav?sorted0.filter(isFav):sorted0;
   document.getElementById('algs').innerHTML=ALG.map(a=>noChip('a',a)).join('');
   document.getElementById('onlyfav').setAttribute('aria-pressed',st.onlyfav);
   for(const b of document.querySelectorAll('[data-q]'))b.setAttribute('aria-pressed',qf.has(b.dataset.q));
-  heroMe();meLine();{const f=foc(),n=document.getElementById('vegnote');n.textContent=T[{prot:'me_note_prot',carb:'me_note_carb'}[f]||'veg_note'];if(!f)n.textContent=v250(T.veg_note);document.querySelector('[data-s=veg]').textContent=T[{prot:'me_s_prot',carb:'me_s_carb'}[f]||'sort_veg'];document.querySelector('[data-s=ppe]').hidden=f!=='prot'}
-  document.getElementById('carbnote').hidden=!qf.has('carb');document.getElementById('protnote').hidden=!qf.has('prot');document.getElementById('meatnote').hidden=!qf.has('meat');document.getElementById('halalnote').hidden=!qf.has('halal');
+  heroMe();heroTxt();meLine();{const f=foc()||(sortBy==='ppe'?'prot':''),n=document.getElementById('vegnote');n.textContent=T[{prot:'me_note_prot',carb:'me_note_carb'}[f]||'veg_note'];if(!f)n.textContent=v250(T.veg_note);document.querySelector('[data-s=veg]').textContent=T[{prot:'me_s_prot',carb:'me_s_carb'}[foc()]||'sort_veg']}
+  document.getElementById('carbnote').hidden=!qf.has('carb');document.getElementById('protnote').hidden=!qf.has('prot')&&sortBy!=='ppe';document.getElementById('protask').hidden=st.me.f==='prot';document.getElementById('meatnote').hidden=!qf.has('meat');document.getElementById('halalnote').hidden=!qf.has('halal');
   for(const b of document.querySelectorAll('[data-s]'))b.setAttribute('aria-pressed',b.dataset.s===sortBy);
   document.getElementById('count').textContent=tr('count',{a:sorted.length,b:coursePool().length});
   document.getElementById('course').innerHTML=(sq().length?['a',...COURSES]:COURSES).map(c=>`<button class="chip" data-c="${c}" aria-pressed="${c===course}">${c==='a'?T.se_every:T['dy_'+c]} <small>${sq().length?pick(poolOf(c)).filter(x=>!st.onlyfav||isFav(x)).length:poolOf(c).length}</small></button>`).join('');
@@ -2050,7 +2076,7 @@ function dish(){
   const k=+sl.value,s=p.steps[k],b=p.steps[0];
   const bioOn=k>0,on=sidesFor(x).filter(z=>picked.has(z)),SL=sideL(x,on,st.shop,bioOn),add=sum(SL,l=>l.cost);
   const un=unsure(x,st.shop,s.on)||SL.some(l=>shaky(l.useB?l.bio:l.reg,st.shop));
-  document.getElementById('dprice').innerHTML=ap(un,eur(s.cost+add))+(on.length?`<p class="incl">${tr('rp_incl',{x:eur(add)})}</p>`:'');
+  document.getElementById('dprice').innerHTML=ap(un,eur(s.cost+add))+(on.length?`<p class="incl">${tr('rp_incl',{x:eur(add)})}</p>`:'')+(foc()==='prot'?`<p class="dppe"><span class="redn">${ppeTxt(x,un,s.cost)}</span></p>`:'');meLine();
   document.getElementById('dpof').textContent=priceTxt(st.shop);
   document.getElementById('dsure').textContent=un?T.guessed:T.sure;
   document.getElementById('dtot').textContent=tr('dtot',{total:eur((s.cost+add)*n),persons:per(st.pers),shop:SH[st.shop]});
@@ -2108,6 +2134,10 @@ for(const f of document.querySelectorAll('.mform'))f.addEventListener('submit',e
 });
 {const c=[...D.dinners,...D.meals].filter(x=>x.img);if(c.length){document.getElementById('credw').hidden=false;document.getElementById('credsum').textContent=tr('credits_sum',{n:c.length})}if(c.length)document.getElementById('credits').innerHTML=T.credits+c.map(x=>`${esc(x.name)} ${T.by} ${esc(x.img.author)} (<a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>)`).join(' · ')+'. '+T.edited[0].toUpperCase()+T.edited.slice(1)+': '+T.edited_how+'.';}
 function setView(v){if(v!=='shop')smAwake(false);document.body.className='v-'+v+(v==='dish'?' dish':'')}
+function dishPills(x){
+  const nop=!!(x.user&&x.miss&&x.miss.length);
+  const v=vegG(x),p=protOf(x);document.getElementById('dbal').innerHTML=`${nop&&(foc()||!v)?'':`<span class="pill g">${focLab(x)}</span>`}${foc()&&!nop&&!v&&!x.t?`<span class="pill">${T.no_veg}</span>`:''}${nop?'':`<span class="pill">≈ ${kcalOf(x)} kcal</span>`}${p?`<span class="pill">${tr('prot_word',{x:T['prot_'+p]})}</span>`:''}`
+}
 function showDish(x){
   halSync();
   cur=x;slOwn=false;orderUI();document.getElementById('copied').textContent='';setView('dish');
@@ -2119,7 +2149,7 @@ function showDish(x){
   if(nop)document.getElementById('dnopp').textContent=tr('nop_p',{list:x.miss.join(', ')});
   {const a=algOf(x);document.getElementById('dalg').textContent=a.length?tr('contains',{list:a.map(z=>T['alg_'+z]).join(', ')}):T.contains_none}
   document.getElementById('dblurb').textContent=x.blurb||'';
-  {const v=vegG(x),p=protOf(x);document.getElementById('dbal').innerHTML=`${foc()&&nop?'':`<span class="pill g">${foc()?focLab(x):`${T.veg_word} ${v} g`}</span>`}${nop?'':`<span class="pill">≈ ${kcalOf(x)} kcal</span>`}${p?`<span class="pill">${tr('prot_word',{x:T['prot_'+p]})}</span>`:''}`}
+  dishPills(x);
   {const f=document.getElementById('dfig');if(x.img){f.hidden=false;const im=document.getElementById('dimg');im.src=x.img.file;im.alt=x.name;document.getElementById('dcred').innerHTML=`${T.photo}: ${esc(x.img.author)}, <a href="${esc(x.img.url)}" rel="noopener">${esc(x.img.license)}</a>, via Wikimedia Commons (${T.edited})`}else f.hidden=true}
   document.getElementById('dmin').textContent=x.min?tr('dmin',{min:x.min}):'';
   {const ex=(x.extras||'').split('\n').map(s=>s.trim()).filter(Boolean);document.getElementById('dext').hidden=!ex.length;document.getElementById('dextl').innerHTML=ex.map(s=>`<li>${esc(s)}</li>`).join('')}
@@ -2573,7 +2603,7 @@ function dyMeal(t,d){
   return `<article class="dy-meal" style="--c:var(--dy${t})">${img(m,'dy-pic')}<div class="dy-b"><div class="dy-k">${T['dy_'+t]}${dyBtn('ate',t,T.dy_ate,!!d.ate[t])}<b>${dyPr(m)}</b></div><h3>${esc(m.name)}</h3><p class="dy-f">${dyFacts(m)}</p><div class="dy-act">${dyBtn('swap',t,T.dy_swap)}${dyBtn('pick',t,T.dy_pick)}${dyBtn('size',t,dySize(m),m.big)}${dyBtn('lock',t,d.lock[t]?T.dy_locked:T.dy_lock,!!d.lock[t])}</div>${more}</div></article>`;
 }
 function dayView(){
-  dyInit();if(DYT.some(t=>dyOn(st.dy.days[dyI],t)&&!st.dy.days[dyI][t]&&dyOf(t).length))dyFill(dyI);bioBar();save();eatUI();
+  dyInit();meLine();if(DYT.some(t=>dyOn(st.dy.days[dyI],t)&&!st.dy.days[dyI][t]&&dyOf(t).length))dyFill(dyI);bioBar();save();eatUI();
   const d=st.dy.days[dyI],eat=DYT.filter(t=>st.dy.eat.includes(t)),a=dyList(d),z=dySum(a),G=goal(),names=T.days.split('|'),el=i=>document.getElementById(i),sh=dyShop();
   el('dy-goal').textContent=G+' kcal';el('dy-less').disabled=G<=gLo();el('dy-more').disabled=G>=gHi();
   {const q=need();el('dy-need').innerHTML=!q?`<a href="#mijn">${T.bd_ask}</a>`:G===q?`${T.bd_from} <a href="#mijn">${T.me_change}</a>`:`<button type="button" class="small" id="dy-back">${tr('bd_back',{n:q})}</button>`;el('dy-note').textContent=q?T.bd_note+(kid()?' '+T.bd_kid:''):T.dy_note}
@@ -2680,7 +2710,7 @@ for(const q of QS){const el=boxOf(q);
   el.addEventListener('keydown',e=>{const b=e.target.closest('[data-sg]'),k={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(!b||!k)return;e.preventDefault();(k>0?b.nextElementSibling||b:b.previousElementSibling||q).focus()})}
 document.addEventListener('click',e=>{if(e.target.closest('[data-foundgo]'))foundAll()});
 document.getElementById('course').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;course=b.dataset.c;home()});
-document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);if(q==='bio'&&qf.has(q)&&st.bio<10){st.bio=10;save()} /* this filter is about the most organic version */home()});
+document.querySelector('.quick').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const q=b.dataset.q;qf.has(q)?qf.delete(q):qf.add(q);if(qf.has(q)&&(q==='veg'||q==='zero'))qf.delete(q==='veg'?'zero':'veg');if(q==='bio'&&qf.has(q)&&st.bio<10){st.bio=10;save()} /* this filter is about the most organic version */home()});
 document.querySelector('.seg2').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;sortBy=b.dataset.s;home()});
 document.getElementById('drops').addEventListener('click',e=>{const b=e.target.closest('[data-add]');if(!b)return;const id=b.dataset.add;if(weekHas(id))weekDrop(id);else weekAdd(id);drops();week();tip()});
 for(const wl of [document.getElementById('wlist'),document.getElementById('dy-list')]){const tk=r=>{const q=r.dataset.need;if(q){st.need=st.need.includes(q)?st.need.filter(z=>z!==q):[...st.need,q];save();wl.id==='wlist'?week():dayView();const f=wl.querySelector(`[data-need="${CSS.escape(q)}"]`);if(f)f.focus({preventScroll:true});return}smUse('week');r.setAttribute('aria-checked',smTick(r.dataset.t,+r.dataset.p))};
