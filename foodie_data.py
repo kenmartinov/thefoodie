@@ -406,7 +406,8 @@ AFF={"picnic":"","ah":""}
 # Accounts (Supabase). URL and publishable key are public by design; NEVER put the secret key here.
 # Login stays hidden on the site until url, key and CONTACT are filled in.
 # OWNER may stay empty: the privacy page then says 'a small, independent project' (Ken's choice, 2026-12-15).
-SUPA={"url":"https://ygapreloczkwntseaepu.supabase.co","key":"sb_publishable_zjtTn8zO6iWzOQsYrxTT_Q_Ry3FeBVF"}
+SUPA={"url":"https://ygapreloczkwntseaepu.supabase.co","key":"sb_publishable_zjtTn8zO6iWzOQsYrxTT_Q_Ry3FeBVF",
+ "google":"586309122188-rf1svo04uo6f52cquktictsc482t9ism.apps.googleusercontent.com"} # public client id, the same one as in Supabase
 # Shown on the privacy page: who runs the site and how to reach them.
 OWNER=""
 CONTACT="privacy@thefoodie.nl"

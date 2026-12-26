@@ -2861,8 +2861,36 @@ function sySt(){const e=document.getElementById('sy-st');if(e)e.textContent=syBa
 const syOwn=()=>SYB.some(k=>!syEmpty(k,syGet(k)));
 /* the line under the choices: where they are kept right now */
 const syNote=()=>!SBu?T.me_saved:st.sync?T.sy_note_on:`${T.sy_note_off} <a href="#opties">${T.sy_go}</a>`;
+/* Sign in with Google. Google's screen names the address it sends people back to, so it sends them back to this site and not to Supabase:
+   the page gets an ID token after the # and hands it to Supabase. Google only accepts the addresses that are listed in Google Cloud. */
+const GOO=['https://thefoodie.nl','https://www.thefoodie.nl'];
+let gooTok=null;
+async function gooGo(){
+  if(!D.supa.google||!GOO.includes(location.origin))return false;
+  try{const rnd=()=>[...crypto.getRandomValues(new Uint8Array(24))].map(x=>x.toString(16).padStart(2,'0')).join(''),n=rnd(),s=rnd();
+    const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(n)))].map(x=>x.toString(16).padStart(2,'0')).join('');
+    sessionStorage.setItem('foodie-goo',JSON.stringify({n,s,p:location.pathname,h:location.hash}));
+    location.assign('https://accounts.google.com/o/oauth2/v2/auth?'+new URLSearchParams({client_id:D.supa.google,redirect_uri:location.origin+'/',response_type:'id_token',scope:'openid email profile',state:s,nonce:hash,hl:D.lang}));
+    return true}catch(e){return false}
+}
+/* the older way, through Supabase: on other addresses (tests, previews) and when the token is refused */
+async function gooOld(){const {error}=await SBc.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});return !error}
+/* back from Google, always on the front page: go on to the page where the person was, and take the token out of the address */
+function gooBack(){
+  const q=new URLSearchParams(location.hash.slice(1));if(!q.has('state')||!(q.has('id_token')||q.has('error')))return;
+  let g=null;try{g=JSON.parse(sessionStorage.getItem('foodie-goo'))}catch(e){}
+  const mine=!!g&&g.s===q.get('state');
+  if(mine&&g.p!==location.pathname){location.replace(g.p+location.hash);return}
+  try{sessionStorage.removeItem('foodie-goo')}catch(e){}
+  history.replaceState(null,'',location.pathname+(mine?g.h:''));
+  if(mine&&q.has('id_token'))gooTok={token:q.get('id_token'),nonce:g.n};
+  else if(q.get('error')!=='access_denied')gooErr();
+}
+const gooErr=()=>setTimeout(()=>{acctMenu('acct');document.getElementById('lmsg').textContent=T.login_err},0);
+async function gooIn(){const t=gooTok;gooTok=null;const {error}=await SBc.auth.signInWithIdToken({provider:'google',...t});if(error&&!await gooOld())gooErr()}
 if(D.supa&&D.supa.url&&D.supa.key){
   document.getElementById('acct').hidden=false;
+  gooBack();
   const authErr=new URLSearchParams(location.search);
   if(authErr.has('error')){history.replaceState(null,'',location.pathname);
     if(authErr.get('error')!=='access_denied'||authErr.get('error_code')==='otp_expired')setTimeout(()=>{acctMenu('acct');document.getElementById('lmsg').textContent=T.login_err},0)}
@@ -2871,6 +2899,7 @@ if(D.supa&&D.supa.url&&D.supa.key){
     SBc.auth.onAuthStateChange((ev,session)=>{const u=session?session.user:null,was=SBu;SBu=u;
       if(location.search.includes('code='))history.replaceState(null,'',location.pathname+location.hash);
       setTimeout(()=>{acctUI();if(u&&(!was||was.id!==u.id)){syLast=0;syncAcct()}},0)});
+    if(gooTok)gooIn();
     return SBc;
   }).catch(()=>null);
 }
@@ -2902,8 +2931,7 @@ async function gooAsk(){
 document.getElementById('lmail').addEventListener('click',e=>{const o=e.target.getAttribute('aria-expanded')!=='true';e.target.setAttribute('aria-expanded',o);if(o){document.getElementById('lemail').focus({preventScroll:true});menuShow()}});
 document.getElementById('lgoo-b').addEventListener('click',async()=>{
   const m=document.getElementById('lmsg'),c=await sbReady;if(!c){m.textContent=T.login_err;return}
-  const {error}=await c.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname}});
-  if(error)m.textContent=T.login_err;
+  if(!await gooGo()&&!await gooOld())m.textContent=T.login_err;
 });
 /* shortcut on the home screen. Android and Chrome/Edge on a computer: the browser's own install window (beforeinstallprompt), and the
    shortcut shares this browser's storage. An iPhone gives a web app its own empty storage, so the week would be gone. There we want a
