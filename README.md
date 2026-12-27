@@ -1,12 +1,12 @@
 # thefoodie.nl
 
-Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl and Aldi, the calories, and a slider from cheapest to most organic.
+Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo and Aldi, the calories, and a slider from cheapest to most organic.
 
 ## How it works
 
 - `site/index.html` is the whole website. Cloudflare Pages publishes the `site` folder.
 - `update.sh` runs once a week on the mini PC:
-  1. downloads AH, Jumbo and Lidl prices (checkjebon open price file),
+  1. downloads AH and Jumbo prices (checkjebon open price file),
   2. reads Aldi prices from aldi.nl (`aldi_prices.py`),
   3. updates `data.json` (`fetch_prices.py`),
   4. builds the site in Dutch, German, English, French and Turkish: `site/index.html`, `site/de/`, `site/en/`, `site/fr/`, `site/tr/` (`build_site.py` + `template.html`; page texts in `i18n_ui.py`, dinner translations in `i18n_de.py`, `i18n_en.py`, `i18n_fr.py`; everything Turkish in `i18n_tr.py`),
@@ -44,7 +44,8 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Lidl a
 
 ## Sources
 
-- Prices: [checkjebon](https://github.com/supermarkt/checkjebon) (MIT), Lidl via boodschaapje.nl, Aldi from aldi.nl category pages (allowed by robots.txt, read weekly with pauses and an honest User-Agent).
+- Prices: [checkjebon](https://github.com/supermarkt/checkjebon) (MIT), Aldi from aldi.nl category pages (allowed by robots.txt, read weekly with pauses and an honest User-Agent).
+- Lidl: off the site since December 2026, because it publishes no normal prices and the second-hand list stood still. To bring it back once there is a good source: add `"lidl"` to `SHOPS` and `KEYS` (`("lr","lb")`) in `foodie_data.py`, to `SHOP_ORDER` in `price_drop.py`, to `SH0` and `SHORT` plus a button `s-lidl` in `template.html`, and to the texts that name the shops. The chosen products are still in `LIDL` in `foodie_data.py`; the number in their old links is Lidl's own product number.
 - Calories: from NEVO-online version 2025/9.0, RIVM, licence CC BY 4.0 (mapping in nevo/map.csv). Cite: "Dutch Food Composition Database, NEVO-online version 2025/9.0, National Institute for Public Health and the Environment (RIVM). License: CC BY 4.0."
 
 ## Accounts (Supabase)
