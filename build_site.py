@@ -91,7 +91,9 @@ for lang in LANGS:
     else: pb=rest
     fill['privacy_body']=pb
     # the umbrella site speaks English, Dutch and Turkish; the other languages get its English version
-    fill['vp']=html.escape(u['vp']).replace('{vp}',f'<a href="https://vollepanza.nl/?lang={lang if lang in ("nl","tr") else "en"}" target="_blank" rel="noopener">Volle Panza</a>')
+    vp=f'<a href="https://vollepanza.nl/?lang={lang if lang in ("nl","tr") else "en"}" target="_blank" rel="noopener">Volle Panza</a>'
+    fb=f'<a href="mailto:{FEEDBACK}">{FEEDBACK}</a>'
+    for k in ('vp','who1','who3'): fill[k]=html.escape(u[k]).replace('{vp}',vp).replace('{fb}',fb)
     fill['lang_options']=''.join(f'<option value="{l}"{" selected" if l==lang else ""}>{LABEL[l]}</option>' for l in LANGS)
     fill['hreflang']='\n'.join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{"" if l=="nl" else l+"/"}">' for l in LANGS)+f'\n<link rel="alternate" hreflang="x-default" href="{SITE}">'
     # preview of shared links: apps need full addresses; ?v= changes with the picture so they fetch the new one
