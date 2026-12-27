@@ -33,20 +33,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-aardappelen-kruimig-2,5-kg-689021ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Aardappel vastkokend",
-     "p": 1.09,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/83222"
-    },
-    "b": {
-     "n": "Bio aardappel kruim",
-     "p": 2.95,
-     "g": 2000,
-     "u": "https://boodschaapje.nl/product/8128961"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Kruimige aardappelen",
@@ -87,14 +73,6 @@
      "p": 1.09,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-krieltjes-500-g-574850ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Mini-krieltjes",
-     "p": 0.99,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/2685"
     }
    },
    "aldi": {
@@ -138,20 +116,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-wortelen-750-g-775842STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Wortels",
-     "p": 1.29,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/82761"
-    },
-    "b": {
-     "n": "Biologische wortelen",
-     "p": 1.69,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/84611"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Wortels",
@@ -193,20 +157,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-gele-uien-biologisch-500-g-387074NET"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Uien geel 1kg",
-     "p": 0.89,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/8128985"
-    },
-    "b": {
-     "n": "Biologische uien",
-     "p": 0.79,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/84665"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Gele uien",
@@ -240,14 +190,6 @@
      "p": 7.31,
      "g": 350,
      "u": "https://www.jumbo.com/producten/jumbo-rund-magere-braadlappen-2-stuks-ca-350-g-709279KGR"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Sukadelappen",
-     "p": 11.07,
-     "g": 700,
-     "u": "https://boodschaapje.nl/product/6600963"
     }
    },
    "aldi": {
@@ -292,20 +234,6 @@
      "p": 2.79,
      "g": 250,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-roomboter-gezouten-250-g-704051STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Roomboter gezouten",
-     "p": 2.15,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/119837"
-    },
-    "b": {
-     "n": "Biologische roomboter",
-     "p": 3.19,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/29689"
     }
    },
    "aldi": {
@@ -356,14 +284,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-boerenkool-450-g-636195ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Boerenkool",
-     "p": 1.99,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/6601688"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Boerenkool fijn",
@@ -405,14 +325,6 @@
      "p": 3.99,
      "g": 250,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-varkens-rookworst-250-g-586628ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Gelderse rookworst",
-     "p": 1.33,
-     "g": 275,
-     "u": "https://boodschaapje.nl/product/1159"
     }
    },
    "aldi": {
@@ -458,20 +370,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-halfvolle-melk-1-l-420592PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Verse halfvolle melk",
-     "p": 1.57,
-     "g": 2000,
-     "u": "https://boodschaapje.nl/product/5799"
-    },
-    "b": {
-     "n": "Verse biologische halfvolle melk",
-     "p": 1.35,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/6602966"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Verse halfvolle melk",
@@ -512,21 +410,6 @@
      "p": 3.29,
      "g": 300,
      "u": "https://www.jumbo.com/producten/spekreepjes-gerookt-300-g-709819ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Magere spekblokjes",
-     "p": 2.89,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/6609601"
-    },
-    "b": {
-     "n": "Bio ontbijtspek",
-     "p": 2.49,
-     "g": 125,
-     "u": "https://boodschaapje.nl/product/6613961",
-     "note": "ontbijtspek, gewicht geschat"
     }
    },
    "aldi": {
@@ -574,20 +457,6 @@
      "note": "half volkoren"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Spaghetti HWG",
-     "p": 0.74,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/27325"
-    },
-    "b": {
-     "n": "Bio spaghetti",
-     "p": 0.97,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/127393"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Spaghetti",
@@ -627,20 +496,6 @@
      "p": 5.99,
      "g": 300,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-rundergehakt-300-g-151741BAK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Rundergehakt 15%",
-     "p": 5.89,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/6609249"
-    },
-    "b": {
-     "n": "Biologisch rundergehakt",
-     "p": 3.95,
-     "g": 300,
-     "u": "https://boodschaapje.nl/product/6610865"
     }
    },
    "aldi": {
@@ -698,21 +553,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-tomatenblokjes-400-g-760798BLK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Tomatenblokjes",
-     "p": 0.65,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/8131469",
-     "note": "gewicht geschat"
-    },
-    "b": {
-     "n": "Bio tomatenblokjes",
-     "p": 0.58,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/133303"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Tomatenblokjes",
@@ -754,20 +594,6 @@
      "g": 100,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-knoflook-2-stuks-387102NET",
      "note": "2 bollen, ca. 100 g"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Knoflook",
-     "p": 1.49,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/82711"
-    },
-    "b": {
-     "n": "Biologische knoflook",
-     "p": 1.39,
-     "g": 150,
-     "u": "https://boodschaapje.nl/product/84614"
     }
    },
    "aldi": {
@@ -814,21 +640,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-parmigiano-reggiano-125-g-632412STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Grana Padano",
-     "p": 3.39,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/6018150",
-     "note": "Grana Padano"
-    },
-    "b": {
-     "n": "Bio Parmigiano Regg.",
-     "p": 2.99,
-     "g": 125,
-     "u": "https://boodschaapje.nl/product/127241"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Parmigiano Reggiano",
@@ -872,21 +683,6 @@
      "note": "zilvervlies"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Rijst wit 1kg",
-     "p": 0.45,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/51010"
-    },
-    "b": {
-     "n": "Bio rijst XXL",
-     "p": 2.49,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/8131443",
-     "note": "gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Witte snelkook rijst",
@@ -926,14 +722,6 @@
      "p": 11.8,
      "g": 400,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-kipfilet-ca-400g-635910KGR"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Kipfilet",
-     "p": 8.99,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/128018"
     }
    },
    "aldi": {
@@ -993,20 +781,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-witte-eieren-6-stuks-610308BAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Scharreleieren 6 st",
-     "p": 1.59,
-     "g": 360,
-     "u": "https://boodschaapje.nl/product/6615396"
-    },
-    "b": {
-     "n": "Bio eieren 15stk XXL",
-     "p": 4.29,
-     "g": 900,
-     "u": "https://boodschaapje.nl/product/6609721"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Scharreleieren",
@@ -1044,14 +818,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-wokgroenten-chinees-400-g-779273ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Nasi/bami groenten",
-     "p": 1.65,
-     "g": 450,
-     "u": "https://boodschaapje.nl/product/6611984"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Nasi-bamigroenten",
@@ -1082,15 +848,6 @@
      "p": 0.99,
      "g": 250,
      "u": "https://www.jumbo.com/producten/jumbo-manis-ketjap-250-ml-195806STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Aziatische ketjap ma",
-     "p": 1.47,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/5715",
-     "note": "gewicht geschat"
     }
    },
    "aldi": {
@@ -1136,14 +893,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-naturel-macaroni-500-g-167841DS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Macaroni",
-     "p": 0.45,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/647"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Macaroni",
@@ -1185,21 +934,6 @@
      "g": 100,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-gegrilde-slagers-achterham-ca-100-g-645764KGR",
      "note": "plakken, zelf snijden"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Hamblokjes",
-     "p": 2.22,
-     "g": 300,
-     "u": "https://boodschaapje.nl/product/6602356"
-    },
-    "b": {
-     "n": "Bio achterham",
-     "p": 2.49,
-     "g": 100,
-     "u": "https://boodschaapje.nl/product/6613963",
-     "note": "plakken, gewicht geschat"
     }
    },
    "aldi": {
@@ -1247,20 +981,6 @@
      "note": "stuk, zelf raspen"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Geraspte kaas",
-     "p": 2.49,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/39786"
-    },
-    "b": {
-     "n": "Bio geraspte kaas",
-     "p": 1.99,
-     "g": 150,
-     "u": "https://boodschaapje.nl/product/140420"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Goudse kaas mild 48+ geraspt",
@@ -1300,15 +1020,6 @@
      "p": 0.69,
      "g": 140,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-tomatenpuree-140-g-723886BLK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Tomatenpuree gecon.",
-     "p": 0.55,
-     "g": 140,
-     "u": "https://boodschaapje.nl/product/62847",
-     "note": "gewicht geschat"
     }
    },
    "aldi": {
@@ -1352,20 +1063,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-rode-paprika-biologisch-159564STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Paprika rood",
-     "p": 0.99,
-     "g": 170,
-     "u": "https://boodschaapje.nl/product/82616"
-    },
-    "b": {
-     "n": "Bio paprika rood",
-     "p": 1.25,
-     "g": 170,
-     "u": "https://boodschaapje.nl/product/84588"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Rode paprika",
@@ -1401,14 +1098,6 @@
      "p": 1.99,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-gedroogde-spliterwten-500-g-711086ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Groene spliterwten",
-     "p": 2.19,
-     "g": 900,
-     "u": "https://boodschaapje.nl/product/6607690"
     }
    },
    "aldi": {
@@ -1452,20 +1141,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-prei-1-stuk-687490STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Prei",
-     "p": 0.55,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/82256"
-    },
-    "b": {
-     "n": "Bio prei",
-     "p": 0.89,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/84400"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Prei",
@@ -1496,20 +1171,6 @@
      "p": 1.69,
      "g": 700,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-knolselderij-1st-214240STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Knolselderij",
-     "p": 1.29,
-     "g": 700,
-     "u": "https://boodschaapje.nl/product/82721"
-    },
-    "b": {
-     "n": "Bio knolselderij",
-     "p": 1.59,
-     "g": 700,
-     "u": "https://boodschaapje.nl/product/84618"
     }
    },
    "aldi": {
@@ -1554,20 +1215,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-romige-kokosmelk-400ml-224783BLK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Kokosmelk",
-     "p": 2.19,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/124068"
-    },
-    "b": {
-     "n": "Bio kokosmelk",
-     "p": 2.29,
-     "g": 425,
-     "u": "https://boodschaapje.nl/product/159390"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Kokosmelk",
@@ -1598,14 +1245,6 @@
      "p": 1.99,
      "g": 32,
      "u": "https://www.jumbo.com/producten/jumbo-kerrie-kruidig-mild-32-g-718302BUS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Kerriekruiden",
-     "p": 0.53,
-     "g": 45,
-     "u": "https://boodschaapje.nl/product/1205"
     }
    },
    "aldi": {
@@ -1651,21 +1290,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-tarwebloem-1-kg-486056ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Tarwebloem",
-     "p": 0.8,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/25248",
-     "note": "gewicht geschat"
-    },
-    "b": {
-     "n": "Biologische meel",
-     "p": 1.39,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/112220"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Fijngemalen patentbloem",
@@ -1693,14 +1317,6 @@
      "p": 1.99,
      "g": 600,
      "u": "https://www.jumbo.com/producten/van-gilse-de-originele-schenkstroop-600-g-182393FLS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Schenkstroop",
-     "p": 1.58,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/6602838"
     }
    },
    "aldi": {
@@ -1738,22 +1354,6 @@
      "p": 1.35,
      "g": 228,
      "u": "https://www.jumbo.com/producten/hak-kidney-bonen-380-g-599247PAK",
-     "note": "uitlekgewicht geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Kidneybonen",
-     "p": 0.62,
-     "g": 234,
-     "u": "https://boodschaapje.nl/product/32717",
-     "note": "uitlekgewicht geschat"
-    },
-    "b": {
-     "n": "Bio kidneybonen",
-     "p": 0.94,
-     "g": 240,
-     "u": "https://boodschaapje.nl/product/8130803",
      "note": "uitlekgewicht geschat"
     }
    },
@@ -1799,21 +1399,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-mais-korrels-400-g-692591PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Mais extra zoet",
-     "p": 1.05,
-     "g": 299,
-     "u": "https://boodschaapje.nl/product/85620"
-    },
-    "b": {
-     "n": "Bio maïs",
-     "p": 1.39,
-     "g": 340,
-     "u": "https://boodschaapje.nl/product/119530",
-     "note": "gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "3-pack maïskorrels",
@@ -1855,21 +1440,6 @@
      "p": 5.99,
      "g": 175,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-zalmfilet-met-huid-175-g-782942TRA"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Zalmfilet met huid",
-     "p": 5.79,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/6604431"
-    },
-    "b": {
-     "n": "Bio zalmflt met huid",
-     "p": 6.79,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/6608569",
-     "note": "gewicht geschat"
     }
    },
    "aldi": {
@@ -1914,14 +1484,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-broccoli-718903STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Broccoliroosjes",
-     "p": 2.05,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/6604598"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Broccoli",
@@ -1963,20 +1525,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-zuurkool-naturel-520-g-177705PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Naturel zuurkool",
-     "p": 0.51,
-     "g": 520,
-     "u": "https://boodschaapje.nl/product/2875"
-    },
-    "b": {
-     "n": "Bio naturel zuurkool",
-     "p": 0.94,
-     "g": 520,
-     "u": "https://boodschaapje.nl/product/8130351"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Zuurkool naturel",
@@ -2004,14 +1552,6 @@
      "p": 1.89,
      "g": 400,
      "u": "https://www.jumbo.com/producten/jumbo-gesneden-andijvie-400-g-212178STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Andijvie",
-     "p": 1.65,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/2771"
     }
    },
    "aldi": {
@@ -2047,14 +1587,6 @@
      "p": 4.59,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-half-om-half-gehakt-varken-rund-500-g-785730BAK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Gehakt half-om-half",
-     "p": 4.59,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/2812"
     }
    },
    "aldi": {
@@ -2096,20 +1628,6 @@
      "p": 1.35,
      "g": 450,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-hele-sperziebonen-450g-621516ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Sperziebonen",
-     "p": 1.89,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/82212"
-    },
-    "b": {
-     "n": "Bio sperziebonen",
-     "p": 1.99,
-     "g": 350,
-     "u": "https://boodschaapje.nl/product/84387"
     }
    },
    "aldi": {
@@ -2156,14 +1674,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-slavink-biologisch-2-stuks-162791BAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Slavinken",
-     "p": 3.79,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/6602706"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Slavinken",
@@ -2203,14 +1713,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-original-mie-nestjes-500-g-220714PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Mienestjes",
-     "p": 1.17,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/5201588"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Mie nestjes",
@@ -2238,14 +1740,6 @@
      "p": 2.39,
      "g": 400,
      "u": "https://www.jumbo.com/producten/jumbo-wokgroenten-chinees-400-g-779273ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Nasi/bami groenten",
-     "p": 1.65,
-     "g": 450,
-     "u": "https://boodschaapje.nl/product/6611984"
     }
    },
    "aldi": {
@@ -2277,14 +1771,6 @@
      "p": 1.29,
      "g": 400,
      "u": "https://www.jumbo.com/producten/jumbo-soepgroente-basis-400-g-782249ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Soepgroenten",
-     "p": 1.12,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/6604613"
     }
    },
    "aldi": {
@@ -2322,15 +1808,6 @@
      "p": 1.19,
      "g": 200,
      "u": "https://www.jumbo.com/producten/jumbo-soepballetjes-200-g-753499BLK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Soepballetjes",
-     "p": 3.35,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/6286",
-     "note": "gewicht geschat"
     }
    },
    "aldi": {
@@ -2371,14 +1848,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-groentebouillon-6-stuks-445869DS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Groentebouillonblokjes",
-     "p": 0.59,
-     "g": 120,
-     "u": "https://boodschaapje.nl/product/36474"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Bouillonblokjes groente",
@@ -2415,14 +1884,6 @@
      "p": 1.39,
      "g": 220,
      "u": "https://www.jumbo.com/producten/jumbo-frans-stokbrood-wit-220-g-660528STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Frans stokbrood",
-     "p": 0.99,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/27986"
     }
    },
    "aldi": {
@@ -2463,14 +1924,6 @@
      "u": "https://www.jumbo.com/producten/creme-fraiche-200-g-311924BKR"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Crème fraîche 30%",
-     "p": 0.94,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/24628"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Crème fraîche",
@@ -2503,14 +1956,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-kibbeling-krokant-300-g-788286DS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Kibbeling MSC",
-     "p": 2.69,
-     "g": 300,
-     "u": "https://boodschaapje.nl/product/156230"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Voorgebakken kibbeling",
@@ -2538,14 +1983,6 @@
      "p": 1.48,
      "g": 1000,
      "u": "https://www.jumbo.com/producten/jumbo-patat-frites-1kg-180726ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Ovenfriet",
-     "p": 1.47,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/31523"
     }
    },
    "aldi": {
@@ -2577,14 +2014,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-gesneden-ijsbergsla-200-g-787689ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "IJsbergsla",
-     "p": 0.99,
-     "g": 346,
-     "u": "https://boodschaapje.nl/product/82031"
-    }
-   },
    "aldi": {
     "r": {
      "n": "IJsbergsla",
@@ -2612,15 +2041,6 @@
      "p": 1.59,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-gedroogde-rode-linzen-500-g-711097ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Rode linzen",
-     "p": 1.49,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/6614328",
-     "note": "gewicht geschat"
     }
    },
    "aldi": {
@@ -2659,20 +2079,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-bladspinazie-450-g-766250STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Diepvriesspinazie",
-     "p": 1.09,
-     "g": 800,
-     "u": "https://boodschaapje.nl/product/142564"
-    },
-    "b": {
-     "n": "Iglo bio spinazie",
-     "p": 1.99,
-     "g": 450,
-     "u": "https://boodschaapje.nl/product/6611601"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Spinazie",
@@ -2709,14 +2115,6 @@
      "g": 320,
      "u": "",
      "est": "ah"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Wraps naturel",
-     "p": 0.91,
-     "g": 320,
-     "u": "https://boodschaapje.nl/product/6608672"
     }
    },
    "aldi": {
@@ -2764,14 +2162,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-s-volkoren-lasagnebladen-biologisch-500-g-732279DS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Lasagnebladen 500g",
-     "p": 1.59,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/6014771"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Lasagnebladen",
@@ -2813,22 +2203,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-rode-kool-met-appel-340-g-201276POT"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Rode kool met appel",
-     "p": 0.23,
-     "g": 680,
-     "u": "https://boodschaapje.nl/product/94478",
-     "note": "pot 720 ml, gewicht geschat"
-    },
-    "b": {
-     "n": "Bio rode kool met ap",
-     "p": 1.49,
-     "g": 350,
-     "u": "https://boodschaapje.nl/product/6613500",
-     "note": "gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Rode kool met appel",
@@ -2864,14 +2238,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-witlof-2-3-personen-500g-169209STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Witlof",
-     "p": 1.15,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/82015"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Witlof",
@@ -2905,14 +2271,6 @@
      "p": 0.79,
      "g": 680,
      "u": "https://www.jumbo.com/producten/jumbo-doperwten-680-g-302282POT"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Doperwten",
-     "p": 0.37,
-     "g": 230,
-     "u": "https://boodschaapje.nl/product/53599"
     }
    },
    "aldi": {
@@ -2955,14 +2313,6 @@
      "p": 4,
      "g": 450,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-kipdrumsticks-ca-450-g-778645KGR"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Kipdrumsticks",
-     "p": 6.69,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/184478"
     }
    },
    "aldi": {
@@ -3015,20 +2365,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-appelmoes-4-cups-4-x-100-g-624006STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Appelmoes",
-     "p": 0.23,
-     "g": 720,
-     "u": "https://boodschaapje.nl/product/143542"
-    },
-    "b": {
-     "n": "Bio appelmoes",
-     "p": 0.79,
-     "g": 355,
-     "u": "https://boodschaapje.nl/product/119340"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Appelmoes",
@@ -3056,14 +2392,6 @@
      "p": 1.95,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-risotto-rijst-arborio-500-g-205684ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Risotto rijst arbori",
-     "p": 1.86,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/132771"
     }
    },
    "aldi": {
@@ -3108,20 +2436,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-kastanjechampignons-250-g-646925STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Champignons",
-     "p": 1.05,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/83015"
-    },
-    "b": {
-     "n": "Biologische kastanje champignons",
-     "p": 1.99,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/84597"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Grove champignons",
@@ -3152,14 +2466,6 @@
      "p": 1.18,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-milde-satesaus-500-g-433340BAK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Satésaus kant-en-klaar",
-     "p": 1.85,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/5573"
     }
    },
    "aldi": {
@@ -3197,14 +2503,6 @@
      "p": 0.63,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-penne-durum-tarwe-500-g-714721ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Penne Rigate",
-     "p": 0.59,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/19089"
     }
    },
    "aldi": {
@@ -3250,15 +2548,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-couscous-400-g-621930DS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "AH Couscous",
-     "p": 1.29,
-     "g": 400,
-     "u": "",
-     "est": "ah"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Couscous",
@@ -3302,22 +2591,6 @@
      "g": 300,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-courgette-1-stuk-707618STK",
      "note": "1 stuk, ca. 300 g"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Courgette",
-     "p": 0.72,
-     "g": 300,
-     "u": "https://boodschaapje.nl/product/82346",
-     "note": "1 stuk, gewicht geschat"
-    },
-    "b": {
-     "n": "Biologische courgette",
-     "p": 0.99,
-     "g": 300,
-     "u": "https://boodschaapje.nl/product/84544",
-     "note": "1 stuk, gewicht geschat"
     }
    },
    "aldi": {
@@ -3373,15 +2646,6 @@
      "note": "1 stuk, ca. 600 g roosjes"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Bloemkool",
-     "p": 1.79,
-     "g": 600,
-     "u": "https://boodschaapje.nl/product/82876",
-     "note": "1 stuk, gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Bloemkool",
@@ -3413,14 +2677,6 @@
      "p": 1.75,
      "g": 450,
      "u": "https://www.jumbo.com/producten/jumbo-vissticks-krokant-15-stuks-173204DS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Vissticks",
-     "p": 1.65,
-     "g": 450,
-     "u": "https://boodschaapje.nl/product/396"
     }
    },
    "aldi": {
@@ -3468,14 +2724,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-groene-pesto-basilicum-140-g-764967POT"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Pesto alla Genovese",
-     "p": 1.12,
-     "g": 190,
-     "u": "https://boodschaapje.nl/product/79804"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Pesto alla genovese",
@@ -3503,14 +2751,6 @@
      "p": 3.15,
      "g": 715,
      "u": "https://www.jumbo.com/producten/hak-kapucijners-715-g-79504POT"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Kapucijners",
-     "p": 1.55,
-     "g": 420,
-     "u": "https://boodschaapje.nl/product/195043"
     }
    },
    "aldi": {
@@ -3555,20 +2795,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-trostomaten-500-g-159526PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Tomaten net 1kg",
-     "p": 0.99,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/82488"
-    },
-    "b": {
-     "n": "Biologische trostomaten",
-     "p": 2.69,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/84570"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Ronde tomaten",
@@ -3608,20 +2834,6 @@
      "p": 3.99,
      "g": 400,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-snoeptomaten-400-g-771447SC"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Cherrytomaten",
-     "p": 0.92,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/82400"
-    },
-    "b": {
-     "n": "Bio snoeptomaten",
-     "p": 1.85,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/84560"
     }
    },
    "aldi": {
@@ -3667,22 +2879,6 @@
      "g": 400,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-komkommer-159429STK",
      "note": "1 stuk, ca. 400 g"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Komkommer",
-     "p": 0.75,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/82231",
-     "note": "1 stuk, gewicht geschat"
-    },
-    "b": {
-     "n": "Biologische komkommer",
-     "p": 1.39,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/84535",
-     "note": "1 stuk, gewicht geschat"
     }
    },
    "aldi": {
@@ -3734,14 +2930,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-rucola-40-g-528125ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Rucola sla",
-     "p": 0.98,
-     "g": 85,
-     "u": "https://boodschaapje.nl/product/6606103"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Rucola",
@@ -3770,14 +2958,6 @@
      "g": 100,
      "u": "",
      "est": "ah"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Baby spinazie",
-     "p": 0.69,
-     "g": 100,
-     "u": "https://boodschaapje.nl/product/82196"
     }
    },
    "aldi": {
@@ -3819,14 +2999,6 @@
      "p": 1.09,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-rode-uien-500-g-772446NET"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Rode uien",
-     "p": 0.89,
-     "g": 750,
-     "u": "https://boodschaapje.nl/product/83351"
     }
    },
    "aldi": {
@@ -3871,14 +3043,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-sjalotten-250-g-770066NET"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Sjalotten",
-     "p": 1.09,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/82833"
-    }
-   },
    "aldi": {
     "r": {
      "n": "AH Sjalotten",
@@ -3918,15 +3082,6 @@
      "note": "1 stuk, ca. 350 g"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "AH Aubergine",
-     "p": 0.59,
-     "g": 350,
-     "u": "",
-     "est": "ah"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Aubergine",
@@ -3959,15 +3114,6 @@
      "note": "1 stuk, gewicht geschat"
     }
    },
-   "lidl": {
-    "b": {
-     "n": "Bio flespompoen",
-     "p": 1.99,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/84629",
-     "note": "1 stuk, gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Flespompoen",
@@ -3996,15 +3142,6 @@
      "p": 2.89,
      "g": 750,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-zoete-aardappel-750-g-392550ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "AH Oranje zoete aardappel",
-     "p": 3.29,
-     "g": 1000,
-     "u": "",
-     "est": "ah"
     }
    },
    "aldi": {
@@ -4047,14 +3184,6 @@
      "note": "1 stuk, ca. 400 g"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Bleekselderij",
-     "p": 1.29,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/82846"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Bleekselderij",
@@ -4087,15 +3216,6 @@
      "note": "1 stuk, gewicht geschat"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Venkel",
-     "p": 0.99,
-     "g": 300,
-     "u": "https://boodschaapje.nl/product/82689",
-     "note": "1 stuk, gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "AH Venkel",
@@ -4124,14 +3244,6 @@
      "p": 1.25,
      "g": 450,
      "u": "https://www.jumbo.com/producten/jumbo-spruiten-450-g-610281ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Spruiten",
-     "p": 0.99,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/82931"
     }
    },
    "aldi": {
@@ -4169,20 +3281,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-gekookte-bietjes-biologisch-500-g-194938ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Rode bieten",
-     "p": 1.29,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/82825"
-    },
-    "b": {
-     "n": "Biologische rode bieten",
-     "p": 1.25,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/84630"
-    }
-   },
    "aldi": {
     "b": {
      "n": "Biologische rode bieten",
@@ -4210,15 +3308,6 @@
      "p": 2.99,
      "g": 250,
      "u": "https://www.jumbo.com/producten/jumbo-sugarsnaps-250-g-562206STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "AH Sugar snaps",
-     "p": 2.75,
-     "g": 250,
-     "u": "",
-     "est": "ah"
     }
    },
    "aldi": {
@@ -4257,14 +3346,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-tauge-125-g-212623STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Taugé",
-     "p": 0.99,
-     "g": 125,
-     "u": "https://boodschaapje.nl/product/6604610"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Taugé",
@@ -4293,15 +3374,6 @@
      "p": 1.59,
      "g": 200,
      "u": "https://www.jumbo.com/producten/jumbo-paksoi-1-stuk-221230STK",
-     "note": "1 stuk, gewicht geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Paksoi",
-     "p": 1.25,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/82973",
      "note": "1 stuk, gewicht geschat"
     }
    },
@@ -4351,15 +3423,6 @@
      "note": "1 stuk, gewicht geschat"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Spitskool",
-     "p": 1.69,
-     "g": 800,
-     "u": "https://boodschaapje.nl/product/82951",
-     "note": "1 stuk, gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Spitskool",
@@ -4398,21 +3461,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-avocado-650-g-683380NET"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Avocado's in net",
-     "p": 2.79,
-     "g": 700,
-     "u": "https://boodschaapje.nl/product/80619"
-    },
-    "b": {
-     "n": "Bio avocado",
-     "p": 2.29,
-     "g": 340,
-     "u": "https://boodschaapje.nl/product/81672",
-     "note": "2 stuks, gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Avocado's",
@@ -4441,15 +3489,6 @@
      "p": 0.99,
      "g": 100,
      "u": "https://www.jumbo.com/producten/jumbo-bosui-302248STK",
-     "note": "1 bosje, gewicht geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Lente ui",
-     "p": 0.89,
-     "g": 100,
-     "u": "https://boodschaapje.nl/product/82236",
      "note": "1 bosje, gewicht geschat"
     }
    },
@@ -4483,14 +3522,6 @@
      "note": "gewicht geschat"
     }
    },
-   "lidl": {
-    "b": {
-     "n": "Bio gember",
-     "p": 1.99,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/84623"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Gember",
@@ -4519,15 +3550,6 @@
      "p": 1.09,
      "g": 30,
      "u": "https://www.jumbo.com/producten/jumbo-rode-peper-mild-2-stuks-184214SC",
-     "note": "gewicht geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Rode peper",
-     "p": 0.99,
-     "g": 50,
-     "u": "https://boodschaapje.nl/product/82662",
      "note": "gewicht geschat"
     }
    },
@@ -4568,14 +3590,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-citroenen-500-g-764387STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Citroenen",
-     "p": 1.49,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/80170"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Citroenen",
@@ -4612,15 +3626,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-limoenen-3-stuks-160515STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Limoen",
-     "p": 0.99,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/80067",
-     "note": "gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Limoenen",
@@ -4648,15 +3653,6 @@
      "p": 1.35,
      "g": 20,
      "u": "https://www.jumbo.com/producten/jumbo-platte-peterselie-20-g-779305ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Peterselie plat",
-     "p": 0.99,
-     "g": 25,
-     "u": "https://boodschaapje.nl/product/83567",
-     "note": "gewicht geschat"
     }
    },
    "aldi": {
@@ -4701,14 +3697,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-appels-1-kg-190969ZK"
     }
    },
-   "lidl": {
-    "b": {
-     "n": "Bio appels",
-     "p": 3.99,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/81571"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Hollandse Jonagold appels",
@@ -4736,14 +3724,6 @@
      "p": 0.99,
      "g": 450,
      "u": "https://www.jumbo.com/producten/jumbo-erwten-wortelen-450-g-685900ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Doperwten en wortelen",
-     "p": 0.33,
-     "g": 720,
-     "u": "https://boodschaapje.nl/product/31436"
     }
    },
    "aldi": {
@@ -4784,14 +3764,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-fusilli-500-g-717144ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Fusilli HWG",
-     "p": 1.09,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/38953"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Fusilli",
@@ -4830,14 +3802,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-naturel-tagliatelle-500-g-207367ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Tagliatelle",
-     "p": 1.89,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/163322"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Tagliatelle of gnocchi",
@@ -4868,15 +3832,6 @@
      "p": 1.29,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-s-biologisch-volkoren-penne-rigate-500-g-730405ZK"
-    }
-   },
-   "lidl": {
-    "b": {
-     "n": "Bio volkoren spaghetti",
-     "p": 1.49,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/6509239",
-     "note": "gewicht geschat"
     }
    },
    "aldi": {
@@ -4920,15 +3875,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-zilvervliesrijst-400-g-265620PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "AH Zilvervliesrijst",
-     "p": 1.09,
-     "g": 1000,
-     "u": "",
-     "est": "ah"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Zilvervliesrijst",
@@ -4962,14 +3908,6 @@
      "p": 1.69,
      "g": 1000,
      "u": "https://www.jumbo.com/producten/jumbo-basmati-rijst-voordeelverpakking-1-kg-186364ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Basmati rijst",
-     "p": 2.49,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/12591"
     }
    },
    "aldi": {
@@ -5015,15 +3953,6 @@
      "u": "https://www.jumbo.com/producten/lassie-bio-bulgur-275-g-84806PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Duru Bulgur grof",
-     "p": 2.89,
-     "g": 1000,
-     "u": "",
-     "est": "ah"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Duru Bulgur grof",
@@ -5058,14 +3987,6 @@
      "p": 2.06,
      "g": 275,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-quinoa-275-g-288065STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Quinoa",
-     "p": 2.49,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/127163"
     }
    },
    "aldi": {
@@ -5106,20 +4027,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-havermout-fijne-vlokken-volkoren-500-g-676476TAS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Havermout grove vlokken",
-     "p": 0.74,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/51958"
-    },
-    "b": {
-     "n": "Biologisch havermout",
-     "p": 1.08,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/134634"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Fijne volkoren havermout",
@@ -5147,14 +4054,6 @@
      "p": 1.69,
      "g": 250,
      "u": "https://www.jumbo.com/producten/jumbo-mihoen-250-g-195428STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Rijstnoedels",
-     "p": 1.19,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/149146"
     }
    },
    "aldi": {
@@ -5187,14 +4086,6 @@
      "p": 2.39,
      "g": 500,
      "u": "https://www.jumbo.com/producten/grand-italia-gnocchi-di-patate-500-g-81985ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Gnocchi",
-     "p": 1.69,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/7702833"
     }
    },
    "aldi": {
@@ -5231,14 +4122,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-tortellini-kaas-250-g-183622ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Tortellini",
-     "p": 1.65,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/199289"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Verse gevulde tortelloni",
@@ -5269,15 +4152,6 @@
      "p": 1.18,
      "g": 450,
      "u": "https://www.jumbo.com/producten/jumbo-bladerdeeg-10-plakjes-713902PAK",
-     "note": "10 plakjes"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Margarine bladerdeeg",
-     "p": 1.17,
-     "g": 450,
-     "u": "https://boodschaapje.nl/product/6604548",
      "note": "10 plakjes"
     }
    },
@@ -5312,14 +4186,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-paneermeel-beschuit-naturel-150-g-181750DS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Paneermeel",
-     "p": 0.74,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/39783"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Paneermeel",
@@ -5347,15 +4213,6 @@
      "p": 0.85,
      "g": 250,
      "u": "https://www.jumbo.com/producten/duryea-bindmiddel-maizena-250-g-146037PAK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Duryea Maizena",
-     "p": 0.79,
-     "g": 250,
-     "u": "",
-     "est": "ah"
     }
    },
    "aldi": {
@@ -5393,15 +4250,6 @@
      "u": "https://www.jumbo.com/producten/van-gilse-natuurlijke-kristalsuiker-1-kg-510797ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "AH Kristalsuiker",
-     "p": 0.95,
-     "g": 1000,
-     "u": "",
-     "est": "ah"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Kristalsuiker",
@@ -5433,14 +4281,6 @@
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-pita-broodjes-10-stuks-306323ZK",
      "note": "10 stuks, gewicht geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Pitabroodjes",
-     "p": 0.83,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/6602949"
     }
    },
    "aldi": {
@@ -5477,14 +4317,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-naan-naturel-2-stuks-260-g-703792PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Naanbrood",
-     "p": 1.76,
-     "g": 260,
-     "u": "https://boodschaapje.nl/product/5200375"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Naanbrood",
@@ -5517,14 +4349,6 @@
      "g": 240,
      "u": "https://www.jumbo.com/producten/jumbo-hamburger-broodjes-4-stuks-705337ZK",
      "note": "4 stuks, gewicht geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Hamburgerbroodjes",
-     "p": 1.39,
-     "g": 300,
-     "u": "https://boodschaapje.nl/product/5713649"
     }
    },
    "aldi": {
@@ -5563,14 +4387,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-tortilla-chips-naturel-300-g-705176ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Tortilla chips",
-     "p": 1.04,
-     "g": 300,
-     "u": "https://boodschaapje.nl/product/29058"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Tortillachips",
@@ -5598,14 +4414,6 @@
      "p": 1.99,
      "g": 135,
      "u": "https://www.jumbo.com/producten/jumbo-s-taco-schelpen-12-stuks-535712DS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Taco schelpen",
-     "p": 1.99,
-     "g": 150,
-     "u": "https://boodschaapje.nl/product/22932"
     }
    },
    "aldi": {
@@ -5638,14 +4446,6 @@
      "p": 0.99,
      "g": 250,
      "u": "https://www.jumbo.com/producten/jumbo-kookroom-20-vet-250-ml-775731PAK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Kookroom",
-     "p": 0.97,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/69686"
     }
    },
    "aldi": {
@@ -5692,14 +4492,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-verse-ongeklopte-slagroom-biologisch-250-ml-468538CUP"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Slagroom 30% XXL",
-     "p": 1.99,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/208612"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Verse slagroom",
@@ -5735,20 +4527,6 @@
      "p": 1.79,
      "g": 1000,
      "u": "https://www.jumbo.com/producten/jumbo-yoghurt-griekse-stijl-0,1-vet-1-kg-612036EM"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Yoghurt Griekse stijl",
-     "p": 1.49,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/6535"
-    },
-    "b": {
-     "n": "Bio Griekse yoghurt",
-     "p": 1.99,
-     "g": 600,
-     "u": "https://boodschaapje.nl/product/140570"
     }
    },
    "aldi": {
@@ -5794,14 +4572,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-magere-kwark-500-g-395980BKR"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Magere kwark 1kg",
-     "p": 1.55,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/5614702"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Magere kwark",
@@ -5831,14 +4601,6 @@
      "p": 2.99,
      "g": 200,
      "u": "https://www.jumbo.com/producten/monchou-zacht-luchtig-200-g-535834CUP"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Roomkaas",
-     "p": 0.99,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/22807"
     }
    },
    "aldi": {
@@ -5877,21 +4639,6 @@
      "p": 1.75,
      "g": 125,
      "u": "https://www.jumbo.com/producten/galbani-mozzarella-125-g-392413ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Galbani mozzarella",
-     "p": 1.65,
-     "g": 125,
-     "u": "https://boodschaapje.nl/product/196500"
-    },
-    "b": {
-     "n": "Bio mozzarella",
-     "p": 1.49,
-     "g": 125,
-     "u": "https://boodschaapje.nl/product/5111830",
-     "note": "gewicht geschat"
     }
    },
    "aldi": {
@@ -5937,20 +4684,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-feta-plak-150-g-647089KP"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Feta kaas",
-     "p": 1.59,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/48087"
-    },
-    "b": {
-     "n": "Bio feta",
-     "p": 3.4,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/165948"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Feta",
@@ -5983,14 +4716,6 @@
      "est": "ah"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Halloumi",
-     "p": 2.39,
-     "g": 225,
-     "u": "https://boodschaapje.nl/product/6300407"
-    }
-   },
    "aldi": {
     "r": {
      "n": "AH Grillkaas voor grillen of bakken",
@@ -6021,14 +4746,6 @@
      "p": 11.49,
      "g": 930,
      "u": "https://www.jumbo.com/producten/jumbo-jong-belegen-kaas-48-voordeelverpakking-930-g-259363BAK"
-    }
-   },
-   "lidl": {
-    "b": {
-     "n": "Biologische jong belegen kaasplakken",
-     "p": 2.99,
-     "g": 175,
-     "u": "https://boodschaapje.nl/product/6605988"
     }
    },
    "aldi": {
@@ -6072,21 +4789,6 @@
      "p": 1.65,
      "g": 1000,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-halfvolle-yoghurt-1-l-420600PAK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Halfvolle yoghurt",
-     "p": 0.83,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/4775"
-    },
-    "b": {
-     "n": "Biologische magere yoghurt",
-     "p": 1.39,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/6602964",
-     "note": "mager"
     }
    },
    "aldi": {
@@ -6137,14 +4839,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-kipdijfilet-ca-235-g-711030KGR"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Kipdijfilet BL",
-     "p": 4.89,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/6611305"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Scharrelkipdijfilet",
@@ -6186,15 +4880,6 @@
      "p": 4.35,
      "g": 300,
      "u": "https://www.jumbo.com/producten/jumbo-scharrelkip-kipshoarma-300-g-515018BAK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Kip gyros",
-     "p": 4.49,
-     "g": 330,
-     "u": "https://boodschaapje.nl/product/6209054",
-     "note": "gyros"
     }
    },
    "aldi": {
@@ -6240,15 +4925,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-kipgehakt-500-g-624545BAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "AH Scharrel kipgehakt",
-     "p": 3.75,
-     "g": 300,
-     "u": "",
-     "est": "ah"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Kipgehakt",
@@ -6292,14 +4968,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-speklappen-zonder-zwoerd-2-stuks-735298KGR"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Speklap kleinverp.",
-     "p": 1.99,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/6615159"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Speklappen",
@@ -6327,14 +4995,6 @@
      "p": 4.65,
      "g": 310,
      "u": "https://www.jumbo.com/producten/jumbo-varkenshaas-ca-310-g-626031KGR"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Mini varkenshaas",
-     "p": 2.99,
-     "g": 150,
-     "u": "https://boodschaapje.nl/product/6612634"
     }
    },
    "aldi": {
@@ -6371,14 +5031,6 @@
      "p": 3.78,
      "g": 360,
      "u": "https://www.jumbo.com/producten/jumbo-varken-schouderkarbonade-2-stuks-586366KGR"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Schouderkarbonade",
-     "p": 4.49,
-     "g": 450,
-     "u": "https://boodschaapje.nl/product/6602845"
     }
    },
    "aldi": {
@@ -6422,14 +5074,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-varkenssaucijs-biologisch-2-stuks-228049BAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Thüringse braadworst",
-     "p": 3.49,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/10501"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Braadworsten",
@@ -6465,21 +5109,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-achterham-140-g-653711STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Achterham",
-     "p": 1.79,
-     "g": 150,
-     "u": "https://boodschaapje.nl/product/6604471"
-    },
-    "b": {
-     "n": "Bio achterham",
-     "p": 2.49,
-     "g": 100,
-     "u": "https://boodschaapje.nl/product/6613963",
-     "note": "gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Achterham",
@@ -6507,14 +5136,6 @@
      "p": 2.99,
      "g": 250,
      "u": "https://www.jumbo.com/producten/jumbo-pittige-chorizo-droge-worst-250-g-481818ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Chorizo plakjes",
-     "p": 1.49,
-     "g": 150,
-     "u": "https://boodschaapje.nl/product/5908609"
     }
    },
    "aldi": {
@@ -6550,14 +5171,6 @@
      "p": 4.39,
      "g": 200,
      "u": "https://www.jumbo.com/producten/jumbo-angus-burger-premium-rundvlees-2-stuks-680651TRA"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Rundvlees hamburgers",
-     "p": 4.65,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/1558"
     }
    },
    "aldi": {
@@ -6604,14 +5217,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-rund-biefstuk-1-stuk-ca-150-g-709276KGR"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Kogelbiefstuk",
-     "p": 8.39,
-     "g": 350,
-     "u": "https://boodschaapje.nl/product/6609303"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Kogelbiefstuk",
@@ -6647,14 +5252,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-kalkoenfilet-ca-250-g-596852KGR"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Kalkoenfilet",
-     "p": 2.86,
-     "g": 125,
-     "u": "https://boodschaapje.nl/product/6609535"
-    }
-   },
    "aldi": {
     "r": {
      "n": "AH Kalkoenfilet",
@@ -6685,14 +5282,6 @@
      "p": 9.35,
      "g": 260,
      "u": "https://www.jumbo.com/producten/jumbo-kabeljauwfilet-naturel-2-stuks-ca-260-g-681341KGR"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Kabeljauwfilet XXL",
-     "p": 9.99,
-     "g": 520,
-     "u": "https://boodschaapje.nl/product/6608186"
     }
    },
    "aldi": {
@@ -6726,14 +5315,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-pangasiusfilet-270-g-173837ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Blue planet pangasiusfilet",
-     "p": 2.69,
-     "g": 540,
-     "u": "https://boodschaapje.nl/product/6604410"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Alaska koolvisfilets",
@@ -6765,15 +5346,6 @@
      "g": 112,
      "u": "https://www.jumbo.com/producten/jumbo-tonijnstukken-in-water-160-g-373238BLK",
      "note": "160 g, uitgelekt ca. 112 g"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Tonijn naturel MSC",
-     "p": 1.79,
-     "g": 105,
-     "u": "https://boodschaapje.nl/product/152887",
-     "note": "150 g, uitgelekt gewicht geschat"
     }
    },
    "aldi": {
@@ -6820,15 +5392,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-garnalen-90-g-791261BAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Garnalen ASC",
-     "p": 4.99,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/5706546",
-     "note": "gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Roerbakgarnalen naturel",
@@ -6864,20 +5427,6 @@
      "p": 5.95,
      "g": 200,
      "u": "https://www.jumbo.com/producten/jumbo-gerookte-zalm-200-g-717752STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Gerookte zalm GGN",
-     "p": 5.95,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/12343"
-    },
-    "b": {
-     "n": "Biologische gerookte zalm",
-     "p": 4.79,
-     "g": 100,
-     "u": "https://boodschaapje.nl/product/88225"
     }
    },
    "aldi": {
@@ -6921,21 +5470,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-ontbijtspek-ca-100-g-641018KGR"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Ontbijtspek",
-     "p": 2.55,
-     "g": 150,
-     "u": "https://boodschaapje.nl/product/1071"
-    },
-    "b": {
-     "n": "Bio ontbijtspek",
-     "p": 2.49,
-     "g": 125,
-     "u": "https://boodschaapje.nl/product/6613961",
-     "note": "gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Ontbijtspek",
@@ -6973,20 +5507,6 @@
      "u": "https://www.jumbo.com/producten/vivera-stevige-tofu-280-g-763544TRA"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Tofu",
-     "p": 1.3,
-     "g": 360,
-     "u": "https://boodschaapje.nl/product/7509034"
-    },
-    "b": {
-     "n": "Bio PL tofu",
-     "p": 1.89,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/170998"
-    }
-   },
    "aldi": {
     "b": {
      "n": "Biologische tofu",
@@ -7017,14 +5537,6 @@
      "g": 250,
      "u": "",
      "est": "ah"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Tempeh-blokjes",
-     "p": 1.85,
-     "g": 180,
-     "u": "https://boodschaapje.nl/product/6609684"
     }
    },
    "aldi": {
@@ -7065,15 +5577,6 @@
      "note": "uitlekgewicht geschat"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Kikkererwten",
-     "p": 0.62,
-     "g": 240,
-     "u": "https://boodschaapje.nl/product/92959",
-     "note": "uitlekgewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Kikkererwten",
@@ -7111,14 +5614,6 @@
      "g": 228,
      "u": "https://www.jumbo.com/producten/hak-zwarte-bonen-380g-648351PAK",
      "note": "uitlekgewicht geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Zwarte bonen",
-     "p": 0.62,
-     "g": 240,
-     "u": "https://boodschaapje.nl/product/178285"
     }
    },
    "aldi": {
@@ -7164,15 +5659,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-witte-bonen-205-g-692592PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Bruine bonen",
-     "p": 0.91,
-     "g": 465,
-     "u": "https://boodschaapje.nl/product/177427",
-     "note": "bruine bonen"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Bruine bonen",
@@ -7209,14 +5695,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-witte-bonen-in-tomatensaus-360-g-202181POT"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Baked beans",
-     "p": 0.99,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/173040"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Witte bonen in tomatensaus",
@@ -7248,14 +5726,6 @@
      "u": "https://www.jumbo.com/producten/vivera-plantaardig-kruim-gehakt-375-g-759977TRA"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Plantaardig rulgehakt",
-     "p": 1.48,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/6601197"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Plantaardig rulgehakt",
@@ -7284,15 +5754,6 @@
      "p": 0.99,
      "g": 205,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-bruine-linzen-205-g-692553PAK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Linzen",
-     "p": 0.89,
-     "g": 240,
-     "u": "https://boodschaapje.nl/product/178921",
-     "note": "uitlekgewicht geschat"
     }
    },
    "aldi": {
@@ -7337,20 +5798,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-olijfolie-extra-vierge-1l-665580FLS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Olijfolie extra vierge",
-     "p": 4.49,
-     "g": 750,
-     "u": "https://boodschaapje.nl/product/1234"
-    },
-    "b": {
-     "n": "Biologische olijfolie extra",
-     "p": 5.99,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/118801"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Olijfolie",
@@ -7392,20 +5839,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-zonnebloemolie-1-l-331242FLS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Zonnebloemolie",
-     "p": 1.15,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/1231"
-    },
-    "b": {
-     "n": "Bio zonnebloemolie",
-     "p": 1.99,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/144279"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Zonnebloemolie",
@@ -7444,20 +5877,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-sojasaus-150-ml-348749FLS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Sojasaus",
-     "p": 1.87,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/6611626"
-    },
-    "b": {
-     "n": "FTO Bio sojasaus",
-     "p": 2.49,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/6612727"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Sojasaus",
@@ -7485,14 +5904,6 @@
      "p": 1.09,
      "g": 280,
      "u": "https://www.jumbo.com/producten/jumbo-sambal-oelek-280-g-776260FLS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Sambal Oelek",
-     "p": 1.99,
-     "g": 560,
-     "u": "https://boodschaapje.nl/product/6607295"
     }
    },
    "aldi": {
@@ -7524,14 +5935,6 @@
      "p": 0.75,
      "g": 255,
      "u": "https://www.jumbo.com/producten/jumbo-milde-mosterd-255-g-600611POT"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Mosterd",
-     "p": 0.71,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/39136"
     }
    },
    "aldi": {
@@ -7572,14 +5975,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-mayonaise-zacht-en-romig-250-ml-166827POT"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Mayonaise",
-     "p": 0.64,
-     "g": 650,
-     "u": "https://boodschaapje.nl/product/6610880"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Mayonaise",
@@ -7615,14 +6010,6 @@
      "u": "https://www.jumbo.com/producten/heinz-tomato-ketchup-biologisch-500-ml-480487FLS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Tomatenketchup",
-     "p": 0.46,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/155908"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Tomatenketchup",
@@ -7656,20 +6043,6 @@
      "p": 2.75,
      "g": 350,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-honing-vloeibaar-350-g-782742FLS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Bloemenhoning vloeib",
-     "p": 1.63,
-     "g": 350,
-     "u": "https://boodschaapje.nl/product/7400734"
-    },
-    "b": {
-     "n": "Bio bloemenhoning",
-     "p": 2.42,
-     "g": 340,
-     "u": "https://boodschaapje.nl/product/163247"
     }
    },
    "aldi": {
@@ -7719,14 +6092,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-tomaten-passata-680-g-216785POT"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Gezeefde tomaten",
-     "p": 0.54,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/517"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Gezeefde tomaten",
@@ -7768,14 +6133,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-s-biologische-tradizionale-pastasaus-350-g-681414POT"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Pastasaus Napoli",
-     "p": 0.66,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/1211"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Pastasaus",
@@ -7803,15 +6160,6 @@
      "p": 3.49,
      "g": 225,
      "u": "https://www.jumbo.com/producten/koh-thai-rode-curry-pasta-225g-69747POT"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Curry pasta",
-     "p": 0.99,
-     "g": 70,
-     "u": "https://boodschaapje.nl/product/157421",
-     "note": "soort niet vermeld"
     }
    },
    "aldi": {
@@ -7858,14 +6206,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-s-100-biologische-pindakaas-naturel-350-g-668567POT"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Pindakaas",
-     "p": 1.23,
-     "g": 600,
-     "u": "https://boodschaapje.nl/product/175622"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Pindakaas extra smeuïg",
@@ -7909,14 +6249,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-pijnboompitten-100-g-745033ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Pijnboompitten",
-     "p": 1.99,
-     "g": 50,
-     "u": "https://boodschaapje.nl/product/137056"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Pijnboompitten",
@@ -7952,14 +6284,6 @@
      "p": 3.19,
      "g": 200,
      "u": "https://www.jumbo.com/producten/jumbo-cashewnoten-ongezouten-200-g-596214ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Cashewnoten",
-     "p": 2.19,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/12971"
     }
    },
    "aldi": {
@@ -7999,20 +6323,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-ongebrande-walnoten-200-g-561767TAS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Walnoten XXL",
-     "p": 3.99,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/122316"
-    },
-    "b": {
-     "n": "Bio walnoten",
-     "p": 2.69,
-     "g": 150,
-     "u": "https://boodschaapje.nl/product/180625"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Walnoten ongebrand",
@@ -8043,15 +6353,6 @@
      "p": 1.29,
      "g": 80,
      "u": "https://www.jumbo.com/producten/knorr-bouillon-kip-8-stuks-593109DS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Kippenbouillonblok",
-     "p": 0.54,
-     "g": 120,
-     "u": "https://boodschaapje.nl/product/194023",
-     "note": "12 blokjes, gewicht geschat"
     }
    },
    "aldi": {
@@ -8086,14 +6387,6 @@
      "u": "https://www.jumbo.com/producten/knorr-bouillonblokje-bouillon-rundvlees-8-stuks-363980DS"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Runderbouillonblokjes",
-     "p": 0.59,
-     "g": 120,
-     "u": "https://boodschaapje.nl/product/36468"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Bouillonblokjes rundvlees",
@@ -8123,14 +6416,6 @@
      "u": "https://www.jumbo.com/producten/verstegen-paprikapoeder-mild-38-g-237959STK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Paprikapoeder",
-     "p": 0.76,
-     "g": 50,
-     "u": "https://boodschaapje.nl/product/1202"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Paprikapoeder",
@@ -8158,14 +6443,6 @@
      "p": 2.09,
      "g": 35,
      "u": "https://www.jumbo.com/producten/jumbo-komijnzaad-gemalen-35-g-718301BUS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Komijn gemalen",
-     "p": 0.69,
-     "g": 45,
-     "u": "https://boodschaapje.nl/product/88308"
     }
    },
    "aldi": {
@@ -8198,14 +6475,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-italiaanse-kruidenmix-20-g-686272ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Italiaanse kruidenmix",
-     "p": 0.66,
-     "g": 18,
-     "u": "https://boodschaapje.nl/product/171954"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Italiaanse kruiden",
@@ -8233,14 +6502,6 @@
      "p": 1.99,
      "g": 29,
      "u": "https://www.jumbo.com/producten/jumbo-kaneel-29-g-719324BUS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Kaneel gemalen",
-     "p": 0.59,
-     "g": 40,
-     "u": "https://boodschaapje.nl/product/166383"
     }
    },
    "aldi": {
@@ -8271,14 +6532,6 @@
      "g": 30,
      "u": "",
      "est": "ah"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Mexicaanse kruidenmix",
-     "p": 0.5,
-     "g": 25,
-     "u": "https://boodschaapje.nl/product/21175"
     }
    },
    "aldi": {
@@ -8317,14 +6570,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologische-groene-olijven-zonder-pit-300-g-770340POT"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Olijven zonder pit",
-     "p": 1.49,
-     "g": 370,
-     "u": "https://boodschaapje.nl/product/6590"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Spaanse olijven",
@@ -8360,14 +6605,6 @@
      "g": 670,
      "u": "https://www.jumbo.com/producten/jumbo-zoetzuur-fijne-augurk-670-g-213664STK",
      "note": "pot, met vocht"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Augurken",
-     "p": 0.88,
-     "g": 360,
-     "u": "https://boodschaapje.nl/product/1366"
     }
    },
    "aldi": {
@@ -8409,14 +6646,6 @@
      "p": 1.19,
      "g": 1000,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-natuurazijn-wit-1-l-164567FLS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Azijn",
-     "p": 0.77,
-     "g": 1500,
-     "u": "https://boodschaapje.nl/product/1213"
     }
    },
    "aldi": {
@@ -8462,20 +6691,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-romige-tomatensoep-570ml-677291ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Tomatensoep in blik",
-     "p": 1.47,
-     "g": 800,
-     "u": "https://boodschaapje.nl/product/2120"
-    },
-    "b": {
-     "n": "Biologische tomatensoep in zak",
-     "p": 2.45,
-     "g": 570,
-     "u": "https://boodschaapje.nl/product/6605652"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Rijkgevulde tomatensoep",
@@ -8505,15 +6720,6 @@
      "p": 2.79,
      "g": 44,
      "u": "https://www.jumbo.com/producten/verstegen-sesamzaad-44-g-143034POT"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Smaakt Sesamzaad gepeld",
-     "p": 3.55,
-     "g": 250,
-     "u": "",
-     "est": "ah"
     }
    },
    "aldi": {
@@ -8554,15 +6760,6 @@
      "p": 0.99,
      "g": 400,
      "u": "https://www.jumbo.com/producten/jumbo-fijn-volkoren-half-779500STK",
-     "note": "gewicht geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Fijn volkoren, heel",
-     "p": 0.93,
-     "g": 800,
-     "u": "https://boodschaapje.nl/product/5327",
      "note": "gewicht geschat"
     }
    },
@@ -8611,20 +6808,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-volkoren-muesli-met-rozijnen-500-g-638140ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Basis muesli 6-granen",
-     "p": 1.87,
-     "g": 375,
-     "u": "https://boodschaapje.nl/product/154420"
-    },
-    "b": {
-     "n": "Bio basis muesli",
-     "p": 2.39,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/131176"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Volkoren muesli",
@@ -8670,15 +6853,6 @@
      "note": "gewicht zonder schil geschat"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Bananen",
-     "p": 0.99,
-     "g": 600,
-     "u": "https://boodschaapje.nl/product/8131411",
-     "note": "gewicht zonder schil geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Bananen",
@@ -8719,20 +6893,6 @@
      "p": 3.29,
      "g": 250,
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-blauwe-bessen-250-g-209939DS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Blauwe bessen 400g",
-     "p": 3.49,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/80818"
-    },
-    "b": {
-     "n": "Bio blauwe bessen",
-     "p": 2.49,
-     "g": 125,
-     "u": "https://boodschaapje.nl/product/81685"
     }
    },
    "aldi": {
@@ -8780,22 +6940,6 @@
      "note": "gewicht zonder schil geschat"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Mandarijnen",
-     "p": 1.99,
-     "g": 750,
-     "u": "https://boodschaapje.nl/product/80088",
-     "note": "gewicht zonder schil geschat"
-    },
-    "b": {
-     "n": "Bio mandarijnen",
-     "p": 2.49,
-     "g": 560,
-     "u": "https://boodschaapje.nl/product/81522",
-     "note": "gewicht zonder schil geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "AH Mandarijnen",
@@ -8840,21 +6984,6 @@
      "note": "gewicht geschat"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Conference peren",
-     "p": 1.79,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/80281"
-    },
-    "b": {
-     "n": "Bio peren",
-     "p": 2.89,
-     "g": 700,
-     "u": "https://boodschaapje.nl/product/81578",
-     "note": "gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Conference peren",
@@ -8890,20 +7019,6 @@
      "p": 1.78,
      "g": 400,
      "u": "https://www.jumbo.com/producten/jumbo-cottage-cheese-2-x-200g-644778STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Cottage cheese",
-     "p": 1.49,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/150444"
-    },
-    "b": {
-     "n": "Biologische cottage cheese",
-     "p": 1.39,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/5108134"
     }
    },
    "aldi": {
@@ -8944,20 +7059,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-knackebrod-volkoren-5-x-5-stuks-693582PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Volkoren knäckebrod",
-     "p": 1.19,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/22865"
-    },
-    "b": {
-     "n": "Bio knäckebröd",
-     "p": 1.79,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/164097"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Knäckebröd volkoren",
@@ -8993,14 +7094,6 @@
      "p": 1.28,
      "g": 200,
      "u": "https://www.jumbo.com/producten/jumbo-houmous-naturel-200-g-426812CUP"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Hummus",
-     "p": 1.27,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/3573"
     }
    },
    "aldi": {
@@ -9046,22 +7139,6 @@
      "g": 720,
      "u": "https://www.jumbo.com/producten/jumbo-biologische-perssinaasappel-1-kg-791233NET",
      "note": "perssinaasappel, gewicht zonder schil geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Handsinaasappels",
-     "p": 2.89,
-     "g": 1450,
-     "u": "https://boodschaapje.nl/product/80142",
-     "note": "gewicht zonder schil geschat"
-    },
-    "b": {
-     "n": "Bio handsinaasappels",
-     "p": 2.49,
-     "g": 720,
-     "u": "https://boodschaapje.nl/product/81532",
-     "note": "gewicht zonder schil geschat"
     }
    },
    "aldi": {
@@ -9110,15 +7187,6 @@
      "note": "4 stuks, gewicht geschat"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Kiwi groen schaal",
-     "p": 3.99,
-     "g": 870,
-     "u": "https://boodschaapje.nl/product/80682",
-     "note": "gewicht zonder schil geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Groene kiwi's",
@@ -9147,14 +7215,6 @@
      "p": 2.65,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-pitloze-druiven-wit-500-g-306009BAK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Druiven mix",
-     "p": 2.49,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/80475"
     }
    },
    "aldi": {
@@ -9188,21 +7248,6 @@
      "note": "diepvries"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Aardbeien DV",
-     "p": 3.49,
-     "g": 750,
-     "u": "https://boodschaapje.nl/product/12132",
-     "note": "diepvries"
-    },
-    "b": {
-     "n": "Bio aardbeien",
-     "p": 2.99,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/81680"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Aardbeien",
@@ -9231,15 +7276,6 @@
      "p": 4.39,
      "g": 250,
      "u": "https://www.jumbo.com/producten/jumbo-frambozen-250-g-306027DS"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "DV Frambozen",
-     "p": 3.57,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/12134",
-     "note": "diepvries"
     }
    },
    "aldi": {
@@ -9275,20 +7311,6 @@
      "p": 2.39,
      "g": 225,
      "u": "https://www.jumbo.com/producten/jumbo-dadels-zonder-pit-225-g-384360CUP"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Dadels zonder pit",
-     "p": 1.49,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/106493"
-    },
-    "b": {
-     "n": "Bio dadels deglet nour",
-     "p": 1.79,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/172342"
     }
    },
    "aldi": {
@@ -9332,20 +7354,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-zongedroogde-sultana-rozijnen-biologisch-250g-377348ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Rozijnen",
-     "p": 0.79,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/29814"
-    },
-    "b": {
-     "n": "Biologische rozijnen",
-     "p": 1.89,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/172884"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Rozijnen",
@@ -9383,14 +7391,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-ongebrande-amandelen-200-g-789732ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Amandelen",
-     "p": 2.49,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/123652"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Ongebrande amandelen",
@@ -9413,15 +7413,6 @@
     }
    },
    "jumbo": {
-    "r": {
-     "n": "AH Biologisch Chiazaad",
-     "p": 3.99,
-     "g": 275,
-     "u": "",
-     "est": "ah"
-    }
-   },
-   "lidl": {
     "r": {
      "n": "AH Biologisch Chiazaad",
      "p": 3.99,
@@ -9462,20 +7453,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-sojadrink-ongezoet-1-l-380599PAK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Soja drink ongezoet",
-     "p": 0.88,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/5910873"
-    },
-    "b": {
-     "n": "Bio sojadrink ongez.",
-     "p": 0.83,
-     "g": 1000,
-     "u": "https://boodschaapje.nl/product/928090"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Sojadrink ongezoet",
@@ -9505,14 +7482,6 @@
      "p": 2.49,
      "g": 500,
      "u": "https://www.jumbo.com/producten/alpro-plantaardige-variatie-op-yoghurt-naturel-zonder-suiker-500g-192073BAK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Plantaardig alternatief voor yoghurt",
-     "p": 0.76,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/165197"
     }
    },
    "aldi": {
@@ -9548,14 +7517,6 @@
      "note": "diepvries, gepeld"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Edamame sojabonen",
-     "p": 1.49,
-     "g": 400,
-     "u": "https://boodschaapje.nl/product/134827"
-    }
-   },
    "aldi": {
     "r": {
      "n": "AH Terra Gepelde edamame boontjes",
@@ -9586,14 +7547,6 @@
      "p": 1.45,
      "g": 500,
      "u": "https://www.jumbo.com/producten/van-dijk-s-ambachtelijk-fries-roggebrood-10-plakjes-500-g-469564STK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Fries roggebrood",
-     "p": 1.39,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/6609056"
     }
    },
    "aldi": {
@@ -9639,20 +7592,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-rijstwafels-zeezout-130-g-527990ROL"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Ongezouten rijstwafels",
-     "p": 0.55,
-     "g": 130,
-     "u": "https://boodschaapje.nl/product/6715397"
-    },
-    "b": {
-     "n": "Bio rijstwafels",
-     "p": 1.95,
-     "g": 100,
-     "u": "https://boodschaapje.nl/product/19055"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Rijstwafels met zeezout",
@@ -9684,14 +7623,6 @@
      "g": 300,
      "u": "https://www.jumbo.com/producten/jumbo-witte-puntjes-6-stuks-300175STK",
      "note": "6 stuks, gewicht geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Witte bollen 10x50g",
-     "p": 1.28,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/6603277"
     }
    },
    "aldi": {
@@ -9728,14 +7659,6 @@
      "note": "1 stuk, gewicht geschat"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Maatjesharing XXL",
-     "p": 2.99,
-     "g": 350,
-     "u": "https://boodschaapje.nl/product/6602212"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Hollandse Nieuwe haring",
@@ -9766,15 +7689,6 @@
      "p": 9.99,
      "g": 500,
      "u": "https://www.jumbo.com/producten/jumbo-mosselen-super-2kg-683341BAK",
-     "note": "2 kg met schelp, gewicht zonder schelp geschat"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Mosselen MSC",
-     "p": 8.99,
-     "g": 500,
-     "u": "https://boodschaapje.nl/product/7401096",
      "note": "2 kg met schelp, gewicht zonder schelp geschat"
     }
    },
@@ -9822,14 +7736,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-biologisch-geitenkaas-48-ca-125-g-747040KGR"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Geitenkaasrol",
-     "p": 2.29,
-     "g": 180,
-     "u": "https://boodschaapje.nl/product/142469"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Geitenkaas gerijpt",
@@ -9857,14 +7763,6 @@
      "p": 0.85,
      "g": 200,
      "u": "https://www.jumbo.com/producten/jumbo-radijs-200-g-557792ZK"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Snackradijs",
-     "p": 0.89,
-     "g": 250,
-     "u": "https://boodschaapje.nl/product/82273"
     }
    },
    "aldi": {
@@ -9908,14 +7806,6 @@
      "u": "https://www.jumbo.com/producten/jumbo-pompoenpitten-biologisch-500-g-483729ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Pompoenpitten",
-     "p": 1.99,
-     "g": 200,
-     "u": "https://boodschaapje.nl/product/117851"
-    }
-   },
    "aldi": {
     "r": {
      "n": "AH Pompoenpitten",
@@ -9955,15 +7845,6 @@
      "note": "uitgelekt gewicht geschat"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Kappertjes",
-     "p": 0.45,
-     "g": 60,
-     "u": "https://boodschaapje.nl/product/29475",
-     "note": "uitgelekt gewicht geschat"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Kappertjes",
@@ -9989,15 +7870,6 @@
     }
    },
    "jumbo": {
-    "r": {
-     "n": "AH Boemboe rendang",
-     "p": 0.99,
-     "g": 95,
-     "u": "",
-     "est": "ah"
-    }
-   },
-   "lidl": {
     "r": {
      "n": "AH Boemboe rendang",
      "p": 0.99,
@@ -10038,14 +7910,6 @@
      "u": "https://www.jumbo.com/producten/faja-lobi-sandhia-s-roti-4-stuks-280-g-138993ZK"
     }
    },
-   "lidl": {
-    "r": {
-     "n": "Roti wraps",
-     "p": 1.49,
-     "g": 370,
-     "u": "https://boodschaapje.nl/product/6609497"
-    }
-   },
    "aldi": {
     "r": {
      "n": "Faja Lobi Surinaamse sandhia's roti",
@@ -10074,15 +7938,6 @@
      "p": 2.99,
      "g": 34,
      "u": "https://www.jumbo.com/producten/verstegen-world-spice-blend-ras-el-hanout-34g-510735POT"
-    }
-   },
-   "lidl": {
-    "r": {
-     "n": "Euroma Ras el hanout by Jonnie Boer",
-     "p": 3.29,
-     "g": 49,
-     "u": "",
-     "est": "ah"
     }
    },
    "aldi": {
