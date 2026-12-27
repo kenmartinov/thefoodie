@@ -19,6 +19,8 @@ own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get(
 PREV=price_drop.same_weights(price_drop.previous(base['date']),base)
 DROP=price_drop.drops(base,own,prev=PREV)
 HIST=price_drop.history(base,own)
+# shops read on an earlier day than the rest (Vomar and Spar are read once a week)
+READ={k:v for k,v in base.get('read',{}).items() if k in own and v!=base['date'] and not HIST['shops'][k]['frozen']}
 # a shop whose source stands still gets no "same price as last week": we do not know
 PREVP=price_drop.prices(PREV,[k for k in own if not HIST['shops'][k]['frozen']])
 # protein, fat, carbs, sugar, fibre per 100 g from NEVO-online 2025/9.0 (RIVM, CC BY 4.0), via nevo/map.csv
@@ -51,6 +53,7 @@ for lang in LANGS:
     d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))
     if PREVP: d['prev']=dict(PREVP,txt=date_txt(lang,PREVP['date']))
     d['date_txt']=date_txt(lang,base['date']); d['old_txt']={k:date_txt(lang,v['frozen']) for k,v in HIST['shops'].items() if v['frozen']}
+    d['day_txt']={k:date_txt(lang,v) for k,v in READ.items()}
     d['hist']=dict(HIST,base=PREV['date'] if PREV else None)
     d['feedback']=FEEDBACK
     if SUPA.get('url') and SUPA.get('key') and CONTACT: d['supa']=SUPA
@@ -72,8 +75,10 @@ for lang in LANGS:
     old={}
     for k in own:
         if HIST['shops'][k]['frozen']: old.setdefault(HIST['shops'][k]['frozen'],[]).append(SHOPS[k])
-    new=[SHOPS[k] for k in own if not HIST['shops'][k]['frozen']]
-    prices='; '.join(([u['pd_new'].replace('{shops}',join(new)).replace('{date}',date)] if new else [])+[u['pd_old'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(old.items())]) if old else u['prices_of'].replace('{date}',date)
+    new={}
+    for k in own:
+        if not HIST['shops'][k]['frozen']: new.setdefault(READ.get(k,d['date']),[]).append(SHOPS[k])
+    prices='; '.join([u['pd_new'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(new.items(),reverse=True)]+[u['pd_old'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(old.items())]) if old or len(new)>1 else u['prices_of'].replace('{date}',date)
     fill={k:html.escape(v,quote=True) for k,v in u.items()}
     for k in u:
         if k.startswith('hs_'): fill[k]=u[k] # these have <b> around button names

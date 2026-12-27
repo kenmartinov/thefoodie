@@ -3,7 +3,7 @@ Finds the newest data.json in git history whose price date is at least 6 days
 older than the current one, and compares the organic price per portion at the
 shop the site shows for each dinner (same rules as the page's bioBest)."""
 import json,subprocess,datetime
-SHOP_ORDER=['ah','jumbo','aldi']
+SHOP_ORDER=['ah','jumbo','aldi','vomar','spar']
 
 def _snapshots():
     try:
@@ -111,6 +111,8 @@ def history(cur,shops,keep=26):
             n=len(both); a,b=sum(x for x,_ in both),sum(y for _,y in both)
             ix.append(ix[-1]*b/a if a else ix[-1])
             if any(x!=y for x,y in both): since=dates[j]
+        # a shop that came later has stood still since its own first date at most
+        first=next((dates[j] for j in range(len(dates)) if any(v[j] is not None for _,_,v in rows.values())),dates[-1]); since=max(since,first)
         days=(datetime.date.fromisoformat(dates[-1])-datetime.date.fromisoformat(since)).days
         out['shops'][k]={'ix':[round(x,2) for x in ix],'n':n,'frozen':since if days>=FROZEN_DAYS and n>=FROZEN_MIN else None,
             'items':[r for r in rows.values() if len({x for x in r[2] if x is not None})>1]}

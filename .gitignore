@@ -1,3 +1,4 @@
 supermarkets.json
 __pycache__/
 *.pyc
+shop_cache/

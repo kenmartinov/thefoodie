@@ -2,7 +2,7 @@
  "id": "/",
  "name": "thefoodie.nl",
  "short_name": "thefoodie",
- "description": "What does dinner cost this week at Albert Heijn, Jumbo and Aldi in the Netherlands? Price per portion and the extra cost of organic.",
+ "description": "What does dinner cost this week at Albert Heijn, Jumbo, Aldi, Vomar and Spar in the Netherlands? Price per portion and the extra cost of organic.",
  "lang": "en",
  "start_url": "./",
  "scope": "/",

@@ -1,13 +1,13 @@
 # thefoodie.nl
 
-Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo and Aldi, the calories, and a slider from cheapest to most organic.
+Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Aldi, Vomar and Spar, the calories, and a slider from cheapest to most organic.
 
 ## How it works
 
 - `site/index.html` is the whole website. Cloudflare Pages publishes the `site` folder.
 - `update.sh` runs once a week on the mini PC:
   1. downloads AH and Jumbo prices (checkjebon open price file),
-  2. reads Aldi prices from aldi.nl (`aldi_prices.py`),
+  2. reads Aldi prices from aldi.nl (`aldi_prices.py`), and once a week Vomar and Spar from their webshops (`vomar_spar.py`),
   3. updates `data.json` (`fetch_prices.py`),
   4. builds the site in Dutch, German, English, French and Turkish: `site/index.html`, `site/de/`, `site/en/`, `site/fr/`, `site/tr/` (`build_site.py` + `template.html`; page texts in `i18n_ui.py`, dinner translations in `i18n_de.py`, `i18n_en.py`, `i18n_fr.py`; everything Turkish in `i18n_tr.py`),
   5. commits and pushes, so Cloudflare publishes the new week.
@@ -46,6 +46,7 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo and Ald
 
 - Pack sizes: `fetch_prices.py` looks for the exact name *and* a pack of the grams in `foodie_data.py` (3% either way), because shops sell several sizes under one name. Where our grams are not the size on the pack (drained, peeled, per piece) and it can go wrong, `PACK` holds the shop's own size text. Without a sure match the old price stays and the run prints the product under "stale".
 - Prices: [checkjebon](https://github.com/supermarkt/checkjebon) (MIT), Aldi from aldi.nl category pages (allowed by robots.txt, read weekly with pauses and an honest User-Agent).
+- Vomar: the product lists that vomar.nl loads itself (about 45 requests). Spar: the category pages of spar.nl in `spar_categories.json` (about 160). Both allowed by robots.txt (Spar not under `/remote/`, which is not used), read once a week with pauses and an honest User-Agent; the last reading is kept in `shop_cache/` on the mini PC. Delete a file there to read that shop again. Spar shops set their own prices, so the site says that yours may differ. When a product moves to a category that is not in `spar_categories.json`, it shows up as stale: add its category.
 - Lidl: off the site since December 2026, because it publishes no normal prices and the second-hand list stood still. To bring it back once there is a good source: add `"lidl"` to `SHOPS` and `KEYS` (`("lr","lb")`) in `foodie_data.py`, to `SHOP_ORDER` in `price_drop.py`, to `SH0` and `SHORT` plus a button `s-lidl` in `template.html`, and to the texts that name the shops. The chosen products are still in `LIDL` in `foodie_data.py`; the number in their old links is Lidl's own product number.
 - Calories: from NEVO-online version 2025/9.0, RIVM, licence CC BY 4.0 (mapping in nevo/map.csv). Cite: "Dutch Food Composition Database, NEVO-online version 2025/9.0, National Institute for Public Health and the Environment (RIVM). License: CC BY 4.0."
 

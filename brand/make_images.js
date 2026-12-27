@@ -31,7 +31,7 @@ p{font:700 24px/1.4 Atkinson;color:#2F5D3A}
 .plate{position:absolute;right:36px;top:75px;width:480px;height:480px;border-radius:50%;
  background:url(${uri(PHOTO, 'image/jpeg')}) center/602px;box-shadow:0 14px 34px rgba(60,45,20,.22)}
 </style><div class="arch"></div><div class="plate"></div>
-<div class="t"><div class="logo">thefoodie<span>.nl</span></div><h1>${esc(h1)}</h1><p>Albert Heijn · Jumbo · Aldi</p></div>`;
+<div class="t"><div class="logo">thefoodie<span>.nl</span></div><h1>${esc(h1)}</h1><p>Albert Heijn · Jumbo · Aldi · Vomar · Spar</p></div>`;
 
 (async () => {
   const b = await chromium.launch();
