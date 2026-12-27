@@ -703,6 +703,8 @@ body.v-shop>header,body.v-shop>footer,body.v-shop .bl,body.v-shop .ck{display:no
 @keyframes scbit{from{transform:translate(-50%,-50%)}to{transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) rotate(var(--r));opacity:0}}
 @media(prefers-reduced-motion:reduce){.sc-pop i{display:none}.sc-pop b{animation:none}}
 .sm-alt{flex:none;width:46px;border:0;border-left:1px solid var(--line);border-radius:0;background:none;color:var(--soft);font-size:20px}.sm-ul li.got .sm-alt{visibility:hidden}
+#shd{width:min(480px,calc(100vw - 24px));border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);padding:18px}#shd .big{font:700 20px/1.35 Atkinson,system-ui,sans-serif;letter-spacing:0;margin:0 0 8px}#shd p{margin:0 0 12px}#shd label{display:block;margin-bottom:4px}.shd-r{display:flex;gap:8px;margin-bottom:10px}.shd-r .inp{flex:1;min-width:0}.shd-c{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.shb{display:block;margin:10px 0 0;padding:10px 0;background:none;border:0;font:inherit;font-size:16px;color:var(--ink);text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.prc .shb{font-size:14px;margin:0}
 #altd{width:min(480px,calc(100vw - 24px));border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);padding:18px}#altd .big{font:700 20px/1.35 Atkinson,system-ui,sans-serif;letter-spacing:0;margin:0 0 8px}#altd p{margin:0 0 12px}
 .sc-alt{justify-content:space-between!important;gap:12px;text-align:left;line-height:1.3}.sc-alt small{display:block;font-weight:400;font-size:14px}.sc-alt>b{flex:none}
 .sm-rec{background:var(--mustard-bg);border-radius:4px;padding:14px 16px;margin:14px 0}.sm-rec p{margin:0}.sm-rec p+p{margin-top:4px}
@@ -859,6 +861,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="zero" aria-pressed="false">{{no_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="halal" aria-pressed="false" title="{{halal_def}}">{{di_halal_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
 <div class="pp"><label for="pers">{{persons_label}}</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+<button type="button" class="shb" data-shd></button>
 </div>
 <div class="tip"><div class="stack3" aria-live="polite"><a class="tipcard" id="tipcard" href="#"></a></div>
 <div class="tipbtns" id="tipbtns"><button class="round" id="tipno" aria-label="{{tip_no}}" title="{{tip_no}}"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button><span class="meta" id="tipday"></span><button class="round yes" id="tipyes" aria-label="{{tip_yes}}" title="{{tip_yes}}"><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.9"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></button></div>
@@ -973,6 +976,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div id="dnop" hidden><h3>{{nop_h}}</h3><p id="dnopp"></p></div>
 <div id="dpwrap">
 <div class="meta">{{ppp}} · <span id="dpof"></span></div>
+<button type="button" class="shb" data-shd></button>
 <div class="big" id="dprice"></div>
 <div id="dtot" class="meta"></div>
 <p class="trend" id="dtrend" hidden></p>
@@ -1090,6 +1094,12 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <main id="shopv"><div class="wrap" id="sm"></div></main>
 
 <dialog id="altd" aria-label="{{al_btn}}"></dialog>
+<dialog id="shd" aria-labelledby="shd-h"><form id="shd-f"><p class="big" id="shd-h">{{ms_h}}</p>
+<label for="shd-pc">{{ms_pc}}</label><div class="shd-r"><input class="inp" id="shd-pc" inputmode="numeric" autocomplete="postal-code" maxlength="7" placeholder="1234"><button type="submit" class="btn o">{{ms_find}}</button></div>
+<p class="meta" id="shd-m" aria-live="polite"></p>
+<div class="shd-c" id="shd-c" role="group" aria-label="{{ms_h}}"></div>
+<p class="meta">{{ms_note}}</p>
+<div class="shd-r"><button type="button" class="btn" id="shd-ok">{{ms_ok}}</button><button type="button" class="btn o" id="shd-all">{{ms_all}}</button></div></form></dialog>
 <dialog id="scan" aria-label="{{sc_btn}}"><div class="sc-cam off" id="sc-cam"><video id="sc-v" playsinline muted></video><button type="button" id="sc-x">{{sc_close}}</button><div class="sc-pop" id="sc-pop" aria-hidden="true"></div></div><div class="sc-pan"><div id="sc-out" aria-live="polite"></div><p class="meta">{{sc_src}} <a href="https://world.openfoodfacts.org" rel="noopener" style="color:inherit">Open Food Facts</a>. <a href="#privacy" style="color:inherit">{{privacy}}</a></p></div></dialog>
 
 <main id="priv" class="band"><div class="wrap prose">
@@ -1136,7 +1146,13 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 const D=JSON.parse(document.getElementById('data').textContent);
 const SH0={ah:'Albert Heijn',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar'};const SHORT={ah:'AH',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar'};
 /* a shop shows only when it has its own price for at least one ingredient */
-const SK=Object.keys(SH0).filter(k=>Object.values(D.ing).some(i=>i[k]&&((i[k].r&&!i[k].r.est)||i[k].b)));const SH=Object.fromEntries(SK.map(k=>[k,SH0[k]]));
+const SKA=Object.keys(SH0).filter(k=>Object.values(D.ing).some(i=>i[k]&&((i[k].r&&!i[k].r.est)||i[k].b)));const SH=Object.fromEntries(SKA.map(k=>[k,SH0[k]]));
+/* the visitor's own shops: near the postcode (D.near, from shops_near.py), then what they switched on or off by hand (man).
+   Only on this device ('foodie-shops'), never sent or synced. SK = the shops that count everywhere on the page. */
+let my={pc:'',man:{}};try{const s=JSON.parse(localStorage.getItem('foodie-shops')||'null');if(s&&typeof s==='object')my={pc:/^[1-9]\d{3}$/.test(s.pc)?s.pc:'',man:s.man&&typeof s.man==='object'?s.man:{}}}catch(e){}
+const nearOf=pc=>{const c=D.near.near[pc-1000];if(!c||c==='-')return null;const m=parseInt(c,32);return SKA.filter(k=>{const i=D.near.shops.indexOf(k);return i<0||m>>i&1})};
+const myShops=m=>{const n=m.pc&&nearOf(m.pc)||SKA,a=SKA.filter(k=>typeof m.man[k]==='boolean'?m.man[k]:n.includes(k));return a.length?a:SKA};
+const SK=myShops(my);
 const T=D.t,tr=(k,o={})=>T[k].replace(/\{(\w+)\}/g,(m,x)=>x in o?o[x]:m);
 /* lower case by the rules of the page's language: Turkish has I/ı and İ/i */
 const low=s=>s.toLocaleLowerCase(T.locale);
@@ -1467,7 +1483,7 @@ function gapLine(d){
   return `<span class="gap ${cls}">${txt}${trend?` <small>${trend}</small>`:''}</span>`;
 }
 function drops(){
-  const r=D.drop||{list:[]},n=st.pers,list=(r.list||[]).map(d=>[d,byId(d.id)]).filter(([d,x])=>x&&!halDish(x));
+  const r=D.drop||{list:[]},n=st.pers,list=(r.list||[]).filter(d=>SK.includes(d.shop)).map(d=>[d,byId(d.id)]).filter(([d,x])=>x&&!halDish(x));
   document.getElementById('goedkoper').classList.toggle('one',!list.length);
   document.getElementById('droplead').textContent=!r.prev?tr('drop_wait',{date:r.next_txt}):list.length?tr('drop_p',{date:r.prev_txt}):tr('drop_none',{date:r.next_txt});
   document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${pcs(Math.round((1-d.now/d.was)*100))}</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span>${gapLine(d)}</div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${weekHas(x.id)}">${weekHas(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
@@ -1536,7 +1552,7 @@ function basket(ids,shop=st.wshop,how=wc,n=planN()){
   return {items:[...m.values()],tot,left,stock,soon,frz};
 }
 /* dinners that got cheaper since last week get a bonus: twice the drop per portion */
-const DROP=Object.fromEntries(((D.drop||{}).list||[]).map(d=>[d.id,Math.max(0,(d.was||0)-(d.now||0))]));
+const DROP=Object.fromEntries(((D.drop||{}).list||[]).filter(d=>SK.includes(d.shop)).map(d=>[d.id,Math.max(0,(d.was||0)-(d.now||0))]));
 const dropB=x=>2*(DROP[x.id]||0)*planN();
 /* what counts in favour of a dinner, in euros per person: veg, or the number chosen on the profile page */
 const focB=x=>{const f=foc();if(!f)return vegG(x)/250;const m=macOf(x);return f==='prot'?m.p/25:(80-m.c)/25};
@@ -2217,7 +2233,7 @@ const dyBy=new Map(DM.map(m=>[m.id,m]));
 const HALI=(D.halal||[]).filter(id=>D.ing[id]).map(id=>[id,Object.fromEntries(SK.map(k=>[k,D.ing[id][k]]))]);
 function halSync(){
   const on=dyHas('halal')||qf.has('halal');if(on===halOn)return;halOn=on;
-  for(const [id,reg] of HALI){const h=D.ing[id].h||{},o=SK.find(k=>h[k]);
+  for(const [id,reg] of HALI){const h=D.ing[id].h||{},o=SK.find(k=>h[k])||SKA.find(k=>h[k]);
     for(const k of SK){const r=reg[k].r||reg[k].b;D.ing[id][k]=!on?reg[k]:{r:h[k]?{...h[k],hal:1}:o?{...h[o],n:`${h[o].n} (${SH[o]})`,u:'',est:o,hal:2}:{...r,n:T.hal_n,u:'',note:'',est:k,hal:3}}}}
   for(const x of [...D.dinners,...DM])P[x.id]=Object.fromEntries(SK.map(k=>[k,plan(x,k)]));
   /* prices worked out before the change are no longer right */
@@ -2322,7 +2338,7 @@ function dyInit(){
    got = packs in the trolley per line, alt = swaps for what could not be found (line -> other ingredient or organic/regular), scan = found with the scanner, own = lines typed by the person, at = last change. Old ticks are dropped so a new week starts clean. */
 let sm={src:'week',days:null,dish:null,got:{},own:[],alt:{},scan:0,pts:0,hide:false,awake:true,beep:true,done:false,at:0};
 try{const s=JSON.parse(localStorage.getItem('foodie-winkel')||'null');if(s&&typeof s==='object'){
-  if(s.dish&&Array.isArray(s.dish.items)&&s.src==='dish'){sm.src='dish';sm.dish={...s.dish,items:s.dish.items.filter(e=>e&&D.ing[e.id]&&e.pr&&SH[e.shop])}}
+  if(s.dish&&Array.isArray(s.dish.items)&&s.src==='dish'){sm.src='dish';sm.dish={...s.dish,items:s.dish.items.filter(e=>e&&D.ing[e.id]&&e.pr&&SK.includes(e.shop))}}
   if(Array.isArray(s.days))sm.days=s.days.filter(i=>i>=0&&i<7);if(s.got&&typeof s.got==='object')sm.got=s.got;
   if(Array.isArray(s.own))sm.own=s.own.filter(o=>o&&typeof o.n==='string').slice(0,50);if(s.alt&&typeof s.alt==='object')sm.alt=s.alt;sm.scan=+s.scan||0;sm.pts=+s.pts||0;sm.beep=s.beep!==false;sm.hide=s.hide===true;sm.awake=s.awake!==false;sm.done=s.done===true;sm.at=+s.at||0;
   if(Date.now()-sm.at>(sm.done?7:3)*864e5)smNew()}}catch(e){}
@@ -2538,6 +2554,21 @@ d.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;c
 });
 d.addEventListener('change',e=>{if(e.target.dataset.pick&&e.target.value)scTake(e.target.dataset.pick,e.target.value)});
 d.addEventListener('submit',e=>{e.preventDefault();const c=document.getElementById('sc-in').value.replace(/\D/g,'');if(eanOk(c))scCode(c.length===12?'0'+c:c);else{const i=document.getElementById('sc-in');i.value='';i.placeholder=T.sc_bad}})}
+{const a=document.getElementById('shd'),el=i=>document.getElementById(i);let d;
+  const chips=()=>{const on=myShops(d);el('shd-c').innerHTML=SKA.map(k=>`<button type="button" class="chip" data-k="${k}" aria-pressed="${on.includes(k)}">${SH[k]}</button>`).join('')};
+  const msg=t=>{el('shd-m').textContent=t};
+  /* the 4 digits are enough; a new postcode starts from the shops near it */
+  const find=()=>{const v=el('shd-pc').value.trim(),m=/^([1-9]\d{3})\s*([a-z]{2})?$/i.exec(v);if(!v){d={pc:'',man:{}};msg('');chips();return true}
+    if(!m||!nearOf(m[1])){msg(T.ms_bad);return false}if(m[1]!==d.pc){d={pc:m[1],man:{}};chips()}msg(tr('ms_near',{pc:d.pc}));return true};
+  const keep=()=>{try{localStorage.setItem('foodie-shops',JSON.stringify(d))}catch(e){}a.close();if(myShops(d).join()!==SK.join())location.reload();else my=d};
+  for(const b of document.querySelectorAll('[data-shd]')){b.textContent=(SK.length===SKA.length?T.ms_btn_all:tr('ms_btn',{shops:SK.map(k=>SHORT[k]).join(', ')}));
+    b.addEventListener('click',()=>{d={pc:my.pc,man:{...my.man}};el('shd-pc').value=d.pc;msg(d.pc?tr('ms_near',{pc:d.pc}):'');chips();a.showModal()})}
+  el('shd-f').addEventListener('submit',e=>{e.preventDefault();find()});
+  el('shd-c').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k,on=myShops(d);if(on.length===1&&on[0]===k)return msg(T.ms_one);
+    d.man[k]=!on.includes(k);chips();el('shd-c').querySelector(`[data-k="${k}"]`).focus()});
+  el('shd-ok').addEventListener('click',()=>{const v=el('shd-pc').value.trim();if(v.slice(0,4)!==d.pc&&!find())return el('shd-pc').focus();keep()});
+  el('shd-all').addEventListener('click',()=>{d={pc:'',man:{}};keep()});
+  a.addEventListener('click',e=>{if(e.target===a)a.close()});addEventListener('hashchange',()=>{if(a.open)a.close()})}
 {const a=document.getElementById('altd');a.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===a)return a.close();if(!b)return;if(b.dataset.alt)altSet(b);a.close()});addEventListener('hashchange',()=>{if(a.open)a.close()})}
 /* the buttons that lead here say which list it is */
 document.addEventListener('click',e=>{const a=e.target.closest('[data-sm]');if(!a)return;const k=a.dataset.sm;
@@ -2809,7 +2840,7 @@ blEl('r').addEventListener('input',e=>{
 });
 blEl('r').addEventListener('change',()=>{save();bioView()});
 blEl('shops').addEventListener('click',e=>{const b=e.target.closest('[data-sh]');if(!b)return;const k=b.dataset.sh;st.wshop=k;save();bioView();const n=blEl('shops').querySelector(`[data-sh="${k}"]`);if(n)n.focus({preventScroll:true})});
-for(const s of SK)document.getElementById('s-'+s).hidden=false;
+for(const s of Object.keys(SH0))document.getElementById('s-'+s).hidden=!SK.includes(s);
 if(!SK.includes(st.shop))st.shop=SK[0];
 for(const s of SK)document.getElementById('s-'+s).addEventListener('click',()=>{st.shop=s;save();dish()});
 /* ---------- accounts (Supabase) ---------- */

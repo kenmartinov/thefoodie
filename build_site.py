@@ -45,6 +45,9 @@ for _k,_v in ALT.items():
     assert {_k,*_v}<=set(base['ing']) and _k not in _v,('ALT: unknown ingredient',_k,_v)
     for _s,_n in ((PORK,'pork'),(MEAT,'meat'),(set(MEAT)|set(FISH)|set(NOTVEGA),'not vegetarian')):
         assert _k in _s or not set(_v)&set(_s),('ALT: swap is '+_n,_k,_v)
+# which shops are near each postcode (shops_near.py)
+NEAR=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'near.json')))
+assert set(NEAR['shops'])>=set(own),('run shops_near.py for the new shop',set(own)-set(NEAR['shops']))
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
     d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['withmeat']=WITHMEAT;d['nothalal']=NOTHALAL+NOTVEGA;d['halal']=sorted(HALAL);d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE};d['aisle']=AISLE;d['alt']=ALT
@@ -54,6 +57,7 @@ for lang in LANGS:
     if PREVP: d['prev']=dict(PREVP,txt=date_txt(lang,PREVP['date']))
     d['date_txt']=date_txt(lang,base['date']); d['old_txt']={k:date_txt(lang,v['frozen']) for k,v in HIST['shops'].items() if v['frozen']}
     d['day_txt']={k:date_txt(lang,v) for k,v in READ.items()}
+    d['near']=NEAR
     d['hist']=dict(HIST,base=PREV['date'] if PREV else None)
     d['feedback']=FEEDBACK
     if SUPA.get('url') and SUPA.get('key') and CONTACT: d['supa']=SUPA
