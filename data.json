@@ -1,5 +1,9 @@
 {
  "date": "2026-12-27",
+ "read": {
+  "vomar": "2026-12-27",
+  "spar": "2026-12-27"
+ },
  "ing": {
   "aardappelen": {
    "name": "Aardappelen (kruimig)",
@@ -47,6 +51,34 @@
      "u": "https://www.aldi.nl/product/biologische-vastkokende-aardappelen-1218980.html",
      "note": "vastkokend"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Kruimige Aardappelen",
+     "p": 3.69,
+     "g": 3000,
+     "u": "https://www.vomar.nl/producten/vers/aardappelen/x/301872"
+    },
+    "b": {
+     "n": "Bio+ Kruimige Aardappelen",
+     "p": 1.69,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/aardappelen/x/145856"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "aardappelen kruimig",
+     "p": 3.99,
+     "g": 3000,
+     "u": "https://www.spar.nl/aardappelen-kruimig-9246752/"
+    },
+    "b": {
+     "n": "biologische aardappelen kruimig",
+     "p": 2.59,
+     "g": 1000,
+     "u": "https://www.spar.nl/biologische-aardappelen-kruimig-2378736/"
+    }
    }
   },
   "krieltjes": {
@@ -81,6 +113,22 @@
      "p": 0.99,
      "g": 700,
      "u": "https://www.aldi.nl/product/mini-krieltjes-1220126.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Naturel Minikrieltjes",
+     "p": 1.29,
+     "g": 700,
+     "u": "https://www.vomar.nl/producten/vers/aardappelen/x/303178"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "minikrieltjes naturel",
+     "p": 1.19,
+     "g": 500,
+     "u": "https://www.spar.nl/minikrieltjes-naturel-9229943/"
     }
    }
   },
@@ -122,6 +170,34 @@
      "p": 1.29,
      "g": 1000,
      "u": "https://www.aldi.nl/product/wortels-1219340.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Winterpeen Verpakt",
+     "p": 1.29,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/730475"
+    },
+    "b": {
+     "n": "Bio+ Winterpeen",
+     "p": 1.69,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/760234"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "winterpeen",
+     "p": 1.55,
+     "g": 1000,
+     "u": "https://www.spar.nl/winterpeen-5621011/"
+    },
+    "b": {
+     "n": "Bio winterpeen biologisch",
+     "p": 2.09,
+     "g": 1000,
+     "u": "https://www.spar.nl/bio-winterpeen-biologisch-1080202/"
     }
    }
   },
@@ -170,6 +246,34 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/biologische-uien-1200343.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Gele Uien Los",
+     "p": 0.98,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/720283"
+    },
+    "b": {
+     "n": "Bio+ Uien",
+     "p": 1.19,
+     "g": 750,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/107193"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "uien",
+     "p": 1.29,
+     "g": 1000,
+     "u": "https://www.spar.nl/uien-5655005/"
+    },
+    "b": {
+     "n": "biologische uien",
+     "p": 1.49,
+     "g": 750,
+     "u": "https://www.spar.nl/biologische-uien-5657105/"
+    }
    }
   },
   "runderlappen": {
@@ -199,6 +303,29 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/sukadelappen-1224122.html",
      "note": "aanbieding"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Ierse Riblappen",
+     "p": 11.39,
+     "g": 600,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/80209"
+    },
+    "b": {
+     "n": "Bio Ierse Runderlappen",
+     "p": 11.5,
+     "g": 460,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/135393"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "AH Sukadelap",
+     "p": 11.89,
+     "g": 700,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -249,6 +376,34 @@
      "g": 250,
      "u": "https://www.aldi.nl/product/biologische-roomboter-1220331.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Zuivelmeester Roomboter Ongezouten",
+     "p": 0.99,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/307438"
+    },
+    "b": {
+     "n": "Bio+ Roomboter Ongezouten",
+     "p": 2.59,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/104401"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Zuivelmeester roomboter ongezouten",
+     "p": 1.25,
+     "g": 250,
+     "u": "https://www.spar.nl/zuivelmeester-roomboter-ongezouten-9247201/"
+    },
+    "b": {
+     "n": "Bio+ roomboter ongezouten",
+     "p": 3.59,
+     "g": 250,
+     "u": "https://www.spar.nl/bio-roomboter-ongezouten-9181798/"
+    }
    }
   },
   "boerenkool": {
@@ -290,6 +445,22 @@
      "p": 1.99,
      "g": 500,
      "u": "https://www.aldi.nl/product/boerenkool-fijn-1237357.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Boerenkool Fijn",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/117187"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "boerenkool grof",
+     "p": 2.45,
+     "g": 300,
+     "u": "https://www.spar.nl/boerenkool-grof-9231468/"
     }
    }
   },
@@ -333,6 +504,22 @@
      "p": 1.33,
      "g": 275,
      "u": "https://www.aldi.nl/product/gelderse-rookworst-1236258.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Slagershuis Gelderse Rookworst",
+     "p": 1.09,
+     "g": 225,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/112920"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Slagershuis gelderse rookworst",
+     "p": 1.29,
+     "g": 225,
+     "u": "https://www.spar.nl/slagershuis-gelderse-rookworst-9204226/"
     }
    }
   },
@@ -384,6 +571,34 @@
      "u": "https://www.aldi.nl/product/houdbare-halfvolle-melk-1228871.html",
      "note": "houdbaar"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Zuivelmeester Melk Halfvol",
+     "p": 1.55,
+     "g": 2000,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/114854"
+    },
+    "b": {
+     "n": "Bio+ Melk Halfvol",
+     "p": 1.35,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/104382"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Zuivelmeester melk halfvol",
+     "p": 1.59,
+     "g": 2000,
+     "u": "https://www.spar.nl/zuivelmeester-melk-halfvol-9244055/"
+    },
+    "b": {
+     "n": "Bio+ Halfvolle melk Biologische",
+     "p": 1.55,
+     "g": 1000,
+     "u": "https://www.spar.nl/bio-halfvolle-melk-biologische-9254470/"
+    }
    }
   },
   "spekjes": {
@@ -418,6 +633,34 @@
      "p": 2.55,
      "g": 200,
      "u": "https://www.aldi.nl/product/spekreepjes-1232719.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Slagershuis Spekreepjes",
+     "p": 3.19,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/vleeswaren-salades/x/141152"
+    },
+    "b": {
+     "n": "Bio+ Spekreepjes",
+     "p": 4.89,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/vleeswaren-salades/x/158224"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spekblokjes Gerookte",
+     "p": 0.99,
+     "g": 100,
+     "u": "https://www.spar.nl/spekblokjes-gerookte-9264980/"
+    },
+    "b": {
+     "n": "Bio+ spekreepjes",
+     "p": 5.49,
+     "g": 200,
+     "u": "https://www.spar.nl/bio-spekreepjes-9194397/"
     }
    }
   },
@@ -463,6 +706,35 @@
      "p": 0.45,
      "g": 500,
      "u": "https://www.aldi.nl/product/spaghetti-1211282.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Spaghetti",
+     "p": 0.44,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/132651"
+    },
+    "b": {
+     "n": "Bio+ Spaghetti",
+     "p": 0.69,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/123672"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Casa Italiana Spaghetti",
+     "p": 0.79,
+     "g": 1000,
+     "u": "https://www.spar.nl/casa-italiana-spaghetti-9261878/"
+    },
+    "b": {
+     "n": "Bio+ spaghetti volkoren bio",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://www.spar.nl/bio-spaghetti-volkoren-bio-9172597/",
+     "note": "volkoren"
     }
    }
   },
@@ -510,6 +782,34 @@
      "p": 5.69,
      "g": 400,
      "u": "https://www.aldi.nl/product/biologisch-rundergehakt-1217930.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Rundergehakt 500gr",
+     "p": 5.25,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/44652"
+    },
+    "b": {
+     "n": "Bio Iers Rundergehakt",
+     "p": 7.12,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/304636"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar rundergehakt",
+     "p": 5.49,
+     "g": 500,
+     "u": "https://www.spar.nl/spar-rundergehakt-9211804/"
+    },
+    "b": {
+     "n": "Bio+ rundergehakt",
+     "p": 5.49,
+     "g": 300,
+     "u": "https://www.spar.nl/bio-rundergehakt-9211699/"
     }
    },
    "h": {
@@ -560,6 +860,34 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/tomatenblokjes-1229073.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Tomatenblokjes",
+     "p": 0.44,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/133111"
+    },
+    "b": {
+     "n": "Bio+ Tomaten Blokjes",
+     "p": 0.65,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/109127"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon tomatenblokjes",
+     "p": 0.45,
+     "g": 400,
+     "u": "https://www.spar.nl/g%27woon-tomatenblokjes-9249079/"
+    },
+    "b": {
+     "n": "Bio+ Biologische tomatenblokjes",
+     "p": 0.85,
+     "g": 400,
+     "u": "https://www.spar.nl/bio-biologische-tomatenblokjes-9165305/"
+    }
    }
   },
   "knoflook": {
@@ -602,6 +930,36 @@
      "p": 0.99,
      "g": 100,
      "u": "https://www.aldi.nl/product/knoflook-1218816.html",
+     "note": "2 bollen, gewicht geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Solo Knoflook",
+     "p": 2.49,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/109398"
+    },
+    "b": {
+     "n": "Biologische Knoflook",
+     "p": 1.99,
+     "g": 150,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/305907",
+     "note": "3 bollen, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "knoflook",
+     "p": 1.35,
+     "g": 100,
+     "u": "https://www.spar.nl/knoflook-5220874/"
+    },
+    "b": {
+     "n": "Biologische knoflook biologisch",
+     "p": 1.69,
+     "g": 100,
+     "u": "https://www.spar.nl/biologische-knoflook-biologisch-1279106/",
      "note": "2 bollen, gewicht geschat"
     }
    }
@@ -647,6 +1005,22 @@
      "g": 125,
      "u": "https://www.aldi.nl/product/parmigiano-reggiano-1200132.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Parmigiano Reggiano",
+     "p": 4.99,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/kaas/x/148941"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Melkan parmigiano reggiano stuk",
+     "p": 6.39,
+     "g": 200,
+     "u": "https://www.spar.nl/melkan-parmigiano-reggiano-stuk-9225797/"
+    }
    }
   },
   "rijst": {
@@ -690,6 +1064,22 @@
      "g": 1000,
      "u": "https://www.aldi.nl/product/witte-snelkook-rijst-1232970.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Witte Rijst",
+     "p": 0.58,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/132955"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon Witte snelkookrijst",
+     "p": 0.99,
+     "g": 1000,
+     "u": "https://www.spar.nl/g%27woon-witte-snelkookrijst-9265300/"
+    }
    }
   },
   "kipfilet": {
@@ -730,6 +1120,34 @@
      "p": 9.19,
      "g": 800,
      "u": "https://www.aldi.nl/product/scharrelkipfilet-1215333.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Guldenhoeve Kipfilet 4st",
+     "p": 9.15,
+     "g": 800,
+     "u": "https://www.vomar.nl/producten/vers/kip-kalkoen/x/153216"
+    },
+    "b": {
+     "n": "Bio Kipfilet",
+     "p": 5.84,
+     "g": 190,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/135494"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar kipfilet 3st",
+     "p": 8.09,
+     "g": 600,
+     "u": "https://www.spar.nl/spar-kipfilet-3st-9176389/"
+    },
+    "b": {
+     "n": "Bio+ biologische kipfilet",
+     "p": 7.6,
+     "g": 200,
+     "u": "https://www.spar.nl/bio-biologische-kipfilet-9212162/"
     }
    },
    "h": {
@@ -796,6 +1214,38 @@
      "u": "https://www.aldi.nl/product/eieren-1211124.html",
      "note": "6 stuks, gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Scharreleieren 1* M L",
+     "p": 3.29,
+     "g": 720,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/146694",
+     "note": "12 stuks, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Eieren",
+     "p": 3.99,
+     "g": 600,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/135203",
+     "note": "10 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "scharreleieren wit",
+     "p": 2.89,
+     "g": 600,
+     "u": "https://www.spar.nl/scharreleieren-wit-9223592/",
+     "note": "10 stuks, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Biologische eieren",
+     "p": 4.99,
+     "g": 600,
+     "u": "https://www.spar.nl/bio-biologische-eieren-9160075/",
+     "note": "10 stuks, gewicht geschat"
+    }
    }
   },
   "wokgroente": {
@@ -824,6 +1274,22 @@
      "p": 1.65,
      "g": 450,
      "u": "https://www.aldi.nl/product/nasi-bamigroenten-1221345.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Bami-nasi Groenten",
+     "p": 1.95,
+     "g": 600,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/308127"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "bami nasi groenten",
+     "p": 2.15,
+     "g": 450,
+     "u": "https://www.spar.nl/bami-nasi-groenten-9232043/"
     }
    }
   },
@@ -856,6 +1322,22 @@
      "p": 1.48,
      "g": 500,
      "u": "https://www.aldi.nl/product/ketjap-manis-1218180.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Sum&Sam Ketjap Manis",
+     "p": 1.47,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/300666"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Sum&Sam ketjap manis",
+     "p": 1.65,
+     "g": 250,
+     "u": "https://www.spar.nl/sumsam-ketjap-manis-9249080/"
     }
    }
   },
@@ -900,6 +1382,29 @@
      "g": 1000,
      "u": "https://www.aldi.nl/product/macaroni-1224484.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Macaroni",
+     "p": 0.39,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/132654"
+    },
+    "b": {
+     "n": "Bio+ Macaroni Volkoren",
+     "p": 0.45,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/109126",
+     "note": "volkoren"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Casa Italiana Macaroni Elleboog",
+     "p": 0.79,
+     "g": 1000,
+     "u": "https://www.spar.nl/casa-italiana-macaroni-elleboog-9260518/"
+    }
    }
   },
   "hamblokjes": {
@@ -942,6 +1447,22 @@
      "p": 2.29,
      "g": 300,
      "u": "https://www.aldi.nl/product/hamblokjes-1235826.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Schouderhamblokjes",
+     "p": 1.89,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/vleeswaren-salades/x/139523"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Slagerskwaliteit hamblokjes",
+     "p": 2.69,
+     "g": 150,
+     "u": "https://www.spar.nl/slagerskwaliteit-hamblokjes-9197456/"
     }
    }
   },
@@ -988,6 +1509,22 @@
      "g": 200,
      "u": "https://www.aldi.nl/product/goudse-kaas-mild-48-geraspt-1214526.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Jong Belegen Geraspt",
+     "p": 2.99,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/kaas/x/136951"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Zuivelmeester kaas geraspt milde goudse 48+",
+     "p": 2.19,
+     "g": 200,
+     "u": "https://www.spar.nl/zuivelmeester-kaas-geraspt-milde-goudse-48-9224777/"
+    }
    }
   },
   "tomatenpuree": {
@@ -1028,6 +1565,28 @@
      "p": 1.19,
      "g": 280,
      "u": "https://www.aldi.nl/product/4-pack-tomatenpuree-1229068.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Tomatenpuree",
+     "p": 0.52,
+     "g": 140,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/133112"
+    },
+    "b": {
+     "n": "Bio+ Tomatenpuree",
+     "p": 0.35,
+     "g": 70,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/136846"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Akfa tomatenpuree",
+     "p": 2.99,
+     "g": 420,
+     "u": "https://www.spar.nl/akfa-tomatenpuree-9249266/"
     }
    }
   },
@@ -1078,6 +1637,38 @@
      "u": "https://www.aldi.nl/product/biologische-paprikas-1230690.html",
      "note": "2 stuks, gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Paprika Rood",
+     "p": 1.09,
+     "g": 170,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/694185",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Paprika Rood",
+     "p": 1.25,
+     "g": 170,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/113625",
+     "note": "gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "paprika rood",
+     "p": 1.45,
+     "g": 170,
+     "u": "https://www.spar.nl/paprika-rood-5610095/",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "paprika rood Bio+",
+     "p": 1.75,
+     "g": 170,
+     "u": "https://www.spar.nl/paprika-rood-bio-1127500/",
+     "note": "gewicht geschat"
+    }
    }
   },
   "spliterwten": {
@@ -1106,6 +1697,22 @@
      "p": 1.99,
      "g": 500,
      "u": "https://www.aldi.nl/product/biologische-spliterwten-1238734.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Spliterwten",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/101508"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "spliterwten",
+     "p": 2.45,
+     "g": 500,
+     "u": "https://www.spar.nl/spliterwten-9249754/"
     }
    }
   },
@@ -1149,6 +1756,24 @@
      "u": "https://www.aldi.nl/product/prei-1210301.html",
      "note": "gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Prei",
+     "p": 0.55,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/112276",
+     "note": "gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "prei stuk",
+     "p": 0.75,
+     "g": 250,
+     "u": "https://www.spar.nl/prei-stuk-9182359/",
+     "note": "gewicht geschat"
+    }
    }
   },
   "knolselderij": {
@@ -1179,6 +1804,24 @@
      "p": 1.49,
      "g": 700,
      "u": "https://www.aldi.nl/product/knolselderij-1220553.html",
+     "note": "gewicht geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Knolselderij",
+     "p": 1.59,
+     "g": 700,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/722480",
+     "note": "gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "knolselderij",
+     "p": 1.99,
+     "g": 700,
+     "u": "https://www.spar.nl/knolselderij-1301403/",
      "note": "gewicht geschat"
     }
    }
@@ -1222,6 +1865,28 @@
      "g": 200,
      "u": "https://www.aldi.nl/product/kokosmelk-1208957.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Sum & Sam Kokosmelk 17%",
+     "p": 2.74,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/306421"
+    },
+    "b": {
+     "n": "Bio Fair Trade Kokosmelk",
+     "p": 5.49,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/142776"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Sum&Sam kokosmelk 0.17",
+     "p": 3.59,
+     "g": 500,
+     "u": "https://www.spar.nl/sumsam-kokosmelk-0.17-9247064/"
+    }
    }
   },
   "kerrie": {
@@ -1253,6 +1918,22 @@
      "p": 0.59,
      "g": 50,
      "u": "https://www.aldi.nl/product/kerrie-1227271.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Kerrie Poeder",
+     "p": 0.57,
+     "g": 48,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/136287"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar Spar Kerriepoeder",
+     "p": 0.55,
+     "g": 35,
+     "u": "https://www.spar.nl/spar-spar-kerriepoeder-9261622/"
     }
    }
   },
@@ -1297,6 +1978,34 @@
      "g": 1000,
      "u": "https://www.aldi.nl/product/fijngemalen-patentbloem-1211676.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Patentbloem",
+     "p": 0.82,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/bakproducten/x/133424"
+    },
+    "b": {
+     "n": "Bio+ Tarwebloem",
+     "p": 1.39,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/bakproducten/x/120102"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon tarwebloem",
+     "p": 0.95,
+     "g": 1000,
+     "u": "https://www.spar.nl/g%27woon-tarwebloem-9255312/"
+    },
+    "b": {
+     "n": "Koopmans biologische tarwebloem",
+     "p": 2.99,
+     "g": 1000,
+     "u": "https://www.spar.nl/koopmans-biologische-tarwebloem-3272966/"
+    }
    }
   },
   "stroop": {
@@ -1325,6 +2034,22 @@
      "p": 1.58,
      "g": 500,
      "u": "https://www.aldi.nl/product/schenkstroop-1232385.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Zeeuwsche Boerin Keukenstroop",
+     "p": 1.53,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/broodbeleg/x/107674"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Friesche Vlag keukenstroop zeeuwse",
+     "p": 1.85,
+     "g": 500,
+     "u": "https://www.spar.nl/friesche-vlag-keukenstroop-zeeuwse-1154362/"
     }
    }
   },
@@ -1363,6 +2088,24 @@
      "p": 0.66,
      "g": 246,
      "u": "https://www.aldi.nl/product/rode-kidneybonen-1208996.html",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Kidneybonen",
+     "p": 0.61,
+     "g": 240,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/134134",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon kidneybonen rood",
+     "p": 0.75,
+     "g": 240,
+     "u": "https://www.spar.nl/g%27woon-kidneybonen-rood-9247071/",
      "note": "uitlekgewicht geschat"
     }
    }
@@ -1405,6 +2148,22 @@
      "p": 2.05,
      "g": 450,
      "u": "https://www.aldi.nl/product/3-pack-maiskorrels-1209731.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Mais",
+     "p": 0.93,
+     "g": 340,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/133058"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon crispy maïs",
+     "p": 1.45,
+     "g": 300,
+     "u": "https://www.spar.nl/g%27woon-crispy-ma%C3%AFs-9206259/"
     }
    }
   },
@@ -1449,6 +2208,23 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/wilde-zalmfilets-1204877.html",
      "note": "wilde zalm"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Queens Wilde Zalmfilet",
+     "p": 5.09,
+     "g": 375,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-vis-schaaldieren/x/154077",
+     "note": "wilde zalm"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "zalm filet op huid",
+     "p": 4.99,
+     "g": 250,
+     "u": "https://www.spar.nl/zalm-filet-op-huid-9246155/"
     }
    }
   },
@@ -1497,6 +2273,28 @@
      "g": 750,
      "u": "https://www.aldi.nl/product/biologische-broccoli-1202953.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Broccoli Los",
+     "p": 1.25,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/725463"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "broccoli",
+     "p": 1.55,
+     "g": 500,
+     "u": "https://www.spar.nl/broccoli-9208839/"
+    },
+    "b": {
+     "n": "broccoli biologisch",
+     "p": 3.19,
+     "g": 350,
+     "u": "https://www.spar.nl/broccoli-biologisch-2371324/"
+    }
    }
   },
   "zuurkool": {
@@ -1532,6 +2330,34 @@
      "g": 520,
      "u": "https://www.aldi.nl/product/zuurkool-naturel-1203737.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Kramer Zuurkool Naturel",
+     "p": 0.69,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/756504"
+    },
+    "b": {
+     "n": "Bio+ Zuurkool Naturel",
+     "p": 0.94,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/141587"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "zuurkool naturel",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.spar.nl/zuurkool-naturel-9145855/"
+    },
+    "b": {
+     "n": "Kramer biologische zuurkool zuurkool",
+     "p": 1.19,
+     "g": 500,
+     "u": "https://www.spar.nl/kramer-biologische-zuurkool-zuurkool-1385100/"
+    }
    }
   },
   "andijvie": {
@@ -1560,6 +2386,22 @@
      "p": 1.79,
      "g": 400,
      "u": "https://www.aldi.nl/product/gesneden-andijvie-1220980.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Andijvie",
+     "p": 1.65,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/741299"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "andijvie grof",
+     "p": 2.15,
+     "g": 400,
+     "u": "https://www.spar.nl/andijvie-grof-9232770/"
     }
    }
   },
@@ -1595,6 +2437,28 @@
      "p": 2.49,
      "g": 300,
      "u": "https://www.aldi.nl/product/half-om-half-gehakt-ongekruid-1238502.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Half Om Half Gehakt 500gram",
+     "p": 4.59,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/44601"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar gehakt gemengd",
+     "p": 4.69,
+     "g": 500,
+     "u": "https://www.spar.nl/spar-gehakt-gemengd-9211814/"
+    },
+    "b": {
+     "n": "Bio+ gehakt half om half",
+     "p": 5.49,
+     "g": 300,
+     "u": "https://www.spar.nl/bio-gehakt-half-om-half-9211703/"
     }
    }
   },
@@ -1636,6 +2500,36 @@
      "p": 1.99,
      "g": 500,
      "u": "https://www.aldi.nl/product/sperziebonen-1219272.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Sperziebonen Los",
+     "p": 2.05,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/723010"
+    },
+    "b": {
+     "n": "Bio+ Sperziebonen",
+     "p": 1.29,
+     "g": 450,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-groente/x/142116",
+     "note": "diepvries"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "sperziebonen",
+     "p": 2.59,
+     "g": 500,
+     "u": "https://www.spar.nl/sperziebonen-1297503/"
+    },
+    "b": {
+     "n": "Bio+ sperziebonen gebroken",
+     "p": 1.65,
+     "g": 450,
+     "u": "https://www.spar.nl/bio-sperziebonen-gebroken-9246241/",
+     "note": "diepvries"
     }
    }
   },
@@ -1681,6 +2575,29 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/slavinken-1219597.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Slavinken",
+     "p": 2.39,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/115573",
+     "note": "2 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar slavink 2 stuks 200 gram",
+     "p": 2.69,
+     "g": 200,
+     "u": "https://www.spar.nl/spar-slavink-2-stuks-200-gram-9251678/"
+    },
+    "b": {
+     "n": "Bio+ slavink 2 stuks",
+     "p": 4.49,
+     "g": 200,
+     "u": "https://www.spar.nl/bio-slavink-2-stuks-9211378/"
+    }
    }
   },
   "mie": {
@@ -1720,6 +2637,22 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/mie-nestjes-1219686.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Mie Nestjes",
+     "p": 1.17,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/132661"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon mienestjes",
+     "p": 1.25,
+     "g": 500,
+     "u": "https://www.spar.nl/g%27woon-mienestjes-9253997/"
+    }
    }
   },
   "bamigroente": {
@@ -1748,6 +2681,22 @@
      "p": 1.65,
      "g": 450,
      "u": "https://www.aldi.nl/product/nasi-bamigroenten-1221345.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Bami-nasi Groenten",
+     "p": 1.95,
+     "g": 600,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/308127"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "bami nasi groenten",
+     "p": 2.15,
+     "g": 450,
+     "u": "https://www.spar.nl/bami-nasi-groenten-9232043/"
     }
    }
   },
@@ -1779,6 +2728,22 @@
      "p": 1.12,
      "g": 400,
      "u": "https://www.aldi.nl/product/soepgroenten-basis-1241135.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Soepgroenten",
+     "p": 1.12,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/142471"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "soepgroenten basis",
+     "p": 1.45,
+     "g": 400,
+     "u": "https://www.spar.nl/soepgroenten-basis-9231470/"
     }
    }
   },
@@ -1817,6 +2782,22 @@
      "g": 250,
      "u": "https://www.aldi.nl/product/soepballetjes-1215675.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Soepballetjes",
+     "p": 0.98,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/130939"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon soepballetjes",
+     "p": 1.35,
+     "g": 200,
+     "u": "https://www.spar.nl/g%27woon-soepballetjes-9246867/"
+    }
    }
   },
   "bouillon": {
@@ -1854,6 +2835,28 @@
      "p": 0.53,
      "g": 120,
      "u": "https://www.aldi.nl/product/bouillonblokjes-groente-1228225.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Bouillon Blokjes Groente",
+     "p": 0.53,
+     "g": 120,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/307257"
+    },
+    "b": {
+     "n": "Bio+ Bouillon Blokjes Groente",
+     "p": 0.59,
+     "g": 60,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/146204"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon Bouillonblok Groente blokjes",
+     "p": 0.59,
+     "g": 120,
+     "u": "https://www.spar.nl/g%27woon-bouillonblok-groente-blokjes-3128849/"
     }
    }
   },
@@ -1894,6 +2897,22 @@
      "u": "https://www.aldi.nl/product/stokbrood-1219398.html",
      "note": "gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Stokbrood Rustiek Wit",
+     "p": 1.19,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/brood/x/121079"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon baguette",
+     "p": 0.75,
+     "g": 250,
+     "u": "https://www.spar.nl/g%27woon-baguette-9158873/"
+    }
    }
   },
   "creme fraiche": {
@@ -1931,6 +2950,22 @@
      "g": 200,
      "u": "https://www.aldi.nl/product/creme-fraiche-1219176.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Öing Creme Fraiche",
+     "p": 0.94,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/304797"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Öing creme fraiche",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://www.spar.nl/%C3%B6ing-creme-fraiche-9240883/"
+    }
    }
   },
   "kibbeling": {
@@ -1963,6 +2998,22 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/voorgebakken-kibbeling-1221308.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Vismarine Kibbeling",
+     "p": 2.95,
+     "g": 350,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-vis-schaaldieren/x/116232"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Iglo kibbeling",
+     "p": 5.99,
+     "g": 245,
+     "u": "https://www.spar.nl/iglo-kibbeling-9224134/"
+    }
    }
   },
   "friet": {
@@ -1991,6 +3042,22 @@
      "p": 1.47,
      "g": 1000,
      "u": "https://www.aldi.nl/product/oven-en-airfryer-friet-1235758.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Franse Friet",
+     "p": 1.44,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvriesaardappelen/x/126124"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon Frites",
+     "p": 1.59,
+     "g": 1000,
+     "u": "https://www.spar.nl/g%27woon-frites-2871432/"
     }
    }
   },
@@ -2021,6 +3088,22 @@
      "g": 200,
      "u": "https://www.aldi.nl/product/ijsbergsla-1219343.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Ijsbergsla Naturel",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/105894"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "ijsbergsla",
+     "p": 1.35,
+     "g": 200,
+     "u": "https://www.spar.nl/ijsbergsla-9239769/"
+    }
    }
   },
   "rode linzen": {
@@ -2050,6 +3133,28 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/linzen-1200277.html",
      "note": "soort niet vermeld"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Rode Linzen",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/101613"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "linzen rood",
+     "p": 2.79,
+     "g": 500,
+     "u": "https://www.spar.nl/linzen-rood-9251537/"
+    },
+    "b": {
+     "n": "Smaakt Rode splitlinzen bio 400 gr",
+     "p": 3.19,
+     "g": 400,
+     "u": "https://www.spar.nl/smaakt-rode-splitlinzen-bio-400-gr-9156296/"
     }
    }
   },
@@ -2092,6 +3197,34 @@
      "g": 750,
      "u": "https://www.aldi.nl/product/biologische-gesneden-bladspinazie-1210063.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Spinazie",
+     "p": 1.09,
+     "g": 800,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-groente/x/148345"
+    },
+    "b": {
+     "n": "Bio+ Bladspinazie",
+     "p": 0.99,
+     "g": 450,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-groente/x/142115"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon spinazie gehakt deelblokjes",
+     "p": 1.45,
+     "g": 800,
+     "u": "https://www.spar.nl/g%27woon-spinazie-gehakt-deelblokjes-9250937/"
+    },
+    "b": {
+     "n": "Bio+ Spinazie Blad",
+     "p": 1.69,
+     "g": 450,
+     "u": "https://www.spar.nl/bio-spinazie-blad-9264573/"
+    }
    }
   },
   "wraps": {
@@ -2124,6 +3257,22 @@
      "g": 370,
      "u": "https://www.aldi.nl/product/tortilla-wraps-naturel-1225942.html",
      "note": "6 stuks"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Banderos Tortilla Wraps",
+     "p": 0.93,
+     "g": 370,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/136457"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar Wraps Flour Tortilla",
+     "p": 1.15,
+     "g": 370,
+     "u": "https://www.spar.nl/spar-wraps-flour-tortilla-1940880/"
     }
    }
   },
@@ -2169,6 +3318,22 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/lasagnebladen-1204097.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Lasagnebladen",
+     "p": 1.59,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/151764"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon Lasagnebladen",
+     "p": 2.15,
+     "g": 500,
+     "u": "https://www.spar.nl/g%27woon-lasagnebladen-9252718/"
+    }
    }
   },
   "rode kool": {
@@ -2210,6 +3375,34 @@
      "g": 720,
      "u": "https://www.aldi.nl/product/rode-kool-met-appel-1221328.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Rode Kool Appel",
+     "p": 0.41,
+     "g": 680,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/133070"
+    },
+    "b": {
+     "n": "Bio+ Rode Kool Met Appel",
+     "p": 0.87,
+     "g": 340,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/115289"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon rode kool met appel",
+     "p": 0.45,
+     "g": 720,
+     "u": "https://www.spar.nl/g%27woon-rode-kool-met-appel-3273504/"
+    },
+    "b": {
+     "n": "Bio+ Rode kool Biologisch met appel",
+     "p": 1.85,
+     "g": 450,
+     "u": "https://www.spar.nl/bio-rode-kool-biologisch-met-appel-9264572/"
+    }
    }
   },
   "witlof": {
@@ -2244,6 +3437,22 @@
      "p": 1.25,
      "g": 500,
      "u": "https://www.aldi.nl/product/witlof-1219323.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Witlof Los",
+     "p": 1.15,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/722707"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "witlof grof",
+     "p": 2.59,
+     "g": 500,
+     "u": "https://www.spar.nl/witlof-grof-1314408/"
     }
    }
   },
@@ -2280,6 +3489,38 @@
      "g": 370,
      "u": "https://www.aldi.nl/product/doperwten-1220292.html",
      "note": "pot"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Doperwten Extra Fijn",
+     "p": 0.37,
+     "g": 340,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/132934",
+     "note": "pot"
+    },
+    "b": {
+     "n": "Bio+ Erwten",
+     "p": 1.54,
+     "g": 450,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-groente/x/802355",
+     "note": "diepvries"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon doperwten zeer fijn",
+     "p": 0.69,
+     "g": 340,
+     "u": "https://www.spar.nl/g%27woon-doperwten-zeer-fijn-9206072/",
+     "note": "pot"
+    },
+    "b": {
+     "n": "Bio+ Tuinerwten",
+     "p": 1.95,
+     "g": 450,
+     "u": "https://www.spar.nl/bio-tuinerwten-9264574/",
+     "note": "diepvries"
     }
    }
   },
@@ -2321,6 +3562,22 @@
      "p": 6.69,
      "g": 1000,
      "u": "https://www.aldi.nl/product/scharrelkipdrumsticks-1202038.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Guldenhoeve Kip Drumstick",
+     "p": 5.99,
+     "g": 900,
+     "u": "https://www.vomar.nl/producten/vers/kip-kalkoen/x/300425"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Kipdrumsticks Beter Leven 1 ster",
+     "p": 4.69,
+     "g": 600,
+     "u": "https://www.spar.nl/kipdrumsticks-beter-leven-1-ster-9266214/"
     }
    },
    "h": {
@@ -2372,6 +3629,34 @@
      "g": 710,
      "u": "https://www.aldi.nl/product/appelmoes-1238296.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Appelmoes",
+     "p": 0.35,
+     "g": 710,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/133390"
+    },
+    "b": {
+     "n": "Bio+ Appelmoes",
+     "p": 1.19,
+     "g": 350,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/109130"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Green appelmoes",
+     "p": 0.55,
+     "g": 720,
+     "u": "https://www.spar.nl/green-appelmoes-9148009/"
+    },
+    "b": {
+     "n": "Bio+ Biologische appelmoes",
+     "p": 1.49,
+     "g": 360,
+     "u": "https://www.spar.nl/bio-biologische-appelmoes-3227499/"
+    }
    }
   },
   "risottorijst": {
@@ -2401,6 +3686,22 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/risotto-1215791.html",
      "note": "Arborio"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Risotto Rijst",
+     "p": 1.49,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/132956"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Lassie risotto rijst",
+     "p": 2.75,
+     "g": 400,
+     "u": "https://www.spar.nl/lassie-risotto-rijst-3303667/"
     }
    }
   },
@@ -2443,6 +3744,34 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/grove-champignons-1210746.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Witte Champignons",
+     "p": 1.59,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/741078"
+    },
+    "b": {
+     "n": "Bio+ Kastanje Champignons",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/309692"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "champignons",
+     "p": 1.15,
+     "g": 250,
+     "u": "https://www.spar.nl/champignons-5610362/"
+    },
+    "b": {
+     "n": "biologische champignons kastanje",
+     "p": 2.45,
+     "g": 250,
+     "u": "https://www.spar.nl/biologische-champignons-kastanje-9182021/"
+    }
    }
   },
   "satesaus": {
@@ -2474,6 +3803,22 @@
      "p": 1.19,
      "g": 500,
      "u": "https://www.aldi.nl/product/satesaus-kant-en-klaar-1225909.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Satesaus Kant & Klaar",
+     "p": 1.15,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/130169"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon satésaus",
+     "p": 1.45,
+     "g": 500,
+     "u": "https://www.spar.nl/g%27woon-sat%C3%A9saus-9192113/"
     }
    }
   },
@@ -2511,6 +3856,36 @@
      "p": 0.69,
      "g": 500,
      "u": "https://www.aldi.nl/product/penne-1211187.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Penne Rigate",
+     "p": 0.59,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/132449"
+    },
+    "b": {
+     "n": "Bio+ Penne Volkoren",
+     "p": 0.65,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/118027",
+     "note": "volkoren"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar penne rigate",
+     "p": 0.79,
+     "g": 500,
+     "u": "https://www.spar.nl/spar-penne-rigate-3162052/"
+    },
+    "b": {
+     "n": "Bio+ Bio+ Penne Volkoren",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.spar.nl/bio-bio-penne-volkoren-9248163/",
+     "note": "volkoren"
     }
    }
   },
@@ -2554,6 +3929,34 @@
      "p": 2.95,
      "g": 1000,
      "u": "https://www.aldi.nl/product/couscous-1231338.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Riso Vignola Couscous",
+     "p": 1.65,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/152880"
+    },
+    "b": {
+     "n": "Bio+ Couscous",
+     "p": 1.85,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/308891"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Dari couscous",
+     "p": 2.75,
+     "g": 500,
+     "u": "https://www.spar.nl/dari-couscous-1945149/"
+    },
+    "b": {
+     "n": "Bio+ Couscous",
+     "p": 2.29,
+     "g": 500,
+     "u": "https://www.spar.nl/bio-couscous-9262574/"
     }
    }
   },
@@ -2608,6 +4011,31 @@
      "u": "https://www.aldi.nl/product/biologische-courgette-1230686.html",
      "note": "gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Courgette",
+     "p": 0.75,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/727733",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Courgette",
+     "p": 0.99,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/113613",
+     "note": "gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "courgette",
+     "p": 0.95,
+     "g": 300,
+     "u": "https://www.spar.nl/courgette-1348906/",
+     "note": "gewicht geschat"
+    }
    }
   },
   "bloemkool": {
@@ -2654,6 +4082,38 @@
      "u": "https://www.aldi.nl/product/bloemkool-1219445.html",
      "note": "gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Bloemkool",
+     "p": 1.95,
+     "g": 600,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/721565",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Bloemkool",
+     "p": 2.29,
+     "g": 600,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/113610",
+     "note": "gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "bloemkool",
+     "p": 1.99,
+     "g": 600,
+     "u": "https://www.spar.nl/bloemkool-5854563/",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "bloemkool bio",
+     "p": 3.39,
+     "g": 600,
+     "u": "https://www.spar.nl/bloemkool-bio-1109502/",
+     "note": "gewicht geschat"
+    }
    }
   },
   "vissticks": {
@@ -2686,6 +4146,23 @@
      "g": 450,
      "u": "https://www.aldi.nl/product/krokante-vissticks-1220160.html",
      "note": "15 stuks, gewicht geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Vismarine Vissticks",
+     "p": 1.65,
+     "g": 450,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-vis-schaaldieren/x/133549",
+     "note": "15 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Vis Marine vissticks",
+     "p": 2.49,
+     "g": 450,
+     "u": "https://www.spar.nl/vis-marine-vissticks-3242129/"
     }
    }
   },
@@ -2731,6 +4208,28 @@
      "g": 190,
      "u": "https://www.aldi.nl/product/pesto-alla-genovese-1234733.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Groene Pesto",
+     "p": 1.13,
+     "g": 190,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/126527"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar Pesto genovese",
+     "p": 1.29,
+     "g": 190,
+     "u": "https://www.spar.nl/spar-pesto-genovese-9254044/"
+    },
+    "b": {
+     "n": "Bio+ Biologische groene pesto",
+     "p": 2.45,
+     "g": 140,
+     "u": "https://www.spar.nl/bio-biologische-groene-pesto-3405087/"
+    }
    }
   },
   "kapucijners": {
@@ -2759,6 +4258,24 @@
      "p": 1.55,
      "g": 720,
      "u": "https://www.aldi.nl/product/jonge-kapucijners-1220112.html",
+     "note": "pot"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Kapucijners",
+     "p": 1.95,
+     "g": 800,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/133071",
+     "note": "pot"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon Kapucijners",
+     "p": 2.35,
+     "g": 800,
+     "u": "https://www.spar.nl/g%27woon-kapucijners-9254913/",
      "note": "pot"
     }
    }
@@ -2808,6 +4325,28 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/biologische-trostomaten-1230687.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Trostomaten Los",
+     "p": 1.08,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/731315"
+    },
+    "b": {
+     "n": "Bio+ Trostomaten",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/113617"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "trostomaten",
+     "p": 0.41,
+     "g": 140,
+     "u": "https://www.spar.nl/trostomaten-205206/"
+    }
    }
   },
   "cherrytomaten": {
@@ -2842,6 +4381,28 @@
      "p": 0.99,
      "g": 250,
      "u": "https://www.aldi.nl/product/cherrytomaten-1220657.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Cherrytomaten",
+     "p": 0.92,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/726362"
+    },
+    "b": {
+     "n": "Bio+ Cherrytomaten",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/113611"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "cherry tomaten",
+     "p": 1.19,
+     "g": 250,
+     "u": "https://www.spar.nl/cherry-tomaten-5653401/"
     }
    }
   },
@@ -2896,6 +4457,38 @@
      "u": "https://www.aldi.nl/product/biologische-komkommer-1230688.html",
      "note": "1 stuk, ca. 400 g"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Komkommer",
+     "p": 0.85,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/725803",
+     "note": "1 stuk, ca. 400 g"
+    },
+    "b": {
+     "n": "Bio+ Komkommer",
+     "p": 1.39,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/113618",
+     "note": "1 stuk, ca. 400 g"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "komkommer",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://www.spar.nl/komkommer-5203511/",
+     "note": "1 stuk, ca. 400 g"
+    },
+    "b": {
+     "n": "biologische komkommer",
+     "p": 1.99,
+     "g": 400,
+     "u": "https://www.spar.nl/biologische-komkommer-1118404/",
+     "note": "1 stuk, ca. 400 g"
+    }
    }
   },
   "rucola": {
@@ -2937,6 +4530,28 @@
      "g": 85,
      "u": "https://www.aldi.nl/product/rucola-1211003.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Rucola",
+     "p": 0.98,
+     "g": 85,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/138861"
+    },
+    "b": {
+     "n": "Bio+ Rucola",
+     "p": 0.99,
+     "g": 40,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/125729"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "rucola",
+     "p": 0.99,
+     "g": 85,
+     "u": "https://www.spar.nl/rucola-9239764/"
+    }
    }
   },
   "verse spinazie": {
@@ -2966,6 +4581,34 @@
      "p": 0.99,
      "g": 100,
      "u": "https://www.aldi.nl/product/babyspinazie-1230301.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Gewassen Spinazie",
+     "p": 1.99,
+     "g": 450,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/787817"
+    },
+    "b": {
+     "n": "Bio+ Gewassen Spinazie",
+     "p": 2.45,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/144579"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "spinazie",
+     "p": 2.49,
+     "g": 400,
+     "u": "https://www.spar.nl/spinazie-9235635/"
+    },
+    "b": {
+     "n": "bio baby spinazie biologisch",
+     "p": 1.39,
+     "g": 100,
+     "u": "https://www.spar.nl/bio-baby-spinazie-biologisch-3407446/"
     }
    }
   },
@@ -3009,6 +4652,24 @@
      "u": "https://www.aldi.nl/product/rode-uien-1207878.html",
      "stale": true
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Rode Uien",
+     "p": 0.95,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/720933",
+     "note": "3 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "rode uien",
+     "p": 1.25,
+     "g": 300,
+     "u": "https://www.spar.nl/rode-uien-9227546/",
+     "note": "3 stuks, gewicht geschat"
+    }
    }
   },
   "sjalotten": {
@@ -3051,6 +4712,22 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Sjalotten",
+     "p": 1.09,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/302775"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "sjalotten",
+     "p": 1.55,
+     "g": 500,
+     "u": "https://www.spar.nl/sjalotten-9236369/"
+    }
    }
   },
   "aubergine": {
@@ -3090,6 +4767,24 @@
      "u": "https://www.aldi.nl/product/aubergine-1219536.html",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Aubergine",
+     "p": 0.95,
+     "g": 350,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/727679",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "aubergine",
+     "p": 1.39,
+     "g": 350,
+     "u": "https://www.spar.nl/aubergine-5610176/",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "pompoen": {
@@ -3122,6 +4817,31 @@
      "u": "https://www.aldi.nl/product/flespompoen-1220213.html",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Flespompoen",
+     "p": 1.99,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/736511",
+     "note": "1 stuk, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Pompoen",
+     "p": 1.99,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/113616",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "pompoen oranje",
+     "p": 3.99,
+     "g": 1000,
+     "u": "https://www.spar.nl/pompoen-oranje-9204352/",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "zoete aardappel": {
@@ -3150,6 +4870,22 @@
      "p": 2.29,
      "g": 750,
      "u": "https://www.aldi.nl/product/zoete-aardappelen-1208246.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Zoete Aardappelen Los",
+     "p": 2.95,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/aardappelen/x/127393"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Zoete aardappel",
+     "p": 3.49,
+     "g": 1000,
+     "u": "https://www.spar.nl/zoete-aardappel-9165160/"
     }
    }
   },
@@ -3192,6 +4928,23 @@
      "u": "https://www.aldi.nl/product/bleekselderij-1222276.html",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Bleekselderij",
+     "p": 1.29,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/722472",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "bleekselderij",
+     "p": 1.69,
+     "g": 500,
+     "u": "https://www.spar.nl/bleekselderij-1366505/"
+    }
    }
   },
   "venkel": {
@@ -3224,6 +4977,24 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Venkel",
+     "p": 0.99,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/768227",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "venkel",
+     "p": 1.69,
+     "g": 300,
+     "u": "https://www.spar.nl/venkel-9178725/",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "spruitjes": {
@@ -3252,6 +5023,22 @@
      "p": 1.99,
      "g": 350,
      "u": "https://www.aldi.nl/product/spruiten-1237356.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Spruiten",
+     "p": 1.89,
+     "g": 750,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/124418"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "spruiten",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.spar.nl/spruiten-5289246/"
     }
    }
   },
@@ -3288,6 +5075,36 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/biologische-rode-bieten-1222205.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Rode Bieten",
+     "p": 1.2,
+     "g": 340,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/133069",
+     "note": "pot"
+    },
+    "b": {
+     "n": "Bio+ Vacuüm Bietjes",
+     "p": 1.25,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/136123"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon Rode bieten Schijven",
+     "p": 2.85,
+     "g": 720,
+     "u": "https://www.spar.nl/g%27woon-rode-bieten-schijven-9267941/",
+     "note": "pot"
+    },
+    "b": {
+     "n": "biologische rode bieten gekookt",
+     "p": 1.69,
+     "g": 500,
+     "u": "https://www.spar.nl/biologische-rode-bieten-gekookt-1950282/"
+    }
    }
   },
   "peultjes": {
@@ -3317,6 +5134,22 @@
      "g": 250,
      "u": "",
      "est": "ah"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Peulen",
+     "p": 2.49,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/146256"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "peulen",
+     "p": 3.39,
+     "g": 250,
+     "u": "https://www.spar.nl/peulen-9232153/"
     }
    }
   },
@@ -3353,6 +5186,22 @@
      "g": 125,
      "u": "https://www.aldi.nl/product/tauge-1220000.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Taugé",
+     "p": 1.58,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/743828"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Taugé zak 200 gram",
+     "p": 1.95,
+     "g": 200,
+     "u": "https://www.spar.nl/taug%C3%A9-zak-200-gram-9241861/"
+    }
    }
   },
   "paksoi": {
@@ -3384,6 +5233,24 @@
      "g": 200,
      "u": "",
      "est": "ah"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Paksoi",
+     "p": 1.25,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/729213",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "paksoi",
+     "p": 1.79,
+     "g": 200,
+     "u": "https://www.spar.nl/paksoi-1303007/",
+     "note": "1 stuk, gewicht geschat"
     }
    }
   },
@@ -3431,6 +5298,24 @@
      "u": "https://www.aldi.nl/product/spitskool-1222243.html",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Spitskool",
+     "p": 1.69,
+     "g": 800,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/721395",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "spitskool",
+     "p": 2.25,
+     "g": 800,
+     "u": "https://www.spar.nl/spitskool-2325365/",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "avocado": {
@@ -3468,6 +5353,31 @@
      "g": 700,
      "u": "https://www.aldi.nl/product/avocados-1201825.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Eetrijpe Avocado's Verpakt",
+     "p": 2.49,
+     "g": 340,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/734926",
+     "note": "2 stuks, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Eetrijpe Avocado's",
+     "p": 3.29,
+     "g": 340,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/113607",
+     "note": "2 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "avocado",
+     "p": 1.59,
+     "g": 170,
+     "u": "https://www.spar.nl/avocado-9159224/",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "lente-ui": {
@@ -3499,6 +5409,24 @@
      "g": 120,
      "u": "https://www.aldi.nl/product/bosui-1220494.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Bosuien",
+     "p": 0.89,
+     "g": 100,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/721050",
+     "note": "1 bosje, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "bosuien",
+     "p": 1.09,
+     "g": 100,
+     "u": "https://www.spar.nl/bosuien-9145853/",
+     "note": "1 bosje, gewicht geschat"
+    }
    }
   },
   "gember": {
@@ -3528,6 +5456,22 @@
      "p": 5.98,
      "g": 1000,
      "u": "https://www.aldi.nl/product/gember-1201500.html"
+    }
+   },
+   "vomar": {
+    "b": {
+     "n": "Bio+ Gember Los",
+     "p": 0.99,
+     "g": 100,
+     "u": "https://www.vomar.nl/producten/vers/verse-kruiden/x/144162"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "gember",
+     "p": 2.45,
+     "g": 150,
+     "u": "https://www.spar.nl/gember-9231752/"
     }
    }
   },
@@ -3559,6 +5503,24 @@
      "p": 0.99,
      "g": 30,
      "u": "https://www.aldi.nl/product/2-pack-pepers-1221128.html",
+     "note": "2 stuks, gewicht geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Rode Pepers",
+     "p": 0.99,
+     "g": 30,
+     "u": "https://www.vomar.nl/producten/vers/verse-kruiden/x/100312",
+     "note": "2 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "rode pepers",
+     "p": 1.25,
+     "g": 30,
+     "u": "https://www.spar.nl/rode-pepers-1132229/",
      "note": "2 stuks, gewicht geschat"
     }
    }
@@ -3597,6 +5559,29 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/citroenen-1219783.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Citroenen Verpakt",
+     "p": 2.25,
+     "g": 750,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/134439"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "citroenen",
+     "p": 1.85,
+     "g": 500,
+     "u": "https://www.spar.nl/citroenen-9208344/"
+    },
+    "b": {
+     "n": "biologische citroenen",
+     "p": 2.15,
+     "g": 240,
+     "u": "https://www.spar.nl/biologische-citroenen-1113208/",
+     "note": "2 stuks, gewicht geschat"
+    }
    }
   },
   "limoen": {
@@ -3633,6 +5618,24 @@
      "g": 250,
      "u": "https://www.aldi.nl/product/limoenen-1200690.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Limoenen Verpakt",
+     "p": 0.95,
+     "g": 210,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/134298",
+     "note": "3 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "limoenen",
+     "p": 1.09,
+     "g": 210,
+     "u": "https://www.spar.nl/limoenen-5610613/",
+     "note": "3 stuks, gewicht geschat"
+    }
    }
   },
   "verse kruiden": {
@@ -3662,6 +5665,22 @@
      "g": 30,
      "u": "https://www.aldi.nl/product/verse-kruiden-1213048.html",
      "note": "20-40 g, soort wisselt"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Krul Peterselie",
+     "p": 0.74,
+     "g": 30,
+     "u": "https://www.vomar.nl/producten/vers/verse-kruiden/x/147112"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "peterselie",
+     "p": 0.99,
+     "g": 30,
+     "u": "https://www.spar.nl/peterselie-9205681/"
     }
    }
   },
@@ -3704,6 +5723,36 @@
      "g": 1500,
      "u": "https://www.aldi.nl/product/hollandse-jonagold-appels-1220096.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Jonagold Appels Verpakt",
+     "p": 1.99,
+     "g": 1500,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/717274"
+    },
+    "b": {
+     "n": "Biologische Appels",
+     "p": 2.49,
+     "g": 600,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/134351",
+     "note": "4 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Jonagold appel",
+     "p": 2.35,
+     "g": 1500,
+     "u": "https://www.spar.nl/jonagold-appel-5126789/"
+    },
+    "b": {
+     "n": "Bio+ Appels Crisp pink biologisch",
+     "p": 4.09,
+     "g": 600,
+     "u": "https://www.spar.nl/bio-appels-crisp-pink-biologisch-1316206/",
+     "note": "4 stuks, gewicht geschat"
+    }
    }
   },
   "diepvries groente": {
@@ -3732,6 +5781,24 @@
      "p": 0.58,
      "g": 720,
      "u": "https://www.aldi.nl/product/doperwten-en-wortelen-1221054.html",
+     "note": "pot"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Doperwten Wortel Ef",
+     "p": 0.44,
+     "g": 680,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/133065",
+     "note": "pot"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon doperwtjes worteljes",
+     "p": 0.59,
+     "g": 680,
+     "u": "https://www.spar.nl/g%27woon-doperwtjes-worteljes-9206982/",
      "note": "pot"
     }
    }
@@ -3770,6 +5837,29 @@
      "p": 1.09,
      "g": 500,
      "u": "https://www.aldi.nl/product/fusilli-1200653.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Fusilli",
+     "p": 1.09,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/132657"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar pasta fusilli tiricolore",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.spar.nl/spar-pasta-fusilli-tiricolore-3153878/"
+    },
+    "b": {
+     "n": "Bio+ Biologische fusilli volkoren",
+     "p": 1.45,
+     "g": 500,
+     "u": "https://www.spar.nl/bio-biologische-fusilli-volkoren-3426726/",
+     "note": "volkoren"
     }
    }
   },
@@ -3810,6 +5900,22 @@
      "u": "https://www.aldi.nl/product/tagliatelle-of-gnocchi-1240624.html",
      "note": "tagliatelle of gnocchi"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Tagliatelle",
+     "p": 1.85,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/132656"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Grand'Italia Tagliatelle All'Uovo",
+     "p": 3.99,
+     "g": 500,
+     "u": "https://www.spar.nl/grand%27italia-tagliatelle-all%27uovo-5113881/"
+    }
    }
   },
   "volkoren pasta": {
@@ -3840,6 +5946,22 @@
      "p": 0.79,
      "g": 500,
      "u": "https://www.aldi.nl/product/penne-volkoren-1232004.html"
+    }
+   },
+   "vomar": {
+    "b": {
+     "n": "Bio+ Penne Volkoren",
+     "p": 0.65,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/118027"
+    }
+   },
+   "spar": {
+    "b": {
+     "n": "Bio+ spaghetti volkoren bio",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://www.spar.nl/bio-spaghetti-volkoren-bio-9172597/"
     }
    }
   },
@@ -3882,6 +6004,22 @@
      "g": 1000,
      "u": "https://www.aldi.nl/product/zilvervliesrijst-1232972.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Zilvervliesrijst",
+     "p": 0.86,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/133393"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon zilvervlies rijst",
+     "p": 0.75,
+     "g": 400,
+     "u": "https://www.spar.nl/g%27woon-zilvervlies-rijst-3202380/"
+    }
    }
   },
   "basmatirijst": {
@@ -3916,6 +6054,28 @@
      "p": 1.59,
      "g": 1000,
      "u": "https://www.aldi.nl/product/basmatirijst-1219749.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Basmati Rijst",
+     "p": 1.59,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/132935"
+    },
+    "b": {
+     "n": "Bio+ Basmatirijst",
+     "p": 1.38,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/135788"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon rijst basmati",
+     "p": 2.29,
+     "g": 1000,
+     "u": "https://www.spar.nl/g%27woon-rijst-basmati-9225333/"
     }
    }
   },
@@ -3961,6 +6121,22 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "vomar": {
+    "b": {
+     "n": "Bio+ Volkoren Bulgur",
+     "p": 1.95,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/308497"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Duru bulgur grof",
+     "p": 3.69,
+     "g": 1000,
+     "u": "https://www.spar.nl/duru-bulgur-grof-9200877/"
+    }
    }
   },
   "quinoa": {
@@ -3990,6 +6166,23 @@
     }
    },
    "aldi": {
+    "r": {
+     "n": "AH Quinoa",
+     "p": 2.79,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "vomar": {
+    "b": {
+     "n": "Bio+ Quinoa",
+     "p": 2.19,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/123895"
+    }
+   },
+   "spar": {
     "r": {
      "n": "AH Quinoa",
      "p": 2.79,
@@ -4034,6 +6227,34 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/fijne-volkoren-havermout-1204076.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Havermout Fijn",
+     "p": 0.73,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/ontbijt/x/131496"
+    },
+    "b": {
+     "n": "Bio Havermout Fijn",
+     "p": 1.15,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/ontbijt/x/302100"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon havermout fijn",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://www.spar.nl/g%27woon-havermout-fijn-9236996/"
+    },
+    "b": {
+     "n": "Bio+ Havermout Fijn",
+     "p": 1.45,
+     "g": 500,
+     "u": "https://www.spar.nl/bio-havermout-fijn-9254006/"
+    }
    }
   },
   "rijstnoedels": {
@@ -4063,6 +6284,22 @@
      "g": 250,
      "u": "",
      "est": "ah"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Sum&Sam Mihoen",
+     "p": 1.24,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/137490"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Sum&Sam mihoen",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://www.spar.nl/sumsam-mihoen-9180685/"
     }
    }
   },
@@ -4095,6 +6332,22 @@
      "g": 600,
      "u": "https://www.aldi.nl/product/tagliatelle-of-gnocchi-1240624.html",
      "note": "tagliatelle of gnocchi"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Grand Italia Gnocchi Di Patate",
+     "p": 2.25,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/108319"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Grand'Italia gnocchi di patate",
+     "p": 2.75,
+     "g": 500,
+     "u": "https://www.spar.nl/grand%27italia-gnocchi-di-patate-9153945/"
     }
    }
   },
@@ -4129,6 +6382,22 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/verse-gevulde-tortelloni-1237053.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Daily Chef Tortellini Tomaat Kaas",
+     "p": 2.19,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/verse-maaltijden-maaltijdsalades/x/111483"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Daily Chef tortellini tomaat kaas",
+     "p": 2.85,
+     "g": 250,
+     "u": "https://www.spar.nl/daily-chef-tortellini-tomaat-kaas-9139913/"
+    }
    }
   },
   "bladerdeeg": {
@@ -4162,6 +6431,23 @@
      "g": 450,
      "u": "https://www.aldi.nl/product/margarinebladerdeeg-1225344.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Bladerdeeg",
+     "p": 1.17,
+     "g": 450,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-brood-bladerdeeg/x/135021",
+     "note": "10 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon bladerdeeg naturel",
+     "p": 1.45,
+     "g": 450,
+     "u": "https://www.spar.nl/g%27woon-bladerdeeg-naturel-9186509/"
+    }
    }
   },
   "paneermeel": {
@@ -4193,6 +6479,22 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/paneermeel-1211129.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Weltgold Paneermeel",
+     "p": 0.74,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/voorraadkast/bakproducten/x/137761"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon g'woon Paneermeel",
+     "p": 0.85,
+     "g": 150,
+     "u": "https://www.spar.nl/g%27woon-g%27woon-paneermeel-9258129/"
+    }
    }
   },
   "maizena": {
@@ -4221,6 +6523,22 @@
      "p": 1.39,
      "g": 400,
      "u": "https://www.aldi.nl/product/maiszetmeel-1201742.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Duryea Maizena",
+     "p": 0.79,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/voorraadkast/bakproducten/x/113366"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Duryea Maizena",
+     "p": 0.95,
+     "g": 250,
+     "u": "https://www.spar.nl/duryea-maizena-2864177/"
     }
    }
   },
@@ -4257,6 +6575,28 @@
      "g": 1000,
      "u": "https://www.aldi.nl/product/kristalsuiker-1232458.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Diamant Kristalsuiker",
+     "p": 0.58,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/zoetstoffen/x/301346"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Sundale Kristalsuiker",
+     "p": 0.99,
+     "g": 1500,
+     "u": "https://www.spar.nl/sundale-kristalsuiker-5113849/"
+    },
+    "b": {
+     "n": "Van Gilse kristalsuiker biologisch",
+     "p": 1.65,
+     "g": 750,
+     "u": "https://www.spar.nl/van-gilse-kristalsuiker-biologisch-9201962/"
+    }
    }
   },
   "pita": {
@@ -4290,6 +6630,24 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/pitabroodjes-1230258.html",
      "note": "10 stuks"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Pitabroodjes",
+     "p": 0.74,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/brood/x/140846",
+     "note": "10 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon pitabroodjes",
+     "p": 0.95,
+     "g": 500,
+     "u": "https://www.spar.nl/g%27woon-pitabroodjes-9251790/",
+     "note": "10 stuks, gewicht geschat"
     }
    }
   },
@@ -4325,6 +6683,22 @@
      "u": "https://www.aldi.nl/product/naanbrood-1218022.html",
      "note": "2 stuks"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Earth & Wheat Naan Naturel",
+     "p": 1.49,
+     "g": 220,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/307134"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Patak's naan plain",
+     "p": 3.69,
+     "g": 220,
+     "u": "https://www.spar.nl/patak%27s-naan-plain-9194384/"
+    }
    }
   },
   "hamburgerbroodjes": {
@@ -4358,6 +6732,24 @@
      "g": 300,
      "u": "https://www.aldi.nl/product/hamburgerbroodjes-1232347.html",
      "note": "4-6 stuks, gewicht geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Hamburgerbuns",
+     "p": 1.29,
+     "g": 240,
+     "u": "https://www.vomar.nl/producten/vers/brood/x/107214",
+     "note": "4 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Mr Big Mouth brioche style bun",
+     "p": 2.49,
+     "g": 240,
+     "u": "https://www.spar.nl/mr-big-mouth-brioche-style-bun-9254359/",
+     "note": "4 stuks, gewicht geschat"
     }
    }
   },
@@ -4394,6 +6786,22 @@
      "g": 300,
      "u": "https://www.aldi.nl/product/tortillachips-1234722.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Tortilla Chips Naturel",
+     "p": 1.04,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/voorraadkast/chips-koek-snacks-nootjes/x/305035"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon chips naturel tortilla",
+     "p": 0.75,
+     "g": 165,
+     "u": "https://www.spar.nl/g%27woon-chips-naturel-tortilla-3148084/"
+    }
    }
   },
   "taco schelpen": {
@@ -4423,6 +6831,22 @@
      "g": 158,
      "u": "",
      "est": "ah"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Banderos Taco Schelpen",
+     "p": 1.89,
+     "g": 150,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/143841"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar Taco Shells",
+     "p": 2.69,
+     "g": 135,
+     "u": "https://www.spar.nl/spar-taco-shells-1940872/"
     }
    }
   },
@@ -4454,6 +6878,22 @@
      "p": 0.97,
      "g": 250,
      "u": "https://www.aldi.nl/product/kookroom-1219189.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Kookroom",
+     "p": 0.97,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/115735"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Melkan kookroom 20%",
+     "p": 1.05,
+     "g": 250,
+     "u": "https://www.spar.nl/melkan-kookroom-20-9244509/"
     }
    }
   },
@@ -4499,6 +6939,22 @@
      "g": 250,
      "u": "https://www.aldi.nl/product/verse-slagroom-1211163.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Slagroom Vers",
+     "p": 1.69,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/122463"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Melkan Slagroom 35% Vet",
+     "p": 2.15,
+     "g": 500,
+     "u": "https://www.spar.nl/melkan-slagroom-35-vet-5334764/"
+    }
    }
   },
   "griekse yoghurt": {
@@ -4535,6 +6991,22 @@
      "p": 1.55,
      "g": 1000,
      "u": "https://www.aldi.nl/product/griekse-stijl-yoghurt-10percent-vet-1225758.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Griekse Stijl 10%",
+     "p": 1.54,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/301373"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Melkan Griekse yoghurt 10% vet",
+     "p": 1.89,
+     "g": 1000,
+     "u": "https://www.spar.nl/melkan-griekse-yoghurt-10-vet-9237296/"
     }
    }
   },
@@ -4579,6 +7051,28 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/magere-kwark-1217266.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Zuivelmeester Magere Kwark",
+     "p": 1.58,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/309463"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Öing kwark",
+     "p": 1.05,
+     "g": 500,
+     "u": "https://www.spar.nl/%C3%B6ing-kwark-9157277/"
+    },
+    "b": {
+     "n": "Bio+ Kwark Biologische",
+     "p": 1.85,
+     "g": 500,
+     "u": "https://www.spar.nl/bio-kwark-biologische-9255424/"
+    }
    }
   },
   "roomkaas": {
@@ -4609,6 +7103,22 @@
      "p": 1.89,
      "g": 300,
      "u": "https://www.aldi.nl/product/roomkaas-1239167.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Frischa Roomkaas Naturel",
+     "p": 1.34,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/kaas/x/103236"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Philadelphia naturel",
+     "p": 3.39,
+     "g": 200,
+     "u": "https://www.spar.nl/philadelphia-naturel-9224994/"
     }
    }
   },
@@ -4647,6 +7157,23 @@
      "p": 0.89,
      "g": 125,
      "u": "https://www.aldi.nl/product/mozzarella-1221380.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Fresca D'oro Mozzarella",
+     "p": 0.88,
+     "g": 125,
+     "u": "https://www.vomar.nl/producten/vers/kaas/x/701696"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Fresca d oro mozzarella",
+     "p": 0.95,
+     "g": 125,
+     "u": "https://www.spar.nl/fresca-d-oro-mozzarella-9133251/",
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -4691,6 +7218,23 @@
      "g": 200,
      "u": "https://www.aldi.nl/product/feta-1203449.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Doriki Feta",
+     "p": 1.27,
+     "g": 150,
+     "u": "https://www.vomar.nl/producten/vers/kaas/x/310144",
+     "note": "gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Melkan Melkan Fetakaas",
+     "p": 1.99,
+     "g": 200,
+     "u": "https://www.spar.nl/melkan-melkan-fetakaas-9258360/"
+    }
    }
   },
   "halloumi": {
@@ -4724,6 +7268,22 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Salakis Halloumi",
+     "p": 3.79,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/kaas/x/146413"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Salakis Salakis Halloumi 200G",
+     "p": 4.29,
+     "g": 200,
+     "u": "https://www.spar.nl/salakis-salakis-halloumi-200g-9253650/"
+    }
    }
   },
   "goudse kaas": {
@@ -4754,6 +7314,22 @@
      "p": 4.29,
      "g": 450,
      "u": "https://www.aldi.nl/product/gouda-jong-belegen-48-stuk-1226221.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Jong Belegen Stuk",
+     "p": 7.99,
+     "g": 930,
+     "u": "https://www.vomar.nl/producten/vers/kaas/x/135262"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Zuivelmeester kaas jong belegen 48+ stuk",
+     "p": 8.79,
+     "g": 940,
+     "u": "https://www.spar.nl/zuivelmeester-kaas-jong-belegen-48-stuk-9206762/"
     }
    }
   },
@@ -4805,6 +7381,37 @@
      "u": "https://www.aldi.nl/product/biologische-magere-yoghurt-1225282.html",
      "note": "mager"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Yoghurt Mager",
+     "p": 0.74,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/713643",
+     "note": "mager"
+    },
+    "b": {
+     "n": "Bio+ Yoghurt Halfvol",
+     "p": 1.59,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/136790"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Melkan yoghurt mager",
+     "p": 1.45,
+     "g": 1000,
+     "u": "https://www.spar.nl/melkan-yoghurt-mager-9239242/",
+     "note": "mager"
+    },
+    "b": {
+     "n": "Bio+ Bio yoghurt mager",
+     "p": 1.69,
+     "g": 1000,
+     "u": "https://www.spar.nl/bio-bio-yoghurt-mager-9161459/",
+     "note": "mager"
+    }
    }
   },
   "kippendijen": {
@@ -4845,6 +7452,28 @@
      "p": 4.99,
      "g": 400,
      "u": "https://www.aldi.nl/product/scharrelkipdijfilet-1238981.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Guldenhoeve Kipdijfilet",
+     "p": 9.19,
+     "g": 800,
+     "u": "https://www.vomar.nl/producten/vers/kip-kalkoen/x/153210"
+    },
+    "b": {
+     "n": "Bio Kipdijfilet",
+     "p": 6.15,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/135495"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar kipdijfilet",
+     "p": 8.09,
+     "g": 440,
+     "u": "https://www.spar.nl/spar-kipdijfilet-9176392/"
     }
    },
    "h": {
@@ -4890,6 +7519,22 @@
      "u": "https://www.aldi.nl/product/kipshoarma-of-gyros-1200251.html"
     }
    },
+   "vomar": {
+    "r": {
+     "n": "Guldenhoeve Kipdijshoarma",
+     "p": 8.35,
+     "g": 700,
+     "u": "https://www.vomar.nl/producten/vers/kip-kalkoen/x/305970"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar kipdijshoarma",
+     "p": 5.99,
+     "g": 375,
+     "u": "https://www.spar.nl/spar-kipdijshoarma-9176380/"
+    }
+   },
    "h": {
     "ah": {
      "n": "Cucina Kipshoarma",
@@ -4931,6 +7576,22 @@
      "p": 4.99,
      "g": 400,
      "u": "https://www.aldi.nl/product/kipgehakt-1235169.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Guldenhoeve Kip Kalkoen Gehakt",
+     "p": 3.74,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/kip-kalkoen/x/306023"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar kip kalkoen gehakt",
+     "p": 4.29,
+     "g": 300,
+     "u": "https://www.spar.nl/spar-kip-kalkoen-gehakt-9232487/"
     }
    },
    "h": {
@@ -4975,6 +7636,22 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/speklappen-1224126.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Speklappen 5st",
+     "p": 7.75,
+     "g": 720,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/131990"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar speklap zonder zwoerd 2 stuks",
+     "p": 3.84,
+     "g": 240,
+     "u": "https://www.spar.nl/spar-speklap-zonder-zwoerd-2-stuks-9212050/"
+    }
    }
   },
   "varkenshaas": {
@@ -5004,6 +7681,22 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/varkenshaas-1224343.html",
      "note": "ca. 500 g"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Varkenshaas Culinair 1st",
+     "p": 5.11,
+     "g": 365,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/133222"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar varkenshaas",
+     "p": 6.11,
+     "g": 325,
+     "u": "https://www.spar.nl/spar-varkenshaas-9212029/"
     }
    }
   },
@@ -5039,6 +7732,22 @@
      "p": 5.24,
      "g": 700,
      "u": "https://www.aldi.nl/product/schouderkarbonade-1224120.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Schouderkarbonade",
+     "p": 7.34,
+     "g": 980,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/82406"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar schouderkarbonade 2 stuks",
+     "p": 4.48,
+     "g": 380,
+     "u": "https://www.spar.nl/spar-schouderkarbonade-2-stuks-9212045/"
     }
    }
   },
@@ -5081,6 +7790,22 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/braadworsten-1231793.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Varkens Braadworst 5st",
+     "p": 3.18,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/304976"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar varkenssaucijs 3 stuks",
+     "p": 2.69,
+     "g": 300,
+     "u": "https://www.spar.nl/spar-varkenssaucijs-3-stuks-9211991/"
+    }
    }
   },
   "hamplakjes": {
@@ -5116,6 +7841,34 @@
      "g": 200,
      "u": "https://www.aldi.nl/product/achterham-1221282.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Achterham",
+     "p": 2.07,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/vleeswaren-salades/x/142068"
+    },
+    "b": {
+     "n": "Bio+ Slagersachterham",
+     "p": 2.89,
+     "g": 100,
+     "u": "https://www.vomar.nl/producten/vers/vleeswaren-salades/x/305257"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Slagerskwaliteit Slagerskwaliteit Achterham",
+     "p": 2.89,
+     "g": 150,
+     "u": "https://www.spar.nl/slagerskwaliteit-slagerskwaliteit-achterham-9258979/"
+    },
+    "b": {
+     "n": "Bio+ Slagers achterham",
+     "p": 3.99,
+     "g": 100,
+     "u": "https://www.spar.nl/bio-slagers-achterham-9265979/"
+    }
    }
   },
   "chorizo": {
@@ -5144,6 +7897,22 @@
      "p": 1.58,
      "g": 100,
      "u": "https://www.aldi.nl/product/chorizo-1205151.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Chorizo Pamplona",
+     "p": 2.25,
+     "g": 100,
+     "u": "https://www.vomar.nl/producten/vers/vleeswaren-salades/x/107623"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar Chorizo",
+     "p": 3.29,
+     "g": 110,
+     "u": "https://www.spar.nl/spar-chorizo-8550204/"
     }
    }
   },
@@ -5180,6 +7949,34 @@
      "g": 900,
      "u": "https://www.aldi.nl/product/rundvleeshamburgers-1219007.html",
      "note": "12 stuks"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Runderhamburger 4st",
+     "p": 4.65,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/305225"
+    },
+    "b": {
+     "n": "Bio Ierse Hamburger 2st",
+     "p": 4.2,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/305215"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar runderhamburger populair",
+     "p": 5.19,
+     "g": 400,
+     "u": "https://www.spar.nl/spar-runderhamburger-populair-9242699/"
+    },
+    "b": {
+     "n": "Bio+ hamburger rund 2 stuks",
+     "p": 4.89,
+     "g": 200,
+     "u": "https://www.spar.nl/bio-hamburger-rund-2-stuks-9211698/"
     }
    },
    "h": {
@@ -5224,6 +8021,29 @@
      "g": 250,
      "u": "https://www.aldi.nl/product/kogelbiefstuk-1203369.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Ierse Biefstuk 2st",
+     "p": 9.86,
+     "g": 330,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/112927"
+    },
+    "b": {
+     "n": "Bio Ierse Biefstuk 2st",
+     "p": 11.1,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/vlees/x/135351"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "AH Kogelbiefstuk",
+     "p": 7.51,
+     "g": 260,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "kalkoenfilet": {
@@ -5260,6 +8080,22 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Kalkoen Filet",
+     "p": 2.75,
+     "g": 100,
+     "u": "https://www.vomar.nl/producten/vers/vleeswaren-salades/x/81620"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Slagerskwaliteit Slagerskwaliteit Kalkoenfilet Slagers Kwaliteit",
+     "p": 3.39,
+     "g": 150,
+     "u": "https://www.spar.nl/slagerskwaliteit-slagerskwaliteit-kalkoenfilet-slagers-kwaliteit-9258296/"
+    }
    }
   },
   "kabeljauw": {
@@ -5291,6 +8127,22 @@
      "g": 540,
      "u": "https://www.aldi.nl/product/kabeljauwfilet-1237251.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Goede Vangst Kabeljauwfilet",
+     "p": 3.0,
+     "g": 100,
+     "u": "https://www.vomar.nl/producten/vers/verse-vis/x/139720"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Vis Marine kabeljauwfilets 4 stuks",
+     "p": 7.59,
+     "g": 400,
+     "u": "https://www.spar.nl/vis-marine-kabeljauwfilets-4-stuks-9228133/"
+    }
    }
   },
   "witvis": {
@@ -5321,6 +8173,23 @@
      "p": 2.79,
      "g": 400,
      "u": "https://www.aldi.nl/product/alaska-koolvisfilets-1220139.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Vismarine Koolvisfilet",
+     "p": 2.65,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-vis-schaaldieren/x/811408",
+     "note": "4 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Vis Marine pangasius filets",
+     "p": 2.69,
+     "g": 540,
+     "u": "https://www.spar.nl/vis-marine-pangasius-filets-9188805/"
     }
    }
   },
@@ -5355,6 +8224,24 @@
      "g": 140,
      "u": "https://www.aldi.nl/product/tonijnfilets-in-eigen-vocht-1225669.html",
      "note": "uitlekgewicht geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Deep Blue Tonijnstukken Water",
+     "p": 1.33,
+     "g": 102,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/132966",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Statesman Statesman Tonijnstukken MSC in Water",
+     "p": 1.69,
+     "g": 112,
+     "u": "https://www.spar.nl/statesman-statesman-tonijnstukken-msc-in-water-9257975/",
+     "note": "160 g, uitgelekt ca. 112 g"
     }
    }
   },
@@ -5399,6 +8286,22 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/roerbakgarnalen-naturel-1209911.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Super Choice Tijgergarnalen",
+     "p": 6.99,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-vis-schaaldieren/x/149663"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Vis Marine wokgarnalen",
+     "p": 10.59,
+     "g": 450,
+     "u": "https://www.spar.nl/vis-marine-wokgarnalen-9187000/"
+    }
    }
   },
   "gerookte zalm": {
@@ -5435,6 +8338,28 @@
      "p": 5.95,
      "g": 200,
      "u": "https://www.aldi.nl/product/gerookte-noorse-zalm-1204846.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Gerookte Atlantische Zalmfilet",
+     "p": 5.95,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/verse-vis/x/114702"
+    },
+    "b": {
+     "n": "Bio+ Gerookte Zalm",
+     "p": 4.79,
+     "g": 100,
+     "u": "https://www.vomar.nl/producten/vers/verse-vis/x/134353"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "gerookte zalmfilet Atlantisch",
+     "p": 6.59,
+     "g": 200,
+     "u": "https://www.spar.nl/gerookte-zalmfilet-atlantisch-9230655/"
     }
    }
   },
@@ -5477,6 +8402,22 @@
      "g": 150,
      "u": "https://www.aldi.nl/product/ontbijtspek-1221636.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Ontbijtspek",
+     "p": 2.05,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/vleeswaren-salades/x/142056"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Slagerskwaliteit Slagerskwaliteit Ontbijtspek Verpakte vleeswaren",
+     "p": 2.45,
+     "g": 200,
+     "u": "https://www.spar.nl/slagerskwaliteit-slagerskwaliteit-ontbijtspek-verpakte-vleeswaren-9258976/"
+    }
    }
   },
   "tofu": {
@@ -5514,6 +8455,28 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/biologische-tofu-1217335.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Vivera Tofu",
+     "p": 2.29,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/vers/vegetarisch/x/147590"
+    },
+    "b": {
+     "n": "Bio+ Tofu",
+     "p": 1.99,
+     "g": 550,
+     "u": "https://www.vomar.nl/producten/vers/vegetarisch/x/301494"
+    }
+   },
+   "spar": {
+    "b": {
+     "n": "Bio+ tofu",
+     "p": 2.29,
+     "g": 550,
+     "u": "https://www.spar.nl/bio-tofu-9221535/"
+    }
    }
   },
   "tempeh": {
@@ -5545,6 +8508,23 @@
      "p": 1.85,
      "g": 180,
      "u": "https://www.aldi.nl/product/tempeh-blokjes-1217192.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Vegan Tempeh Gemarineerd",
+     "p": 1.85,
+     "g": 180,
+     "u": "https://www.vomar.nl/producten/vers/vegetarisch/x/303799"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "AH Terra Tempeh",
+     "p": 1.59,
+     "g": 250,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -5585,6 +8565,31 @@
      "u": "https://www.aldi.nl/product/kikkererwten-1200258.html",
      "note": "uitlekgewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Kikkererwten",
+     "p": 0.81,
+     "g": 246,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/133079",
+     "note": "uitlekgewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Kikkererwten",
+     "p": 0.99,
+     "g": 240,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/120693",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon kikkererwten",
+     "p": 1.09,
+     "g": 246,
+     "u": "https://www.spar.nl/g%27woon-kikkererwten-9254362/",
+     "note": "uitlekgewicht geschat"
+    }
    }
   },
   "zwarte bonen": {
@@ -5622,6 +8627,24 @@
      "p": 0.99,
      "g": 240,
      "u": "https://www.aldi.nl/product/zwarte-bonen-1200270.html",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Zwarte Bonen",
+     "p": 0.81,
+     "g": 240,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/141023",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Hak zwarte bonen in pak",
+     "p": 1.69,
+     "g": 228,
+     "u": "https://www.spar.nl/hak-zwarte-bonen-in-pak-9228594/",
      "note": "uitlekgewicht geschat"
     }
    }
@@ -5667,6 +8690,24 @@
      "u": "https://www.aldi.nl/product/bruine-bonen-1201527.html",
      "note": "bruine bonen"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Witte Bonen",
+     "p": 1.25,
+     "g": 340,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/133311",
+     "note": "pot"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon bonen witte",
+     "p": 1.45,
+     "g": 340,
+     "u": "https://www.spar.nl/g%27woon-bonen-witte-9250938/",
+     "note": "pot"
+    }
    }
   },
   "bonen in tomatensaus": {
@@ -5702,6 +8743,34 @@
      "g": 370,
      "u": "https://www.aldi.nl/product/witte-bonen-in-tomatensaus-1219368.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Witte Bonen Tomatensaus",
+     "p": 0.57,
+     "g": 700,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/132961"
+    },
+    "b": {
+     "n": "Bio+ Witte Bonen Tomaten Saus",
+     "p": 1.17,
+     "g": 360,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/115292"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon witte bonen in tomatensaus",
+     "p": 0.69,
+     "g": 370,
+     "u": "https://www.spar.nl/g%27woon-witte-bonen-in-tomatensaus-9252735/"
+    },
+    "b": {
+     "n": "Bio+ Biologische witte bonen in tomatensaus",
+     "p": 1.45,
+     "g": 360,
+     "u": "https://www.spar.nl/bio-biologische-witte-bonen-in-tomatensaus-3227502/"
+    }
    }
   },
   "vegagehakt": {
@@ -5733,6 +8802,23 @@
      "g": 175,
      "u": "https://www.aldi.nl/product/plantaardig-rulgehakt-1200191.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Go Vega! Plant Rulgehakt",
+     "p": 1.48,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/vegetarisch/x/301521"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "AH Terra Plantaardig rulgehakt",
+     "p": 1.59,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "groene linzen": {
@@ -5762,6 +8848,31 @@
      "p": 0.99,
      "g": 240,
      "u": "https://www.aldi.nl/product/linzen-1200277.html",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Hak Linzen",
+     "p": 1.39,
+     "g": 228,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/302557",
+     "note": "uitlekgewicht geschat"
+    },
+    "b": {
+     "n": "Bio Smaakt Groene Linzen",
+     "p": 2.19,
+     "g": 240,
+     "u": "https://www.vomar.nl/producten/voorraadkast/bewuste-voeding/x/131374",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon g'woon Linzen",
+     "p": 1.05,
+     "g": 240,
+     "u": "https://www.spar.nl/g%27woon-g%27woon-linzen-9254003/",
      "note": "uitlekgewicht geschat"
     }
    }
@@ -5811,6 +8922,34 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/biologische-olijfolie-extra-virgin-1217708.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Olijfolie Traditioneel",
+     "p": 7.59,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/142006"
+    },
+    "b": {
+     "n": "Bio+ Olijfolie Extra Vierge",
+     "p": 5.89,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/120258"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon olijfolie traditioneel",
+     "p": 5.29,
+     "g": 500,
+     "u": "https://www.spar.nl/g%27woon-olijfolie-traditioneel-9225267/"
+    },
+    "b": {
+     "n": "Bio+ olijfolie bio",
+     "p": 6.59,
+     "g": 500,
+     "u": "https://www.spar.nl/bio-olijfolie-bio-9225323/"
+    }
    }
   },
   "zonnebloemolie": {
@@ -5845,6 +8984,28 @@
      "p": 1.29,
      "g": 1000,
      "u": "https://www.aldi.nl/product/zonnebloemolie-1204498.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Zonnebloemolie",
+     "p": 1.15,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/127938"
+    },
+    "b": {
+     "n": "Bio+ Zonnebloemolie",
+     "p": 2.15,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/118026"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar zonnebloemolie",
+     "p": 1.99,
+     "g": 1000,
+     "u": "https://www.spar.nl/spar-zonnebloemolie-9249760/"
     }
    }
   },
@@ -5884,6 +9045,22 @@
      "g": 250,
      "u": "https://www.aldi.nl/product/sojasaus-1245874.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Meechun Best Soy Sauce",
+     "p": 2.55,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/707007"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Sum&Sam sojasaus",
+     "p": 1.39,
+     "g": 150,
+     "u": "https://www.spar.nl/sumsam-sojasaus-3199363/"
+    }
    }
   },
   "sambal": {
@@ -5912,6 +9089,22 @@
      "p": 1.95,
      "g": 550,
      "u": "https://www.aldi.nl/product/sambal-1238825.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Sum&Sam Sambal Oelek",
+     "p": 0.95,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/118319"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Sum&Sam sambal oelek",
+     "p": 1.19,
+     "g": 200,
+     "u": "https://www.spar.nl/sumsam-sambal-oelek-9238741/"
     }
    }
   },
@@ -5943,6 +9136,22 @@
      "p": 0.71,
      "g": 250,
      "u": "https://www.aldi.nl/product/mosterd-1236382.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "San Marco Franse Mosterd",
+     "p": 1.05,
+     "g": 370,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/101201"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon franse mosterd",
+     "p": 0.95,
+     "g": 250,
+     "u": "https://www.spar.nl/g%27woon-franse-mosterd-9197290/"
     }
    }
   },
@@ -5982,6 +9191,28 @@
      "g": 650,
      "u": "https://www.aldi.nl/product/mayonaise-1207427.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Mayonaise",
+     "p": 0.54,
+     "g": 650,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/130167"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon mayonaise",
+     "p": 0.59,
+     "g": 650,
+     "u": "https://www.spar.nl/g%27woon-mayonaise-3423867/"
+    },
+    "b": {
+     "n": "Bio+ Biologische mayonaise biologisch",
+     "p": 2.55,
+     "g": 250,
+     "u": "https://www.spar.nl/bio-biologische-mayonaise-biologisch-9144455/"
+    }
    }
   },
   "ketchup": {
@@ -6016,6 +9247,28 @@
      "p": 0.99,
      "g": 500,
      "u": "https://www.aldi.nl/product/tomatenketchup-1208643.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Ketchup",
+     "p": 0.95,
+     "g": 910,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/147531"
+    },
+    "b": {
+     "n": "Bio Heinz Ketchup",
+     "p": 4.19,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/126432"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon sauzen tomatenketchup",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.spar.nl/g%27woon-sauzen-tomatenketchup-9178151/"
     }
    }
   },
@@ -6058,6 +9311,22 @@
      "g": 340,
      "u": "https://www.aldi.nl/product/honing-knijpfles-1241034.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Het Zuiden Bloemen Honing",
+     "p": 2.12,
+     "g": 450,
+     "u": "https://www.vomar.nl/producten/voorraadkast/broodbeleg/x/189987"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar Honing Bloemen vloeibaar",
+     "p": 1.95,
+     "g": 340,
+     "u": "https://www.spar.nl/spar-honing-bloemen-vloeibaar-9268003/"
+    }
    }
   },
   "passata": {
@@ -6098,6 +9367,28 @@
      "p": 0.58,
      "g": 500,
      "u": "https://www.aldi.nl/product/gezeefde-tomaten-1229071.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Gezeefde Tomaten",
+     "p": 0.58,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/133072"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon tomaten gezeefde",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://www.spar.nl/g%27woon-tomaten-gezeefde-9249761/"
+    },
+    "b": {
+     "n": "Bio+ gezeefde tomaten biologisch",
+     "p": 2.45,
+     "g": 690,
+     "u": "https://www.spar.nl/bio-gezeefde-tomaten-biologisch-9211376/"
     }
    }
   },
@@ -6140,6 +9431,28 @@
      "g": 420,
      "u": "https://www.aldi.nl/product/pastasaus-1209825.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Casa Del Sud Pastasaus",
+     "p": 0.69,
+     "g": 520,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/182311"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Casa del Sud pastasaus",
+     "p": 0.85,
+     "g": 520,
+     "u": "https://www.spar.nl/casa-del-sud-pastasaus-9203063/"
+    },
+    "b": {
+     "n": "Bio+ Biologische pastasaus tomaat basilicum",
+     "p": 2.99,
+     "g": 350,
+     "u": "https://www.spar.nl/bio-biologische-pastasaus-tomaat-basilicum-9129890/"
+    }
    }
   },
   "currypasta": {
@@ -6169,6 +9482,22 @@
      "g": 225,
      "u": "",
      "est": "ah"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "So Thai Red Curry Paste",
+     "p": 1.59,
+     "g": 110,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/146101"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Fairtrade Original curry thais rood",
+     "p": 2.75,
+     "g": 70,
+     "u": "https://www.spar.nl/fairtrade-original-curry-thais-rood-9236427/"
     }
    }
   },
@@ -6213,6 +9542,28 @@
      "g": 600,
      "u": "https://www.aldi.nl/product/pindakaas-extra-smeuig-1231840.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Pindakaas",
+     "p": 1.25,
+     "g": 600,
+     "u": "https://www.vomar.nl/producten/voorraadkast/broodbeleg/x/122577"
+    },
+    "b": {
+     "n": "Bio+ 100% Pindakaas",
+     "p": 2.85,
+     "g": 350,
+     "u": "https://www.vomar.nl/producten/voorraadkast/broodbeleg/x/303286"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon Pindakaas naturel",
+     "p": 1.99,
+     "g": 600,
+     "u": "https://www.spar.nl/g%27woon-pindakaas-naturel-2732637/"
+    }
    }
   },
   "pijnboompitten": {
@@ -6256,6 +9607,22 @@
      "g": 50,
      "u": "https://www.aldi.nl/product/pijnboompitten-1219660.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Pijnboompitten",
+     "p": 3.99,
+     "g": 100,
+     "u": "https://www.vomar.nl/producten/vers/verse-noten/x/719196"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "pijnboompitten 75 gram",
+     "p": 5.99,
+     "g": 75,
+     "u": "https://www.spar.nl/pijnboompitten-75-gram-9251974/"
+    }
    }
   },
   "cashewnoten": {
@@ -6292,6 +9659,28 @@
      "p": 3.19,
      "g": 170,
      "u": "https://www.aldi.nl/product/cashewnoten-ongezouten-1200448.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Cashewnoten Ongezouten",
+     "p": 4.95,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/chips-koek-snacks-nootjes/x/147021"
+    },
+    "b": {
+     "n": "Bio+ Cashewnoten",
+     "p": 2.99,
+     "g": 150,
+     "u": "https://www.vomar.nl/producten/vers/verse-noten/x/154515"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon g'woon Cashewnoten Ongezouten",
+     "p": 2.59,
+     "g": 200,
+     "u": "https://www.spar.nl/g%27woon-g%27woon-cashewnoten-ongezouten-9258185/"
     }
    }
   },
@@ -6330,6 +9719,28 @@
      "g": 200,
      "u": "https://www.aldi.nl/product/walnoten-ongebrand-1218579.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Walnoten",
+     "p": 2.45,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/voorraadkast/chips-koek-snacks-nootjes/x/146033"
+    },
+    "b": {
+     "n": "Bio+ Walnoten",
+     "p": 2.99,
+     "g": 110,
+     "u": "https://www.vomar.nl/producten/vers/verse-noten/x/154509"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon g'woon Noten Walnoten ongezouten ongebrand",
+     "p": 2.99,
+     "g": 200,
+     "u": "https://www.spar.nl/g%27woon-g%27woon-noten-walnoten-ongezouten-ongebrand-9259688/"
+    }
    }
   },
   "kippenbouillon": {
@@ -6361,6 +9772,28 @@
      "p": 0.54,
      "g": 120,
      "u": "https://www.aldi.nl/product/bouillonblokjes-kip-1228219.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Bouillon Blokjes Kip",
+     "p": 0.54,
+     "g": 120,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/307258"
+    },
+    "b": {
+     "n": "Bio+ Bouillon Blokjes Kip",
+     "p": 0.59,
+     "g": 60,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/146203"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Maggi bouillon kip",
+     "p": 1.85,
+     "g": 82,
+     "u": "https://www.spar.nl/maggi-bouillon-kip-9212322/"
     }
    }
   },
@@ -6394,6 +9827,22 @@
      "g": 120,
      "u": "https://www.aldi.nl/product/bouillonblokjes-rundvlees-1228220.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Bouillon Blokjes Rund",
+     "p": 0.42,
+     "g": 120,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/143178"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon bouillonblok rund",
+     "p": 0.55,
+     "g": 120,
+     "u": "https://www.spar.nl/g%27woon-bouillonblok-rund-3128830/"
+    }
    }
   },
   "paprikapoeder": {
@@ -6422,6 +9871,22 @@
      "p": 0.76,
      "g": 50,
      "u": "https://www.aldi.nl/product/paprikapoeder-1227393.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Paprika Poeder",
+     "p": 0.73,
+     "g": 48,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/136289"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Verstegen paprikapoeder",
+     "p": 3.49,
+     "g": 38,
+     "u": "https://www.spar.nl/verstegen-paprikapoeder-9214906/"
     }
    }
   },
@@ -6453,6 +9918,22 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Kokki Djawa Djinten Komijn",
+     "p": 1.19,
+     "g": 30,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/107574"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Verstegen komijnzaad gemalen",
+     "p": 4.09,
+     "g": 37,
+     "u": "https://www.spar.nl/verstegen-komijnzaad-gemalen-9214376/"
+    }
    }
   },
   "italiaanse kruiden": {
@@ -6481,6 +9962,22 @@
      "p": 0.66,
      "g": 18,
      "u": "https://www.aldi.nl/product/italiaanse-kruiden-1227291.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Verstegen Italiaanse Tuinkruiden",
+     "p": 4.39,
+     "g": 50,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/684384"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Verstegen Italiaanse kruiden",
+     "p": 4.99,
+     "g": 50,
+     "u": "https://www.spar.nl/verstegen-italiaanse-kruiden-9214977/"
     }
    }
   },
@@ -6511,6 +10008,22 @@
      "g": 40,
      "u": "https://www.aldi.nl/product/kaneel-1227273.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Kaneel",
+     "p": 0.55,
+     "g": 40,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/115885"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar Spar Kaneelpoeder",
+     "p": 0.95,
+     "g": 40,
+     "u": "https://www.spar.nl/spar-spar-kaneelpoeder-9261621/"
+    }
    }
   },
   "tacokruiden": {
@@ -6540,6 +10053,22 @@
      "p": 0.39,
      "g": 28,
      "u": "https://www.aldi.nl/product/taco-of-fajita-specerijenmix-1217221.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Banderos Taco Mix",
+     "p": 0.49,
+     "g": 28,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/136460"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar Kruidenmix Taco'S",
+     "p": 1.19,
+     "g": 40,
+     "u": "https://www.spar.nl/spar-kruidenmix-taco%27s-1940864/"
     }
    }
   },
@@ -6577,6 +10106,29 @@
      "g": 320,
      "u": "https://www.aldi.nl/product/spaanse-olijven-1203350.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Mamma Lucia Zwarte Olijven",
+     "p": 1.49,
+     "g": 350,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/120617",
+     "note": "pot, met vocht"
+    },
+    "b": {
+     "n": "Bio+ Groene Olijven",
+     "p": 1.49,
+     "g": 230,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/130893"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon olijven groen zonder pit",
+     "p": 1.35,
+     "g": 220,
+     "u": "https://www.spar.nl/g%27woon-olijven-groen-zonder-pit-3407489/"
+    }
    }
   },
   "augurken": {
@@ -6613,6 +10165,24 @@
      "p": 1.09,
      "g": 670,
      "u": "https://www.aldi.nl/product/augurken-1200554.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Augurken Mid Zoetzuur",
+     "p": 0.99,
+     "g": 670,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/135230",
+     "note": "pot, met vocht"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon augurken fijn zoet/zuur",
+     "p": 1.15,
+     "g": 670,
+     "u": "https://www.spar.nl/g%27woon-augurken-fijn-zoet/zuur-3414841/",
+     "note": "pot, met vocht"
     }
    }
   },
@@ -6654,6 +10224,34 @@
      "p": 0.89,
      "g": 1500,
      "u": "https://www.aldi.nl/product/natuurazijn-1206009.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Natuurazijn Wit",
+     "p": 0.95,
+     "g": 1500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/136075"
+    },
+    "b": {
+     "n": "Bio+ Natuurazijn",
+     "p": 0.99,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/120257"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon natuurazijn wit",
+     "p": 1.19,
+     "g": 1500,
+     "u": "https://www.spar.nl/g%27woon-natuurazijn-wit-3430685/"
+    },
+    "b": {
+     "n": "Bio+ Biologisch natuurazijn",
+     "p": 1.45,
+     "g": 1000,
+     "u": "https://www.spar.nl/bio-biologisch-natuurazijn-1076116/"
     }
    }
   },
@@ -6698,6 +10296,34 @@
      "g": 800,
      "u": "https://www.aldi.nl/product/rijkgevulde-tomatensoep-1210949.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Tomatensoep",
+     "p": 1.47,
+     "g": 800,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/130942"
+    },
+    "b": {
+     "n": "Bio+ Tomatensoep",
+     "p": 2.45,
+     "g": 570,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/143546"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon tomatensoep",
+     "p": 1.19,
+     "g": 300,
+     "u": "https://www.spar.nl/g%27woon-tomatensoep-9204890/"
+    },
+    "b": {
+     "n": "Bio+ Biologische tomatensoep biologisch",
+     "p": 2.99,
+     "g": 570,
+     "u": "https://www.spar.nl/bio-biologische-tomatensoep-biologisch-9126656/"
+    }
    }
   },
   "sesamzaad": {
@@ -6729,6 +10355,28 @@
      "g": 250,
      "u": "",
      "est": "ah"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Verstegen Strooier Sesamzaad",
+     "p": 2.79,
+     "g": 44,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/113408"
+    },
+    "b": {
+     "n": "Bio Smaakt Sesamzaad Gepeld",
+     "p": 3.59,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/voorraadkast/bewuste-voeding/x/135654"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Verstegen kruiden sesamzaad heel",
+     "p": 3.29,
+     "g": 44,
+     "u": "https://www.spar.nl/verstegen-kruiden-sesamzaad-heel-9214402/"
     }
    }
   },
@@ -6770,6 +10418,23 @@
      "g": 400,
      "u": "https://www.aldi.nl/product/extra-vezelrijk-volkorenbrood-half-1220478.html",
      "note": "gewicht geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Volkoren Fijn Heel",
+     "p": 0.89,
+     "g": 800,
+     "u": "https://www.vomar.nl/producten/vers/brood/x/115279",
+     "note": "gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "BakkersHart bus brood volkoren",
+     "p": 1.19,
+     "g": 400,
+     "u": "https://www.spar.nl/bakkershart-bus-brood-volkoren-9233424/"
     }
    }
   },
@@ -6814,6 +10479,34 @@
      "p": 3.15,
      "g": 1000,
      "u": "https://www.aldi.nl/product/volkoren-muesli-1210423.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Muesli Naturel",
+     "p": 1.75,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/voorraadkast/ontbijt/x/304867"
+    },
+    "b": {
+     "n": "Bio+ Muesli Noten En Fruit",
+     "p": 1.94,
+     "g": 400,
+     "u": "https://www.vomar.nl/producten/voorraadkast/ontbijt/x/125952"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Zonnatura Muesli Naturel",
+     "p": 4.49,
+     "g": 375,
+     "u": "https://www.spar.nl/zonnatura-muesli-naturel-9234819/"
+    },
+    "b": {
+     "n": "Bio+ muesli noten en fruit",
+     "p": 2.39,
+     "g": 400,
+     "u": "https://www.spar.nl/bio-muesli-noten-en-fruit-9134658/"
     }
    }
   },
@@ -6861,6 +10554,38 @@
      "u": "https://www.aldi.nl/product/bananen-1219379.html",
      "note": "prijs per kg, gewicht zonder schil geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Fyffes Bananen Los",
+     "p": 1.15,
+     "g": 650,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/114445",
+     "note": "prijs per kg, gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Bio+ Bananen",
+     "p": 1.99,
+     "g": 600,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/120625",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "bananen",
+     "p": 1.29,
+     "g": 600,
+     "u": "https://www.spar.nl/bananen-9236662/",
+     "note": "5 stuks, gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Bio+ bio bananen",
+     "p": 2.59,
+     "g": 600,
+     "u": "https://www.spar.nl/bio-bio-bananen-9208346/",
+     "note": "5 stuks, gewicht zonder schil geschat"
+    }
    }
   },
   "blauwe bessen": {
@@ -6901,6 +10626,30 @@
      "p": 4.49,
      "g": 750,
      "u": "https://www.aldi.nl/product/blauwe-bessen-1212978.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Blauwe Bessen",
+     "p": 4.49,
+     "g": 750,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-fruit/x/140007",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "Bio+ Blauwe Bessen",
+     "p": 2.75,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-fruit/x/146660"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon diepvriesfruit blauwe bessen",
+     "p": 3.29,
+     "g": 250,
+     "u": "https://www.spar.nl/g%27woon-diepvriesfruit-blauwe-bessen-9194251/",
+     "note": "diepvries"
     }
    }
   },
@@ -6948,6 +10697,24 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Mandarijnen Verpakt",
+     "p": 2.19,
+     "g": 750,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/735752",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "mandarijnen netje",
+     "p": 2.59,
+     "g": 750,
+     "u": "https://www.spar.nl/mandarijnen-netje-9207405/",
+     "note": "gewicht zonder schil geschat"
+    }
    }
   },
   "peer": {
@@ -6991,6 +10758,22 @@
      "g": 1000,
      "u": "https://www.aldi.nl/product/conference-peren-1220565.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Conference Handperen Verpakt",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/125676"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Conference peer",
+     "p": 0.57,
+     "g": 250,
+     "u": "https://www.spar.nl/conference-peer-186406/"
+    }
    }
   },
   "cottage cheese": {
@@ -7027,6 +10810,22 @@
      "p": 1.29,
      "g": 200,
      "u": "https://www.aldi.nl/product/cottage-cheese-1240437.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Cottage Cheese",
+     "p": 0.79,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/kaas/x/143101"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Melkan Melkan Cottage Cheese",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://www.spar.nl/melkan-melkan-cottage-cheese-9258352/"
     }
    }
   },
@@ -7066,6 +10865,22 @@
      "g": 375,
      "u": "https://www.aldi.nl/product/knackebrod-volkoren-1227379.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Knackebrod Volkoren",
+     "p": 1.15,
+     "g": 375,
+     "u": "https://www.vomar.nl/producten/voorraadkast/ontbijt/x/138035"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon knäckebröd volkoren",
+     "p": 1.29,
+     "g": 375,
+     "u": "https://www.spar.nl/g%27woon-kn%C3%A4ckebr%C3%B6d-volkoren-9133680/"
+    }
    }
   },
   "hummus": {
@@ -7102,6 +10917,22 @@
      "p": 1.27,
      "g": 200,
      "u": "https://www.aldi.nl/product/hummus-naturel-1201887.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Hummus Naturel",
+     "p": 1.99,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/verse-tapas/x/112996"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar hummus",
+     "p": 2.99,
+     "g": 200,
+     "u": "https://www.spar.nl/spar-hummus-9175627/"
     }
    }
   },
@@ -7147,6 +10978,24 @@
      "p": 2.89,
      "g": 1450,
      "u": "https://www.aldi.nl/product/handsinaasappels-1219056.html",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Handsinaasappelen Verpakt",
+     "p": 2.99,
+     "g": 1450,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/105712",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "hand sinaasappelen",
+     "p": 2.99,
+     "g": 1090,
+     "u": "https://www.spar.nl/hand-sinaasappelen-9208345/",
      "note": "gewicht zonder schil geschat"
     }
    }
@@ -7195,6 +11044,24 @@
      "u": "https://www.aldi.nl/product/groene-kiwis-1220525.html",
      "note": "gewicht zonder schil geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Zespri Kiwi's Groen Schaal",
+     "p": 3.99,
+     "g": 650,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/140799",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "kiwi groen",
+     "p": 0.65,
+     "g": 94,
+     "u": "https://www.spar.nl/kiwi-groen-9220695/",
+     "note": "gewicht zonder schil geschat"
+    }
    }
   },
   "druiven": {
@@ -7223,6 +11090,22 @@
      "p": 2.39,
      "g": 500,
      "u": "https://www.aldi.nl/product/pitloze-witte-druiven-1203862.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Pitloze Witte Druiven",
+     "p": 2.39,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/765821"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "witte druiven",
+     "p": 2.99,
+     "g": 500,
+     "u": "https://www.spar.nl/witte-druiven-5610591/"
     }
    }
   },
@@ -7255,6 +11138,24 @@
      "g": 750,
      "u": "https://www.aldi.nl/product/aardbeien-1212989.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Aardbeien",
+     "p": 3.39,
+     "g": 750,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-fruit/x/140009",
+     "note": "diepvries"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon aardbeien",
+     "p": 2.09,
+     "g": 225,
+     "u": "https://www.spar.nl/g%27woon-aardbeien-9250365/",
+     "note": "diepvries"
+    }
    }
   },
   "frambozen": {
@@ -7284,6 +11185,30 @@
      "p": 5.36,
      "g": 750,
      "u": "https://www.aldi.nl/product/frambozen-1212969.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Frambozen",
+     "p": 3.95,
+     "g": 225,
+     "u": "https://www.vomar.nl/producten/vers/fruit/x/142927"
+    },
+    "b": {
+     "n": "Bio+ Frambozen",
+     "p": 3.59,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-fruit/x/150575",
+     "note": "diepvries"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon fruit frambozen",
+     "p": 3.69,
+     "g": 250,
+     "u": "https://www.spar.nl/g%27woon-fruit-frambozen-9194252/",
+     "note": "diepvries"
     }
    }
   },
@@ -7319,6 +11244,34 @@
      "p": 1.99,
      "g": 250,
      "u": "https://www.aldi.nl/product/zongedroogde-dadels-1224053.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Dadels",
+     "p": 2.99,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/verse-noten/x/116975"
+    },
+    "b": {
+     "n": "Bio Smaakt Dadels",
+     "p": 2.59,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/voorraadkast/bewuste-voeding/x/121353"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Dadels Medjoul",
+     "p": 4.49,
+     "g": 250,
+     "u": "https://www.spar.nl/dadels-medjoul-1291130/"
+    },
+    "b": {
+     "n": "Smaakt Dadels",
+     "p": 3.69,
+     "g": 250,
+     "u": "https://www.spar.nl/smaakt-dadels-1981455/"
     }
    }
   },
@@ -7361,6 +11314,22 @@
      "g": 500,
      "u": "https://www.aldi.nl/product/rozijnen-1209225.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Sultana Rozijnen",
+     "p": 3.45,
+     "g": 750,
+     "u": "https://www.vomar.nl/producten/voorraadkast/bakproducten/x/146554"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon sultana rozijnen",
+     "p": 2.75,
+     "g": 375,
+     "u": "https://www.spar.nl/g%27woon-sultana-rozijnen-9250936/"
+    }
    }
   },
   "amandelen": {
@@ -7398,6 +11367,28 @@
      "g": 200,
      "u": "https://www.aldi.nl/product/ongebrande-amandelen-1200309.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Amandelen Ongebrand",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/voorraadkast/chips-koek-snacks-nootjes/x/145492"
+    },
+    "b": {
+     "n": "Bio+ Amandelen Bruin",
+     "p": 2.99,
+     "g": 150,
+     "u": "https://www.vomar.nl/producten/vers/verse-noten/x/154513"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon amandelen ongebrand en ongezouten",
+     "p": 3.19,
+     "g": 200,
+     "u": "https://www.spar.nl/g%27woon-amandelen-ongebrand-en-ongezouten-9187162/"
+    }
    }
   },
   "chiazaad": {
@@ -7422,6 +11413,23 @@
     }
    },
    "aldi": {
+    "r": {
+     "n": "AH Biologisch Chiazaad",
+     "p": 3.99,
+     "g": 275,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "vomar": {
+    "b": {
+     "n": "Bio+ Chiazaad",
+     "p": 2.99,
+     "g": 275,
+     "u": "https://www.vomar.nl/producten/voorraadkast/ontbijt/x/304249"
+    }
+   },
+   "spar": {
     "r": {
      "n": "AH Biologisch Chiazaad",
      "p": 3.99,
@@ -7460,6 +11468,22 @@
      "g": 1000,
      "u": "https://www.aldi.nl/product/sojadrink-ongezoet-1226731.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Soja Ongezoet",
+     "p": 0.83,
+     "g": 1000,
+     "u": "https://www.vomar.nl/producten/frisdrank-sappen-koffie-thee/houdbare-zuivel/x/117106"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Melkan drink soya ongezoet",
+     "p": 0.95,
+     "g": 1000,
+     "u": "https://www.spar.nl/melkan-drink-soya-ongezoet-9232158/"
+    }
    }
   },
   "sojayoghurt": {
@@ -7490,6 +11514,22 @@
      "p": 0.76,
      "g": 500,
      "u": "https://www.aldi.nl/product/sojagurt-1201678.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Soja Yoghurt Naturel",
+     "p": 0.76,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/zuivel-boter-eieren/x/304539"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Melkan Plantaardige yoghurt Mild & creamy",
+     "p": 1.69,
+     "g": 750,
+     "u": "https://www.spar.nl/melkan-plantaardige-yoghurt-mild-creamy-9266239/"
     }
    }
   },
@@ -7525,6 +11565,22 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Bonduelle Edamame Boontjes",
+     "p": 3.09,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/diepvries/diepvries-groente/x/305877"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Bonduelle Edamame bonen 300 gram",
+     "p": 3.79,
+     "g": 300,
+     "u": "https://www.spar.nl/bonduelle-edamame-bonen-300-gram-9248588/"
+    }
    }
   },
   "roggebrood": {
@@ -7556,6 +11612,28 @@
      "g": 500,
      "u": "",
      "est": "ah"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Van Dijk's Roggebrood",
+     "p": 1.28,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/vers/brood/x/125376"
+    },
+    "b": {
+     "n": "Bio Smaakt Roggebrood",
+     "p": 2.29,
+     "g": 500,
+     "u": "https://www.vomar.nl/producten/voorraadkast/bewuste-voeding/x/307833"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Van Dijk Fries roggebrood",
+     "p": 1.55,
+     "g": 500,
+     "u": "https://www.spar.nl/van-dijk-fries-roggebrood-5324114/"
     }
    }
   },
@@ -7599,6 +11677,34 @@
      "g": 130,
      "u": "https://www.aldi.nl/product/rijstwafels-met-zeezout-1203516.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Rijstwafel Zeezout",
+     "p": 0.62,
+     "g": 130,
+     "u": "https://www.vomar.nl/producten/voorraadkast/ontbijt/x/300106"
+    },
+    "b": {
+     "n": "Bio+ Rijstwafels Zeezout",
+     "p": 0.74,
+     "g": 100,
+     "u": "https://www.vomar.nl/producten/voorraadkast/ontbijt/x/139303"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "g'woon rijstwafel zout",
+     "p": 0.79,
+     "g": 130,
+     "u": "https://www.spar.nl/g%27woon-rijstwafel-zout-9214307/"
+    },
+    "b": {
+     "n": "Bio+ rijstwafel zeezout",
+     "p": 0.95,
+     "g": 100,
+     "u": "https://www.spar.nl/bio-rijstwafel-zeezout-9161849/"
+    }
    }
   },
   "witte bollen": {
@@ -7633,6 +11739,23 @@
      "u": "https://www.aldi.nl/product/witte-bollen-1225249.html",
      "note": "12 stuks, gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Witte Bollen 6 Stuks",
+     "p": 1.09,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/brood/x/139371",
+     "note": "6 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "BakkersHart witte bollen 6 stuks",
+     "p": 1.69,
+     "g": 300,
+     "u": "https://www.spar.nl/bakkershart-witte-bollen-6-stuks-9233365/"
+    }
    }
   },
   "haring": {
@@ -7666,6 +11789,24 @@
      "g": 130,
      "u": "https://www.aldi.nl/product/hollandse-nieuwe-haring-1236593.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Goede Vangst Maatjes Haring",
+     "p": 2.59,
+     "g": 130,
+     "u": "https://www.vomar.nl/producten/vers/verse-vis/x/142355",
+     "note": "2 stuks, gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "AH Zoute haringen",
+     "p": 1.69,
+     "g": 175,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "mosselen": {
@@ -7693,6 +11834,24 @@
     }
    },
    "aldi": {
+    "r": {
+     "n": "AH Verse mosselen",
+     "p": 8.99,
+     "g": 500,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Vismarine Mosselen M",
+     "p": 3.99,
+     "g": 250,
+     "u": "https://www.vomar.nl/producten/vers/verse-vis/x/303809",
+     "note": "1 kg met schelp, gewicht zonder schelp geschat"
+    }
+   },
+   "spar": {
     "r": {
      "n": "AH Verse mosselen",
      "p": 8.99,
@@ -7743,6 +11902,22 @@
      "g": 125,
      "u": "https://www.aldi.nl/product/geitenkaas-gerijpt-1244653.html"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Melkan Geitenkaas Naturel",
+     "p": 2.05,
+     "g": 200,
+     "u": "https://www.vomar.nl/producten/vers/kaas/x/303270"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar Chevre frais",
+     "p": 3.19,
+     "g": 144,
+     "u": "https://www.spar.nl/spar-chevre-frais-9254011/"
+    }
    }
   },
   "radijs": {
@@ -7771,6 +11946,22 @@
      "p": 0.89,
      "g": 250,
      "u": "https://www.aldi.nl/product/radijs-1219620.html"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Radijs",
+     "p": 1.07,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/vers/groente/x/148488"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "radijs",
+     "p": 1.59,
+     "g": 300,
+     "u": "https://www.spar.nl/radijs-9247903/"
     }
    }
   },
@@ -7814,6 +12005,22 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "vomar": {
+    "b": {
+     "n": "Bio Raw Organic Food Pompoenpitten",
+     "p": 2.99,
+     "g": 300,
+     "u": "https://www.vomar.nl/producten/voorraadkast/bewuste-voeding/x/121355"
+    }
+   },
+   "spar": {
+    "b": {
+     "n": "RAW Organic Food raw food pompoenpitten",
+     "p": 5.49,
+     "g": 300,
+     "u": "https://www.spar.nl/raw-organic-food-raw-food-pompoenpitten-9144273/"
+    }
    }
   },
   "kappertjes": {
@@ -7853,6 +12060,24 @@
      "u": "https://www.aldi.nl/product/kappertjes-1203981.html",
      "note": "uitgelekt gewicht geschat"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "G'woon Kappertjes",
+     "p": 0.45,
+     "g": 60,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/135456",
+     "note": "uitgelekt gewicht geschat"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Spar kappertjes",
+     "p": 1.69,
+     "g": 110,
+     "u": "https://www.spar.nl/spar-kappertjes-9247790/",
+     "note": "uitgelekt gewicht geschat"
+    }
    }
   },
   "boemboe rendang": {
@@ -7879,6 +12104,23 @@
     }
    },
    "aldi": {
+    "r": {
+     "n": "AH Boemboe rendang",
+     "p": 0.99,
+     "g": 95,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Sum&Sam Boemboe Rendang",
+     "p": 0.85,
+     "g": 95,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/118507"
+    }
+   },
+   "spar": {
     "r": {
      "n": "AH Boemboe rendang",
      "p": 0.99,
@@ -7918,6 +12160,23 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "vomar": {
+    "r": {
+     "n": "Faja Lobi Sanhia's Roti",
+     "p": 2.99,
+     "g": 280,
+     "u": "https://www.vomar.nl/producten/voorraadkast/pasta-rijst-wereldmarkt/x/309948"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Faja Lobi Surinaamse sandhia's roti",
+     "p": 3.09,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "ras el hanout": {
@@ -7947,6 +12206,22 @@
      "g": 49,
      "u": "",
      "est": "ah"
+    }
+   },
+   "vomar": {
+    "r": {
+     "n": "Verstegen Wereldmix Ras El Hanout",
+     "p": 2.85,
+     "g": 34,
+     "u": "https://www.vomar.nl/producten/voorraadkast/soepen-conserven-sauzen-smaakmakers/x/302794"
+    }
+   },
+   "spar": {
+    "r": {
+     "n": "Verstegen kruidenmix ras el hanout",
+     "p": 3.49,
+     "g": 34,
+     "u": "https://www.spar.nl/verstegen-kruidenmix-ras-el-hanout-9215002/"
     }
    }
   }

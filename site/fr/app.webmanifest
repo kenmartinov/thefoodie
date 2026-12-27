@@ -2,7 +2,7 @@
  "id": "/",
  "name": "thefoodie.nl",
  "short_name": "thefoodie",
- "description": "Combien coûte votre dîner cette semaine chez Albert Heijn, Jumbo et Aldi aux Pays-Bas ? Prix par portion et surcoût du bio.",
+ "description": "Combien coûte votre dîner cette semaine chez Albert Heijn, Jumbo, Aldi, Vomar et Spar aux Pays-Bas ? Prix par portion et surcoût du bio.",
  "lang": "fr",
  "start_url": "./",
  "scope": "/",
