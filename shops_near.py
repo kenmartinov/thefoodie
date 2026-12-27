@@ -7,9 +7,11 @@ Near = within 5 km of the middle of the postcode area, as the crow flies; if few
 import collections, json, math, re, time, urllib.parse, urllib.request
 
 UA = "thefoodie-shop-map/0.1 (personal, by hand)"
-KEYS = ["ah", "jumbo", "aldi", "vomar", "spar"]
+KEYS = ["ah", "jumbo", "aldi", "vomar", "spar", "dekamarkt"]
 QUERY = '[out:json][timeout:120];area["ISO3166-1"="NL"][admin_level=2]->.nl;nwr["shop"~"^(supermarket|convenience)$"](area.nl);out center tags;'
 YEAR = 2024
+# one character per set of shops: 64, so room for 6 shops. The page (nearOf in template.html) uses the same row; "-" is not in it
+CHARS = "0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ_."
 
 def get(url, data=None):
     with urllib.request.urlopen(urllib.request.Request(url, data, {"User-Agent": UA}), timeout=180) as r:
@@ -18,7 +20,7 @@ def get(url, data=None):
 def chain(tags):
     b = (tags.get("brand") or tags.get("name") or "").lower().strip()
     if re.search(r"to go|pick ?up|city$", b) and not b.startswith("spar"): return None
-    for k, pat in (("ah", r"albert heijn\b"), ("jumbo", r"jumbo\b"), ("aldi", r"aldi\b"), ("vomar", r"vomar\b"), ("spar", r"spar( city)?$")):
+    for k, pat in (("ah", r"albert heijn\b"), ("jumbo", r"jumbo\b"), ("aldi", r"aldi\b"), ("vomar", r"vomar\b"), ("spar", r"spar( city)?$"), ("dekamarkt", r"deka ?markt\b")):
         if re.match(pat, b): return k
 
 def shops():
@@ -60,7 +62,7 @@ if __name__ == "__main__":
         d = [min(km(P[pc], s) for s in S[k]) for k in KEYS]
         r = next((r for r in (5, 10, 15) if sum(x <= r for x in d) > 1), 25)
         m = sum(1 << i for i, x in enumerate(d) if x <= r); seen[r] += 1
-        mask.append("0123456789abcdefghijklmnopqrstuv"[m])
+        mask.append(CHARS[m])
     print("radius used:", dict(seen))
     # one character per postcode from 1000 to 9999: which of "shops" are near (bits, first shop = 1), "-" = no such postcode
     json.dump({"shops": KEYS, "near": "".join(mask)}, open("near.json", "w"))
