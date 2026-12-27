@@ -400,6 +400,11 @@ BLURB={
 # Lidl is off the site since December 2026: it publishes no normal prices and the second-hand list stood still. How to bring it back: README, "Lidl".
 SHOPS={"ah":"Albert Heijn","jumbo":"Jumbo","aldi":"Aldi"}
 KEYS={"ah":("ahr","ahb"),"jumbo":("jr","jb"),"aldi":("ar","ab")}
+# The size text of the shop, for products where our grams are not the size on the pack (drained, peeled, per piece)
+# and the name alone does not say which pack. Without a line here, fetch_prices.py wants a pack of our grams (3% either way).
+PACK={("knoflook","ah","r"):"2 stuks",("eieren","ah","b"):"10 stuks",("eieren","jumbo","b"):"258 g",("prei","ah","r"):"per stuk",("prei","jumbo","b"):"100 g",
+ ("kidneybonen","ah","r"):"400 g",("kidneybonen","ah","b"):"360 g",("kikkererwten","ah","r"):"400 g",("zwarte bonen","ah","r"):"400 g",("groene linzen","ah","r"):"400 g",
+ ("avocado","ah","r"):"per stuk",("citroen","ah","r"):"per stuk",("mozzarella","jumbo","r"):"225 g",("kiwi","aldi","r"):"1 kg",("witte bollen","aldi","r"):"12 stuks"}
 
 # Affiliate links. Leave empty until the sign-up is approved; the buttons then show "binnenkort".
 AFF={"picnic":"","ah":""}

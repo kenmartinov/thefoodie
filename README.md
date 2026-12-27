@@ -44,6 +44,7 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo and Ald
 
 ## Sources
 
+- Pack sizes: `fetch_prices.py` looks for the exact name *and* a pack of the grams in `foodie_data.py` (3% either way), because shops sell several sizes under one name. Where our grams are not the size on the pack (drained, peeled, per piece) and it can go wrong, `PACK` holds the shop's own size text. Without a sure match the old price stays and the run prints the product under "stale".
 - Prices: [checkjebon](https://github.com/supermarkt/checkjebon) (MIT), Aldi from aldi.nl category pages (allowed by robots.txt, read weekly with pauses and an honest User-Agent).
 - Lidl: off the site since December 2026, because it publishes no normal prices and the second-hand list stood still. To bring it back once there is a good source: add `"lidl"` to `SHOPS` and `KEYS` (`("lr","lb")`) in `foodie_data.py`, to `SHOP_ORDER` in `price_drop.py`, to `SH0` and `SHORT` plus a button `s-lidl` in `template.html`, and to the texts that name the shops. The chosen products are still in `LIDL` in `foodie_data.py`; the number in their old links is Lidl's own product number.
 - Calories: from NEVO-online version 2025/9.0, RIVM, licence CC BY 4.0 (mapping in nevo/map.csv). Cite: "Dutch Food Composition Database, NEVO-online version 2025/9.0, National Institute for Public Health and the Environment (RIVM). License: CC BY 4.0."
