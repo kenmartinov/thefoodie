@@ -14,9 +14,9 @@
     },
     "b": {
      "n": "AH Biologisch Iets kruimige aardappelen",
-     "p": 2.39,
+     "p": 4.99,
      "g": 3000,
-     "u": "https://www.ah.nl/producten/product/wi169198/ah-biologisch-iets-kruimige-aardappelen"
+     "u": "https://www.ah.nl/producten/product/wi108672/ah-biologisch-iets-kruimige-aardappelen"
     }
    },
    "jumbo": {
@@ -91,9 +91,9 @@
    "ah": {
     "r": {
      "n": "AH Winterpeen",
-     "p": 0.35,
+     "p": 1.05,
      "g": 1000,
-     "u": "https://www.ah.nl/producten/product/wi99036/ah-winterpeen"
+     "u": "https://www.ah.nl/producten/product/wi4076/ah-winterpeen"
     },
     "b": {
      "n": "AH Biologisch Winterpeen",
@@ -132,9 +132,9 @@
    "ah": {
     "r": {
      "n": "AH Gele uien",
-     "p": 0.89,
+     "p": 0.99,
      "g": 1000,
-     "u": "https://www.ah.nl/producten/product/wi525847/ah-gele-uien"
+     "u": "https://www.ah.nl/producten/product/wi4083/ah-gele-uien"
     },
     "b": {
      "n": "AH Biologisch Gele uien",
@@ -211,9 +211,9 @@
    "ah": {
     "r": {
      "n": "AH Roomboter ongezouten",
-     "p": 1.99,
+     "p": 2.99,
      "g": 250,
-     "u": "https://www.ah.nl/producten/product/wi1531/ah-roomboter-ongezouten"
+     "u": "https://www.ah.nl/producten/product/wi127487/ah-roomboter-ongezouten"
     },
     "b": {
      "n": "AH Biologisch Roomboter ongezouten",
@@ -345,9 +345,9 @@
    "ah": {
     "r": {
      "n": "AH Halfvolle melk",
-     "p": 0.89,
+     "p": 1.79,
      "g": 1500,
-     "u": "https://www.ah.nl/producten/product/wi33691/ah-halfvolle-melk"
+     "u": "https://www.ah.nl/producten/product/wi33693/ah-halfvolle-melk"
     },
     "b": {
      "n": "AH Biologisch Halfvolle melk",
@@ -373,9 +373,9 @@
    "aldi": {
     "r": {
      "n": "Verse halfvolle melk",
-     "p": 0.89,
+     "p": 1.69,
      "g": 2000,
-     "u": "https://www.aldi.nl/product/verse-halfvolle-melk-1225283.html"
+     "u": "https://www.aldi.nl/product/verse-halfvolle-melk-1219308.html"
     },
     "b": {
      "n": "Biologisch houdbare halfvolle melk",
@@ -415,9 +415,9 @@
    "aldi": {
     "r": {
      "n": "Spekreepjes",
-     "p": 3.39,
+     "p": 2.55,
      "g": 200,
-     "u": "https://www.aldi.nl/product/spekreepjes-1237137.html"
+     "u": "https://www.aldi.nl/product/spekreepjes-1232719.html"
     }
    }
   },
@@ -473,15 +473,15 @@
    "ah": {
     "r": {
      "n": "AH Rundergehakt",
-     "p": 3.19,
+     "p": 6.49,
      "g": 500,
-     "u": "https://www.ah.nl/producten/product/wi549766/ah-rundergehakt"
+     "u": "https://www.ah.nl/producten/product/wi4011/ah-rundergehakt"
     },
     "b": {
      "n": "AH Biologisch Rundergehakt",
-     "p": 5.99,
+     "p": 8.99,
      "g": 500,
-     "u": "https://www.ah.nl/producten/product/wi436752/ah-biologisch-rundergehakt"
+     "u": "https://www.ah.nl/producten/product/wi436753/ah-biologisch-rundergehakt"
     }
    },
    "jumbo": {
@@ -501,9 +501,9 @@
    "aldi": {
     "r": {
      "n": "Rundergehakt",
-     "p": 4.25,
+     "p": 10.35,
      "g": 1000,
-     "u": "https://www.aldi.nl/product/rundergehakt-1215076.html"
+     "u": "https://www.aldi.nl/product/rundergehakt-1235369.html"
     },
     "b": {
      "n": "Biologisch rundergehakt",
@@ -615,9 +615,9 @@
    "ah": {
     "r": {
      "n": "AH Parmigiano reggiano",
-     "p": 3.29,
+     "p": 6.39,
      "g": 165,
-     "u": "https://www.ah.nl/producten/product/wi212481/ah-parmigiano-reggiano"
+     "u": "https://www.ah.nl/producten/product/wi163822/ah-parmigiano-reggiano"
     },
     "b": {
      "n": "AH Biologisch Parmigiano reggiano",
@@ -762,9 +762,9 @@
     },
     "b": {
      "n": "AH Biologisch Eieren S M L",
-     "p": 1.79,
+     "p": 4.39,
      "g": 600,
-     "u": "https://www.ah.nl/producten/product/wi442938/ah-biologisch-eieren-s-m-l"
+     "u": "https://www.ah.nl/producten/product/wi168502/ah-biologisch-eieren-s-m-l"
     }
    },
    "jumbo": {
@@ -997,9 +997,9 @@
    "ah": {
     "r": {
      "n": "AH Tomatenpuree",
-     "p": 0.49,
+     "p": 0.65,
      "g": 140,
-     "u": "https://www.ah.nl/producten/product/wi2226/ah-tomatenpuree"
+     "u": "https://www.ah.nl/producten/product/wi3527/ah-tomatenpuree"
     },
     "b": {
      "n": "AH Biologisch Tomatenpuree",
@@ -1196,9 +1196,9 @@
     },
     "b": {
      "n": "AH Biologisch Kokosmelk",
-     "p": 1.59,
+     "p": 3.09,
      "g": 500,
-     "u": "https://www.ah.nl/producten/product/wi449942/ah-biologisch-kokosmelk"
+     "u": "https://www.ah.nl/producten/product/wi553458/ah-biologisch-kokosmelk"
     }
    },
    "jumbo": {
@@ -1335,9 +1335,9 @@
    "ah": {
     "r": {
      "n": "AH Terra Kidneybonen",
-     "p": 0.49,
+     "p": 0.65,
      "g": 240,
-     "u": "https://www.ah.nl/producten/product/wi182914/ah-terra-kidneybonen",
+     "u": "https://www.ah.nl/producten/product/wi30428/ah-terra-kidneybonen",
      "note": "uitlekgewicht geschat"
     },
     "b": {
@@ -1423,9 +1423,9 @@
     },
     "b": {
      "n": "AH Biologisch Zalmfilet",
-     "p": 6.29,
+     "p": 9.49,
      "g": 275,
-     "u": "https://www.ah.nl/producten/product/wi190708/ah-biologisch-zalmfilet"
+     "u": "https://www.ah.nl/producten/product/wi191133/ah-biologisch-zalmfilet"
     }
    },
    "jumbo": {
@@ -1605,9 +1605,9 @@
    "ah": {
     "r": {
      "n": "AH Sperziebonen",
-     "p": 1.49,
+     "p": 2.05,
      "g": 500,
-     "u": "https://www.ah.nl/producten/product/wi602914/ah-sperziebonen"
+     "u": "https://www.ah.nl/producten/product/wi231530/ah-sperziebonen"
     },
     "b": {
      "n": "AH Biologisch Sperziebonen",
@@ -1905,9 +1905,9 @@
    "ah": {
     "r": {
      "n": "AH Creme fraiche 30% vet",
-     "p": 1.49,
+     "p": 1.79,
      "g": 200,
-     "u": "https://www.ah.nl/producten/product/wi3868/ah-creme-fraiche-30-vet"
+     "u": "https://www.ah.nl/producten/product/wi46745/ah-creme-fraiche-30-vet"
     },
     "b": {
      "n": "AH Biologisch Creme fraiche",
@@ -2001,9 +2001,9 @@
    "ah": {
     "r": {
      "n": "AH IJsbergsla",
-     "p": 1.05,
+     "p": 1.09,
      "g": 200,
-     "u": "https://www.ah.nl/producten/product/wi4099/ah-ijsbergsla"
+     "u": "https://www.ah.nl/producten/product/wi129684/ah-ijsbergsla"
     }
    },
    "jumbo": {
@@ -2206,9 +2206,9 @@
    "aldi": {
     "r": {
      "n": "Rode kool met appel",
-     "p": 0.37,
+     "p": 0.59,
      "g": 720,
-     "u": "https://www.aldi.nl/product/rode-kool-met-appel-1219402.html"
+     "u": "https://www.aldi.nl/product/rode-kool-met-appel-1221328.html"
     }
    }
   },
@@ -2976,9 +2976,9 @@
    "ah": {
     "r": {
      "n": "AH Rode uien",
-     "p": 1.09,
+     "p": 1.25,
      "g": 1000,
-     "u": "https://www.ah.nl/producten/product/wi490280/ah-rode-uien"
+     "u": "https://www.ah.nl/producten/product/wi439146/ah-rode-uien"
     },
     "b": {
      "n": "AH Biologisch Rode uien",
@@ -3249,9 +3249,9 @@
    "aldi": {
     "r": {
      "n": "Spruiten",
-     "p": 1.89,
+     "p": 1.99,
      "g": 350,
-     "u": "https://www.aldi.nl/product/spruiten-1219371.html"
+     "u": "https://www.aldi.nl/product/spruiten-1237356.html"
     }
    }
   },
@@ -3850,9 +3850,9 @@
    "ah": {
     "r": {
      "n": "AH Zilvervliesrijst",
-     "p": 1.09,
+     "p": 1.49,
      "g": 1000,
-     "u": "https://www.ah.nl/producten/product/wi36488/ah-zilvervliesrijst"
+     "u": "https://www.ah.nl/producten/product/wi162513/ah-zilvervliesrijst"
     },
     "b": {
      "n": "AH Biologisch Zilvervliesrijst",
@@ -3891,9 +3891,9 @@
    "ah": {
     "r": {
      "n": "AH Basmatirijst",
-     "p": 1.49,
+     "p": 2.39,
      "g": 1000,
-     "u": "https://www.ah.nl/producten/product/wi80148/ah-basmatirijst"
+     "u": "https://www.ah.nl/producten/product/wi197585/ah-basmatirijst"
     },
     "b": {
      "n": "AH Biologisch Basmati rijst",
@@ -4547,9 +4547,9 @@
    "ah": {
     "r": {
      "n": "AH Magere kwark",
-     "p": 1.49,
+     "p": 2.49,
      "g": 1000,
-     "u": "https://www.ah.nl/producten/product/wi63453/ah-magere-kwark"
+     "u": "https://www.ah.nl/producten/product/wi231878/ah-magere-kwark"
     },
     "b": {
      "n": "AH Biologisch Magere kwark",
@@ -4575,9 +4575,9 @@
    "aldi": {
     "r": {
      "n": "Magere kwark",
-     "p": 1.69,
+     "p": 0.99,
      "g": 500,
-     "u": "https://www.aldi.nl/product/magere-kwark-1212158.html"
+     "u": "https://www.aldi.nl/product/magere-kwark-1217266.html"
     }
    }
   },
@@ -5662,9 +5662,9 @@
    "aldi": {
     "r": {
      "n": "Bruine bonen",
-     "p": 0.91,
+     "p": 0.64,
      "g": 340,
-     "u": "https://www.aldi.nl/product/bruine-bonen-1220285.html",
+     "u": "https://www.aldi.nl/product/bruine-bonen-1201527.html",
      "note": "bruine bonen"
     }
    }
@@ -5698,9 +5698,9 @@
    "aldi": {
     "r": {
      "n": "Witte bonen in tomatensaus",
-     "p": 0.69,
+     "p": 0.59,
      "g": 370,
-     "u": "https://www.aldi.nl/product/witte-bonen-in-tomatensaus-1221151.html"
+     "u": "https://www.aldi.nl/product/witte-bonen-in-tomatensaus-1219368.html"
     }
    }
   },
@@ -5773,9 +5773,9 @@
    "ah": {
     "r": {
      "n": "AH Olijfolie extra vierge",
-     "p": 2.84,
+     "p": 7.12,
      "g": 1000,
-     "u": "https://www.ah.nl/producten/product/wi63361/ah-olijfolie-extra-vierge"
+     "u": "https://www.ah.nl/producten/product/wi58043/ah-olijfolie-extra-vierge"
     },
     "b": {
      "n": "AH Biologisch Olijfolie extra vierge",
@@ -5801,9 +5801,9 @@
    "aldi": {
     "r": {
      "n": "Olijfolie",
-     "p": 3.25,
+     "p": 4.99,
      "g": 500,
-     "u": "https://www.aldi.nl/product/olijfolie-1232084.html"
+     "u": "https://www.aldi.nl/product/olijfolie-1215901.html"
     },
     "b": {
      "n": "Biologische olijfolie extra virgin",
@@ -6507,9 +6507,9 @@
    "aldi": {
     "r": {
      "n": "Kaneel",
-     "p": 0.95,
+     "p": 0.59,
      "g": 40,
-     "u": "https://www.aldi.nl/product/kaneel-1200283.html"
+     "u": "https://www.aldi.nl/product/kaneel-1227273.html"
     }
    }
   },

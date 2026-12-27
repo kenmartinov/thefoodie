@@ -22,6 +22,10 @@ def previous(cur_date):
         except Exception: continue
     return None
 
+def _same(a,b):
+    """the same product and pack? Shops sell several sizes under one name, the link tells them apart"""
+    return a.get('n')==b.get('n') and (not a.get('u') or not b.get('u') or a['u']==b['u'])
+
 def same_weights(prev,cur):
     """Only a shop changing its price may look like a price change. Pack weights are set by hand: if we corrected one, use it for last week too.
     Another product, or a price that was or is borrowed from another shop, counts as unchanged."""
@@ -30,7 +34,7 @@ def same_weights(prev,cur):
             for t in ('r','b'):
                 a=(i.get(k) or {}).get(t); c=((cur['ing'].get(iid) or {}).get(k) or {}).get(t)
                 if not a or not c: continue
-                if a.get('n')!=c.get('n') or a.get('est') or c.get('est'): a.update(p=c['p'],g=c.get('g'))
+                if not _same(a,c) or a.get('est') or c.get('est'): a.update(p=c['p'],g=c.get('g'))
                 elif c.get('g'): a['g']=c['g']
     return prev
 
@@ -79,10 +83,10 @@ def prices(prev,shops):
         if row: out[iid]=row
     return {'date':prev['date'],'ing':out}
 
-def _pack(data,iid,shop,t,name):
+def _pack(data,iid,shop,t,now):
     """the shop's own price of this product in a data.json, or None"""
     p=((data['ing'].get(iid) or {}).get(shop) or {}).get(t)
-    return p['p'] if p and p.get('n')==name and not p.get('est') else None
+    return p['p'] if p and _same(p,now) and not p.get('est') else None
 
 FROZEN_DAYS,FROZEN_MIN=7,50
 def history(cur,shops,keep=26):
@@ -100,7 +104,7 @@ def history(cur,shops,keep=26):
         for iid,i in cur['ing'].items():
             for t in ('r','b'):
                 p=(i.get(k) or {}).get(t)
-                if p and not p.get('est') and p['n'] not in rows: rows[p['n']]=[iid,t,[_pack(s,iid,k,t,p['n']) for s in snaps]]
+                if p and not p.get('est') and p['n'] not in rows: rows[p['n']]=[iid,t,[_pack(s,iid,k,t,p) for s in snaps]]
         ix,n,since=[100.0],0,dates[0]
         for j in range(1,len(dates)):
             both=[(v[j-1],v[j]) for _,_,v in rows.values() if v[j-1] is not None and v[j] is not None]
