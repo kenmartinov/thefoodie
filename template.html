@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>thefoodie.nl</title>
-<meta name="claude:search" content="thefoodie.nl, a Dutch dinner cost site. Pick an everyday Dutch dinner and see the price per portion at Albert Heijn, Jumbo, Aldi, Vomar and Spar, and a slider from cheapest to most organic (biologisch). Green and orange food-site design with this week's cheapest dinners on top.">
+<meta name="claude:search" content="thefoodie.nl, a Dutch dinner cost site. Pick an everyday Dutch dinner and see the price per portion at Albert Heijn, Jumbo, Aldi, Vomar, Spar and DekaMarkt, and a slider from cheapest to most organic (biologisch). Green and orange food-site design with this week's cheapest dinners on top.">
 <meta name="description" content="{{meta_desc}}">
 {{hreflang}}
 <link rel="icon" href="{{root}}favicon.ico" sizes="32x32">
@@ -37,7 +37,7 @@
 --bg:light-dark(#FBF7F0,#111a14);--ink:light-dark(#1F2A24,#eef3ef);--soft:light-dark(#55645B,#a9b8ae);--card:light-dark(#ffffff,#18241d);
 --kale:light-dark(#1F3B2B,#1d3a28);--kale-ink:#ffffff;--oat:light-dark(#F2EADB,#18241d);--line:light-dark(#E8DFCF,#2a3a30);
 --leaf:light-dark(#2F7A45,#7fd49e);--leaf-bg:light-dark(#E3F0E6,#1f3a28);--peach:light-dark(#F2C9A9,#3a2a20);
---carrot:#C2412B;--carrot-ink:light-dark(#A8361F,#ff9a7a);--ah:#00a0e2;--jumbo:#f2b705;--aldi:#2b4a9b;--vomar:#d6001c;--spar:#00793a;
+--carrot:#C2412B;--carrot-ink:light-dark(#A8361F,#ff9a7a);--ah:#00a0e2;--jumbo:#f2b705;--aldi:#2b4a9b;--vomar:#d6001c;--spar:#00793a;--dekamarkt:#4eb051;
 --shadow:0 6px 20px rgba(60,40,10,.08)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -553,7 +553,7 @@ body.dish .band#dish{padding-top:20px}
 .side b{font-size:16px;line-height:1.3}.side small{display:block;font-size:14px;line-height:1.35;color:var(--soft)}.side small.left{color:var(--leaf);font-weight:600}
 .side .pr2{text-align:right;font-weight:700;white-space:nowrap}
 .small2{font-size:13px;margin:10px 0 0}
-.prc .seg{display:flex;width:100%}.prc .seg button{flex:1 1 auto;padding-inline:6px;font-size:15px}.prc .seg #s-ah{font-size:15px}
+.prc .seg{display:flex;width:100%}.prc .seg button{flex:1 1 auto;padding-inline:6px;font-size:15px}.prc .seg #s-ah{font-size:15px}.prc .seg.many{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.prc .seg.many button{white-space:nowrap}
 .prc>.row{margin:10px 0 12px;justify-content:flex-start}.prc .big{font-size:52px;margin:4px 0 0;line-height:1.1}
 .prc .stat{margin-top:8px;gap:8px}.prc .stat div{padding:7px 9px}.prc .stat b{font-size:18px}.prc .stat .meta{font-size:14px}.prc .cmp{margin-top:12px;gap:6px}.prc .cmp .t,.prc .cmp .f{height:8px}.prc label[for=slide]{margin-top:10px!important}.prc input[type=range]{height:32px;margin:0}.prc .note{margin:12px 0 0;font-size:14px}
 .incl{color:var(--leaf);font-weight:600;font-size:15px;margin:2px 0 0}
@@ -970,7 +970,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <p class="meta small2" id="tunote"></p>
 </section>
 <div class="panel prc" aria-live="polite">
-<div class="seg" role="group" aria-label="{{shop}}"><button id="s-ah" aria-pressed="true">Albert Heijn</button><button id="s-jumbo" aria-pressed="false">Jumbo</button><button id="s-aldi" aria-pressed="false" hidden>Aldi</button><button id="s-vomar" aria-pressed="false" hidden>Vomar</button><button id="s-spar" aria-pressed="false" hidden>Spar</button></div>
+<div class="seg" role="group" aria-label="{{shop}}"><button id="s-ah" aria-pressed="true">Albert Heijn</button><button id="s-jumbo" aria-pressed="false">Jumbo</button><button id="s-aldi" aria-pressed="false" hidden>Aldi</button><button id="s-vomar" aria-pressed="false" hidden>Vomar</button><button id="s-spar" aria-pressed="false" hidden>Spar</button><button id="s-dekamarkt" aria-pressed="false" hidden>DekaMarkt</button></div>
 <span class="row" style="gap:8px;flex-wrap:nowrap"><label for="pers2" class="meta">{{persons_short}}</label>
 <select id="pers2"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></span>
 <div id="dnop" hidden><h3>{{nop_h}}</h3><p id="dnopp"></p></div>
@@ -1144,13 +1144,13 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <script>
 {
 const D=JSON.parse(document.getElementById('data').textContent);
-const SH0={ah:'Albert Heijn',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar'};const SHORT={ah:'AH',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar'};
+const SH0={ah:'Albert Heijn',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar',dekamarkt:'DekaMarkt'};const SHORT={ah:'AH',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar',dekamarkt:'DekaMarkt'};
 /* a shop shows only when it has its own price for at least one ingredient */
 const SKA=Object.keys(SH0).filter(k=>Object.values(D.ing).some(i=>i[k]&&((i[k].r&&!i[k].r.est)||i[k].b)));const SH=Object.fromEntries(SKA.map(k=>[k,SH0[k]]));
 /* the visitor's own shops: near the postcode (D.near, from shops_near.py), then what they switched on or off by hand (man).
    Only on this device ('foodie-shops'), never sent or synced. SK = the shops that count everywhere on the page. */
 let my={pc:'',man:{}};try{const s=JSON.parse(localStorage.getItem('foodie-shops')||'null');if(s&&typeof s==='object')my={pc:/^[1-9]\d{3}$/.test(s.pc)?s.pc:'',man:s.man&&typeof s.man==='object'?s.man:{}}}catch(e){}
-const nearOf=pc=>{const c=D.near.near[pc-1000];if(!c||c==='-')return null;const m=parseInt(c,32);return SKA.filter(k=>{const i=D.near.shops.indexOf(k);return i<0||m>>i&1})};
+const nearOf=pc=>{const c=D.near.near[pc-1000];if(!c||c==='-')return null;const m='0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ_.'.indexOf(c);return SKA.filter(k=>{const i=D.near.shops.indexOf(k);return i<0||m>>i&1})};
 const myShops=m=>{const n=m.pc&&nearOf(m.pc)||SKA,a=SKA.filter(k=>typeof m.man[k]==='boolean'?m.man[k]:n.includes(k));return a.length?a:SKA};
 const SK=myShops(my);
 const T=D.t,tr=(k,o={})=>T[k].replace(/\{(\w+)\}/g,(m,x)=>x in o?o[x]:m);
@@ -1250,7 +1250,7 @@ const P={};for(const x of D.dinners){P[x.id]={};for(const k of SK)P[x.id][k]=pla
 /* uncertain price: guessed pack weight, an old price, or borrowed from another shop */
 /* OLD = shops whose price source stands still, with the last date we know */
 const OLD=D.old_txt||{};
-/* DAY = shops read on an earlier day than the rest (Vomar and Spar: once a week) */
+/* DAY = shops read on an earlier day than the rest (Vomar, Spar and DekaMarkt: once a week) */
 const DAY=D.day_txt||{};
 const priceTxt=k=>OLD[k]?tr('pd_old1',{date:OLD[k]}):tr('prices_of',{date:DAY[k]||D.date_txt})+(T[k+'_own']?'. '+T[k+'_own']+'.':'');
 /* the same for several shops, one sentence per date */
@@ -2453,7 +2453,7 @@ const eanSave=()=>{try{localStorage.setItem('foodie-ean',JSON.stringify(EAN))}ca
 /* codes that start with 2 are made in the shop (weighed cheese, meat): the last digits hold weight or price, so they do not count */
 const eanInt=c=>c.length===13&&c[0]==='2',eanKey=c=>eanInt(c)?c.slice(0,7):c;
 const eanOk=c=>/^(\d{8}|\d{12,13})$/.test(c)&&[...c].reverse().reduce((a,d,i)=>a+d*(i%2?3:1),0)%10===0;
-const scWords=s=>[...new Set(String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z]+/).filter(w=>w.length>2&&!/^(albert|heijn|jumbo|lidl|aldi|vomar|spar|biologische?|bio|organic|naturel|verse?|van|het|met|een|voor|stuks?|gram|terra)$/.test(w)).map(w=>w.length>4?w.replace(/(tjes|jes|en|s|e)$/,''):w))];
+const scWords=s=>[...new Set(String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z]+/).filter(w=>w.length>2&&!/^(albert|heijn|jumbo|lidl|aldi|vomar|spar|dekamarkt|dekavers|biologische?|bio|organic|naturel|verse?|van|het|met|een|voor|stuks?|gram|terra)$/.test(w)).map(w=>w.length>4?w.replace(/(tjes|jes|en|s|e)$/,''):w))];
 const scHit=(a,b)=>a===b||Math.min(a.length,b.length)>3&&(a.includes(b)||b.includes(a));
 /* how well a product name fits a line: part of the words of the ingredient or of our product that are in it; in Dutch the end of a word says what it is (bloemenhoning = honing) */
 function scFit(e,W){const f=s=>{const r=scWords(s);return r.length?r.filter(a=>W.some(b=>scHit(a,b))).length/r.length:0};return Math.max(f(e.id),f(e.pr.n))-.04*W.filter(b=>![...scWords(e.id),...scWords(e.pr.n)].some(a=>scHit(a,b))).length+(scWords(e.id).some(a=>W.some(b=>b.endsWith(a)))?.1:0)}
@@ -2840,7 +2840,7 @@ blEl('r').addEventListener('input',e=>{
 });
 blEl('r').addEventListener('change',()=>{save();bioView()});
 blEl('shops').addEventListener('click',e=>{const b=e.target.closest('[data-sh]');if(!b)return;const k=b.dataset.sh;st.wshop=k;save();bioView();const n=blEl('shops').querySelector(`[data-sh="${k}"]`);if(n)n.focus({preventScroll:true})});
-for(const s of Object.keys(SH0))document.getElementById('s-'+s).hidden=!SK.includes(s);
+for(const s of Object.keys(SH0))document.getElementById('s-'+s).hidden=!SK.includes(s);document.getElementById('s-ah').parentNode.classList.toggle('many',SK.length>4); /* more than four: rows of three */
 if(!SK.includes(st.shop))st.shop=SK[0];
 for(const s of SK)document.getElementById('s-'+s).addEventListener('click',()=>{st.shop=s;save();dish()});
 /* ---------- accounts (Supabase) ---------- */

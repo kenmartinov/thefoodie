@@ -2,7 +2,8 @@
  "date": "2026-12-27",
  "read": {
   "vomar": "2026-12-27",
-  "spar": "2026-12-27"
+  "spar": "2026-12-27",
+  "dekamarkt": "2026-12-27"
  },
  "ing": {
   "aardappelen": {
@@ -79,6 +80,20 @@
      "g": 1000,
      "u": "https://www.spar.nl/biologische-aardappelen-kruimig-2378736/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Kruimige aardappelen",
+     "p": 3.95,
+     "g": 3000,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/aardappelen/kruimige-aardappelen/109634"
+    },
+    "b": {
+     "n": "Bio+ Biologische aardappelen kruimig",
+     "p": 2.19,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/biologisch-agf/bio-biologische-aardappelen-kruimig/52225"
+    }
    }
   },
   "krieltjes": {
@@ -129,6 +144,14 @@
      "p": 1.19,
      "g": 500,
      "u": "https://www.spar.nl/minikrieltjes-naturel-9229943/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Krieltjes",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/aardappelen/krieltjes/113648"
     }
    }
   },
@@ -198,6 +221,20 @@
      "p": 2.09,
      "g": 1000,
      "u": "https://www.spar.nl/bio-winterpeen-biologisch-1080202/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Winterpeen verpakt",
+     "p": 1.29,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/winterpeen-verpakt/4607"
+    },
+    "b": {
+     "n": "Bio+ Biologische winterpeen",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-biologische-winterpeen/57471"
     }
    }
   },
@@ -274,6 +311,20 @@
      "g": 750,
      "u": "https://www.spar.nl/biologische-uien-5657105/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Uien los",
+     "p": 0.45,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/uien-los/116185"
+    },
+    "b": {
+     "n": "Bio+ Biologische uien",
+     "p": 1.29,
+     "g": 750,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-biologische-uien/4540"
+    }
    }
   },
   "runderlappen": {
@@ -326,6 +377,14 @@
      "g": 700,
      "u": "",
      "est": "ah"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Riblappen",
+     "p": 8.55,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/rundvlees/dekavers-riblappen/48525"
     }
    }
   },
@@ -404,6 +463,20 @@
      "g": 250,
      "u": "https://www.spar.nl/bio-roomboter-ongezouten-9181798/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Zuivelmeester Roomboter ongezouten",
+     "p": 1.05,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/boter-margarine/zuivelmeester-roomboter-ongezouten/121011"
+    },
+    "b": {
+     "n": "Bio+ Roomboter ongezouten",
+     "p": 2.79,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/boter-margarine/bio-roomboter-ongezouten/79957"
+    }
    }
   },
   "boerenkool": {
@@ -461,6 +534,14 @@
      "p": 2.45,
      "g": 300,
      "u": "https://www.spar.nl/boerenkool-grof-9231468/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Boerenkool fijn voordeel",
+     "p": 2.19,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/boerenkool-fijn-voordeel/99787"
     }
    }
   },
@@ -520,6 +601,20 @@
      "p": 1.29,
      "g": 225,
      "u": "https://www.spar.nl/slagershuis-gelderse-rookworst-9204226/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Slagerhuis Gelderse rookworst",
+     "p": 1.19,
+     "g": 225,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vleesconserven/slagerhuis-gelderse-rookworst/5524"
+    },
+    "b": {
+     "n": "DekaVers Bio rookworst fijn",
+     "p": 3.6,
+     "g": 240,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/biologische-vlees-kip-vleeswaren/dekavers-bio-rookworst-fijn/90614"
     }
    }
   },
@@ -599,6 +694,20 @@
      "g": 1000,
      "u": "https://www.spar.nl/bio-halfvolle-melk-biologische-9254470/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Zuivelmeester Halfvolle melk",
+     "p": 1.49,
+     "g": 2000,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/melk-karnemelk/zuivelmeester-halfvolle-melk/101229"
+    },
+    "b": {
+     "n": "Bio+ Halfvolle melk",
+     "p": 1.38,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/melk-karnemelk/bio-halfvolle-melk/124817"
+    }
    }
   },
   "spekjes": {
@@ -661,6 +770,20 @@
      "p": 5.49,
      "g": 200,
      "u": "https://www.spar.nl/bio-spekreepjes-9194397/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Compaxo Gerookte spekreepjes",
+     "p": 3.19,
+     "g": 300,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vleeswaren/compaxo-gerookte-spekreepjes/69233"
+    },
+    "b": {
+     "n": "Bio+ Spekreepjes gerookt",
+     "p": 4.89,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vleeswaren/bio-spekreepjes-gerookt/52898"
     }
    }
   },
@@ -736,6 +859,20 @@
      "u": "https://www.spar.nl/bio-spaghetti-volkoren-bio-9172597/",
      "note": "volkoren"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Casa Italiana Spaghetti",
+     "p": 0.74,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/casa-italiana-spaghetti/126757"
+    },
+    "b": {
+     "n": "Bio+ Spaghetti",
+     "p": 0.69,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/bio-spaghetti/57827"
+    }
    }
   },
   "rundergehakt": {
@@ -810,6 +947,20 @@
      "p": 5.49,
      "g": 300,
      "u": "https://www.spar.nl/bio-rundergehakt-9211699/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Rundergehakt mager",
+     "p": 5.99,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/gehakt-worst/dekavers-rundergehakt-mager/120334"
+    },
+    "b": {
+     "n": "DekaVers Biologisch Rundergehakt",
+     "p": 8.75,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/biologische-vlees-kip-vleeswaren/dekavers-biologisch-rundergehakt/90605"
     }
    },
    "h": {
@@ -888,6 +1039,21 @@
      "g": 400,
      "u": "https://www.spar.nl/bio-biologische-tomatenblokjes-9165305/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Tomatenblokjes met kruiden",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-tomatenblokjes-met-kruiden/122346",
+     "note": "met kruiden"
+    },
+    "b": {
+     "n": "Bio+ Tomatenblokjes",
+     "p": 0.65,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/bio-tomatenblokjes/74534"
+    }
    }
   },
   "knoflook": {
@@ -962,6 +1128,14 @@
      "u": "https://www.spar.nl/biologische-knoflook-biologisch-1279106/",
      "note": "2 bollen, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Knoflook uien solo",
+     "p": 2.29,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/knoflook-uien-solo/121963"
+    }
    }
   },
   "parmigiano": {
@@ -1021,6 +1195,14 @@
      "g": 200,
      "u": "https://www.spar.nl/melkan-parmigiano-reggiano-stuk-9225797/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Melkan Parmigiano reggiano 30+",
+     "p": 4.99,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/melkan-parmigiano-reggiano-30/96303"
+    }
    }
   },
   "rijst": {
@@ -1079,6 +1261,14 @@
      "p": 0.99,
      "g": 1000,
      "u": "https://www.spar.nl/g%27woon-witte-snelkookrijst-9265300/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Lassie Toverrijst voordeelpak",
+     "p": 2.15,
+     "g": 750,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/lassie-toverrijst-voordeelpak/62480"
     }
    }
   },
@@ -1148,6 +1338,14 @@
      "p": 7.6,
      "g": 200,
      "u": "https://www.spar.nl/bio-biologische-kipfilet-9212162/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Scharrel kipfilet",
+     "p": 9.19,
+     "g": 800,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/kip-kalkoen/dekavers-scharrel-kipfilet/84358"
     }
    },
    "h": {
@@ -1246,6 +1444,22 @@
      "u": "https://www.spar.nl/bio-biologische-eieren-9160075/",
      "note": "10 stuks, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Scharreleieren M/L",
+     "p": 3.29,
+     "g": 720,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/eieren/scharreleieren-m-l/111660",
+     "note": "12 stuks, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Biologische eieren s/m/l",
+     "p": 4.39,
+     "g": 600,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/eieren/bio-biologische-eieren-s-m-l/71706",
+     "note": "10 stuks, gewicht geschat"
+    }
    }
   },
   "wokgroente": {
@@ -1290,6 +1504,14 @@
      "p": 2.15,
      "g": 450,
      "u": "https://www.spar.nl/bami-nasi-groenten-9232043/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Bami-nasi groente",
+     "p": 1.95,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bami-nasi-groente/113037"
     }
    }
   },
@@ -1338,6 +1560,14 @@
      "p": 1.65,
      "g": 250,
      "u": "https://www.spar.nl/sumsam-ketjap-manis-9249080/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Sum & Sam Ketjap manis",
+     "p": 1.48,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/sum-sam-ketjap-manis/122570"
     }
    }
   },
@@ -1405,6 +1635,20 @@
      "g": 1000,
      "u": "https://www.spar.nl/casa-italiana-macaroni-elleboog-9260518/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Casa Italiana Macaroni",
+     "p": 0.63,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/casa-italiana-macaroni/125993"
+    },
+    "b": {
+     "n": "Bio+ Macaroni",
+     "p": 0.97,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/bio-macaroni/55584"
+    }
    }
   },
   "hamblokjes": {
@@ -1463,6 +1707,14 @@
      "p": 2.69,
      "g": 150,
      "u": "https://www.spar.nl/slagerskwaliteit-hamblokjes-9197456/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Zandvliet Schouderhamblokjes",
+     "p": 3.95,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vleeswaren/zandvliet-schouderhamblokjes/13479"
     }
    }
   },
@@ -1524,6 +1776,20 @@
      "p": 2.19,
      "g": 200,
      "u": "https://www.spar.nl/zuivelmeester-kaas-geraspt-milde-goudse-48-9224777/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Zuivelmeester Geraspte kaas mild 48+",
+     "p": 1.99,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/zuivelmeester-geraspte-kaas-mild-48/85886"
+    },
+    "b": {
+     "n": "Bio+ Rasp jong belegen 50+",
+     "p": 3.39,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/bio-rasp-jong-belegen-50/75855"
     }
    }
   },
@@ -1587,6 +1853,20 @@
      "p": 2.99,
      "g": 420,
      "u": "https://www.spar.nl/akfa-tomatenpuree-9249266/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Tomatenpuree dubbel geconcentreerd",
+     "p": 0.52,
+     "g": 140,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-tomatenpuree-dubbel-geconcentreerd/121445"
+    },
+    "b": {
+     "n": "Mutti Biologische tomatenpuree",
+     "p": 2.79,
+     "g": 185,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/mutti-biologische-tomatenpuree/73911"
     }
    }
   },
@@ -1669,6 +1949,22 @@
      "u": "https://www.spar.nl/paprika-rood-bio-1127500/",
      "note": "gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Paprika rood",
+     "p": 1.25,
+     "g": 170,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/paprika-rood/58132",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Biologische paprika rood",
+     "p": 1.39,
+     "g": 170,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-biologische-paprika-rood/4526",
+     "note": "gewicht geschat"
+    }
    }
   },
   "spliterwten": {
@@ -1713,6 +2009,14 @@
      "p": 2.45,
      "g": 500,
      "u": "https://www.spar.nl/spliterwten-9249754/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Brandwijk Spliterwten",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/brandwijk-spliterwten/22983"
     }
    }
   },
@@ -1774,6 +2078,15 @@
      "u": "https://www.spar.nl/prei-stuk-9182359/",
      "note": "gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Prei",
+     "p": 0.59,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/prei/55927",
+     "note": "gewicht geschat"
+    }
    }
   },
   "knolselderij": {
@@ -1822,6 +2135,15 @@
      "p": 1.99,
      "g": 700,
      "u": "https://www.spar.nl/knolselderij-1301403/",
+     "note": "gewicht geschat"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Knolselderij",
+     "p": 1.69,
+     "g": 700,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/knolselderij/54658",
      "note": "gewicht geschat"
     }
    }
@@ -1887,6 +2209,20 @@
      "g": 500,
      "u": "https://www.spar.nl/sumsam-kokosmelk-0.17-9247064/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Sum & Sam Kokosmelk 17%",
+     "p": 2.95,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/sum-sam-kokosmelk-17/120881"
+    },
+    "b": {
+     "n": "Bio+ Kokosmelk 18% vet",
+     "p": 1.49,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/bio-kokosmelk-18-vet/121466"
+    }
    }
   },
   "kerrie": {
@@ -1934,6 +2270,14 @@
      "p": 0.55,
      "g": 35,
      "u": "https://www.spar.nl/spar-spar-kerriepoeder-9261622/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Kerriepoeder",
+     "p": 0.57,
+     "g": 48,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/kruiden-specerijen/g-woon-kerriepoeder/99611"
     }
    }
   },
@@ -2006,6 +2350,21 @@
      "g": 1000,
      "u": "https://www.spar.nl/koopmans-biologische-tarwebloem-3272966/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Koopmans Kristalbloem patent",
+     "p": 1.09,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/bakproducten-suiker/koopmans-kristalbloem-patent/64592"
+    },
+    "b": {
+     "n": "Bio+ Tarwemeel",
+     "p": 1.39,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/biologische-voorraadkast/bio-tarwemeel/48612",
+     "note": "meel"
+    }
    }
   },
   "stroop": {
@@ -2050,6 +2409,14 @@
      "p": 1.85,
      "g": 500,
      "u": "https://www.spar.nl/friesche-vlag-keukenstroop-zeeuwse-1154362/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Van Gilse Keukenstroop zeeuws",
+     "p": 1.53,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/broodbeleg/van-gilse-keukenstroop-zeeuws/592"
     }
    }
   },
@@ -2108,6 +2475,15 @@
      "u": "https://www.spar.nl/g%27woon-kidneybonen-rood-9247071/",
      "note": "uitlekgewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Rode kidneybonen",
+     "p": 0.62,
+     "g": 240,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-rode-kidneybonen/123279",
+     "note": "uitlekgewicht geschat"
+    }
    }
   },
   "mais": {
@@ -2164,6 +2540,20 @@
      "p": 1.45,
      "g": 300,
      "u": "https://www.spar.nl/g%27woon-crispy-ma%C3%AFs-9206259/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Maiskorrels",
+     "p": 0.99,
+     "g": 300,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-maiskorrels/102419"
+    },
+    "b": {
+     "n": "Bio+ Mais",
+     "p": 1.45,
+     "g": 340,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/bio-mais/120221"
     }
    }
   },
@@ -2225,6 +2615,14 @@
      "p": 4.99,
      "g": 250,
      "u": "https://www.spar.nl/zalm-filet-op-huid-9246155/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Vis Marine Zalmfilet 2 st.",
+     "p": 4.99,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-vis/vis-marine-zalmfilet-2-st/121004"
     }
    }
   },
@@ -2295,6 +2693,20 @@
      "g": 350,
      "u": "https://www.spar.nl/broccoli-biologisch-2371324/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Broccoli",
+     "p": 1.34,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/broccoli/4431"
+    },
+    "b": {
+     "n": "Bio+ Biologische broccoli",
+     "p": 2.69,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-biologische-broccoli/6316"
+    }
    }
   },
   "zuurkool": {
@@ -2358,6 +2770,20 @@
      "g": 500,
      "u": "https://www.spar.nl/kramer-biologische-zuurkool-zuurkool-1385100/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Zuurkool naturel",
+     "p": 0.69,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/zuurkool-naturel/3461"
+    },
+    "b": {
+     "n": "Bio+ Biologische zuurkool naturel",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-biologische-zuurkool-naturel/56029"
+    }
    }
   },
   "andijvie": {
@@ -2402,6 +2828,14 @@
      "p": 2.15,
      "g": 400,
      "u": "https://www.spar.nl/andijvie-grof-9232770/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Andijvie",
+     "p": 2.95,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/andijvie/4426"
     }
    }
   },
@@ -2459,6 +2893,20 @@
      "p": 5.49,
      "g": 300,
      "u": "https://www.spar.nl/bio-gehakt-half-om-half-9211703/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Gehakt half om half",
+     "p": 4.59,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/gehakt-worst/dekavers-gehakt-half-om-half/4379"
+    },
+    "b": {
+     "n": "DekaVers Biologisch Half om half gehakt",
+     "p": 4.8,
+     "g": 300,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/gehakt-worst/dekavers-biologisch-half-om-half-gehakt/72209"
     }
    }
   },
@@ -2531,6 +2979,21 @@
      "u": "https://www.spar.nl/bio-sperziebonen-gebroken-9246241/",
      "note": "diepvries"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Sperziebonen",
+     "p": 2.05,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/sperziebonen/4437"
+    },
+    "b": {
+     "n": "Bio+ Sperziebonen gebroken",
+     "p": 1.29,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-groente/bio-sperziebonen-gebroken/120806",
+     "note": "diepvries"
+    }
    }
   },
   "slavink": {
@@ -2598,6 +3061,20 @@
      "g": 200,
      "u": "https://www.spar.nl/bio-slavink-2-stuks-9211378/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Slavink 4 stuks",
+     "p": 3.75,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vlugklaar/dekavers-slavink-4-stuks/63824"
+    },
+    "b": {
+     "n": "DekaVers Bio slavink 2 st.",
+     "p": 3.7,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/varkensvlees/dekavers-bio-slavink-2-st/113365"
+    }
    }
   },
   "mie": {
@@ -2653,6 +3130,14 @@
      "g": 500,
      "u": "https://www.spar.nl/g%27woon-mienestjes-9253997/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Soubry Chinese mie",
+     "p": 0.77,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/soubry-chinese-mie/9294"
+    }
    }
   },
   "bamigroente": {
@@ -2697,6 +3182,14 @@
      "p": 2.15,
      "g": 450,
      "u": "https://www.spar.nl/bami-nasi-groenten-9232043/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Bami-nasi groente",
+     "p": 1.95,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bami-nasi-groente/113037"
     }
    }
   },
@@ -2744,6 +3237,14 @@
      "p": 1.45,
      "g": 400,
      "u": "https://www.spar.nl/soepgroenten-basis-9231470/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Soepgroente",
+     "p": 1.12,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/soepgroente/96644"
     }
    }
   },
@@ -2797,6 +3298,20 @@
      "p": 1.35,
      "g": 200,
      "u": "https://www.spar.nl/g%27woon-soepballetjes-9246867/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Soepballetjes",
+     "p": 0.98,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/houdbare-soepen/g-woon-soepballetjes/121447"
+    },
+    "b": {
+     "n": "DekaVers Biologisch Bio rundersoepballetjes",
+     "p": 4.81,
+     "g": 275,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/biologische-vlees-kip-vleeswaren/dekavers-biologisch-bio-rundersoepballetjes/90611"
     }
    }
   },
@@ -2858,6 +3373,20 @@
      "g": 120,
      "u": "https://www.spar.nl/g%27woon-bouillonblok-groente-blokjes-3128849/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Bouillonblokjes groenten",
+     "p": 0.54,
+     "g": 120,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/houdbare-soepen/g-woon-bouillonblokjes-groenten/91085"
+    },
+    "b": {
+     "n": "Bio+ Bouillonblokjes groente",
+     "p": 0.59,
+     "g": 60,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/biologische-voorraadkast/bio-bouillonblokjes-groente/53332"
+    }
    }
   },
   "stokbrood": {
@@ -2913,6 +3442,14 @@
      "g": 250,
      "u": "https://www.spar.nl/g%27woon-baguette-9158873/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Frans stokbrood",
+     "p": 1.39,
+     "g": 440,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/brood/dekavers-frans-stokbrood/87438"
+    }
    }
   },
   "creme fraiche": {
@@ -2966,6 +3503,20 @@
      "g": 200,
      "u": "https://www.spar.nl/%C3%B6ing-creme-fraiche-9240883/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Oing Creme fraiche 30% vet",
+     "p": 0.95,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/slagroom-kookroom/oing-creme-fraiche-30-vet/82649"
+    },
+    "b": {
+     "n": "Bio+ Creme fraiche",
+     "p": 1.29,
+     "g": 125,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/slagroom-kookroom/bio-creme-fraiche/114385"
+    }
    }
   },
   "kibbeling": {
@@ -3014,6 +3565,14 @@
      "g": 245,
      "u": "https://www.spar.nl/iglo-kibbeling-9224134/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Vis Marine Kibbeling voorgebakken",
+     "p": 2.95,
+     "g": 350,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-vis/vis-marine-kibbeling-voorgebakken/48975"
+    }
    }
   },
   "friet": {
@@ -3059,6 +3618,14 @@
      "g": 1000,
      "u": "https://www.spar.nl/g%27woon-frites-2871432/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Franse friet",
+     "p": 1.45,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-aardappelproducten/g-woon-franse-friet/108889"
+    }
    }
   },
   "ijsbergsla": {
@@ -3103,6 +3670,15 @@
      "p": 1.35,
      "g": 200,
      "u": "https://www.spar.nl/ijsbergsla-9239769/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "IJsbergsla",
+     "p": 1.05,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/sla-verse-kruiden/ijsbergsla/4495",
+     "note": "1 stuk, gewicht geschat"
     }
    }
   },
@@ -3155,6 +3731,14 @@
      "p": 3.19,
      "g": 400,
      "u": "https://www.spar.nl/smaakt-rode-splitlinzen-bio-400-gr-9156296/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Brandwijk Rode linzen",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/brandwijk-rode-linzen/4549"
     }
    }
   },
@@ -3225,6 +3809,14 @@
      "g": 450,
      "u": "https://www.spar.nl/bio-spinazie-blad-9264573/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Gesneden bladspinazie deelblokjes",
+     "p": 1.35,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-groente/g-woon-gesneden-bladspinazie-deelblokjes/121132"
+    }
    }
   },
   "wraps": {
@@ -3273,6 +3865,14 @@
      "p": 1.15,
      "g": 370,
      "u": "https://www.spar.nl/spar-wraps-flour-tortilla-1940880/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Banderos Tortilla wraps 6 stuks",
+     "p": 0.93,
+     "g": 370,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/houdbare-maaltijden/banderos-tortilla-wraps-6-stuks/101028"
     }
    }
   },
@@ -3333,6 +3933,15 @@
      "p": 2.15,
      "g": 500,
      "u": "https://www.spar.nl/g%27woon-lasagnebladen-9252718/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Lasagnebladen volkoren",
+     "p": 1.25,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/g-woon-lasagnebladen-volkoren/123378",
+     "note": "volkoren"
     }
    }
   },
@@ -3403,6 +4012,20 @@
      "g": 450,
      "u": "https://www.spar.nl/bio-rode-kool-biologisch-met-appel-9264572/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Rode kool met appel",
+     "p": 0.35,
+     "g": 680,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-rode-kool-met-appel/85992"
+    },
+    "b": {
+     "n": "Bio+ Rode kool met appel",
+     "p": 0.87,
+     "g": 340,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/bio-rode-kool-met-appel/116157"
+    }
    }
   },
   "witlof": {
@@ -3453,6 +4076,14 @@
      "p": 2.59,
      "g": 500,
      "u": "https://www.spar.nl/witlof-grof-1314408/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Hollandse Witlof",
+     "p": 1.15,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/hollandse-witlof/4429"
     }
    }
   },
@@ -3522,6 +4153,22 @@
      "u": "https://www.spar.nl/bio-tuinerwten-9264574/",
      "note": "diepvries"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Doperwten extra fijn",
+     "p": 0.79,
+     "g": 680,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-doperwten-extra-fijn/101152",
+     "note": "pot"
+    },
+    "b": {
+     "n": "Bio+ Tuinerwten diepgevroren",
+     "p": 1.55,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-groente/bio-tuinerwten-diepgevroren/120807",
+     "note": "diepvries"
+    }
    }
   },
   "drumsticks": {
@@ -3578,6 +4225,14 @@
      "p": 4.69,
      "g": 600,
      "u": "https://www.spar.nl/kipdrumsticks-beter-leven-1-ster-9266214/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Scharrel kipdrumsticks",
+     "p": 6.36,
+     "g": 950,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/kip-kalkoen/dekavers-scharrel-kipdrumsticks/80321"
     }
    },
    "h": {
@@ -3657,6 +4312,20 @@
      "g": 360,
      "u": "https://www.spar.nl/bio-biologische-appelmoes-3227499/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Green Appelmoes",
+     "p": 0.34,
+     "g": 720,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruitconserven/green-appelmoes/27179"
+    },
+    "b": {
+     "n": "Bio+ Appelmoes",
+     "p": 1.19,
+     "g": 360,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruitconserven/bio-appelmoes/46261"
+    }
    }
   },
   "risottorijst": {
@@ -3702,6 +4371,14 @@
      "p": 2.75,
      "g": 400,
      "u": "https://www.spar.nl/lassie-risotto-rijst-3303667/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Risotto rijst",
+     "p": 1.49,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/g-woon-risotto-rijst/109467"
     }
    }
   },
@@ -3772,6 +4449,20 @@
      "g": 250,
      "u": "https://www.spar.nl/biologische-champignons-kastanje-9182021/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Champignons",
+     "p": 1.02,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/champignons/75978"
+    },
+    "b": {
+     "n": "Bio+ Kastanje champignons per bak",
+     "p": 2.15,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-kastanje-champignons-per-bak/75972"
+    }
    }
   },
   "satesaus": {
@@ -3819,6 +4510,14 @@
      "p": 1.45,
      "g": 500,
      "u": "https://www.spar.nl/g%27woon-sat%C3%A9saus-9192113/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Satesaus kant en klaar",
+     "p": 1.15,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/g-woon-satesaus-kant-en-klaar/95914"
     }
    }
   },
@@ -3886,6 +4585,20 @@
      "g": 500,
      "u": "https://www.spar.nl/bio-bio-penne-volkoren-9248163/",
      "note": "volkoren"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Penne rigate",
+     "p": 0.63,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/g-woon-penne-rigate/124310"
+    },
+    "b": {
+     "n": "Bio+ Penne",
+     "p": 0.79,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/bio-penne/125598"
     }
    }
   },
@@ -3957,6 +4670,15 @@
      "p": 2.29,
      "g": 500,
      "u": "https://www.spar.nl/bio-couscous-9262574/"
+    }
+   },
+   "dekamarkt": {
+    "b": {
+     "n": "Bio+ Couscous volkoren",
+     "p": 1.85,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/bio-couscous-volkoren/126097",
+     "note": "volkoren"
     }
    }
   },
@@ -4034,6 +4756,22 @@
      "p": 0.95,
      "g": 300,
      "u": "https://www.spar.nl/courgette-1348906/",
+     "note": "gewicht geschat"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Courgette",
+     "p": 0.79,
+     "g": 300,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/courgette/4439",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Biologische courgette",
+     "p": 1.35,
+     "g": 300,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-biologische-courgette/6636",
      "note": "gewicht geschat"
     }
    }
@@ -4114,6 +4852,22 @@
      "u": "https://www.spar.nl/bloemkool-bio-1109502/",
      "note": "gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Bloemkool",
+     "p": 1.95,
+     "g": 600,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bloemkool/4430",
+     "note": "gewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Biologische bloemkool",
+     "p": 2.89,
+     "g": 600,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-biologische-bloemkool/4488",
+     "note": "gewicht geschat"
+    }
    }
   },
   "vissticks": {
@@ -4163,6 +4917,14 @@
      "p": 2.49,
      "g": 450,
      "u": "https://www.spar.nl/vis-marine-vissticks-3242129/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Vis Marine Vissticks 15 stuks",
+     "p": 1.68,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-vis/vis-marine-vissticks-15-stuks/49125"
     }
    }
   },
@@ -4230,6 +4992,20 @@
      "g": 140,
      "u": "https://www.spar.nl/bio-biologische-groene-pesto-3405087/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Pesto alla genovese",
+     "p": 1.13,
+     "g": 190,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/tapas/g-woon-pesto-alla-genovese/113045"
+    },
+    "b": {
+     "n": "Bio+ Pesto groen",
+     "p": 1.69,
+     "g": 140,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/biologische-voorraadkast/bio-pesto-groen/58249"
+    }
    }
   },
   "kapucijners": {
@@ -4276,6 +5052,15 @@
      "p": 2.35,
      "g": 800,
      "u": "https://www.spar.nl/g%27woon-kapucijners-9254913/",
+     "note": "pot"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Hak Kapucijners",
+     "p": 3.09,
+     "g": 715,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/hak-kapucijners/5329",
      "note": "pot"
     }
    }
@@ -4347,6 +5132,20 @@
      "g": 140,
      "u": "https://www.spar.nl/trostomaten-205206/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Trostomaten los",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/trostomaten-los/3376"
+    },
+    "b": {
+     "n": "Bio+ Trostomaten",
+     "p": 2.79,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-trostomaten/13349"
+    }
    }
   },
   "cherrytomaten": {
@@ -4403,6 +5202,14 @@
      "p": 1.19,
      "g": 250,
      "u": "https://www.spar.nl/cherry-tomaten-5653401/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Cherry tomaten",
+     "p": 0.92,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/cherry-tomaten/4413"
     }
    }
   },
@@ -4489,6 +5296,22 @@
      "u": "https://www.spar.nl/biologische-komkommer-1118404/",
      "note": "1 stuk, ca. 400 g"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Komkommer",
+     "p": 0.85,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/komkommer/4463",
+     "note": "1 stuk, ca. 400 g"
+    },
+    "b": {
+     "n": "Bio+ Biologische komkommer",
+     "p": 1.69,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-biologische-komkommer/4520",
+     "note": "1 stuk, ca. 400 g"
+    }
    }
   },
   "rucola": {
@@ -4552,6 +5375,20 @@
      "g": 85,
      "u": "https://www.spar.nl/rucola-9239764/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Rucola",
+     "p": 0.99,
+     "g": 85,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/sla-verse-kruiden/rucola/114410"
+    },
+    "b": {
+     "n": "Bio+ Biologische rucola",
+     "p": 1.19,
+     "g": 40,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/sla-verse-kruiden/bio-biologische-rucola/58883"
+    }
    }
   },
   "verse spinazie": {
@@ -4609,6 +5446,14 @@
      "p": 1.39,
      "g": 100,
      "u": "https://www.spar.nl/bio-baby-spinazie-biologisch-3407446/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Spinazie gewassen",
+     "p": 1.99,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/spinazie-gewassen/96649"
     }
    }
   },
@@ -4670,6 +5515,14 @@
      "u": "https://www.spar.nl/rode-uien-9227546/",
      "note": "3 stuks, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Rode uien los",
+     "p": 0.6,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/rode-uien-los/82683"
+    }
    }
   },
   "sjalotten": {
@@ -4728,6 +5581,14 @@
      "g": 500,
      "u": "https://www.spar.nl/sjalotten-9236369/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Sjalotten",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/sjalotten/110779"
+    }
    }
   },
   "aubergine": {
@@ -4783,6 +5644,15 @@
      "p": 1.39,
      "g": 350,
      "u": "https://www.spar.nl/aubergine-5610176/",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Aubergine",
+     "p": 0.95,
+     "g": 350,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/aubergine/4465",
      "note": "1 stuk, gewicht geschat"
     }
    }
@@ -4842,6 +5712,15 @@
      "u": "https://www.spar.nl/pompoen-oranje-9204352/",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Flespompoen",
+     "p": 2.89,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/flespompoen/82158",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "zoete aardappel": {
@@ -4886,6 +5765,14 @@
      "p": 3.49,
      "g": 1000,
      "u": "https://www.spar.nl/zoete-aardappel-9165160/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Zoete aardappelen",
+     "p": 3.18,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/aardappelen/zoete-aardappelen/25560"
     }
    }
   },
@@ -4945,6 +5832,15 @@
      "g": 500,
      "u": "https://www.spar.nl/bleekselderij-1366505/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Bleekselderij",
+     "p": 1.39,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bleekselderij/4435",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "venkel": {
@@ -4995,6 +5891,15 @@
      "u": "https://www.spar.nl/venkel-9178725/",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Venkel",
+     "p": 1.19,
+     "g": 300,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/venkel/4624",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "spruitjes": {
@@ -5039,6 +5944,14 @@
      "p": 0.99,
      "g": 500,
      "u": "https://www.spar.nl/spruiten-5289246/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Spruiten verpakt",
+     "p": 1.99,
+     "g": 750,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/dekavers-spruiten-verpakt/99508"
     }
    }
   },
@@ -5105,6 +6018,21 @@
      "g": 500,
      "u": "https://www.spar.nl/biologische-rode-bieten-gekookt-1950282/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Rode bieten schijven",
+     "p": 2.15,
+     "g": 680,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-rode-bieten-schijven/115684",
+     "note": "pot"
+    },
+    "b": {
+     "n": "Bio+ Biologische rode bieten gekookt",
+     "p": 1.45,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-biologische-rode-bieten-gekookt/9"
+    }
    }
   },
   "peultjes": {
@@ -5150,6 +6078,14 @@
      "p": 3.39,
      "g": 250,
      "u": "https://www.spar.nl/peulen-9232153/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Eat Me Peulen",
+     "p": 2.89,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/eat-me-peulen/79219"
     }
    }
   },
@@ -5202,6 +6138,20 @@
      "g": 200,
      "u": "https://www.spar.nl/taug%C3%A9-zak-200-gram-9241861/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Tauge",
+     "p": 1.59,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/tauge/94376"
+    },
+    "b": {
+     "n": "Bio tauge",
+     "p": 1.15,
+     "g": 100,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bio-tauge/76242"
+    }
    }
   },
   "paksoi": {
@@ -5250,6 +6200,15 @@
      "p": 1.79,
      "g": 200,
      "u": "https://www.spar.nl/paksoi-1303007/",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Paksoi",
+     "p": 1.49,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/paksoi/95076",
      "note": "1 stuk, gewicht geschat"
     }
    }
@@ -5316,6 +6275,21 @@
      "u": "https://www.spar.nl/spitskool-2325365/",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Spitskool",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/spitskool/96651"
+    },
+    "b": {
+     "n": "DekaVers Bio spitskool",
+     "p": 2.09,
+     "g": 800,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/dekavers-bio-spitskool/96152",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "avocado": {
@@ -5378,6 +6352,15 @@
      "u": "https://www.spar.nl/avocado-9159224/",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Avocado",
+     "p": 1.45,
+     "g": 170,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/avocado/57948",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "lente-ui": {
@@ -5427,6 +6410,15 @@
      "u": "https://www.spar.nl/bosuien-9145853/",
      "note": "1 bosje, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Bosui",
+     "p": 0.95,
+     "g": 100,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/bosui/4462",
+     "note": "1 bosje, gewicht geschat"
+    }
    }
   },
   "gember": {
@@ -5472,6 +6464,20 @@
      "p": 2.45,
      "g": 150,
      "u": "https://www.spar.nl/gember-9231752/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Gember los",
+     "p": 0.99,
+     "g": 100,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/sla-verse-kruiden/gember-los/55786"
+    },
+    "b": {
+     "n": "Eat Me Biologische gember",
+     "p": 1.99,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/sla-verse-kruiden/eat-me-biologische-gember/57074"
     }
    }
   },
@@ -5521,6 +6527,15 @@
      "p": 1.25,
      "g": 30,
      "u": "https://www.spar.nl/rode-pepers-1132229/",
+     "note": "2 stuks, gewicht geschat"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Eat Me Rode pepers",
+     "p": 0.99,
+     "g": 30,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/sla-verse-kruiden/eat-me-rode-pepers/66735",
      "note": "2 stuks, gewicht geschat"
     }
    }
@@ -5582,6 +6597,20 @@
      "u": "https://www.spar.nl/biologische-citroenen-1113208/",
      "note": "2 stuks, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Citroenen",
+     "p": 2.39,
+     "g": 750,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/citroenen/86284"
+    },
+    "b": {
+     "n": "Bio+ Biologische citroenen verpakt per 2",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/bio-biologische-citroenen-verpakt-per-2/4527"
+    }
    }
   },
   "limoen": {
@@ -5636,6 +6665,15 @@
      "u": "https://www.spar.nl/limoenen-5610613/",
      "note": "3 stuks, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Limoenen",
+     "p": 1.19,
+     "g": 210,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/limoenen/97419",
+     "note": "3 stuks, gewicht geschat"
+    }
    }
   },
   "verse kruiden": {
@@ -5681,6 +6719,14 @@
      "p": 0.99,
      "g": 30,
      "u": "https://www.spar.nl/peterselie-9205681/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Peterselie krul",
+     "p": 0.99,
+     "g": 30,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/sla-verse-kruiden/peterselie-krul/78697"
     }
    }
   },
@@ -5753,6 +6799,21 @@
      "u": "https://www.spar.nl/bio-appels-crisp-pink-biologisch-1316206/",
      "note": "4 stuks, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Hollandse Jonagold",
+     "p": 0.83,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/hollandse-jonagold/4423"
+    },
+    "b": {
+     "n": "Bio braeburn verpakt",
+     "p": 2.49,
+     "g": 600,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/bio-braeburn-verpakt/95803",
+     "note": "4 stuks, gewicht geschat"
+    }
    }
   },
   "diepvries groente": {
@@ -5800,6 +6861,14 @@
      "g": 680,
      "u": "https://www.spar.nl/g%27woon-doperwtjes-worteljes-9206982/",
      "note": "pot"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Hollandse groente",
+     "p": 1.49,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-groente/g-woon-hollandse-groente/121045"
     }
    }
   },
@@ -5861,6 +6930,20 @@
      "u": "https://www.spar.nl/bio-biologische-fusilli-volkoren-3426726/",
      "note": "volkoren"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Grand'Italia Fusilli",
+     "p": 1.95,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/grand-italia-fusilli/9305"
+    },
+    "b": {
+     "n": "Bio+ Fusilli",
+     "p": 1.19,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/bio-fusilli/125597"
+    }
    }
   },
   "tagliatelle": {
@@ -5916,6 +6999,14 @@
      "g": 500,
      "u": "https://www.spar.nl/grand%27italia-tagliatelle-all%27uovo-5113881/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Tagliatelle met ei",
+     "p": 1.85,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/g-woon-tagliatelle-met-ei/123682"
+    }
    }
   },
   "volkoren pasta": {
@@ -5962,6 +7053,14 @@
      "p": 0.85,
      "g": 500,
      "u": "https://www.spar.nl/bio-spaghetti-volkoren-bio-9172597/"
+    }
+   },
+   "dekamarkt": {
+    "b": {
+     "n": "Bio+ Penne volkoren",
+     "p": 0.69,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/bio-penne-volkoren/54688"
     }
    }
   },
@@ -6020,6 +7119,20 @@
      "g": 400,
      "u": "https://www.spar.nl/g%27woon-zilvervlies-rijst-3202380/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Zilvervliesrijst",
+     "p": 1.04,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/g-woon-zilvervliesrijst/84916"
+    },
+    "b": {
+     "n": "Bio+ Zilvervliesrijst",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/bio-zilvervliesrijst/123410"
+    }
    }
   },
   "basmatirijst": {
@@ -6076,6 +7189,20 @@
      "p": 2.29,
      "g": 1000,
      "u": "https://www.spar.nl/g%27woon-rijst-basmati-9225333/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Basmatirijst",
+     "p": 1.59,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/g-woon-basmatirijst/111356"
+    },
+    "b": {
+     "n": "Bio+ Basmatirijst",
+     "p": 1.49,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/bio-basmatirijst/122992"
     }
    }
   },
@@ -6137,6 +7264,14 @@
      "g": 1000,
      "u": "https://www.spar.nl/duru-bulgur-grof-9200877/"
     }
+   },
+   "dekamarkt": {
+    "b": {
+     "n": "Bio+ Bulgur volkoren",
+     "p": 1.95,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/bio-bulgur-volkoren/126098"
+    }
    }
   },
   "quinoa": {
@@ -6189,6 +7324,20 @@
      "g": 400,
      "u": "",
      "est": "ah"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Riso Vignola Quinoa 3-kleuren",
+     "p": 2.49,
+     "g": 275,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/riso-vignola-quinoa-3-kleuren/71364"
+    },
+    "b": {
+     "n": "Bio+ Quinoa",
+     "p": 2.19,
+     "g": 300,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/bio-quinoa/126577"
     }
    }
   },
@@ -6255,6 +7404,20 @@
      "g": 500,
      "u": "https://www.spar.nl/bio-havermout-fijn-9254006/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Havermout fijn",
+     "p": 0.74,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/muesli-cereals-pap/g-woon-havermout-fijn/117792"
+    },
+    "b": {
+     "n": "Bio+ Havermout fijn",
+     "p": 1.15,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/muesli-cereals-pap/bio-havermout-fijn/124917"
+    }
    }
   },
   "rijstnoedels": {
@@ -6300,6 +7463,14 @@
      "p": 1.99,
      "g": 250,
      "u": "https://www.spar.nl/sumsam-mihoen-9180685/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Sum & Sam Mihoen",
+     "p": 1.24,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/sum-sam-mihoen/80123"
     }
    }
   },
@@ -6349,6 +7520,14 @@
      "g": 500,
      "u": "https://www.spar.nl/grand%27italia-gnocchi-di-patate-9153945/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Grand'Italia Gnocchi di patate",
+     "p": 2.35,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/grand-italia-gnocchi-di-patate/5963"
+    }
    }
   },
   "tortellini": {
@@ -6397,6 +7576,14 @@
      "p": 2.85,
      "g": 250,
      "u": "https://www.spar.nl/daily-chef-tortellini-tomaat-kaas-9139913/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Daily Chef Tortellini tomaat-kaas",
+     "p": 2.79,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/verse-maaltijden/daily-chef-tortellini-tomaat-kaas/62828"
     }
    }
   },
@@ -6448,6 +7635,14 @@
      "g": 450,
      "u": "https://www.spar.nl/g%27woon-bladerdeeg-naturel-9186509/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Bladerdeeg",
+     "p": 1.18,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-fruit-deeg/g-woon-bladerdeeg/110556"
+    }
    }
   },
   "paneermeel": {
@@ -6495,6 +7690,14 @@
      "g": 150,
      "u": "https://www.spar.nl/g%27woon-g%27woon-paneermeel-9258129/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Weltgold Paneermeel",
+     "p": 0.74,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/kruiden-specerijen/weltgold-paneermeel/593"
+    }
    }
   },
   "maizena": {
@@ -6539,6 +7742,14 @@
      "p": 0.95,
      "g": 250,
      "u": "https://www.spar.nl/duryea-maizena-2864177/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Duryea Maizena",
+     "p": 0.79,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/bakproducten-suiker/duryea-maizena/8961"
     }
    }
   },
@@ -6597,6 +7808,20 @@
      "g": 750,
      "u": "https://www.spar.nl/van-gilse-kristalsuiker-biologisch-9201962/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Van Gilse Kristalsuiker",
+     "p": 0.72,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/bakproducten-suiker/van-gilse-kristalsuiker/3446"
+    },
+    "b": {
+     "n": "Van Gilse Kristalsuiker biologische",
+     "p": 1.45,
+     "g": 750,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/biologische-voorraadkast/van-gilse-kristalsuiker-biologische/3523"
+    }
    }
   },
   "pita": {
@@ -6649,6 +7874,14 @@
      "u": "https://www.spar.nl/g%27woon-pitabroodjes-9251790/",
      "note": "10 stuks, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Pitabroodjes 2 x 5 st.",
+     "p": 0.75,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/afbakbrood/g-woon-pitabroodjes-2-x-5-st/123141"
+    }
    }
   },
   "naan": {
@@ -6698,6 +7931,14 @@
      "p": 3.69,
      "g": 220,
      "u": "https://www.spar.nl/patak%27s-naan-plain-9194384/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Patak's Naan plain",
+     "p": 3.05,
+     "g": 240,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/patak-s-naan-plain/92155"
     }
    }
   },
@@ -6751,6 +7992,15 @@
      "u": "https://www.spar.nl/mr-big-mouth-brioche-style-bun-9254359/",
      "note": "4 stuks, gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Hamburgerbol",
+     "p": 1.59,
+     "g": 240,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/bolletjes-croissants/dekavers-hamburgerbol/108204",
+     "note": "4 stuks, gewicht geschat"
+    }
    }
   },
   "tortillachips": {
@@ -6802,6 +8052,14 @@
      "g": 165,
      "u": "https://www.spar.nl/g%27woon-chips-naturel-tortilla-3148084/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Tortilla chips naturel",
+     "p": 0.58,
+     "g": 165,
+     "u": "https://www.dekamarkt.nl/producten/snacks-snoep/chips/g-woon-tortilla-chips-naturel/85979"
+    }
    }
   },
   "taco schelpen": {
@@ -6847,6 +8105,14 @@
      "p": 2.69,
      "g": 135,
      "u": "https://www.spar.nl/spar-taco-shells-1940872/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Banderos Taco schelpen 12 stuks",
+     "p": 1.89,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/banderos-taco-schelpen-12-stuks/100467"
     }
    }
   },
@@ -6894,6 +8160,14 @@
      "p": 1.05,
      "g": 250,
      "u": "https://www.spar.nl/melkan-kookroom-20-9244509/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Melkan Kookroom 20% vet",
+     "p": 0.97,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/slagroom-kookroom/melkan-kookroom-20-vet/121012"
     }
    }
   },
@@ -6955,6 +8229,20 @@
      "g": 500,
      "u": "https://www.spar.nl/melkan-slagroom-35-vet-5334764/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Melkan Verse slagroom 35% vet",
+     "p": 1.69,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/slagroom-kookroom/melkan-verse-slagroom-35-vet/20513"
+    },
+    "b": {
+     "n": "Bio+ Slagroom 35%",
+     "p": 1.45,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/slagroom-kookroom/bio-slagroom-35/114381"
+    }
    }
   },
   "griekse yoghurt": {
@@ -7007,6 +8295,14 @@
      "p": 1.89,
      "g": 1000,
      "u": "https://www.spar.nl/melkan-griekse-yoghurt-10-vet-9237296/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Melkan Yoghurt griekse stijl 10% vet",
+     "p": 1.55,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/yoghurt-kwark-pap/melkan-yoghurt-griekse-stijl-10-vet/118452"
     }
    }
   },
@@ -7073,6 +8369,20 @@
      "g": 500,
      "u": "https://www.spar.nl/bio-kwark-biologische-9255424/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Oing Magere kwark",
+     "p": 0.95,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/yoghurt-kwark-pap/oing-magere-kwark/70545"
+    },
+    "b": {
+     "n": "Bio+ Magere kwark bio",
+     "p": 1.59,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/yoghurt-kwark-pap/bio-magere-kwark-bio/125346"
+    }
    }
   },
   "roomkaas": {
@@ -7119,6 +8429,14 @@
      "p": 3.39,
      "g": 200,
      "u": "https://www.spar.nl/philadelphia-naturel-9224994/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Philadelphia Naturel",
+     "p": 2.89,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/philadelphia-naturel/13796"
     }
    }
   },
@@ -7173,6 +8491,22 @@
      "p": 0.95,
      "g": 125,
      "u": "https://www.spar.nl/fresca-d-oro-mozzarella-9133251/",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Fresca d'oro Mozzarella",
+     "p": 0.85,
+     "g": 125,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/fresca-d-oro-mozzarella/60401",
+     "note": "uitlekgewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Mozzarella",
+     "p": 2.49,
+     "g": 125,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/bio-mozzarella/115023",
      "note": "uitlekgewicht geschat"
     }
    }
@@ -7235,6 +8569,20 @@
      "g": 200,
      "u": "https://www.spar.nl/melkan-melkan-fetakaas-9258360/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DODONI Feta",
+     "p": 3.09,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/dodoni-feta/120195"
+    },
+    "b": {
+     "n": "Bio+ Feta",
+     "p": 2.55,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/bio-feta/75444"
+    }
    }
   },
   "halloumi": {
@@ -7284,6 +8632,14 @@
      "g": 200,
      "u": "https://www.spar.nl/salakis-salakis-halloumi-200g-9253650/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Dodoni Halloumi",
+     "p": 4.19,
+     "g": 225,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/dodoni-halloumi/120197"
+    }
    }
   },
   "goudse kaas": {
@@ -7330,6 +8686,20 @@
      "p": 8.79,
      "g": 940,
      "u": "https://www.spar.nl/zuivelmeester-kaas-jong-belegen-48-stuk-9206762/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Zuivelmeester Gouda kaas jong belegen 48+",
+     "p": 8.25,
+     "g": 960,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/kaas-stuk/zuivelmeester-gouda-kaas-jong-belegen-48/113535"
+    },
+    "b": {
+     "n": "DekaVers bio Jong belegen stuk",
+     "p": 6.99,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/kaas-stuk/dekavers-bio-jong-belegen-stuk/110264"
     }
    }
   },
@@ -7412,6 +8782,21 @@
      "u": "https://www.spar.nl/bio-bio-yoghurt-mager-9161459/",
      "note": "mager"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Zuivelmeester Magere yoghurt",
+     "p": 0.74,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/yoghurt-kwark-pap/zuivelmeester-magere-yoghurt/115874",
+     "note": "mager"
+    },
+    "b": {
+     "n": "Bio+ Yoghurt halfvol",
+     "p": 1.59,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/yoghurt-kwark-pap/bio-yoghurt-halfvol/71912"
+    }
    }
   },
   "kippendijen": {
@@ -7476,6 +8861,14 @@
      "u": "https://www.spar.nl/spar-kipdijfilet-9176392/"
     }
    },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Scharrel kipdijfilet",
+     "p": 7.01,
+     "g": 585,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/kip-kalkoen/dekavers-scharrel-kipdijfilet/84359"
+    }
+   },
    "h": {
     "ah": {
      "n": "Wahid Halal kipdijfilet",
@@ -7533,6 +8926,14 @@
      "p": 5.99,
      "g": 375,
      "u": "https://www.spar.nl/spar-kipdijshoarma-9176380/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Scharrel kipdijshoarma",
+     "p": 9.44,
+     "g": 700,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/kip-kalkoen/dekavers-scharrel-kipdijshoarma/80326"
     }
    },
    "h": {
@@ -7594,6 +8995,14 @@
      "u": "https://www.spar.nl/spar-kip-kalkoen-gehakt-9232487/"
     }
    },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Scharrel kipgehakt",
+     "p": 3.99,
+     "g": 300,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/kip-kalkoen/dekavers-scharrel-kipgehakt/115754"
+    }
+   },
    "h": {
     "ah": {
      "n": "Wahid Kip gehakt",
@@ -7652,6 +9061,14 @@
      "g": 240,
      "u": "https://www.spar.nl/spar-speklap-zonder-zwoerd-2-stuks-9212050/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Speklappen 2 stuks",
+     "p": 3.64,
+     "g": 280,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/varkensvlees/dekavers-speklappen-2-stuks/3225"
+    }
    }
   },
   "varkenshaas": {
@@ -7697,6 +9114,14 @@
      "p": 6.11,
      "g": 325,
      "u": "https://www.spar.nl/spar-varkenshaas-9212029/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Varkenshaas culinair",
+     "p": 5.28,
+     "g": 320,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/varkensvlees/dekavers-varkenshaas-culinair/9733"
     }
    }
   },
@@ -7748,6 +9173,14 @@
      "p": 4.48,
      "g": 380,
      "u": "https://www.spar.nl/spar-schouderkarbonade-2-stuks-9212045/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Schouderkarbonade 3 stuks",
+     "p": 4.26,
+     "g": 510,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/varkensvlees/dekavers-schouderkarbonade-3-stuks/67849"
     }
    }
   },
@@ -7805,6 +9238,14 @@
      "p": 2.69,
      "g": 300,
      "u": "https://www.spar.nl/spar-varkenssaucijs-3-stuks-9211991/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Varkensbraadworst 6 stuks",
+     "p": 4.15,
+     "g": 540,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/gehakt-worst/dekavers-varkensbraadworst-6-stuks/43211"
     }
    }
   },
@@ -7869,6 +9310,14 @@
      "g": 100,
      "u": "https://www.spar.nl/bio-slagers-achterham-9265979/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Schouderham dikke plak",
+     "p": 2.09,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vleeswaren/dekavers-schouderham-dikke-plak/114747"
+    }
    }
   },
   "chorizo": {
@@ -7913,6 +9362,14 @@
      "p": 3.29,
      "g": 110,
      "u": "https://www.spar.nl/spar-chorizo-8550204/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Slagerhuis Chorizo",
+     "p": 2.95,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/tapas/slagerhuis-chorizo/66473"
     }
    }
   },
@@ -7977,6 +9434,20 @@
      "p": 4.89,
      "g": 200,
      "u": "https://www.spar.nl/bio-hamburger-rund-2-stuks-9211698/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Runderhamburger",
+     "p": 8.09,
+     "g": 540,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/gehakt-worst/dekavers-runderhamburger/117753"
+    },
+    "b": {
+     "n": "DekaVers Biologisch Runderhamburger 2 stuks",
+     "p": 3.9,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/biologische-vlees-kip-vleeswaren/dekavers-biologisch-runderhamburger-2-stuks/90609"
     }
    },
    "h": {
@@ -8044,6 +9515,20 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Biefstuk 2 stuks",
+     "p": 8.37,
+     "g": 280,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/rundvlees/dekavers-biefstuk-2-stuks/4292"
+    },
+    "b": {
+     "n": "DekaVers Biologisch Runderbiefstuk",
+     "p": 4.95,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/rundvlees/dekavers-biologisch-runderbiefstuk/90603"
+    }
    }
   },
   "kalkoenfilet": {
@@ -8096,6 +9581,14 @@
      "g": 150,
      "u": "https://www.spar.nl/slagerskwaliteit-slagerskwaliteit-kalkoenfilet-slagers-kwaliteit-9258296/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Kalkoenfilet",
+     "p": 2.85,
+     "g": 100,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vleeswaren/dekavers-kalkoenfilet/112532"
+    }
    }
   },
   "kabeljauw": {
@@ -8142,6 +9635,14 @@
      "p": 7.59,
      "g": 400,
      "u": "https://www.spar.nl/vis-marine-kabeljauwfilets-4-stuks-9228133/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Vis Marine Kabeljauwfilet 4 stuks",
+     "p": 6.89,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-vis/vis-marine-kabeljauwfilet-4-stuks/49672"
     }
    }
   },
@@ -8190,6 +9691,14 @@
      "p": 2.69,
      "g": 540,
      "u": "https://www.spar.nl/vis-marine-pangasius-filets-9188805/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Vis Marine Koolvisfilet 4 stuks",
+     "p": 2.65,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-vis/vis-marine-koolvisfilet-4-stuks/49562"
     }
    }
   },
@@ -8241,6 +9750,15 @@
      "p": 1.69,
      "g": 112,
      "u": "https://www.spar.nl/statesman-statesman-tonijnstukken-msc-in-water-9257975/",
+     "note": "160 g, uitgelekt ca. 112 g"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Statesman Tonijnstukken in water",
+     "p": 1.45,
+     "g": 112,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/visconserven/statesman-tonijnstukken-in-water/124990",
      "note": "160 g, uitgelekt ca. 112 g"
     }
    }
@@ -8302,6 +9820,14 @@
      "g": 450,
      "u": "https://www.spar.nl/vis-marine-wokgarnalen-9187000/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Vis Marine Wok garnalen rauw en gepeld",
+     "p": 6.89,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-vis/vis-marine-wok-garnalen-rauw-en-gepeld/82500"
+    }
    }
   },
   "gerookte zalm": {
@@ -8361,6 +9887,20 @@
      "g": 200,
      "u": "https://www.spar.nl/gerookte-zalmfilet-atlantisch-9230655/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Atlantic Noorse zalm gerookt",
+     "p": 5.95,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vis/atlantic-noorse-zalm-gerookt/73779"
+    },
+    "b": {
+     "n": "Bio+ Noorse zalm gerookt",
+     "p": 4.79,
+     "g": 100,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vis/bio-noorse-zalm-gerookt/122831"
+    }
    }
   },
   "bacon": {
@@ -8417,6 +9957,14 @@
      "p": 2.45,
      "g": 200,
      "u": "https://www.spar.nl/slagerskwaliteit-slagerskwaliteit-ontbijtspek-verpakte-vleeswaren-9258976/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Ontbijtspek",
+     "p": 2.09,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vleeswaren/dekavers-ontbijtspek/120507"
     }
    }
   },
@@ -8477,6 +10025,20 @@
      "g": 550,
      "u": "https://www.spar.nl/bio-tofu-9221535/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Vivera Tofu",
+     "p": 2.29,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vegetarisch/vivera-tofu/94125"
+    },
+    "b": {
+     "n": "Bio+ Tofu blok",
+     "p": 1.99,
+     "g": 550,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vegetarisch/bio-tofu-blok/110044"
+    }
    }
   },
   "tempeh": {
@@ -8525,6 +10087,14 @@
      "g": 250,
      "u": "",
      "est": "ah"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Go Vega Tempeh blok",
+     "p": 2.19,
+     "g": 395,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vegetarisch/go-vega-tempeh-blok/124580"
     }
    }
   },
@@ -8590,6 +10160,22 @@
      "u": "https://www.spar.nl/g%27woon-kikkererwten-9254362/",
      "note": "uitlekgewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Kikkererwten",
+     "p": 0.81,
+     "g": 246,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-kikkererwten/124520",
+     "note": "uitlekgewicht geschat"
+    },
+    "b": {
+     "n": "Bio+ Kikkererwten",
+     "p": 0.99,
+     "g": 240,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/bio-kikkererwten/68735",
+     "note": "uitlekgewicht geschat"
+    }
    }
   },
   "zwarte bonen": {
@@ -8645,6 +10231,15 @@
      "p": 1.69,
      "g": 228,
      "u": "https://www.spar.nl/hak-zwarte-bonen-in-pak-9228594/",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Zwarte bonen",
+     "p": 0.89,
+     "g": 240,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-zwarte-bonen/126873",
      "note": "uitlekgewicht geschat"
     }
    }
@@ -8706,6 +10301,15 @@
      "p": 1.45,
      "g": 340,
      "u": "https://www.spar.nl/g%27woon-bonen-witte-9250938/",
+     "note": "pot"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Witte bonen",
+     "p": 1.19,
+     "g": 340,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-witte-bonen/124306",
      "note": "pot"
     }
    }
@@ -8771,6 +10375,20 @@
      "g": 360,
      "u": "https://www.spar.nl/bio-biologische-witte-bonen-in-tomatensaus-3227502/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Witte bonen in tomatensaus",
+     "p": 0.71,
+     "g": 700,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-witte-bonen-in-tomatensaus/125778"
+    },
+    "b": {
+     "n": "Bio+ Witte bonen in tomatensaus",
+     "p": 1.17,
+     "g": 360,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/bio-witte-bonen-in-tomatensaus/46204"
+    }
    }
   },
   "vegagehakt": {
@@ -8818,6 +10436,14 @@
      "g": 200,
      "u": "",
      "est": "ah"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Go Vega! Gehakt rulstukjes",
+     "p": 1.59,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vegetarisch/go-vega-gehakt-rulstukjes/108834"
     }
    }
   },
@@ -8873,6 +10499,22 @@
      "p": 1.05,
      "g": 240,
      "u": "https://www.spar.nl/g%27woon-g%27woon-linzen-9254003/",
+     "note": "uitlekgewicht geschat"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Linzen",
+     "p": 0.89,
+     "g": 240,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-linzen/126080",
+     "note": "uitlekgewicht geschat"
+    },
+    "b": {
+     "n": "Smaakt Groene linzen",
+     "p": 2.19,
+     "g": 240,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/speciale-voeding/smaakt-groene-linzen/30113",
      "note": "uitlekgewicht geschat"
     }
    }
@@ -8950,6 +10592,20 @@
      "g": 500,
      "u": "https://www.spar.nl/bio-olijfolie-bio-9225323/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Olijfolie traditioneel",
+     "p": 7.59,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/g-woon-olijfolie-traditioneel/111206"
+    },
+    "b": {
+     "n": "Bio+ Olijfolie extra vierge",
+     "p": 5.99,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/bio-olijfolie-extra-vierge/112827"
+    }
    }
   },
   "zonnebloemolie": {
@@ -9007,6 +10663,20 @@
      "g": 1000,
      "u": "https://www.spar.nl/spar-zonnebloemolie-9249760/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Goldsun Zonnebloemolie",
+     "p": 1.39,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/goldsun-zonnebloemolie/56089"
+    },
+    "b": {
+     "n": "Bio+ Zonnebloemolie",
+     "p": 2.25,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/bio-zonnebloemolie/106845"
+    }
    }
   },
   "sojasaus": {
@@ -9061,6 +10731,14 @@
      "g": 150,
      "u": "https://www.spar.nl/sumsam-sojasaus-3199363/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Inproba Sojasaus",
+     "p": 1.12,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/inproba-sojasaus/8355"
+    }
    }
   },
   "sambal": {
@@ -9105,6 +10783,14 @@
      "p": 1.19,
      "g": 200,
      "u": "https://www.spar.nl/sumsam-sambal-oelek-9238741/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Inproba Sambal oelek",
+     "p": 1.51,
+     "g": 425,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/inproba-sambal-oelek/65458"
     }
    }
   },
@@ -9152,6 +10838,14 @@
      "p": 0.95,
      "g": 250,
      "u": "https://www.spar.nl/g%27woon-franse-mosterd-9197290/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "SanMarco Mosterd frans",
+     "p": 1.05,
+     "g": 370,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/sanmarco-mosterd-frans/79152"
     }
    }
   },
@@ -9213,6 +10907,20 @@
      "g": 250,
      "u": "https://www.spar.nl/bio-biologische-mayonaise-biologisch-9144455/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Mayonaise",
+     "p": 0.49,
+     "g": 650,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/g-woon-mayonaise/85523"
+    },
+    "b": {
+     "n": "Bio+ Mayonaise",
+     "p": 1.65,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/bio-mayonaise/115959"
+    }
    }
   },
   "ketchup": {
@@ -9270,6 +10978,14 @@
      "g": 500,
      "u": "https://www.spar.nl/g%27woon-sauzen-tomatenketchup-9178151/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Tomatenketchup",
+     "p": 0.85,
+     "g": 910,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/g-woon-tomatenketchup/90572"
+    }
    }
   },
   "honing": {
@@ -9326,6 +11042,20 @@
      "p": 1.95,
      "g": 340,
      "u": "https://www.spar.nl/spar-honing-bloemen-vloeibaar-9268003/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Bloemenhoning helder",
+     "p": 2.35,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/broodbeleg/g-woon-bloemenhoning-helder/90078"
+    },
+    "b": {
+     "n": "Bio+ Bloemenhoning knijpfles",
+     "p": 2.69,
+     "g": 350,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/broodbeleg/bio-bloemenhoning-knijpfles/52541"
     }
    }
   },
@@ -9390,6 +11120,20 @@
      "g": 690,
      "u": "https://www.spar.nl/bio-gezeefde-tomaten-biologisch-9211376/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Heinz Tomaten gezeefd",
+     "p": 1.35,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/heinz-tomaten-gezeefd/96080"
+    },
+    "b": {
+     "n": "Bio+ Passata",
+     "p": 2.05,
+     "g": 690,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/bio-passata/102951"
+    }
    }
   },
   "pastasaus": {
@@ -9453,6 +11197,20 @@
      "g": 350,
      "u": "https://www.spar.nl/bio-biologische-pastasaus-tomaat-basilicum-9129890/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Casa Del Sud Pastasaus",
+     "p": 0.69,
+     "g": 520,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/casa-del-sud-pastasaus/58943"
+    },
+    "b": {
+     "n": "Bio+ Pastasaus basilicum",
+     "p": 2.09,
+     "g": 350,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/bio-pastasaus-basilicum/60804"
+    }
    }
   },
   "currypasta": {
@@ -9498,6 +11256,14 @@
      "p": 2.75,
      "g": 70,
      "u": "https://www.spar.nl/fairtrade-original-curry-thais-rood-9236427/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Koh Thai Curry pasta rood",
+     "p": 3.45,
+     "g": 225,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/koh-thai-curry-pasta-rood/5118"
     }
    }
   },
@@ -9564,6 +11330,20 @@
      "g": 600,
      "u": "https://www.spar.nl/g%27woon-pindakaas-naturel-2732637/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Pindakaas",
+     "p": 1.25,
+     "g": 600,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/broodbeleg/g-woon-pindakaas/84644"
+    },
+    "b": {
+     "n": "Bio+ 100% pindakaas met stukjes",
+     "p": 2.95,
+     "g": 350,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/broodbeleg/bio-100-pindakaas-met-stukjes/122478"
+    }
    }
   },
   "pijnboompitten": {
@@ -9622,6 +11402,14 @@
      "p": 5.99,
      "g": 75,
      "u": "https://www.spar.nl/pijnboompitten-75-gram-9251974/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Pijnboompitten",
+     "p": 4.99,
+     "g": 100,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/gedroogd-fruit-noten/pijnboompitten/66225"
     }
    }
   },
@@ -9682,6 +11470,20 @@
      "g": 200,
      "u": "https://www.spar.nl/g%27woon-g%27woon-cashewnoten-ongezouten-9258185/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Cashewnoten ongebrand ongezout",
+     "p": 2.25,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/snacks-snoep/noten-pinda%27s/g-woon-cashewnoten-ongebrand-ongezout/87391"
+    },
+    "b": {
+     "n": "Bio+ cashewnoten",
+     "p": 2.99,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/gedroogd-fruit-noten/bio-cashewnoten/117917"
+    }
    }
   },
   "walnoten": {
@@ -9741,6 +11543,20 @@
      "g": 200,
      "u": "https://www.spar.nl/g%27woon-g%27woon-noten-walnoten-ongezouten-ongebrand-9259688/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaMarkt Walnoten gepeld",
+     "p": 1.99,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/snacks-snoep/noten-pinda%27s/dekamarkt-walnoten-gepeld/121868"
+    },
+    "b": {
+     "n": "Bio+ Bio walnoten gepeld",
+     "p": 2.99,
+     "g": 110,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/gedroogd-fruit-noten/bio-bio-walnoten-gepeld/103395"
+    }
    }
   },
   "kippenbouillon": {
@@ -9795,6 +11611,20 @@
      "g": 82,
      "u": "https://www.spar.nl/maggi-bouillon-kip-9212322/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Bouillon blokjes kip 12 stuks",
+     "p": 0.54,
+     "g": 120,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/houdbare-soepen/g-woon-bouillon-blokjes-kip-12-stuks/73096"
+    },
+    "b": {
+     "n": "Bio+ Bouillonblokjes kip",
+     "p": 0.59,
+     "g": 60,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/biologische-voorraadkast/bio-bouillonblokjes-kip/53424"
+    }
    }
   },
   "runderbouillon": {
@@ -9843,6 +11673,14 @@
      "g": 120,
      "u": "https://www.spar.nl/g%27woon-bouillonblok-rund-3128830/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Bouillonblokjes rund",
+     "p": 0.42,
+     "g": 120,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/houdbare-soepen/g-woon-bouillonblokjes-rund/87266"
+    }
    }
   },
   "paprikapoeder": {
@@ -9887,6 +11725,14 @@
      "p": 3.49,
      "g": 38,
      "u": "https://www.spar.nl/verstegen-paprikapoeder-9214906/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Paprikapoeder",
+     "p": 0.73,
+     "g": 48,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/kruiden-specerijen/g-woon-paprikapoeder/99182"
     }
    }
   },
@@ -9934,6 +11780,14 @@
      "g": 37,
      "u": "https://www.spar.nl/verstegen-komijnzaad-gemalen-9214376/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Silvo Komijn gemalen",
+     "p": 2.79,
+     "g": 37,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/kruiden-specerijen/silvo-komijn-gemalen/1634"
+    }
    }
   },
   "italiaanse kruiden": {
@@ -9978,6 +11832,14 @@
      "p": 4.99,
      "g": 50,
      "u": "https://www.spar.nl/verstegen-italiaanse-kruiden-9214977/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Italiaanse kruiden",
+     "p": 0.55,
+     "g": 15,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/kruiden-specerijen/g-woon-italiaanse-kruiden/98569"
     }
    }
   },
@@ -10024,6 +11886,14 @@
      "g": 40,
      "u": "https://www.spar.nl/spar-spar-kaneelpoeder-9261621/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Kaneel gemalen",
+     "p": 0.59,
+     "g": 40,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/kruiden-specerijen/g-woon-kaneel-gemalen/103994"
+    }
    }
   },
   "tacokruiden": {
@@ -10069,6 +11939,14 @@
      "p": 1.19,
      "g": 40,
      "u": "https://www.spar.nl/spar-kruidenmix-taco%27s-1940864/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Banderos Taco kruidenmix",
+     "p": 0.65,
+     "g": 28,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/houdbare-maaltijden/banderos-taco-kruidenmix/109664"
     }
    }
   },
@@ -10129,6 +12007,22 @@
      "g": 220,
      "u": "https://www.spar.nl/g%27woon-olijven-groen-zonder-pit-3407489/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Olijven groen zonder pit",
+     "p": 1.25,
+     "g": 220,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/tapas/g-woon-olijven-groen-zonder-pit/87264",
+     "note": "pot, met vocht"
+    },
+    "b": {
+     "n": "Bio+ Groene olijven zonder pit",
+     "p": 1.59,
+     "g": 230,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/tapas/bio-groene-olijven-zonder-pit/72396",
+     "note": "pot, met vocht"
+    }
    }
   },
   "augurken": {
@@ -10182,6 +12076,15 @@
      "p": 1.15,
      "g": 670,
      "u": "https://www.spar.nl/g%27woon-augurken-fijn-zoet/zuur-3414841/",
+     "note": "pot, met vocht"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Augurken middel zoetzuur",
+     "p": 0.99,
+     "g": 670,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-augurken-middel-zoetzuur/90665",
      "note": "pot, met vocht"
     }
    }
@@ -10252,6 +12155,20 @@
      "p": 1.45,
      "g": 1000,
      "u": "https://www.spar.nl/bio-biologisch-natuurazijn-1076116/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Natuurazijn wit",
+     "p": 0.99,
+     "g": 1500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/g-woon-natuurazijn-wit/116669"
+    },
+    "b": {
+     "n": "Bio+ Natuurazijn",
+     "p": 1.05,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/oli%C3%ABn-sauzen-mixen/bio-natuurazijn/25972"
     }
    }
   },
@@ -10324,6 +12241,20 @@
      "g": 570,
      "u": "https://www.spar.nl/bio-biologische-tomatensoep-biologisch-9126656/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Tomatensoep",
+     "p": 0.95,
+     "g": 300,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/houdbare-soepen/g-woon-tomatensoep/100359"
+    },
+    "b": {
+     "n": "Bio+ Soep in zak tomaat",
+     "p": 2.45,
+     "g": 570,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/biologische-voorraadkast/bio-soep-in-zak-tomaat/64010"
+    }
    }
   },
   "sesamzaad": {
@@ -10377,6 +12308,14 @@
      "p": 3.29,
      "g": 44,
      "u": "https://www.spar.nl/verstegen-kruiden-sesamzaad-heel-9214402/"
+    }
+   },
+   "dekamarkt": {
+    "b": {
+     "n": "Smaakt Sesamzaad gepeld",
+     "p": 3.69,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/speciale-voeding/smaakt-sesamzaad-gepeld/26556"
     }
    }
   },
@@ -10435,6 +12374,15 @@
      "p": 1.19,
      "g": 400,
      "u": "https://www.spar.nl/bakkershart-bus-brood-volkoren-9233424/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Fijn volkoren heel",
+     "p": 0.93,
+     "g": 800,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/brood/dekavers-fijn-volkoren-heel/108192",
+     "note": "gewicht geschat"
     }
    }
   },
@@ -10507,6 +12455,20 @@
      "p": 2.39,
      "g": 400,
      "u": "https://www.spar.nl/bio-muesli-noten-en-fruit-9134658/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Muesli",
+     "p": 2.59,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/muesli-cereals-pap/g-woon-muesli/117503"
+    },
+    "b": {
+     "n": "Bio+ Muesli noten en fruit",
+     "p": 2.15,
+     "g": 400,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/muesli-cereals-pap/bio-muesli-noten-en-fruit/60658"
     }
    }
   },
@@ -10586,6 +12548,22 @@
      "u": "https://www.spar.nl/bio-bio-bananen-9208346/",
      "note": "5 stuks, gewicht zonder schil geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Bananen",
+     "p": 1.15,
+     "g": 650,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/bananen/57613",
+     "note": "prijs per kg, gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Bio fairtrade bananen",
+     "p": 2.29,
+     "g": 600,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/bio-fairtrade-bananen/57632",
+     "note": "5 stuks, gewicht zonder schil geschat"
+    }
    }
   },
   "blauwe bessen": {
@@ -10649,6 +12627,22 @@
      "p": 3.29,
      "g": 250,
      "u": "https://www.spar.nl/g%27woon-diepvriesfruit-blauwe-bessen-9194251/",
+     "note": "diepvries"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Blauwe bessen",
+     "p": 4.49,
+     "g": 750,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-fruit-deeg/g-woon-blauwe-bessen/115005",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "Bio+ Blauwe bessen",
+     "p": 2.75,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-fruit-deeg/bio-blauwe-bessen/120603",
      "note": "diepvries"
     }
    }
@@ -10715,6 +12709,15 @@
      "u": "https://www.spar.nl/mandarijnen-netje-9207405/",
      "note": "gewicht zonder schil geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Mandarijnen verpakt",
+     "p": 2.25,
+     "g": 750,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/mandarijnen-verpakt/86634",
+     "note": "gewicht zonder schil geschat"
+    }
    }
   },
   "peer": {
@@ -10774,6 +12777,14 @@
      "g": 250,
      "u": "https://www.spar.nl/conference-peer-186406/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Handperen",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/handperen/99406"
+    }
    }
   },
   "cottage cheese": {
@@ -10826,6 +12837,14 @@
      "p": 0.99,
      "g": 200,
      "u": "https://www.spar.nl/melkan-melkan-cottage-cheese-9258352/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Melkan Cottage cheese",
+     "p": 0.79,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/melkan-cottage-cheese/71960"
     }
    }
   },
@@ -10881,6 +12900,14 @@
      "g": 375,
      "u": "https://www.spar.nl/g%27woon-kn%C3%A4ckebr%C3%B6d-volkoren-9133680/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Knackebrod volkoren",
+     "p": 1.19,
+     "g": 375,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/beschuit-crackers/g-woon-knackebrod-volkoren/83105"
+    }
    }
   },
   "hummus": {
@@ -10933,6 +12960,14 @@
      "p": 2.99,
      "g": 200,
      "u": "https://www.spar.nl/spar-hummus-9175627/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Hummus naturel",
+     "p": 1.28,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/maaltijden-salades-tapas/salades/g-woon-hummus-naturel/100803"
     }
    }
   },
@@ -10996,6 +13031,15 @@
      "p": 2.99,
      "g": 1090,
      "u": "https://www.spar.nl/hand-sinaasappelen-9208345/",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Handsinaasappelen",
+     "p": 3.25,
+     "g": 1450,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/handsinaasappelen/86184",
      "note": "gewicht zonder schil geschat"
     }
    }
@@ -11062,6 +13106,15 @@
      "u": "https://www.spar.nl/kiwi-groen-9220695/",
      "note": "gewicht zonder schil geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Kiwi green verpakt",
+     "p": 4.79,
+     "g": 870,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/kiwi-green-verpakt/66394",
+     "note": "gewicht zonder schil geschat"
+    }
    }
   },
   "druiven": {
@@ -11106,6 +13159,14 @@
      "p": 2.99,
      "g": 500,
      "u": "https://www.spar.nl/witte-druiven-5610591/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Pitloze witte druiven",
+     "p": 2.65,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/fruit/pitloze-witte-druiven/85405"
     }
    }
   },
@@ -11154,6 +13215,15 @@
      "p": 2.09,
      "g": 225,
      "u": "https://www.spar.nl/g%27woon-aardbeien-9250365/",
+     "note": "diepvries"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Aardbeien",
+     "p": 3.39,
+     "g": 750,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-fruit-deeg/g-woon-aardbeien/123704",
      "note": "diepvries"
     }
    }
@@ -11208,6 +13278,22 @@
      "p": 3.69,
      "g": 250,
      "u": "https://www.spar.nl/g%27woon-fruit-frambozen-9194252/",
+     "note": "diepvries"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Frambozen",
+     "p": 2.95,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-fruit-deeg/g-woon-frambozen/108873",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "Bio+ Frambozen",
+     "p": 3.69,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-fruit-deeg/bio-frambozen/120605",
      "note": "diepvries"
     }
    }
@@ -11273,6 +13359,20 @@
      "g": 250,
      "u": "https://www.spar.nl/smaakt-dadels-1981455/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Dulcissima Dadels",
+     "p": 3.99,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/gedroogd-fruit-noten/dulcissima-dadels/104413"
+    },
+    "b": {
+     "n": "Smaakt Dadels",
+     "p": 2.69,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/speciale-voeding/smaakt-dadels/7845"
+    }
    }
   },
   "rozijnen": {
@@ -11329,6 +13429,20 @@
      "p": 2.75,
      "g": 375,
      "u": "https://www.spar.nl/g%27woon-sultana-rozijnen-9250936/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Rozijnen",
+     "p": 3.49,
+     "g": 750,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/bakproducten-suiker/rozijnen/79292"
+    },
+    "b": {
+     "n": "Bio+ Rozijnen sultana",
+     "p": 2.29,
+     "g": 250,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/bakproducten-suiker/bio-rozijnen-sultana/109844"
     }
    }
   },
@@ -11389,6 +13503,20 @@
      "g": 200,
      "u": "https://www.spar.nl/g%27woon-amandelen-ongebrand-en-ongezouten-9187162/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Amandelen ongebrand ongezouten",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/snacks-snoep/noten-pinda%27s/g-woon-amandelen-ongebrand-ongezouten/96156"
+    },
+    "b": {
+     "n": "Bio+ amandelen",
+     "p": 2.99,
+     "g": 150,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/gedroogd-fruit-noten/bio-amandelen/117916"
+    }
    }
   },
   "chiazaad": {
@@ -11437,6 +13565,14 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "dekamarkt": {
+    "b": {
+     "n": "Bio+ Chiazaad",
+     "p": 3.89,
+     "g": 275,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/speciale-voeding/bio-chiazaad/113723"
+    }
    }
   },
   "sojadrink": {
@@ -11484,6 +13620,14 @@
      "g": 1000,
      "u": "https://www.spar.nl/melkan-drink-soya-ongezoet-9232158/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Melkan Soja drink ongezoet",
+     "p": 0.84,
+     "g": 1000,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/lactosevrije-zuivel/melkan-soja-drink-ongezoet/114589"
+    }
    }
   },
   "sojayoghurt": {
@@ -11530,6 +13674,14 @@
      "p": 1.69,
      "g": 750,
      "u": "https://www.spar.nl/melkan-plantaardige-yoghurt-mild-creamy-9266239/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Melkan Soja yoghurt naturel original",
+     "p": 0.89,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/yoghurt-kwark-pap/melkan-soja-yoghurt-naturel-original/125707"
     }
    }
   },
@@ -11580,6 +13732,14 @@
      "p": 3.79,
      "g": 300,
      "u": "https://www.spar.nl/bonduelle-edamame-bonen-300-gram-9248588/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Bonduelle Edamamebonen",
+     "p": 3.25,
+     "g": 300,
+     "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-groente/bonduelle-edamamebonen/68498"
     }
    }
   },
@@ -11634,6 +13794,20 @@
      "p": 1.55,
      "g": 500,
      "u": "https://www.spar.nl/van-dijk-fries-roggebrood-5324114/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Van Dijk's Roggebrood fries",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/brood/van-dijk-s-roggebrood-fries/191"
+    },
+    "b": {
+     "n": "Smaakt Roggebrood",
+     "p": 2.29,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/speciale-voeding/smaakt-roggebrood/40320"
     }
    }
   },
@@ -11705,6 +13879,20 @@
      "g": 100,
      "u": "https://www.spar.nl/bio-rijstwafel-zeezout-9161849/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Rijstwafel met zeezout",
+     "p": 0.62,
+     "g": 130,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/beschuit-crackers/g-woon-rijstwafel-met-zeezout/103884"
+    },
+    "b": {
+     "n": "Bio+ Rijstwafels met zeezout",
+     "p": 0.74,
+     "g": 100,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/biologisch-brood-beleg-koek/bio-rijstwafels-met-zeezout/70939"
+    }
    }
   },
   "witte bollen": {
@@ -11756,6 +13944,14 @@
      "g": 300,
      "u": "https://www.spar.nl/bakkershart-witte-bollen-6-stuks-9233365/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "DekaVers Witte bollen 10 stuks",
+     "p": 1.45,
+     "g": 650,
+     "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/bolletjes-croissants/dekavers-witte-bollen-10-stuks/108201"
+    }
    }
   },
   "haring": {
@@ -11800,6 +13996,15 @@
     }
    },
    "spar": {
+    "r": {
+     "n": "AH Zoute haringen",
+     "p": 1.69,
+     "g": 175,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "dekamarkt": {
     "r": {
      "n": "AH Zoute haringen",
      "p": 1.69,
@@ -11858,6 +14063,15 @@
      "g": 500,
      "u": "",
      "est": "ah"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "VETTE & VERHAART Mosselen super",
+     "p": 6.99,
+     "g": 450,
+     "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vis/vette-verhaart-mosselen-super/126763",
+     "note": "1,8 kg met schelp, gewicht zonder schelp geschat"
     }
    }
   },
@@ -11918,6 +14132,14 @@
      "g": 144,
      "u": "https://www.spar.nl/spar-chevre-frais-9254011/"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Bettine Geitenkaas naturel schijfjes",
+     "p": 1.75,
+     "g": 125,
+     "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/overige-kazen/bettine-geitenkaas-naturel-schijfjes/108395"
+    }
    }
   },
   "radijs": {
@@ -11962,6 +14184,15 @@
      "p": 1.59,
      "g": 300,
      "u": "https://www.spar.nl/radijs-9247903/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Radijs",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/radijs/97750",
+     "note": "gewicht geschat"
     }
    }
   },
@@ -12021,6 +14252,14 @@
      "g": 300,
      "u": "https://www.spar.nl/raw-organic-food-raw-food-pompoenpitten-9144273/"
     }
+   },
+   "dekamarkt": {
+    "b": {
+     "n": "Bio+ Pompoenpitten",
+     "p": 5.79,
+     "g": 500,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/speciale-voeding/bio-pompoenpitten/71119"
+    }
    }
   },
   "kappertjes": {
@@ -12078,6 +14317,15 @@
      "u": "https://www.spar.nl/spar-kappertjes-9247790/",
      "note": "uitgelekt gewicht geschat"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "G'woon Kappertjes",
+     "p": 0.48,
+     "g": 60,
+     "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/g-woon-kappertjes/87809",
+     "note": "uitgelekt gewicht geschat"
+    }
    }
   },
   "boemboe rendang": {
@@ -12128,6 +14376,14 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Sum & Sam Boemboe rendang vlees",
+     "p": 0.95,
+     "g": 95,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/sum-sam-boemboe-rendang-vlees/74324"
+    }
    }
   },
   "rotivellen": {
@@ -12177,6 +14433,14 @@
      "u": "",
      "est": "ah"
     }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Faja Lobi Sandhia's roti natural",
+     "p": 3.15,
+     "g": 280,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/faja-lobi-sandhia-s-roti-natural/49020"
+    }
    }
   },
   "ras el hanout": {
@@ -12222,6 +14486,14 @@
      "p": 3.49,
      "g": 34,
      "u": "https://www.spar.nl/verstegen-kruidenmix-ras-el-hanout-9215002/"
+    }
+   },
+   "dekamarkt": {
+    "r": {
+     "n": "Verstegen Strooier wereldmixen ras el hanout",
+     "p": 2.85,
+     "g": 34,
+     "u": "https://www.dekamarkt.nl/producten/voorraadkast/kruiden-specerijen/verstegen-strooier-wereldmixen-ras-el-hanout/94551"
     }
    }
   }

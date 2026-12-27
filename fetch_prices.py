@@ -61,7 +61,7 @@ for iid,nm,kcal,picks in ING:
     ing[iid]=e
 dinners=[{"id":slug(n),"name":n,"blurb":BLURB.get(n,""),"lines":[[i,g] for i,g in lines],"min":STEPS.get(n,(0,[]))[0],"steps":STEPS.get(n,(0,[]))[1],"img":IMG.get(n)} for n,lines in REC]
 # shops that are read once a week (vomar_spar.py): the day of the last reading
-read={k:src[k].get("read") or pread.get(k) for k in ("vomar","spar") if k in src}
+read={k:src[k].get("read") or pread.get(k) for k in ("vomar","spar","dekamarkt") if k in src}
 out={"date":datetime.date.today().isoformat(),"read":{k:v for k,v in read.items() if v},"ing":ing,"dinners":dinners}
 json.dump(out,open(sys.argv[2],'w'),ensure_ascii=False,indent=1)
 print(f"wrote {sys.argv[2]}: {len(ing)} ingredients, {len(dinners)} dinners, {len(stale)} stale")

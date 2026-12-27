@@ -3,7 +3,7 @@ Finds the newest data.json in git history whose price date is at least 6 days
 older than the current one, and compares the organic price per portion at the
 shop the site shows for each dinner (same rules as the page's bioBest)."""
 import json,subprocess,datetime
-SHOP_ORDER=['ah','jumbo','aldi','vomar','spar']
+SHOP_ORDER=['ah','jumbo','aldi','vomar','spar','dekamarkt']
 
 def _snapshots():
     try:

@@ -2,7 +2,7 @@
  "id": "/",
  "name": "thefoodie.nl",
  "short_name": "thefoodie",
- "description": "Wat kost je avondeten deze week bij Albert Heijn, Jumbo, Aldi, Vomar en Spar? Prijs per portie en wat biologisch extra kost.",
+ "description": "Wat kost je avondeten deze week bij Albert Heijn, Jumbo, Aldi, Vomar, Spar en DekaMarkt? Prijs per portie en wat biologisch extra kost.",
  "lang": "nl",
  "start_url": "./",
  "scope": "/",

@@ -1,6 +1,6 @@
 #!/bin/sh
 # Weekly update for thefoodie.nl (runs on the mini PC).
-# 1. download AH/Jumbo prices  2. add Aldi, and Vomar and Spar (read once a week)  3. update data  4. build  5. publish via git
+# 1. download AH/Jumbo prices  2. add Aldi, and Vomar, Spar and DekaMarkt (read once a week)  3. update data  4. build  5. publish via git
 set -e
 cd "$(dirname "$0")"
 git pull -q --rebase

@@ -2,7 +2,7 @@
  "id": "/",
  "name": "thefoodie.nl",
  "short_name": "thefoodie",
- "description": "Was kostet dein Abendessen diese Woche bei Albert Heijn, Jumbo, Aldi, Vomar und Spar in den Niederlanden? Preis pro Portion und Bio-Aufpreis.",
+ "description": "Was kostet dein Abendessen diese Woche bei Albert Heijn, Jumbo, Aldi, Vomar, Spar und DekaMarkt in den Niederlanden? Preis pro Portion und Bio-Aufpreis.",
  "lang": "de",
  "start_url": "./",
  "scope": "/",

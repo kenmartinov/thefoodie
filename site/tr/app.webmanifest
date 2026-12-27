@@ -2,7 +2,7 @@
  "id": "/",
  "name": "thefoodie.nl",
  "short_name": "thefoodie",
- "description": "Hollanda'da akşam yemeği bu hafta Albert Heijn, Jumbo, Aldi, Vomar ve Spar'da kaça geliyor? Porsiyon fiyatı ve organik farkı.",
+ "description": "Hollanda'da akşam yemeği bu hafta Albert Heijn, Jumbo, Aldi, Vomar, Spar ve DekaMarkt'ta kaça geliyor? Porsiyon fiyatı ve organik farkı.",
  "lang": "tr",
  "start_url": "./",
  "scope": "/",
