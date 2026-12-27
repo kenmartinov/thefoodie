@@ -68,6 +68,7 @@ UI={
 "copy_btn":"Alışveriş listesini kopyala",
 "footer1":"Porsiyon başına gerçek market fiyatları, her hafta güncel. Hesap benden, pişirmek senden.",
 "footer2":"Fiyatı markette kontrol et. Son sözü kasa söyler, ben değil.",
+"vp":"thefoodie.nl bir {vp} projesidir. Orada herkes yer, herkes güler.",
 "person1":"1 kişi",
 "personsN":"{n} kişi",
 "cheapest_at":"En ucuzu: {shop} · porsiyonu {price}",
