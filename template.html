@@ -475,6 +475,9 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 .ipad tbody tr.tk td:first-child>b{text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:2px;color:var(--soft)}
 .ipad td.num{font-variant-numeric:tabular-nums}
 @media(max-width:600px){.ipad{padding:18px 10px 8px 46px;background-image:linear-gradient(90deg,transparent 34px,rgba(180,70,47,.45) 34px 36px,transparent 36px)}.ipad tbody td:first-child::before{left:-38px;width:20px;height:20px}}
+/* narrow phones: long words (German, Dutch) break with a hyphen instead of being cut off or pushing the cost column off the page */
+@media(max-width:600px){.card h3,.ipad td:first-child,.ch-cl,#wz b{hyphens:auto;overflow-wrap:anywhere;hyphenate-limit-chars:10 4 4}.ipad td,.ipad th{padding-inline:4px}}
+@media(max-width:340px){a.twk{gap:0}a.twk i,a.twk img{width:36px;height:36px}.dy-k{flex-wrap:wrap;gap:0 6px}.ctabs .chip{padding-inline:8px}}
 @media(min-width:601px){.quick{display:grid;grid-template-columns:repeat(3,1fr);width:max-content;max-width:100%}.quick a.chip{grid-column:2/-1}}
 /* prices page: products that changed, and a line per shop */
 .pr-mv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:26px 0 52px;align-items:start}
