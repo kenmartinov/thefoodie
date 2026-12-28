@@ -382,6 +382,13 @@ UI.update({"nav_sections":_t("Onderdelen","Bereiche","Sections","Rubriques"),"na
 
 # shops whose price source stands still (see `frozen` in price_drop.py): their prices never get today's date
 UI.update({
+# country picker (header): the country is where you shop, apart from the language. land_no_*: no shops there yet, so Dutch prices
+"land_label":_t("Land waar je boodschappen doet","Land, in dem du einkaufst","Country you shop in","Pays où vous faites vos courses"),
+"land_nl":_t("Nederland","Niederlande","Netherlands","Pays-Bas"),
+"land_de":_t("Duitsland","Deutschland","Germany","Allemagne"),
+"land_be":_t("België","Belgien","Belgium","Belgique"),
+"land_no_de":_t("Duitse winkels heb ik nog niet. Dit zijn Nederlandse prijzen, voor als je over de grens winkelt.","Deutsche Läden habe ich noch nicht. Das sind niederländische Preise, für den Einkauf hinter der Grenze.","I don't have German shops yet. These are Dutch prices, for shopping across the border.","Je n'ai pas encore de magasins allemands. Ces prix sont néerlandais, pour vos courses de l'autre côté de la frontière."),
+"land_no_be":_t("Belgische winkels heb ik nog niet. Dit zijn Nederlandse prijzen, voor als je over de grens winkelt.","Belgische Läden habe ich noch nicht. Das sind niederländische Preise, für den Einkauf hinter der Grenze.","I don't have Belgian shops yet. These are Dutch prices, for shopping across the border.","Je n'ai pas encore de magasins belges. Ces prix sont néerlandais, pour vos courses de l'autre côté de la frontière."),
 "ms_btn_all":_t("Vul je postcode in voor winkels in de buurt","Postleitzahl eingeben für Läden in der Nähe","Enter your postcode for shops near you","Votre code postal pour les magasins proches"),
 "ms_short":_t("Postcode","PLZ","Postcode","Code postal"),
 "ms_fill":_t("Vul je postcode in","Postleitzahl eingeben","Enter your postcode","Indiquer mon code postal"),
@@ -390,10 +397,14 @@ UI.update({
 "ms_prof_all":_t("Ik reken nu met alle winkels. Met je postcode tel ik alleen de winkels bij jou in de buurt.","Ich rechne jetzt mit allen Läden. Mit deiner Postleitzahl zähle ich nur die Läden in deiner Nähe.","I now count all shops. With your postcode I only count the shops near you.","Je compte maintenant tous les magasins. Avec votre code postal, je ne compte que ceux près de chez vous."),
 "ms_btn":_t("Jouw winkels: {shops}","Deine Läden: {shops}","Your shops: {shops}","Vos magasins : {shops}"),
 "ms_h":_t("Jouw winkels","Deine Läden","Your shops","Vos magasins"),
-"ms_pc":_t("Je postcode in Nederland (4 cijfers)","Deine niederländische Postleitzahl (4 Ziffern)","Your Dutch postcode (4 digits)","Votre code postal néerlandais (4 chiffres)"),
+"ms_pc":_t("Je postcode, zoals {f}","Deine Postleitzahl, zum Beispiel {f}","Your postcode, like {f}","Votre code postal, par exemple {f}"),
+"ms_far":_t("Bij {pc} heb ik nog geen winkels. Ik reken zolang met de Nederlandse.","Bei {pc} habe ich noch keine Läden. Solange rechne ich mit den niederländischen.","I don't have shops near {pc} yet. Until then I count the Dutch ones.","Je n'ai pas encore de magasins près de {pc}. En attendant, je compte les magasins néerlandais."),
+"ms_far_btn":_t("{pc}: nog geen winkels in de buurt","{pc}: noch keine Läden in der Nähe","{pc}: no shops nearby yet","{pc} : pas encore de magasins proches"),
+"ms_prof_far":_t("In dit land heb ik nog geen winkels. Ik reken zolang met de Nederlandse.","In diesem Land habe ich noch keine Läden. Solange rechne ich mit den niederländischen.","I don't have shops in this country yet. Until then I count the Dutch ones.","Je n'ai pas encore de magasins dans ce pays. En attendant, je compte les magasins néerlandais."),
+"ms_unk":_t("Ik weet niet welke winkels bij {pc} zitten, dus ik tel ze allemaal mee.","Ich weiß nicht, welche Läden bei {pc} sind, also zähle ich alle mit.","I don't know which shops are near {pc}, so I count them all.","Je ne sais pas quels magasins sont près de {pc}, alors je les compte tous."),
 "ms_find":_t("Zoek","Suchen","Find","Chercher"),
 "ms_near":_t("Deze winkels zitten in de buurt van {pc}. Tik om er een aan of uit te zetten.","Diese Läden sind in der Nähe von {pc}. Tippe, um einen ein- oder auszuschalten.","These shops are near {pc}. Tap to switch one on or off.","Ces magasins sont près de {pc}. Touchez pour en activer ou désactiver un."),
-"ms_bad":_t("Deze postcode ken ik niet. Klopt hij?","Diese Postleitzahl kenne ich nicht. Stimmt sie?","I don't know this postcode. Is it right?","Je ne connais pas ce code postal. Est-il correct ?"),
+"ms_bad":_t("Dat is geen postcode die ik herken. Schrijf hem zoals {f}.","Das sieht nicht nach einer Postleitzahl aus. Schreib sie so: {f}.","That doesn't look like a postcode. Write it like {f}.","Cela ne ressemble pas à un code postal. Écrivez-le comme {f}."),
 "ms_one":_t("Eén winkel moet aan blijven.","Ein Laden muss an bleiben.","One shop has to stay on.","Il faut garder au moins un magasin."),
 "ms_note":_t("Ik reken dan alleen met deze winkels. Je postcode blijft op dit apparaat.","Dann rechne ich nur mit diesen Läden. Deine Postleitzahl bleibt auf diesem Gerät.","I then only count these shops. Your postcode stays on this device.","Je ne compte alors que ces magasins. Votre code postal reste sur cet appareil."),
 "ms_ok":_t("Klaar","Fertig","Done","Terminé"),
