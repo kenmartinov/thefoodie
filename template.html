@@ -704,7 +704,10 @@ body.v-shop>header,body.v-shop>footer,body.v-shop .bl,body.v-shop .ck{display:no
 @media(prefers-reduced-motion:reduce){.sc-pop i{display:none}.sc-pop b{animation:none}}
 .sm-alt{flex:none;width:46px;border:0;border-left:1px solid var(--line);border-radius:0;background:none;color:var(--soft);font-size:20px}.sm-ul li.got .sm-alt{visibility:hidden}
 #shd{width:min(480px,calc(100vw - 24px));border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);padding:18px}#shd .big{font:700 20px/1.35 Atkinson,system-ui,sans-serif;letter-spacing:0;margin:0 0 8px}#shd p{margin:0 0 12px}#shd label{display:block;margin-bottom:4px}.shd-r{display:flex;gap:8px;margin-bottom:10px}.shd-r .inp{flex:1;min-width:0}.shd-c{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-.shb{display:block;margin:10px 0 0;padding:10px 0;background:none;border:0;font:inherit;font-size:16px;color:var(--ink);text-align:left;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.prc .shb{font-size:14px;margin:0}
+.shb{display:flex;align-items:center;gap:10px;max-width:100%;min-height:48px;margin:14px 0 0;padding:8px 16px 8px 12px;background:var(--card);border:1.5px solid var(--leaf);border-radius:6px;font:inherit;font-size:16px;font-weight:700;line-height:1.3;color:var(--ink);text-align:left;cursor:pointer}.shb .ic{flex:none}.prc .shb{font-size:15px;margin:10px 0}
+/* the postcode in the floating bar */
+.bl-pc{flex:none;display:flex;align-items:center;gap:6px;min-height:52px;padding:0 18px 0 14px;border-radius:999px;border:1px solid light-dark(transparent,#4a6a54);background:var(--kale);color:#fff;font-size:16px;font-weight:700;white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.28);cursor:pointer}.bl-pc .ic{--pen:#FF7A66}
+@media(max-width:600px){.bl-pc{padding:0 14px 0 10px;font-size:15px;gap:4px}.bl-pill.bl-pill{gap:8px;padding:0 14px 0 12px}.bl-pill>span{font-size:13px;line-height:1.25;text-align:left}.bl-pill.bl-pill b{display:block;font-size:17px}}@media(max-width:430px){.bl-pill .bb{display:none}}
 #altd{width:min(480px,calc(100vw - 24px));border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);padding:18px}#altd .big{font:700 20px/1.35 Atkinson,system-ui,sans-serif;letter-spacing:0;margin:0 0 8px}#altd p{margin:0 0 12px}
 .sc-alt{justify-content:space-between!important;gap:12px;text-align:left;line-height:1.3}.sc-alt small{display:block;font-weight:400;font-size:14px}.sc-alt>b{flex:none}
 .sm-rec{background:var(--mustard-bg);border-radius:4px;padding:14px 16px;margin:14px 0}.sm-rec p{margin:0}.sm-rec p+p{margin-top:4px}
@@ -861,7 +864,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="zero" aria-pressed="false">{{no_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="halal" aria-pressed="false" title="{{halal_def}}">{{di_halal_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
 <div class="pp"><label for="pers">{{persons_label}}</label>
 <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
-<button type="button" class="shb" data-shd></button>
+<button type="button" class="shb" data-shd><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.6c-3.700-4.200-6-7.300-6-10.300a6 6 0 0 1 12 0c0 3-2.300 6.100-6 10.300z"/><path class="rp" d="M12 8.200c1.200 0 2.100.9 2.100 2.100s-.9 2.200-2.100 2.200-2.200-1-2.200-2.200.9-2.100 2.200-2.100"/></svg><span></span></button>
 </div>
 <div class="tip"><div class="stack3" aria-live="polite"><a class="tipcard" id="tipcard" href="#"></a></div>
 <div class="tipbtns" id="tipbtns"><button class="round" id="tipno" aria-label="{{tip_no}}" title="{{tip_no}}"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button><span class="meta" id="tipday"></span><button class="round yes" id="tipyes" aria-label="{{tip_yes}}" title="{{tip_yes}}"><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.9"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></button></div>
@@ -976,7 +979,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div id="dnop" hidden><h3>{{nop_h}}</h3><p id="dnopp"></p></div>
 <div id="dpwrap">
 <div class="meta">{{ppp}} · <span id="dpof"></span></div>
-<button type="button" class="shb" data-shd></button>
+<button type="button" class="shb" data-shd><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.6c-3.700-4.200-6-7.300-6-10.300a6 6 0 0 1 12 0c0 3-2.300 6.100-6 10.300z"/><path class="rp" d="M12 8.200c1.200 0 2.100.9 2.100 2.100s-.9 2.200-2.100 2.200-2.200-1-2.200-2.200.9-2.100 2.200-2.100"/></svg><span></span></button>
 <div class="big" id="dprice"></div>
 <div id="dtot" class="meta"></div>
 <p class="trend" id="dtrend" hidden></p>
@@ -1017,6 +1020,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div class="pacc" id="pacc" hidden><button class="ghost" id="p-out" type="button">{{logout}}</button><button class="dlg-del" id="dlg-del" type="button">{{delete_acct}}</button></div><p class="meta" id="dlg-msg" aria-live="polite"></p></section>
 <section id="pchar" aria-label="{{ch_h}}"></section>
 <p class="meta">{{prof_how}}</p>
+<section class="box mebox" id="pshops" aria-label="{{ms_h}}"><h2>{{ms_h}}</h2><p id="pshops-p"></p><div class="wz-nav" style="margin-top:8px"><button type="button" class="btn" data-shd><span></span></button></div></section>
 <section class="box mebox" id="me" aria-label="{{me_h}}"></section>
 <section class="box mebox pw" id="pweek" aria-label="{{pw_h}}"></section>
 <section class="pmean" id="pmean" aria-label="{{pm_h}}"></section>
@@ -1122,7 +1126,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 </dialog>
 
 <div class="sp" id="sp" role="search" hidden><div class="sp-t"><label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input type="search" data-sb placeholder="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off" enterkeyhint="search"></label><button type="button" id="sp-x" aria-label="{{close}}">✕</button></div><div class="found" hidden></div></div>
-<div class="bl" id="bl"><button type="button" class="bl-s" id="bl-s" aria-expanded="false" aria-controls="sp" aria-label="{{se_btn}}" title="{{se_btn}}"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg></button><button type="button" class="bl-pill" id="bl-pill" aria-expanded="false" aria-controls="bl-panel" title="{{bl_h}}"></button>
+<div class="bl" id="bl"><button type="button" class="bl-s" id="bl-s" aria-expanded="false" aria-controls="sp" aria-label="{{se_btn}}" title="{{se_btn}}"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg></button><button type="button" class="bl-pill" id="bl-pill" aria-expanded="false" aria-controls="bl-panel" title="{{bl_h}}"></button><button type="button" class="bl-pc" id="bl-pc" data-shd><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.6c-3.700-4.200-6-7.300-6-10.300a6 6 0 0 1 12 0c0 3-2.300 6.100-6 10.300z"/><path class="rp" d="M12 8.200c1.200 0 2.100.9 2.100 2.100s-.9 2.200-2.100 2.200-2.200-1-2.200-2.200.9-2.100 2.200-2.100"/></svg><span></span></button>
 <section class="bl-panel" id="bl-panel" aria-labelledby="bl-h" hidden><div class="bl-top"><h2 id="bl-h">{{bl_h}}</h2><button type="button" id="bl-x" aria-label="{{close}}">✕</button></div>
 <div class="bl-sum" id="bl-sum"></div>
 <input type="range" id="bl-r" min="0" max="10" step="1" aria-label="{{slider}}"><div class="ends"><span>{{cheapest}}</span><span>{{mostbio}}</span></div>
@@ -2560,9 +2564,13 @@ d.addEventListener('submit',e=>{e.preventDefault();const c=document.getElementBy
   /* the 4 digits are enough; a new postcode starts from the shops near it */
   const find=()=>{const v=el('shd-pc').value.trim(),m=/^([1-9]\d{3})\s*([a-z]{2})?$/i.exec(v);if(!v){d={pc:'',man:{}};msg('');chips();return true}
     if(!m||!nearOf(m[1])){msg(T.ms_bad);return false}if(m[1]!==d.pc){d={pc:m[1],man:{}};chips()}msg(tr('ms_near',{pc:d.pc}));return true};
-  const keep=()=>{try{localStorage.setItem('foodie-shops',JSON.stringify(d))}catch(e){}a.close();if(myShops(d).join()!==SK.join())location.reload();else my=d};
-  for(const b of document.querySelectorAll('[data-shd]')){b.textContent=(SK.length===SKA.length?T.ms_btn_all:tr('ms_btn',{shops:SK.map(k=>SHORT[k]).join(', ')}));
-    b.addEventListener('click',()=>{d={pc:my.pc,man:{...my.man}};el('shd-pc').value=d.pc;msg(d.pc?tr('ms_near',{pc:d.pc}):'');chips();a.showModal()})}
+  const keep=()=>{try{localStorage.setItem('foodie-shops',JSON.stringify(d))}catch(e){}a.close();if(myShops(d).join()!==SK.join())location.reload();else{my=d;label()}};
+  /* every button that opens this says what is chosen now; the round one at the bottom only has room for the postcode */
+  function label(){const all=SK.length===SKA.length,shops=SK.map(k=>SHORT[k]).join(', '),t=my.pc?`${my.pc}: ${shops}`:all?T.ms_btn_all:tr('ms_btn',{shops});
+    for(const b of document.querySelectorAll('[data-shd]'))b.querySelector('span').textContent=b.id==='bl-pc'?my.pc||T.ms_short:b.closest('#pshops')?my.pc||!all?T.me_change:T.ms_fill:t;
+    const p=el('bl-pc');p.title=t;p.setAttribute('aria-label',`${my.pc||T.ms_short}. ${t}`);
+    el('pshops-p').textContent=my.pc?tr('ms_prof_pc',{pc:my.pc,shops}):all?T.ms_prof_all:tr('ms_prof',{shops})}
+  for(const b of document.querySelectorAll('[data-shd]'))b.addEventListener('click',()=>{d={pc:my.pc,man:{...my.man}};el('shd-pc').value=d.pc;msg(d.pc?tr('ms_near',{pc:d.pc}):'');chips();a.showModal()});label();
   el('shd-f').addEventListener('submit',e=>{e.preventDefault();find()});
   el('shd-c').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k,on=myShops(d);if(on.length===1&&on[0]===k)return msg(T.ms_one);
     d.man[k]=!on.includes(k);chips();el('shd-c').querySelector(`[data-k="${k}"]`).focus()});
@@ -2829,7 +2837,7 @@ function bioView(){
   if(c.contains('v-mine')){const a=[...document.querySelectorAll('#mine .wrap>*')].find(q=>q.getBoundingClientRect().bottom>innerHeight/2),y=a&&a.getBoundingClientRect().top;sumUI();if(a)scrollBy({top:a.getBoundingClientRect().top-y,behavior:'instant'});return}
   const a=[...document.querySelectorAll('#home>section')].find(q=>q.getBoundingClientRect().bottom>innerHeight/2),y=a&&a.getBoundingClientRect().top;home();if(a)scrollBy({top:a.getBoundingClientRect().top-y,behavior:'instant'});
 }
-function bioOpen(on,quiet){if(!on&&blEl('panel').hidden)return;blEl('panel').hidden=!on;blEl('pill').hidden=on;blEl('pill').setAttribute('aria-expanded',on);blEl('s').hidden=on;if(!quiet)(on?blEl('r'):blEl('pill')).focus({preventScroll:true})}
+function bioOpen(on,quiet){if(!on&&blEl('panel').hidden)return;blEl('panel').hidden=!on;blEl('pill').hidden=on;blEl('pill').setAttribute('aria-expanded',on);blEl('s').hidden=on;blEl('pc').hidden=on;if(!quiet)(on?blEl('r'):blEl('pill')).focus({preventScroll:true})}
 blEl('pill').addEventListener('click',()=>bioOpen(true));blEl('x').addEventListener('click',()=>bioOpen(false));
 document.getElementById('bl').addEventListener('keydown',e=>{if(e.key==='Escape'&&!blEl('panel').hidden)bioOpen(false)});
 document.addEventListener('click',e=>{if(e.target.closest('[data-bl]'))bioOpen(true)});

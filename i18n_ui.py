@@ -382,7 +382,12 @@ UI.update({"nav_sections":_t("Onderdelen","Bereiche","Sections","Rubriques"),"na
 
 # shops whose price source stands still (see `frozen` in price_drop.py): their prices never get today's date
 UI.update({
-"ms_btn_all":_t("Welke winkels heb jij in de buurt?","Welche Läden gibt es bei dir?","Which shops are near you?","Quels magasins près de chez vous ?"),
+"ms_btn_all":_t("Vul je postcode in voor winkels in de buurt","Postleitzahl eingeben für Läden in der Nähe","Enter your postcode for shops near you","Votre code postal pour les magasins proches"),
+"ms_short":_t("Postcode","PLZ","Postcode","Code postal"),
+"ms_fill":_t("Vul je postcode in","Postleitzahl eingeben","Enter your postcode","Indiquer mon code postal"),
+"ms_prof":_t("Ik reken met {shops}.","Ich rechne mit {shops}.","I count {shops}.","Je compte {shops}."),
+"ms_prof_pc":_t("Je postcode is {pc}. Ik reken met {shops}.","Deine Postleitzahl ist {pc}. Ich rechne mit {shops}.","Your postcode is {pc}. I count {shops}.","Votre code postal est {pc}. Je compte {shops}."),
+"ms_prof_all":_t("Ik reken nu met alle winkels. Met je postcode tel ik alleen de winkels bij jou in de buurt.","Ich rechne jetzt mit allen Läden. Mit deiner Postleitzahl zähle ich nur die Läden in deiner Nähe.","I now count all shops. With your postcode I only count the shops near you.","Je compte maintenant tous les magasins. Avec votre code postal, je ne compte que ceux près de chez vous."),
 "ms_btn":_t("Jouw winkels: {shops}","Deine Läden: {shops}","Your shops: {shops}","Vos magasins : {shops}"),
 "ms_h":_t("Jouw winkels","Deine Läden","Your shops","Vos magasins"),
 "ms_pc":_t("Je postcode in Nederland (4 cijfers)","Deine niederländische Postleitzahl (4 Ziffern)","Your Dutch postcode (4 digits)","Votre code postal néerlandais (4 chiffres)"),
