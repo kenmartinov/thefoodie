@@ -266,6 +266,14 @@ footer .fb a,footer .vp a{color:inherit}
 @media(max-width:820px){.hero .wrap,.dhead{grid-template-columns:minmax(0,1fr)}.dhead .panel{order:-1}.steps{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--soft)}.stack td:empty{display:none}.stack td.num{text-align:start}header .wrap{flex-wrap:nowrap;gap:12px}nav{gap:14px;font-size:15px}.logo{font-size:21px}}
 @media(max-width:600px){nav a{display:none}.lang{flex:none;min-width:64px}}
+/* country picker: a small flag, because the language next to it is already two letters. The real select lies invisible on top */
+.land{position:relative;flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border-radius:999px;border:1px solid var(--line);font-size:14px;white-space:nowrap}
+.land::after{content:"";width:6px;height:6px;margin:-3px 0 0 2px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.land select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font:inherit;font-size:16px}.land option{color:#14211a}.land:focus-within{outline:3px solid var(--mustard);outline-offset:2px}
+.flag{width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px light-dark(rgba(0,0,0,.25),rgba(255,255,255,.4));background:linear-gradient(#AE1C28 33.3%,#fff 0 66.6%,#21468B 0)}
+[data-land=de] .flag{background:linear-gradient(#000 33.3%,#D00 0 66.6%,#FFCE00 0)}[data-land=be] .flag{background:linear-gradient(90deg,#000 33.3%,#FDDA24 0 66.6%,#EF3340 0)}
+.landno{margin:8px auto 0;max-width:1320px;font-size:15px;line-height:1.35}.landno[hidden]{display:none}html:has(.landno:not([hidden])){scroll-padding-top:120px}
+@media(max-width:1439px){.land{padding:0 10px;gap:5px}.land b{display:none}header nav{gap:14px}}@media(max-width:360px){header .wrap.wrap{gap:8px}header .wrap nav{gap:6px}.land{padding:0 9px}.land::after{display:none}.lang{min-width:54px;padding:0 4px}.logo.logo{font-size:19px}}@media(max-width:600px){.landno{margin:4px 0 2px;font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 /* v2.1: calmer scale, uniform cards */
 body{font-size:17px}
@@ -853,7 +861,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="#">thefoodie<span>.nl</span></a>
-<nav><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#prijzen">{{nav_prices}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-haspopup="dialog" aria-expanded="false" aria-label="{{acct}}" title="{{acct}}"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5.2 19c.7-3.4 3.4-5.2 6.8-5.2s6.1 1.8 6.8 5.2"/><path class="rp" d="M4.2 21.3c4.6-.9 10.3-1 15.6-.3"/></svg></button><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div><nav class="ptabs" aria-label="{{nav_sections}}"><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#prijzen">{{nav_prices}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#winkel">{{sm_nav}}</a><a href="#mail">{{nav_news}}</a><a href="#hoe">{{nav_how}}</a></nav></header>
+<nav><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#prijzen">{{nav_prices}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-haspopup="dialog" aria-expanded="false" aria-label="{{acct}}" title="{{acct}}"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5.2 19c.7-3.4 3.4-5.2 6.8-5.2s6.1 1.8 6.8 5.2"/><path class="rp" d="M4.2 21.3c4.6-.9 10.3-1 15.6-.3"/></svg></button><label class="land"><span class="flag" aria-hidden="true"></span><b id="land-n" aria-hidden="true">{{land_nl}}</b><select id="land" aria-label="{{land_label}}"><option value="nl">{{land_nl}}</option><option value="de">{{land_de}}</option><option value="be">{{land_be}}</option></select></label><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div><nav class="ptabs" aria-label="{{nav_sections}}"><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#prijzen">{{nav_prices}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#winkel">{{sm_nav}}</a><a href="#mail">{{nav_news}}</a><a href="#hoe">{{nav_how}}</a></nav><p class="landno" id="landno" aria-live="polite" hidden></p></header>
 
 <main id="home">
 <section class="band hero"><div class="wrap">
@@ -1103,7 +1111,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 
 <dialog id="altd" aria-label="{{al_btn}}"></dialog>
 <dialog id="shd" aria-labelledby="shd-h"><form id="shd-f"><p class="big" id="shd-h">{{ms_h}}</p>
-<label for="shd-pc">{{ms_pc}}</label><div class="shd-r"><input class="inp" id="shd-pc" inputmode="numeric" autocomplete="postal-code" maxlength="7" placeholder="1234"><button type="submit" class="btn o">{{ms_find}}</button></div>
+<label for="shd-pc" id="shd-l">{{ms_pc}}</label><div class="shd-r"><input class="inp" id="shd-pc" inputmode="numeric" autocomplete="postal-code" maxlength="7" placeholder="1234"><button type="submit" class="btn o">{{ms_find}}</button></div>
 <p class="meta" id="shd-m" aria-live="polite"></p>
 <div class="shd-c" id="shd-c" role="group" aria-label="{{ms_h}}"></div>
 <p class="meta">{{ms_note}}</p>
@@ -1153,12 +1161,23 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 {
 const D=JSON.parse(document.getElementById('data').textContent);
 const SH0={ah:'Albert Heijn',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar',dekamarkt:'DekaMarkt'};const SHORT={ah:'AH',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar',dekamarkt:'DekaMarkt'};
+/* the visitor's country ('foodie-land', only on this device), apart from the language. Every shop belongs to one country.
+   A country without shops shows the Dutch ones and says so under the header (landShow); that stops by itself once it has a shop with prices. */
+const LANDOF={ah:'nl',jumbo:'nl',aldi:'nl',vomar:'nl',spar:'nl',dekamarkt:'nl'};
+let land='nl';try{const l=localStorage.getItem('foodie-land');if(['de','be'].includes(l))land=l}catch(e){}
 /* a shop shows only when it has its own price for at least one ingredient */
-const SKA=Object.keys(SH0).filter(k=>Object.values(D.ing).some(i=>i[k]&&((i[k].r&&!i[k].r.est)||i[k].b)));const SH=Object.fromEntries(SKA.map(k=>[k,SH0[k]]));
+const inLand=l=>Object.keys(SH0).filter(k=>LANDOF[k]===l&&Object.values(D.ing).some(i=>i[k]&&((i[k].r&&!i[k].r.est)||i[k].b))),noShops=()=>!inLand(land).length,landSK=()=>noShops()?inLand('nl'):inLand(land);
+const SKA=landSK();const SH=Object.fromEntries(SKA.map(k=>[k,SH0[k]]));
 /* the visitor's own shops: near the postcode (D.near, from shops_near.py), then what they switched on or off by hand (man).
    Only on this device ('foodie-shops'), never sent or synced. SK = the shops that count everywhere on the page. */
-let my={pc:'',man:{}};try{const s=JSON.parse(localStorage.getItem('foodie-shops')||'null');if(s&&typeof s==='object')my={pc:/^[1-9]\d{3}$/.test(s.pc)?s.pc:'',man:s.man&&typeof s.man==='object'?s.man:{}}}catch(e){}
-const nearOf=pc=>{const c=D.near.near[pc-1000];if(!c||c==='-')return null;const m='0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ_.'.indexOf(c);return SKA.filter(k=>{const i=D.near.shops.indexOf(k);return i<0||m>>i&1})};
+/* The postcode box follows the country: PCF = what a postcode looks like there (without letters is fine), the example and the row of digits kept.
+   Every country keeps its own postcode, because 3600 is a place in Belgium and another one in the Netherlands. */
+const PCF={nl:[/^([1-9]\d{3})\s*([a-z]{2})?$/i,'1234 AB'],de:[/^(\d{5})$/,'12345'],be:[/^([1-9]\d{3})$/,'1234']};
+const pcOf=v=>(PCF[land][0].exec(v.trim())||[])[1]||'',myKey=()=>'foodie-shops'+(land==='nl'?'':'-'+land);
+const myLoad=()=>{try{const s=JSON.parse(localStorage.getItem(myKey())||'null');if(s&&typeof s==='object')return{pc:pcOf(String(s.pc||'')),man:s.man&&typeof s.man==='object'?s.man:{}}}catch(e){}return{pc:'',man:{}}};
+let my=myLoad();
+/* null = not known which shops are near: then they all count. Only Dutch postcodes are in D.near */
+const nearOf=pc=>{if(land!=='nl')return null;const c=D.near.near[pc-1000];if(!c||c==='-')return null;const m='0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ_.'.indexOf(c);return SKA.filter(k=>{const i=D.near.shops.indexOf(k);return i<0||m>>i&1})};
 const myShops=m=>{const n=m.pc&&nearOf(m.pc)||SKA,a=SKA.filter(k=>typeof m.man[k]==='boolean'?m.man[k]:n.includes(k));return a.length?a:SKA};
 const SK=myShops(my);
 const T=D.t,tr=(k,o={})=>T[k].replace(/\{(\w+)\}/g,(m,x)=>x in o?o[x]:m);
@@ -2565,20 +2584,22 @@ d.addEventListener('submit',e=>{e.preventDefault();const c=document.getElementBy
 {const a=document.getElementById('shd'),el=i=>document.getElementById(i);let d;
   const chips=()=>{const on=myShops(d);el('shd-c').innerHTML=SKA.map(k=>`<button type="button" class="chip" data-k="${k}" aria-pressed="${on.includes(k)}">${SH[k]}</button>`).join('')};
   const msg=t=>{el('shd-m').textContent=t};
-  /* the 4 digits are enough; a new postcode starts from the shops near it */
-  const find=()=>{const v=el('shd-pc').value.trim(),m=/^([1-9]\d{3})\s*([a-z]{2})?$/i.exec(v);if(!v){d={pc:'',man:{}};msg('');chips();return true}
-    if(!m||!nearOf(m[1])){msg(T.ms_bad);return false}if(m[1]!==d.pc){d={pc:m[1],man:{}};chips()}msg(tr('ms_near',{pc:d.pc}));return true};
-  const keep=()=>{try{localStorage.setItem('foodie-shops',JSON.stringify(d))}catch(e){}a.close();if(myShops(d).join()!==SK.join())location.reload();else{my=d;label()}};
+  /* any postcode that looks right for the country is fine; a new one starts from the shops near it, or from all shops when that is not known */
+  const say=()=>msg(!d.pc?'':tr(noShops()?'ms_far':nearOf(d.pc)?'ms_near':'ms_unk',{pc:d.pc}));
+  const find=()=>{const v=el('shd-pc').value.trim(),pc=pcOf(v);if(!v)d={pc:'',man:{}};else if(!pc){msg(tr('ms_bad',{f:PCF[land][1]}));return false}else if(pc!==d.pc)d={pc,man:{}};
+    chips();say();return true};
+  const keep=()=>{try{localStorage.setItem(myKey(),JSON.stringify(d))}catch(e){}a.close();if(myShops(d).join()!==SK.join())location.reload();else{my=d;label()}};
   /* every button that opens this says what is chosen now; the round one at the bottom only has room for the postcode */
-  function label(){const all=SK.length===SKA.length,shops=SK.map(k=>SHORT[k]).join(', '),t=my.pc?`${my.pc}: ${shops}`:all?T.ms_btn_all:tr('ms_btn',{shops});
+  function label(){const far=noShops(),all=SK.length===SKA.length,shops=SK.map(k=>SHORT[k]).join(', '),t=my.pc?far?tr('ms_far_btn',{pc:my.pc}):`${my.pc}: ${shops}`:all?far?T.ms_fill:T.ms_btn_all:tr('ms_btn',{shops});
     for(const b of document.querySelectorAll('[data-shd]'))b.querySelector('span').textContent=b.id==='bl-pc'?my.pc||T.ms_short:b.closest('#pshops')?my.pc||!all?T.me_change:T.ms_fill:t;
     const p=el('bl-pc');p.title=t;p.setAttribute('aria-label',`${my.pc||T.ms_short}. ${t}`);
-    el('pshops-p').textContent=my.pc?tr('ms_prof_pc',{pc:my.pc,shops}):all?T.ms_prof_all:tr('ms_prof',{shops})}
-  for(const b of document.querySelectorAll('[data-shd]'))b.addEventListener('click',()=>{d={pc:my.pc,man:{...my.man}};el('shd-pc').value=d.pc;msg(d.pc?tr('ms_near',{pc:d.pc}):'');chips();a.showModal()});label();
+    el('shd-l').textContent=tr('ms_pc',{f:PCF[land][1]});el('shd-pc').placeholder=PCF[land][1];
+    el('pshops-p').textContent=my.pc?tr(far?'ms_far':'ms_prof_pc',{pc:my.pc,shops}):all?far?T.ms_prof_far:T.ms_prof_all:tr('ms_prof',{shops})}
+  for(const b of document.querySelectorAll('[data-shd]'))b.addEventListener('click',()=>{d={pc:my.pc,man:{...my.man}};el('shd-pc').value=d.pc;say();chips();a.showModal()});label();document.addEventListener('land',label);
   el('shd-f').addEventListener('submit',e=>{e.preventDefault();find()});
   el('shd-c').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k,on=myShops(d);if(on.length===1&&on[0]===k)return msg(T.ms_one);
     d.man[k]=!on.includes(k);chips();el('shd-c').querySelector(`[data-k="${k}"]`).focus()});
-  el('shd-ok').addEventListener('click',()=>{const v=el('shd-pc').value.trim();if(v.slice(0,4)!==d.pc&&!find())return el('shd-pc').focus();keep()});
+  el('shd-ok').addEventListener('click',()=>{const v=el('shd-pc').value.trim();if((v?pcOf(v)||'?':'')!==d.pc&&!find())return el('shd-pc').focus();keep()});
   el('shd-all').addEventListener('click',()=>{d={pc:'',man:{}};keep()});
   a.addEventListener('click',e=>{if(e.target===a)a.close()});addEventListener('hashchange',()=>{if(a.open)a.close()})}
 {const a=document.getElementById('altd');a.addEventListener('click',e=>{const b=e.target.closest('button');if(e.target===a)return a.close();if(!b)return;if(b.dataset.alt)altSet(b);a.close()});addEventListener('hashchange',()=>{if(a.open)a.close()})}
@@ -3142,6 +3163,11 @@ async function renderMine(msg){
   });
 }
 window.addEventListener('hashchange',route);
+{const sel=document.getElementById('land'),no=document.getElementById('landno');
+  const landShow=()=>{document.documentElement.dataset.land=sel.value=land;document.getElementById('land-n').textContent=T['land_'+land];no.hidden=!noShops();no.textContent=noShops()?T['land_no_'+land]:''};
+  /* other shops: every price changes, so load again. Same shops: change the texts and keep what was typed on the page */
+  sel.addEventListener('change',()=>{land=sel.value;try{localStorage.setItem('foodie-land',land)}catch(e){}
+    my=myLoad();if(landSK().join()!==SKA.join()||myShops(my).join()!==SK.join())return location.reload();landShow();document.dispatchEvent(new Event('land'))});landShow()}
 document.getElementById('lang').addEventListener('change',e=>{const l=e.target.value;try{localStorage.setItem('foodie-lang',l)}catch(_){};location.href=(D.lang==='nl'?'':'../')+(l==='nl'?'':l+'/')+(location.protocol==='file:'?'index.html':'')+location.hash});
 document.getElementById('pers').value=st.pers;document.getElementById('pers2').value=st.pers;
 dyInit();syncMe();
