@@ -7,6 +7,8 @@ chosen products in it (a category is read page by page until they are all found)
 Choosing another product in foodie_data.py: add its page or number there too, or it shows up as stale.
 - HIT: the prices of one shop, HIT Mönchengladbach. The site's own link "Als meinen Markt festlegen" sets a cookie, and then every product
   page has that shop's price in a JSON block. Other HIT shops can have other prices.
+  "hit_try" lists likely pages for ingredients that have no HIT price yet. After the first reading: choose from them in foodie_data.py, move
+  the chosen pages to "hit" and empty "hit_try".
 - Globus: the category pages of produkte.globus.de. Those are "from" prices ("Ab 1,39 €") without the name of a shop.
 A product on offer gets "o": 1 when the shop does not show the normal price; fetch_prices.py then keeps the last normal price it knows.
 Requests are 1.5 s apart, with an honest User-Agent. robots.txt is read first at every reading, and a page it closes is not opened.
@@ -107,11 +109,15 @@ def hit():
     site = Site("https://www.hit.de/")
     site.get(f"maerkte/{HIT_SHOP}?mein-markt=1")
     out = []
-    for path in LIST["hit"]:
+    # "hit_try": likely pages for ingredients without a HIT price, never opened yet. They come last, so a refusal there costs nothing we use.
+    for path in LIST["hit"] + sum(LIST.get("hit_try", {}).values(), []):
         try:
             item = hit_item(site.get(path), path)
-        except Refused:
-            raise
+        except Refused as e:
+            if path in LIST["hit"]:
+                raise
+            print("hit, extra pages stopped:", e)
+            break
         except Exception as e:
             print("skip hit", path, e)
             continue

@@ -1600,7 +1600,7 @@ for _iid,_nm,_k,_picks in ING:
     _picks.update(DEKA.get(_iid,{}))
 # end of DekaMarkt
 
-# HIT (one shop, Mönchengladbach) and Globus ("from" prices), Germany, 2026-12-28. An ingredient a shop does not sell is left out: the other German shop's price is used.
+# HIT (one shop, Mönchengladbach) and Globus ("from" prices), Germany, 2026-12-28. An ingredient without a price found is left out (not proof that the shop does not sell it): the other German shop's price is used.
 # Loose goods count per 100 g or 500 g (see weighed in german_shops.py).
 HIT={
 "aardappelen":{'hr': ('Speisekartoffeln festkochend', 2.79, 2000), 'hb': ('Bio HIT Speisekartoffeln', 2.99, 1500)},
@@ -1620,6 +1620,7 @@ HIT={
 "parmigiano":{'hr': ('Parmigiano Reggiano 18 Monate gereift', 3.79, 100), 'hb': ('REWE BIO Parmigiano Reggiano', 4.49, 150)},
 "rijst":{'hr': ('ja! Parboiled Spitzenreis Langkornreis', 1.39, 1000), 'hb': ('Davert Langkornreis', 3.29, 500)},
 "kipfilet":{'hr': ('HIT Klassik Hähnchen-Brustfilet Teilstück', 5.66, 500), 'hb': ('HIT BIO Hähnchenbrustfilet', 2.49, 100)},
+"eieren":{'hr': ('Eier Bodenhaltung ohne Kükentöten Größe: M', 2.49, 600, '10 stuks, gewicht geschat'), 'hb': ('Eier Bio Bruderhahn Größe: M-L braun', 3.99, 600, '10 stuks, gewicht geschat')},
 "wokgroente":{'hr': ('REWE Wok-Mix', 1.99, 750, 'diepvries')},
 "macaroni":{'hr': ('ja! Maccheroni', 0.59, 500)},
 "hamblokjes":{'hr': ('HIT Hinterschinken gekocht', 1.99, 90, 'plakken, zelf snijden'), 'hb': ('Altdorfer Hinterschinken', 3.79, 75, 'plakken, zelf snijden')},
@@ -1638,7 +1639,7 @@ HIT={
 "andijvie":{'hr': ('Endivien Salat', 2.59, 500, '1 stuk, gewicht geschat')},
 "hoh gehakt":{'hr': ('DieMarke der Bauern Hackfleisch gemischt', 4.99, 500), 'hb': ('Altdorfer Bio Hackfleisch gemischt', 8.79, 400)},
 "sperziebonen":{'hr': ('ja! Prinzessbohnen', 2.39, 1000, 'diepvries'), 'hb': ('REWE BIO Brechbohnen', 1.89, 450, 'diepvries')},
-"slavink":{'hr': ('Abbelen Frikadellen', 2.99, 500, 'frikadellen, slavinken verkopen ze niet')},
+"slavink":{'hr': ('Abbelen Frikadellen', 2.99, 500, 'frikadellen in plaats van slavinken')},
 "bamigroente":{'hr': ('REWE Wok-Mix', 1.99, 750, 'diepvries')},
 "soepgroente":{'hr': ('ja! Suppengemüse', 1.79, 1000, 'diepvries'), 'hb': ('REWE BIO Suppengemüse', 1.89, 450, 'diepvries')},
 "soepballetjes":{'hr': ('ja! Frikadellenbällchen', 2.99, 500)},
@@ -1665,7 +1666,7 @@ HIT={
 "bloemkool":{'hr': ('ja! Blumenkohl', 2.39, 1000, 'diepvries')},
 "vissticks":{'hr': ('ja! Fischstäbchen MSC', 2.99, 450), 'hb': ('REWE Bio Fischstäbchen', 4.29, 250)},
 "pesto":{'hr': ('ja! Pesto alla Genovese', 0.99, 190), 'hb': ('REWE BIO Pesto Verde', 2.49, 130)},
-"kapucijners":{'hr': ('HAK Holl. braune Bohnen', 2.49, 720, 'pot bruine bonen, kapucijners verkopen ze niet')},
+"kapucijners":{'hr': ('HAK Holl. braune Bohnen', 2.49, 720, 'pot bruine bonen in plaats van kapucijners')},
 "tomaten":{'hr': ('Strauch-/ Rispentomaten', 3.79, 1000), 'hb': ('Bio Strauchtomaten', 3.19, 500)},
 "cherrytomaten":{'hr': ('Hit Gourmet Cocktailrispentomaten', 3.79, 400), 'hb': ('Bio Cherrydattel- tomaten', 2.19, 250)},
 "komkommer":{'hr': ('Landgurken', 0.99, 400, '1 stuk, ca. 400 g'), 'hb': ('Bio Gurke', 1.99, 400, '1 stuk, ca. 400 g')},
@@ -1769,6 +1770,7 @@ HIT={
 "dadels":{'hr': ('ja! Soft-Datteln entsteint & getrocknet', 2.29, 250)},
 "rozijnen":{'hr': ('ja! Sultaninen', 1.29, 250), 'hb': ('REWE BIO Sultaninen', 1.19, 200)},
 "amandelen":{'hr': ('ja! Mandeln ganz', 2.49, 200), 'hb': ('REWE BIO Mandeln', 2.99, 200)},
+"chiazaad":{'hb': ('REWE BIO Chia Samen schwarz', 1.85, 300)},
 "edamame":{'hb': ('REWE BIO Edamame', 3.79, 300)},
 "witte bollen":{'hr': ('HIT Sonntagsbrötchen 8er', 1.19, 560), 'hb': ('REWE BIO Landbrötchen Weizen', 1.29, 250)},
 }
@@ -1812,7 +1814,7 @@ GLOBUS={
 "andijvie":{'gr': ('Endiviensalat', 1.69, 500, '1 stuk, gewicht geschat')},
 "hoh gehakt":{'gr': ('GLOBUS Fachmetzgerei Hackfleisch gemischt', 0.99, 100)},
 "sperziebonen":{'gr': ('Jeden Tag Prinzessbohnen, tiefgekühlt', 2.39, 1000, 'diepvries'), 'gb': ('Alnatura Brechbohnen, Erntefrisch Tiefefroren', 1.99, 450, 'diepvries')},
-"slavink":{'gr': ('Abbelen Frikadellen, Klassik', 2.79, 300, 'frikadellen, slavinken verkopen ze niet')},
+"slavink":{'gr': ('Abbelen Frikadellen, Klassik', 2.79, 300, 'frikadellen in plaats van slavinken')},
 "mie":{'gr': ('GLOBUS Mie-Nudeln ohne Ei', 1.29, 250), 'gb': ('Alnatura Bio Mie Nudeln', 1.69, 250)},
 "bamigroente":{'gr': ('Jeden Tag Asia-Gemüsepfanne', 1.99, 750, 'diepvries')},
 "soepgroente":{'gr': ('GLOBUS Suppengemüse tiefgefroren', 2.49, 1000, 'diepvries')},

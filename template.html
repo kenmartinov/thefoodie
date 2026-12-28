@@ -2159,7 +2159,7 @@ function dish(){
     const useB=l.side?l.useB:s.on.has(l.id)||l.base,pr=useB?l.bio:l.reg,c=l.side?l.cost:useB?l.bc:l.rc;
     const nm=pr.u?`<a href="${esc(pr.u)}" rel="noopener">${esc(pr.n)}</a>`:esc(pr.n);
     const u=shaky(pr,st.shop);
-    return `<tr class="${u?'unc':''}${l.side?' add':''}"><td><b>${esc(l.name)}</b>${useB?` <span class="bio">${T.bio}</span>`:''}<br><span class="prod">${nm}${pr.note?` (${esc(pr.note)})`:''}${pr.offer?T.pr_offer:pr.since?tr(pr.stale?'pr_since_old':'pr_since_offer',{date:prLong(pr.since)}):pr.stale?T.stale:''}${pr.hal===3?T.hal_but:pr.est?tr(pr.hal?'hal_est':SH[pr.est]?'est':'est_far',{shop:SH[st.shop],other:SH0[pr.est]}):''}${l.side?' · '+esc(tr('rp_for',{side:inText(SIDES[l.side].name)})):''}</span></td><td class="num">${Math.round(l.g*n)} g${natural(l.id,l.g*n)?`<span class="nat">${natural(l.id,l.g*n)}</span>`:''}</td><td class="num">${ap(u,eur(c*n))}</td></tr>`}).join('');
+    return `<tr class="${u?'unc':''}${l.side?' add':''}"><td><b>${esc(l.name)}</b>${useB?` <span class="bio">${T.bio}</span>`:''}<br><span class="prod">${nm}${pr.note?` (${esc(pr.note)})`:''}${pr.offer?T.pr_offer:pr.since?tr(pr.stale?'pr_since_old':'pr_since_offer',{date:prLong(pr.since)}):pr.stale?T.stale:''}${pr.hal===3?T.hal_but:pr.est?tr(pr.hal?'hal_est':!SH[pr.est]?'est_far':abroad?'est_de':'est',{shop:SH[st.shop],other:SH0[pr.est]}):''}${l.side?' · '+esc(tr('rp_for',{side:inText(SIDES[l.side].name)})):''}</span></td><td class="num">${Math.round(l.g*n)} g${natural(l.id,l.g*n)?`<span class="nat">${natural(l.id,l.g*n)}</span>`:''}</td><td class="num">${ap(u,eur(c*n))}</td></tr>`}).join('');
   dishLeft(x,s,on);plate(x);
 }
 const AFF=D.aff||{};
@@ -2411,7 +2411,7 @@ function smBasket0(){
   try{mixSet(ws);const all={mix:basket(ws,'mix')};for(const k of SK)all[k]=basket(ws,k);const s=SK.includes(st.wshop)?st.wshop:'mix';return {items:all[s].items,shops:all,s}}finally{mixC=o}
 }
 /* not in this shop's price list, or no halal product found there: where to get it */
-const estT=e=>e.pr.hal===3?T.sm_halb:tr(e.pr.hal?'sm_hal':'sm_est',{shop:SH[e.shop],other:SH0[e.pr.est]});
+const estT=e=>e.pr.hal===3?T.sm_halb:tr(e.pr.hal?'sm_hal':abroad?'sm_est_de':'sm_est',{shop:SH[e.shop],other:SH0[e.pr.est]});
 function shopView(){
   dyInit();if(sm.done)return smDone();
   const B=smBasket(),el=document.getElementById('sm'),days=T.days.split('|'),plan=smPlan(),on=smDays();

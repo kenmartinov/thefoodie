@@ -1911,11 +1911,18 @@
    },
    "hit": {
     "r": {
-     "n": "Jeden Tag Eier aus Bodenhaltung, Gr. S/L",
+     "n": "Eier Bodenhaltung ohne Kükentöten Größe: M",
      "p": 2.49,
      "g": 600,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/eier-bodenhaltung-4261817/eier-bodenhaltung-ohne-kuekentoeten-groesse-m-000000000001123129ST",
+     "note": "10 stuks, gewicht geschat"
+    },
+    "b": {
+     "n": "Eier Bio Bruderhahn Größe: M-L braun",
+     "p": 3.99,
+     "g": 600,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/eier-bio-haltung-4261818/eier-bio-bruderhahn-groesse-m-l-braun-000000000001111814ST",
+     "note": "10 stuks, gewicht geschat"
     }
    },
    "globus": {
@@ -4142,7 +4149,7 @@
      "p": 2.99,
      "g": 500,
      "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-convenience-4261829/abbelen-frikadellen-000000000000690102ST",
-     "note": "frikadellen, slavinken verkopen ze niet"
+     "note": "frikadellen in plaats van slavinken"
     }
    },
    "globus": {
@@ -4151,7 +4158,7 @@
      "p": 2.79,
      "g": 300,
      "u": "https://produkte.globus.de/fertiggerichte/fleischprodukte/4132500002577/frikadellen-klassik",
-     "note": "frikadellen, slavinken verkopen ze niet"
+     "note": "frikadellen in plaats van slavinken"
     }
    }
   },
@@ -6882,7 +6889,7 @@
      "p": 2.49,
      "g": 720,
      "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-sonstige-huelsenfruchtkonserven-4261562/hak-holl-braune-bohnen-000000000001091177ST",
-     "note": "pot bruine bonen, kapucijners verkopen ze niet"
+     "note": "pot bruine bonen in plaats van kapucijners"
     }
    },
    "globus": {
@@ -18574,12 +18581,11 @@
     }
    },
    "hit": {
-    "r": {
-     "n": "Kluth Chia Samen",
-     "p": 6.99,
-     "g": 500,
-     "u": "",
-     "est": "globus"
+    "b": {
+     "n": "REWE BIO Chia Samen schwarz",
+     "p": 1.85,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/kochen-backen/oelsaaten-chiasamen-4262145/rewe-bio-chia-samen-schwarz-000000000001162903ST"
     }
    },
    "globus": {
