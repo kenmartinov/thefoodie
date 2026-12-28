@@ -37,7 +37,7 @@
 --bg:light-dark(#FBF7F0,#111a14);--ink:light-dark(#1F2A24,#eef3ef);--soft:light-dark(#55645B,#a9b8ae);--card:light-dark(#ffffff,#18241d);
 --kale:light-dark(#1F3B2B,#1d3a28);--kale-ink:#ffffff;--oat:light-dark(#F2EADB,#18241d);--line:light-dark(#E8DFCF,#2a3a30);
 --leaf:light-dark(#2F7A45,#7fd49e);--leaf-bg:light-dark(#E3F0E6,#1f3a28);--peach:light-dark(#F2C9A9,#3a2a20);
---carrot:#C2412B;--carrot-ink:light-dark(#A8361F,#ff9a7a);--ah:#00a0e2;--jumbo:#f2b705;--aldi:#2b4a9b;--vomar:#d6001c;--spar:#00793a;--dekamarkt:#4eb051;
+--carrot:#C2412B;--carrot-ink:light-dark(#A8361F,#ff9a7a);--ah:#00a0e2;--jumbo:#f2b705;--aldi:#2b4a9b;--vomar:#d6001c;--spar:#00793a;--dekamarkt:#4eb051;--hit:#e2001a;--globus:#e8730c;
 --shadow:0 6px 20px rgba(60,40,10,.08)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -868,7 +868,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div>
 <p class="eyebrow" id="heroe">{{eyebrow}}</p>
 <h1>{{h1}}</h1>
-<p class="sub">{{hero_p}} <span id="heroc">{{hero_c}}</span> <b>{{prices_of}}.</b></p>
+<p class="sub"><span data-lt="hero_p">{{hero_p}}</span> <span id="heroc">{{hero_c}}</span> <b><span data-lt="prices">{{prices_of}}</span>.</b></p>
 <div class="meta meline" data-why="home" hidden></div>
 <div class="heroMe" id="heroMe"></div>
 <label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input id="q" type="search" placeholder="{{search_ph}}" data-short="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off" enterkeyhint="search"></label>
@@ -917,7 +917,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 </div></section>
 
 <section class="band" id="gerechten"><div class="wrap">
-<div class="headrow"><div><h2>{{all_h}}</h2><p class="lead" style="margin:0">{{all_lead}}</p></div>
+<div class="headrow"><div><h2>{{all_h}}</h2><p class="lead" style="margin:0" data-lt="all_lead">{{all_lead}}</p></div>
 <div class="seg2" role="group" aria-label="{{sort_label}}"><button data-s="veg" aria-pressed="true">{{sort_veg}}</button><button data-s="ppe" aria-pressed="false">{{me_s_ppe}}</button><button data-s="bio" aria-pressed="false">{{sort_bio}}</button><button data-s="price" aria-pressed="false">{{sort_price}}</button><button data-s="time" aria-pressed="false">{{sort_time}}</button></div></div>
 <div class="meta meline" id="meline" data-why="list"></div>
 <div class="ctabs filters" id="course" role="group" aria-label="{{course_label}}"></div>
@@ -962,7 +962,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div><b>3</b><h3>{{how3_h}}</h3><p>{{how3_p}}</p></div>
 </div>
 <div class="who" id="wie"><h2>{{who_h}}</h2><p>{{who1}}</p><p>{{who2}}</p><p>{{who3}}</p></div>
-<p class="note">{{sources}}</p>
+<p class="note" data-lt="sources">{{sources}}</p>
 <details class="credx" id="credw" hidden><summary id="credsum"></summary><p id="credits"></p></details>
 </div></section>
 </main>
@@ -985,7 +985,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <p class="meta small2" id="tunote"></p>
 </section>
 <div class="panel prc" aria-live="polite">
-<div class="seg" role="group" aria-label="{{shop}}"><button id="s-ah" aria-pressed="true">Albert Heijn</button><button id="s-jumbo" aria-pressed="false">Jumbo</button><button id="s-aldi" aria-pressed="false" hidden>Aldi</button><button id="s-vomar" aria-pressed="false" hidden>Vomar</button><button id="s-spar" aria-pressed="false" hidden>Spar</button><button id="s-dekamarkt" aria-pressed="false" hidden>DekaMarkt</button></div>
+<div class="seg" role="group" aria-label="{{shop}}"><button id="s-ah" aria-pressed="true">Albert Heijn</button><button id="s-jumbo" aria-pressed="false">Jumbo</button><button id="s-aldi" aria-pressed="false" hidden>Aldi</button><button id="s-vomar" aria-pressed="false" hidden>Vomar</button><button id="s-spar" aria-pressed="false" hidden>Spar</button><button id="s-dekamarkt" aria-pressed="false" hidden>DekaMarkt</button><button id="s-hit" aria-pressed="false" hidden>HIT Mönchengladbach</button><button id="s-globus" aria-pressed="false" hidden>Globus</button></div>
 <span class="row" style="gap:8px;flex-wrap:nowrap"><label for="pers2" class="meta">{{persons_short}}</label>
 <select id="pers2"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></span>
 <div id="dnop" hidden><h3>{{nop_h}}</h3><p id="dnopp"></p></div>
@@ -1008,7 +1008,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <div id="dlo-use"><h2>{{lo_use_h}}</h2><p class="meta">{{lo_use_p}}</p><div class="lo-c" id="dlo-c"></div><p class="meta" id="dlo-msg" aria-live="polite"></p></div></section>
 <div class="dhead d2"><div>
 <div class="scroll ipad"><table id="ingt"><thead><tr><th>{{th_ing}}</th><th class="num">{{th_g}}</th><th class="num">{{th_cost}}</th></tr></thead><tbody></tbody></table></div>
-<p class="meta">{{cost_note}}</p>
+<p class="meta" data-lt="cost_note">{{cost_note}}</p>
 <p class="meta fb" id="dfb"></p>
 <div class="panel"><div class="order">
 <h3>{{order_h}}</h3>
@@ -1150,7 +1150,7 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 
 <footer class="band"><div class="wrap">
 <p><b>thefoodie.nl</b>. {{footer1}}</p>
-<p>{{prices_of}}. {{footer2}}</p>
+<p><span data-lt="prices">{{prices_of}}</span>. {{footer2}}</p>
 <p class="fb" id="ffb"></p>
 <p class="vp">{{vp}}</p>
 <p><button type="button" class="hs-f" id="hs-f" hidden></button><a href="#mijn" style="color:inherit">{{my_h}}</a> · <a href="#privacy" style="color:inherit">{{privacy}}</a></p>
@@ -1160,10 +1160,10 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <script>
 {
 const D=JSON.parse(document.getElementById('data').textContent);
-const SH0={ah:'Albert Heijn',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar',dekamarkt:'DekaMarkt'};const SHORT={ah:'AH',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar',dekamarkt:'DekaMarkt'};
+const SH0={ah:'Albert Heijn',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar',dekamarkt:'DekaMarkt',hit:'HIT Mönchengladbach',globus:'Globus'};const SHORT={ah:'AH',jumbo:'Jumbo',aldi:'Aldi',vomar:'Vomar',spar:'Spar',dekamarkt:'DekaMarkt',hit:'HIT',globus:'Globus'};
 /* the visitor's country ('foodie-land', only on this device), apart from the language. Every shop belongs to one country.
    A country without shops shows the Dutch ones and says so under the header (landShow); that stops by itself once it has a shop with prices. */
-const LANDOF={ah:'nl',jumbo:'nl',aldi:'nl',vomar:'nl',spar:'nl',dekamarkt:'nl'};
+const LANDOF={ah:'nl',jumbo:'nl',aldi:'nl',vomar:'nl',spar:'nl',dekamarkt:'nl',hit:'de',globus:'de'};
 let land='nl';try{const l=localStorage.getItem('foodie-land');if(['de','be'].includes(l))land=l}catch(e){}
 /* a shop shows only when it has its own price for at least one ingredient */
 const inLand=l=>Object.keys(SH0).filter(k=>LANDOF[k]===l&&Object.values(D.ing).some(i=>i[k]&&((i[k].r&&!i[k].r.est)||i[k].b))),noShops=()=>!inLand(land).length,landSK=()=>noShops()?inLand('nl'):inLand(land);
@@ -1180,6 +1180,8 @@ let my=myLoad();
 const nearOf=pc=>{if(land!=='nl')return null;const c=D.near.near[pc-1000];if(!c||c==='-')return null;const m='0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ_.'.indexOf(c);return SKA.filter(k=>{const i=D.near.shops.indexOf(k);return i<0||m>>i&1})};
 const myShops=m=>{const n=m.pc&&nearOf(m.pc)||SKA,a=SKA.filter(k=>typeof m.man[k]==='boolean'?m.man[k]:n.includes(k));return a.length?a:SKA};
 const SK=myShops(my);
+/* texts that name the shops are written in the page for the Netherlands; D.lt has them for the other countries with shops (build_site.py) */
+if(!noShops()&&D.lt[land])for(const e of document.querySelectorAll('[data-lt]'))e.textContent=D.lt[land][e.dataset.lt];
 const T=D.t,tr=(k,o={})=>T[k].replace(/\{(\w+)\}/g,(m,x)=>x in o?o[x]:m);
 /* lower case by the rules of the page's language: Turkish has I/ı and İ/i */
 const low=s=>s.toLocaleLowerCase(T.locale);
@@ -1196,6 +1198,10 @@ const frac=n=>{const w=Math.floor(n),r=n-w,f=r<0.125?'':r<0.375?'¼':r<0.625?'½
 function natural(id,g){const u=U[id]||{};for(const k of ['st','teen','blik','pot','bos']){if(!u[k])continue;const n=g/u[k];if(n>=0.2&&n<=60){const q=Math.round(n*4)/4||0.25;return '≈ '+frac(q)+' '+ulab(k,q)}}return ''}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 
+/* Which shop you chose is kept per country. st.shop and st.wshop are the ones in use; abroad they live in 'foodie-shop-<land>' on this device,
+   and the saved settings and the account keep the Dutch choice (atHome). */
+const abroad=land!=='nl'&&!noShops(),atHome={shop:'ah',wshop:'mix'},shopKey='foodie-shop-'+land;
+const homeSt=k=>abroad&&k in atHome?atHome[k]:st[k];
 let oldWeek=[];
 /* daily need from the profile page (st.me.b, this device only). Same method as the Dutch Health Council (Gezondheidsraad 2022/19):
    resting energy (Henry 2005, weight and height, kcal per day) times activity. Under 18: its table of averages by age and sex, so no weight is asked. */
@@ -1225,7 +1231,7 @@ const famOk=a=>(Array.isArray(a)?a:[]).filter(p=>p&&['m','v','x'].includes(p.sex
 const need=()=>needOf(st.me.b),kid=()=>!!st.me.b&&st.me.b.age<18;
 let st={bio:10,tm:false,goal:0,dy:null,pers:2,shop:'ah',fav:[],no:[],onlyfav:false,wshop:'mix',need:[],name:'',stats:{cook:{},weeks:[],bioW:0,vegW:0,vegaW:0,rc:0,rs:0},sw:{yes:[],no:[],old:[]},me:{f:'',few:false,off:false,b:null,fam:[],made:false},at:{},sync:false,acc:''};
 /* a shop that is no longer on the site can still be in someone's saved settings: then the default counts */
-function readSt(s){if(s.pers)st.pers=s.pers;st.tm=s.tm===true;if(Number.isInteger(s.bio)&&s.bio>=0&&s.bio<=10)st.bio=s.bio;if(s.goal>=GMIN&&s.goal<=GMAX)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(SK.includes(s.shop))st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);const okS=k=>k==='mix'||SK.includes(k);if(okS(s.wshop))st.wshop=s.wshop;if(okS(s.dshop)&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.me&&typeof s.me==='object')st.me={f:['prot','carb'].includes(s.me.f)?s.me.f:'',few:s.me.few===2?2:s.me.few===true,off:s.me.off===true,b:bodyOk(s.me.b),fam:famOk(s.me.fam),made:s.me.made===true};if(s.sw&&typeof s.sw==='object')for(const k of ['yes','no','old'])if(Array.isArray(s.sw[k]))st.sw[k]=s.sw[k].filter(i=>D.dinners.some(x=>x.id===i));if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats);if(s.at&&typeof s.at==='object')st.at=s.at;st.sync=s.sync===true;if(typeof s.acc==='string')st.acc=s.acc}
+function readSt(s){if(abroad){for(const k in atHome)if(typeof s[k]==='string'&&(LANDOF[s[k]]==='nl'||s[k]==='mix'&&k==='wshop'))atHome[k]=s[k];try{s={...s,shop:'',wshop:'',dshop:'',...JSON.parse(localStorage.getItem(shopKey)||'{}')}}catch(e){s={...s,shop:'',wshop:'',dshop:''}}}if(s.pers)st.pers=s.pers;st.tm=s.tm===true;if(Number.isInteger(s.bio)&&s.bio>=0&&s.bio<=10)st.bio=s.bio;if(s.goal>=GMIN&&s.goal<=GMAX)st.goal=+s.goal;if(s.dy&&typeof s.dy==='object')st.dy=s.dy;if(SK.includes(s.shop))st.shop=s.shop;if(Array.isArray(s.fav))st.fav=s.fav;if(Array.isArray(s.no))st.no=s.no;if(Array.isArray(s.week))oldWeek=s.week.slice(0,7);const okS=k=>k==='mix'||SK.includes(k);if(okS(s.wshop))st.wshop=s.wshop;if(okS(s.dshop)&&st.wshop==='mix')st.wshop=s.dshop;if(Array.isArray(s.need))st.need=s.need;else if(s.wstock===false)st.need=null;if(typeof s.name==='string')st.name=s.name.slice(0,40);if(s.me&&typeof s.me==='object')st.me={f:['prot','carb'].includes(s.me.f)?s.me.f:'',few:s.me.few===2?2:s.me.few===true,off:s.me.off===true,b:bodyOk(s.me.b),fam:famOk(s.me.fam),made:s.me.made===true};if(s.sw&&typeof s.sw==='object')for(const k of ['yes','no','old'])if(Array.isArray(s.sw[k]))st.sw[k]=s.sw[k].filter(i=>D.dinners.some(x=>x.id===i));if(s.stats&&typeof s.stats==='object')st.stats=Object.assign(st.stats,s.stats);if(s.at&&typeof s.at==='object')st.at=s.at;st.sync=s.sync===true;if(typeof s.acc==='string')st.acc=s.acc}
 try{readSt(JSON.parse(localStorage.getItem('foodie')||'{}'))}catch(e){}
 const algOf=x=>[...new Set([...x.lines.flatMap(([id])=>D.ing[id].al||[]),...(x.al||[])])];
 /* allergens to leave out for the whole table: your own (st.no) and those of the family */
@@ -1234,7 +1240,7 @@ const ok=x=>{const n=noAll();if(!n.length)return true;const l=algOf(x);return !n
 const isFav=x=>st.fav.includes(x.id);
 const toggleFav=x=>{st.fav=isFav(x)?st.fav.filter(i=>i!==x.id):[...st.fav,x.id];save()};
 let SBc=null,SBu=null,pushT=0;
-const store=()=>{try{localStorage.setItem('foodie',JSON.stringify({bio:st.bio,tm:st.tm,goal:st.goal,dy:st.dy,pers:st.pers,shop:st.shop,fav:st.fav,no:st.no,wshop:st.wshop,need:st.need,name:st.name,stats:st.stats,sw:st.sw,me:st.me,at:st.at,sync:st.sync,acc:st.acc}))}catch(e){}};
+const store=()=>{try{if(abroad)localStorage.setItem(shopKey,JSON.stringify({shop:st.shop,wshop:st.wshop}));localStorage.setItem('foodie',JSON.stringify({bio:st.bio,tm:st.tm,goal:st.goal,dy:st.dy,pers:st.pers,shop:homeSt('shop'),fav:st.fav,no:st.no,wshop:homeSt('wshop'),need:st.need,name:st.name,stats:st.stats,sw:st.sw,me:st.me,at:st.at,sync:st.sync,acc:st.acc}))}catch(e){}};
 const syQueue=ms=>{clearTimeout(pushT);pushT=setTimeout(()=>{pushT=0;syncAcct()},ms)};
 const save=()=>{syStamp();store();if(SBu)syQueue(800)};
 /* Account sync, per setting: st.at holds when each one was last changed, the newest change wins on every device.
@@ -1243,7 +1249,7 @@ const SYA=['fav','pers','shop','name','bio','tm','wshop','need','sw','dy','sync'
   SYM=['foc','bod','fam']; /* the three parts of st.me, apart, so that a new focus on one device never overwrites the family added on another */
 const SYD={fav:[],pers:2,shop:'ah',name:'',bio:10,tm:false,wshop:'mix',need:[],sw:{yes:[],no:[],old:[]},sync:false,no:[],goal:0,diet:'',fam:[]};
 const canon=v=>JSON.stringify(v===undefined?null:v,(k,x)=>x&&typeof x==='object'&&!Array.isArray(x)?Object.fromEntries(Object.keys(x).sort().map(q=>[q,x[q]])):x);
-const syGet=k=>{if(k==='foc'){const {b,fam,...r}=st.me;return r}if(k==='bod')return st.me.b||{};if(k==='fam')return st.me.fam;if(k==='diet')return (st.dy||{}).diet||'';if(k==='dy'){const {diet,...r}=st.dy||{};return r}return st[k]};
+const syGet=k=>{if(k==='foc'){const {b,fam,...r}=st.me;return r}if(k==='bod')return st.me.b||{};if(k==='fam')return st.me.fam;if(k==='diet')return (st.dy||{}).diet||'';if(k==='dy'){const {diet,...r}=st.dy||{};return r}return homeSt(k)};
 const syEmpty=(k,v)=>v===undefined||v===null||(k==='dy'?!(Array.isArray(v.days)&&v.days.some(d=>d&&(d.b||d.l||d.d||(d.s||[]).length))):k==='foc'?!(v.f||v.few||v.off||v.made):k==='bod'?!v.age:canon(v)===canon(SYD[k]));
 /* st.me used to be synced as one piece: take the parts from it, in the account and on this device */
 const syOldAt=at=>{if(at.me)for(const k of SYM)at[k]=at[k]||at.me;return at};
@@ -1274,7 +1280,7 @@ function plan(dish,shop){
   return {L,steps,prem:sw.map(prem),kcal:L.reduce((a,l)=>a+l.kcal,0)};
 }
 const P={};for(const x of D.dinners){P[x.id]={};for(const k of SK)P[x.id][k]=plan(x,k)}
-/* uncertain price: guessed pack weight, an old price, or borrowed from another shop */
+/* uncertain price: guessed pack weight, an old price, a special offer, or borrowed from another shop */
 /* OLD = shops whose price source stands still, with the last date we know */
 const OLD=D.old_txt||{};
 /* DAY = shops read on an earlier day than the rest (Vomar, Spar and DekaMarkt: once a week) */
@@ -1282,7 +1288,7 @@ const DAY=D.day_txt||{};
 const priceTxt=k=>OLD[k]?tr('pd_old1',{date:OLD[k]}):tr('prices_of',{date:DAY[k]||D.date_txt})+(T[k+'_own']?'. '+T[k+'_own']+'.':'');
 /* the same for several shops, one sentence per date */
 const priceMix=ks=>{const g={};for(const k of ks)(g[OLD[k]?'o'+OLD[k]:'n'+(DAY[k]||D.date_txt)]||=[]).push(SH[k]);return Object.entries(g).sort((p,q)=>(p[0][0]==='o')-(q[0][0]==='o')).map(([o,a])=>tr(o[0]==='o'?'pd_old':'pd_new',{shops:a.length>1?a.slice(0,-1).join(', ')+T.and+a[a.length-1]:a[0],date:o.slice(1)})+'. ').join('')+ks.map(k=>T[k+'_own']?T[k+'_own']+'. ':'').join('')};
-const shaky=(pr,shop)=>!!pr&&(!!OLD[shop]||!!pr.est||!!pr.stale||/geschat/.test(pr.note||''));
+const shaky=(pr,shop)=>!!pr&&(!!OLD[shop]||!!pr.est||!!pr.stale||!!pr.offer||!!pr.since||!!pr.gs||/geschat/.test(pr.note||''));
 const unsure=(x,shop,on)=>P[x.id][shop].L.some(l=>shaky((on&&on.has(l.id))||l.base?l.bio:l.reg,shop));
 const ap=(u,v)=>u?`<span class="approx" title="${T.approx_title}">≈</span>${v}`:v;
 /* the slider for the whole site, st.bio: 0 = cheapest, 10 = as organic as possible. Each position allows organic up to a certain extra per kilo,
@@ -1509,8 +1515,10 @@ function gapLine(d){
   const trend=g<=0||cls==='same'?'':cls==='closer'?tr('gap_closer',{x:eur(w)}):tr('gap_wider',{x:eur(w)});
   return `<span class="gap ${cls}">${txt}${trend?` <small>${trend}</small>`:''}</span>`;
 }
+/* shops that already had their own prices on an earlier date, so that there is something to compare */
+const HI0=Object.fromEntries(Object.entries((D.hist||{shops:{}}).shops).map(([k,s])=>[k,s.n>0]));
 function drops(){
-  const r=D.drop||{list:[]},n=st.pers,list=(r.list||[]).filter(d=>SK.includes(d.shop)).map(d=>[d,byId(d.id)]).filter(([d,x])=>x&&!halDish(x));
+  const r=(d=>SK.some(k=>HI0[k])?d:{...d,prev:'',next_txt:(D.lt[land]||d).next_txt||d.next_txt})(D.drop||{list:[]}),n=st.pers,list=(r.list||[]).filter(d=>SK.includes(d.shop)).map(d=>[d,byId(d.id)]).filter(([d,x])=>x&&!halDish(x));
   document.getElementById('goedkoper').classList.toggle('one',!list.length);
   document.getElementById('droplead').textContent=!r.prev?tr('drop_wait',{date:r.next_txt}):list.length?tr('drop_p',{date:r.prev_txt}):tr('drop_none',{date:r.next_txt});
   document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${pcs(Math.round((1-d.now/d.was)*100))}</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span>${gapLine(d)}</div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${weekHas(x.id)}">${weekHas(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
@@ -2022,8 +2030,8 @@ function prChart(el,k,span){
 }
 function pricesView(){
   const a=prMoves(),q=i=>document.getElementById(i),live=SK.filter(k=>HI.shops[k]&&!HI.shops[k].frozen&&HI.dates.length>1&&HI.shops[k].n),d0=HI.dates[0];
-  q('pr-mv').innerHTML=HI.base?prBox('dn',a.filter(m=>m.ch<0))+prBox('up',a.filter(m=>m.ch>0)):'';
-  q('pr-sp').textContent=d0?tr('pr_shops_p',{date:prLong(d0)}):'';
+  q('pr-mv').innerHTML=HI.base&&SK.some(k=>HI0[k])?prBox('dn',a.filter(m=>m.ch<0))+prBox('up',a.filter(m=>m.ch>0)):'';
+  q('pr-sp').textContent=d0&&SK.some(k=>HI0[k])?tr('pr_shops_p',{date:prLong(d0)}):'';
   const now=k=>{const v=HI.shops[k].ix;return v[v.length-1]};
   /* shops with a line first; shops without one and with the same reason share a card */
   const rest={};for(const k of SK)if(!live.includes(k))(rest[(HI.shops[k]||{}).frozen||'']||=[]).push(k);
@@ -2151,7 +2159,7 @@ function dish(){
     const useB=l.side?l.useB:s.on.has(l.id)||l.base,pr=useB?l.bio:l.reg,c=l.side?l.cost:useB?l.bc:l.rc;
     const nm=pr.u?`<a href="${esc(pr.u)}" rel="noopener">${esc(pr.n)}</a>`:esc(pr.n);
     const u=shaky(pr,st.shop);
-    return `<tr class="${u?'unc':''}${l.side?' add':''}"><td><b>${esc(l.name)}</b>${useB?` <span class="bio">${T.bio}</span>`:''}<br><span class="prod">${nm}${pr.note?` (${esc(pr.note)})`:''}${pr.stale?T.stale:''}${pr.hal===3?T.hal_but:pr.est?tr(pr.hal?'hal_est':'est',{shop:SH[st.shop],other:SH[pr.est]}):''}${l.side?' · '+esc(tr('rp_for',{side:inText(SIDES[l.side].name)})):''}</span></td><td class="num">${Math.round(l.g*n)} g${natural(l.id,l.g*n)?`<span class="nat">${natural(l.id,l.g*n)}</span>`:''}</td><td class="num">${ap(u,eur(c*n))}</td></tr>`}).join('');
+    return `<tr class="${u?'unc':''}${l.side?' add':''}"><td><b>${esc(l.name)}</b>${useB?` <span class="bio">${T.bio}</span>`:''}<br><span class="prod">${nm}${pr.note?` (${esc(pr.note)})`:''}${pr.offer?T.pr_offer:pr.since?tr(pr.stale?'pr_since_old':'pr_since_offer',{date:prLong(pr.since)}):pr.stale?T.stale:''}${pr.hal===3?T.hal_but:pr.est?tr(pr.hal?'hal_est':SH[pr.est]?'est':'est_far',{shop:SH[st.shop],other:SH0[pr.est]}):''}${l.side?' · '+esc(tr('rp_for',{side:inText(SIDES[l.side].name)})):''}</span></td><td class="num">${Math.round(l.g*n)} g${natural(l.id,l.g*n)?`<span class="nat">${natural(l.id,l.g*n)}</span>`:''}</td><td class="num">${ap(u,eur(c*n))}</td></tr>`}).join('');
   dishLeft(x,s,on);plate(x);
 }
 const AFF=D.aff||{};
@@ -2163,7 +2171,7 @@ const AFF=D.aff||{};
 const PV=D.prev&&D.prev.ing?D.prev:null;
 function prevCost(x,shop,on){if(halDish(x))return null;if(!PV)return null;let c=0;for(const l of P[x.id][shop].L){const v=(PV.ing[l.id]||{})[shop];if(!v)return null;const b=on.has(l.id)||l.base,p=b?v[2]:v[0],g=b?v[3]:v[1];if(p==null||!g)return null;c+=p/g*l.g}return c}
 function orderUI(){
-  document.getElementById('shopbtns').innerHTML=[['picnic',T.order_picnic],['ah',T.order_ah]].map(([k,t])=>AFF[k]?
+  document.getElementById('shopbtns').innerHTML=[['picnic',T.order_picnic],['ah',T.order_ah]].filter(([k])=>k!=='ah'||!abroad).map(([k,t])=>AFF[k]?
     `<a class="sbtn" style="display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;text-decoration:none;font-weight:600" href="${esc(AFF[k])}" rel="sponsored noopener">${t}</a>`:
     `<button class="sbtn" disabled>${t} · ${T.soon}</button>`).join('');
 }
@@ -2403,7 +2411,7 @@ function smBasket0(){
   try{mixSet(ws);const all={mix:basket(ws,'mix')};for(const k of SK)all[k]=basket(ws,k);const s=SK.includes(st.wshop)?st.wshop:'mix';return {items:all[s].items,shops:all,s}}finally{mixC=o}
 }
 /* not in this shop's price list, or no halal product found there: where to get it */
-const estT=e=>e.pr.hal===3?T.sm_halb:tr(e.pr.hal?'sm_hal':'sm_est',{shop:SH[e.shop],other:SH[e.pr.est]});
+const estT=e=>e.pr.hal===3?T.sm_halb:tr(e.pr.hal?'sm_hal':'sm_est',{shop:SH[e.shop],other:SH0[e.pr.est]});
 function shopView(){
   dyInit();if(sm.done)return smDone();
   const B=smBasket(),el=document.getElementById('sm'),days=T.days.split('|'),plan=smPlan(),on=smDays();
@@ -2480,7 +2488,7 @@ const eanSave=()=>{try{localStorage.setItem('foodie-ean',JSON.stringify(EAN))}ca
 /* codes that start with 2 are made in the shop (weighed cheese, meat): the last digits hold weight or price, so they do not count */
 const eanInt=c=>c.length===13&&c[0]==='2',eanKey=c=>eanInt(c)?c.slice(0,7):c;
 const eanOk=c=>/^(\d{8}|\d{12,13})$/.test(c)&&[...c].reverse().reduce((a,d,i)=>a+d*(i%2?3:1),0)%10===0;
-const scWords=s=>[...new Set(String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z]+/).filter(w=>w.length>2&&!/^(albert|heijn|jumbo|lidl|aldi|vomar|spar|dekamarkt|dekavers|biologische?|bio|organic|naturel|verse?|van|het|met|een|voor|stuks?|gram|terra)$/.test(w)).map(w=>w.length>4?w.replace(/(tjes|jes|en|s|e)$/,''):w))];
+const scWords=s=>[...new Set(String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').split(/[^a-z]+/).filter(w=>w.length>2&&!/^(albert|heijn|jumbo|lidl|aldi|vomar|spar|dekamarkt|dekavers|hit|globus|rewe|tag|biologische?|bio|organic|naturel|verse?|van|het|met|een|voor|stuks?|gram|terra)$/.test(w)).map(w=>w.length>4?w.replace(/(tjes|jes|en|s|e)$/,''):w))];
 const scHit=(a,b)=>a===b||Math.min(a.length,b.length)>3&&(a.includes(b)||b.includes(a));
 /* how well a product name fits a line: part of the words of the ingredient or of our product that are in it; in Dutch the end of a word says what it is (bloemenhoning = honing) */
 function scFit(e,W){const f=s=>{const r=scWords(s);return r.length?r.filter(a=>W.some(b=>scHit(a,b))).length/r.length:0};return Math.max(f(e.id),f(e.pr.n))-.04*W.filter(b=>![...scWords(e.id),...scWords(e.pr.n)].some(a=>scHit(a,b))).length+(scWords(e.id).some(a=>W.some(b=>b.endsWith(a)))?.1:0)}
@@ -2590,11 +2598,11 @@ d.addEventListener('submit',e=>{e.preventDefault();const c=document.getElementBy
     chips();say();return true};
   const keep=()=>{try{localStorage.setItem(myKey(),JSON.stringify(d))}catch(e){}a.close();if(myShops(d).join()!==SK.join())location.reload();else{my=d;label()}};
   /* every button that opens this says what is chosen now; the round one at the bottom only has room for the postcode */
-  function label(){const far=noShops(),all=SK.length===SKA.length,shops=SK.map(k=>SHORT[k]).join(', '),t=my.pc?far?tr('ms_far_btn',{pc:my.pc}):`${my.pc}: ${shops}`:all?far?T.ms_fill:T.ms_btn_all:tr('ms_btn',{shops});
+  function label(){const far=noShops(),all=SK.length===SKA.length,shops=SK.map(k=>SHORT[k]).join(', '),t=my.pc?far?tr('ms_far_btn',{pc:my.pc}):`${my.pc}: ${shops}`:all?land!=='nl'?T.ms_fill:T.ms_btn_all:tr('ms_btn',{shops});
     for(const b of document.querySelectorAll('[data-shd]'))b.querySelector('span').textContent=b.id==='bl-pc'?my.pc||T.ms_short:b.closest('#pshops')?my.pc||!all?T.me_change:T.ms_fill:t;
     const p=el('bl-pc');p.title=t;p.setAttribute('aria-label',`${my.pc||T.ms_short}. ${t}`);
     el('shd-l').textContent=tr('ms_pc',{f:PCF[land][1]});el('shd-pc').placeholder=PCF[land][1];
-    el('pshops-p').textContent=my.pc?tr(far?'ms_far':'ms_prof_pc',{pc:my.pc,shops}):all?far?T.ms_prof_far:T.ms_prof_all:tr('ms_prof',{shops})}
+    el('pshops-p').textContent=my.pc?tr(far?'ms_far':'ms_prof_pc',{pc:my.pc,shops}):all&&far?T.ms_prof_far:all&&land==='nl'?T.ms_prof_all:tr('ms_prof',{shops})}
   for(const b of document.querySelectorAll('[data-shd]'))b.addEventListener('click',()=>{d={pc:my.pc,man:{...my.man}};el('shd-pc').value=d.pc;say();chips();a.showModal()});label();document.addEventListener('land',label);
   el('shd-f').addEventListener('submit',e=>{e.preventDefault();find()});
   el('shd-c').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k,on=myShops(d);if(on.length===1&&on[0]===k)return msg(T.ms_one);

@@ -1,0 +1,822 @@
+{
+ "hit": [
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/hit-sonntagsbroetchen-8er-000000000001116657ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/ja-baguettebroetchen-6-stueck-000000000000520006ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/ja-hamburger-broetchen-natur-000000000001109079ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/mestemacher-naan-brot-klassisch-000000000955658001ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/rewe-bio-landbroetchen-weizen-000000000002004386ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/rewe-bio-steinofenbaguette-kernig-000000000002087534ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/rewe-pita-brot-000000000001068299ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-backwaren-gekuehlt-4262162/alnatura-frischer-blaetterteig-000000000001012599ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-backwaren-gekuehlt-4262162/ja-frischer-blaetterteig-000000000001108307ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/ja-vollkorntoastbrot-7t-000000000001041056ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/mestemacher-italienische-bio-dinkel-wraps-000000000001073750ST",
+  "sortiment/brot-cerealien-aufstriche/muesli-cerealien-haferflocken-4262247/hit-bio-haferflocken-feinblatt-000000000001064372ST",
+  "sortiment/brot-cerealien-aufstriche/muesli-cerealien-haferflocken-4262247/ja-haferflocken-zart-000000000000248981ST",
+  "sortiment/brot-cerealien-aufstriche/muesli-cerealien-muesli-4262252/rewe-bio-5-korn-muesli-000000000001149307ST",
+  "sortiment/brot-cerealien-aufstriche/muesli-cerealien-muesli-4262252/seitenbacher-muesli-fitness-mischung-000000000000187387ST",
+  "sortiment/brot-cerealien-aufstriche/suesse-brotaufstriche-honig-4262271/ja-bluetenhonig-fluessig-000000000001131812ST",
+  "sortiment/brot-cerealien-aufstriche/suesse-brotaufstriche-honig-4262271/rewe-bio-bluetenhonig-000000000000990840ST",
+  "sortiment/brot-cerealien-aufstriche/suesse-brotaufstriche-ruebenkraut-4262272/grafschafter-goldsaft-zuckerruebensirup-000000000000864449ST",
+  "sortiment/brot-cerealien-aufstriche/suesse-brotaufstriche-sonstige-brotaufstriche-cremes-4262263/ja-erdnussbutter-creamy-000000000002083911ST",
+  "sortiment/brot-cerealien-aufstriche/suesse-brotaufstriche-sonstige-brotaufstriche-cremes-4262263/rewe-bio-erdnussbutter-creamy-000000000000549034ST",
+  "sortiment/fleisch-wurst-fisch/fisch-raeucherlachs-4261834/norfisk-bio-raeucherlachs-000000000000811997ST",
+  "sortiment/fleisch-wurst-fisch/fisch-raeucherlachs-4261834/norfisk-raeucherlachs-000000000000691596ST",
+  "sortiment/fleisch-wurst-fisch/fisch-theke-kabeljau-4262029/msc-kabeljau-rueckenf-ohne-haut-200g-000000000000787067KG",
+  "sortiment/fleisch-wurst-fisch/fleisch-hackfleisch-4261916/altdorfer-bio-hackfleisch-gemischt-000000000000650546ST",
+  "sortiment/fleisch-wurst-fisch/fleisch-hackfleisch-4261916/altdorfer-bio-rinderhackfleisch-000000000000650545ST",
+  "sortiment/fleisch-wurst-fisch/fleisch-hackfleisch-4261916/diemarke-der-bauern-hackfleisch-gemischt-000000000000746814ST",
+  "sortiment/fleisch-wurst-fisch/fleisch-hackfleisch-4261916/diemarke-der-bauern-hackfleisch-vom-rind-000000000000793747ST",
+  "sortiment/fleisch-wurst-fisch/fleisch-haehnchen-4261915/hit-bio-haehnchenbrustfilet-000000000000246186KG",
+  "sortiment/fleisch-wurst-fisch/fleisch-haehnchen-4261915/hit-klassik-haehnchen-brustfilet-teilstueck-000000000001150623ST",
+  "sortiment/fleisch-wurst-fisch/fleisch-theke-haehnchen-theke-4262013/chicken-turkey-haehnchenpfanne-gyros-000000000000598212KG",
+  "sortiment/fleisch-wurst-fisch/fleisch-theke-haehnchen-theke-4262013/haehnchen-oberschenkel-ohne-knochen-000000000002125606KG",
+  "sortiment/fleisch-wurst-fisch/fleisch-theke-rind-theke-4262019/rinder-backenfleisch-000000000000987439KG",
+  "sortiment/fleisch-wurst-fisch/fleisch-theke-rind-theke-4262019/usa-rinderhuefte-000000000000862205KG",
+  "sortiment/fleisch-wurst-fisch/fleisch-vegetarisch-vegan-4261847/ruegenwalder-muehle-veganes-hack-000000000001040928ST",
+  "sortiment/fleisch-wurst-fisch/pflanzliche-alternativen-pflanzliche-fleischalternativen-4261820/alnatura-veganes-hack-000000000001154335ST",
+  "sortiment/fleisch-wurst-fisch/wurst-bruehwurst-4261830/die-marke-der-bauern-grillbratwurst-000000000002004071ST",
+  "sortiment/fleisch-wurst-fisch/wurst-convenience-4261829/abbelen-frikadellen-000000000000690102ST",
+  "sortiment/fleisch-wurst-fisch/wurst-convenience-4261829/ja-frikadellenbaellchen-000000000000510855ST",
+  "sortiment/fleisch-wurst-fisch/wurst-koch-garprodukte-4261828/altdorfer-hinterschinken-000000000000321130ST",
+  "sortiment/fleisch-wurst-fisch/wurst-koch-garprodukte-4261828/hit-hinterschinken-gekocht-000000000001024841ST",
+  "sortiment/fleisch-wurst-fisch/wurst-rohwurst-4261825/ja-4-mettenden-geraeuchert-000000000000746368ST",
+  "sortiment/fleisch-wurst-fisch/wurst-speck-4261822/hit-delikatess-rohschinkenwuerfel-000000000001097995ST",
+  "sortiment/fleisch-wurst-fisch/wurst-speck-4261822/kueper-bacon-000000000001073742ST",
+  "sortiment/fleisch-wurst-fisch/wurst-theke-rohwurst-theke-4261988/pere-porxas-pairo-sl-chorizo-cular-extra-pikant-000000000000748506KG",
+  "sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/alnatura-curry-000000000000585588ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/ja-curry-gemahlen-000000000000866391ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/alnatura-ceylon-zimt-000000000000585635ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/alnatura-kreuzkuemmel-gemahlen-000000000000854515ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/alnatura-oregano-000000000000248531ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/alnatura-paprika-edelsuess-000000000000585629ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/ja-oregano-gerebelt-000000000001156705ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/ja-paprika-edelsuess-000000000000844833ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/ja-zimt-gemahlen-000000000000844836ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/ostmann-kreuzkuemmel-gemahlen-000000000106951037ST",
+  "sortiment/gewuerze-saucen-oel/pastasaucen-pesto-gruenes-pesto-4261512/ja-pesto-alla-genovese-000000001019956002ST",
+  "sortiment/gewuerze-saucen-oel/pastasaucen-pesto-gruenes-pesto-4261512/rewe-bio-pesto-verde-000000000002015459ST",
+  "sortiment/gewuerze-saucen-oel/pastasaucen-pesto-tomatensauce-4261795/alnatura-tomatensauce-basilikum-000000000000715965ST",
+  "sortiment/gewuerze-saucen-oel/pastasaucen-pesto-tomatensauce-4261795/ja-pasta-sauce-tomate-basilikum-000000000000953600ST",
+  "sortiment/gewuerze-saucen-oel/speiseoel-olivenoel-4261493/ja-natives-olivenoel-extra-000000000000367881ST",
+  "sortiment/gewuerze-saucen-oel/speiseoel-olivenoel-4261493/rewe-bio-natives-olivenoel-extra-000000000001160225ST",
+  "sortiment/gewuerze-saucen-oel/speiseoel-sonnenblumenoel-4261489/ja-reines-sonnenblumenoel-000000000000158405ST",
+  "sortiment/kaese-eier-molkerei/butter-fette-butter-abgepackt-4261911/ja-deuts-markenbutter-mild-gesaeuert-000000000000320887ST",
+  "sortiment/kaese-eier-molkerei/butter-fette-butter-abgepackt-4261911/rewe-bio-suessrahm-butter-000000000000548010ST",
+  "sortiment/kaese-eier-molkerei/joghurt-4261329/berchtesgadener-land-cremiger-joghurt-mild-4-000000000000657436ST",
+  "sortiment/kaese-eier-molkerei/joghurt-4261329/ja-joghurt-natur-griechische-art-000000000001095811ST",
+  "sortiment/kaese-eier-molkerei/joghurt-4261329/rewe-bio-joghurt-mild-01-000000000002030725ST",
+  "sortiment/kaese-eier-molkerei/joghurt-4261329/rewe-bio-sahne-joghurt-nach-griech-art-000000000002013273ST",
+  "sortiment/kaese-eier-molkerei/kaese-back-grillkaese-4261812/marka-hellas-grillkaese-aus-zypern-000000000002033947ST",
+  "sortiment/kaese-eier-molkerei/kaese-back-grillkaese-4261812/rewe-bio-halloumi-000000000002119664ST",
+  "sortiment/kaese-eier-molkerei/kaese-fetakaese-4261811/ja-hirtenkaese-45-fett-itr-000000000000851012ST",
+  "sortiment/kaese-eier-molkerei/kaese-fetakaese-4261811/rewe-bio-feta-45-000000000002028857ST",
+  "sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/ja-frischkaese-natur-000000000000779717ST",
+  "sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/ja-koerniger-frischkaese-000000000000925098ST",
+  "sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/rewe-bio-frischkaese-000000000000548129ST",
+  "sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/rewe-bio-koerniger-frischkaese-20-000000000000745401ST",
+  "sortiment/kaese-eier-molkerei/kaese-hart-schnittkaese-4261809/ja-gouda-holland-jung-48-fett-itr-000000000000804499ST",
+  "sortiment/kaese-eier-molkerei/kaese-hart-schnittkaese-4261809/rewe-bio-gouda-holland-jung-000000000002016157ST",
+  "sortiment/kaese-eier-molkerei/kaese-pasta-filata-4261807/ja-mozzarella-45-fett-itr-000000000001091560ST",
+  "sortiment/kaese-eier-molkerei/kaese-pasta-filata-4261807/rewe-bio-mozzarella-45-fett-itr-000000000000548127ST",
+  "sortiment/kaese-eier-molkerei/kaese-reibekaese-4261806/ja-gouda-gerieben-48-fett-itr-000000000001074808ST",
+  "sortiment/kaese-eier-molkerei/kaese-reibekaese-4261806/rewe-bio-gouda-gerieben-000000000001163649ST",
+  "sortiment/kaese-eier-molkerei/kaese-reibekaese-4261806/rewe-bio-parmigiano-reggiano-000000000001163910ST",
+  "sortiment/kaese-eier-molkerei/kaese-theke-hart-schnittkaese-4261798/parmigiano-reggiano-18-monate-gereift-000000000000719690KG",
+  "sortiment/kaese-eier-molkerei/kaese-theke-kaesesalate-4261797/kugler-hummus-natur-000000000000839725KG",
+  "sortiment/kaese-eier-molkerei/milch-frischmilch-kuh-4261892/ja-fettarme-milch-15-000000000000843399ST",
+  "sortiment/kaese-eier-molkerei/milch-frischmilch-kuh-4261892/rewe-bio-frische-weidemilch-15-000000000000548014ST",
+  "sortiment/kaese-eier-molkerei/sahne-4261308/ja-creme-fraiche-classic-30-000000000001083204ST",
+  "sortiment/kaese-eier-molkerei/sahne-4261308/ja-schlagsahne-30-000000000000162151ST",
+  "sortiment/kaese-eier-molkerei/sahne-4261308/rewe-bio-creme-fraiche-30-fett-000000000001157120ST",
+  "sortiment/kaese-eier-molkerei/sahne-4261308/rewe-bio-schlagsahne-30-000000000000548025ST",
+  "sortiment/kaese-eier-molkerei/sahne-4261308/rewe-kochcreme-715-000000002127050001ST",
+  "sortiment/kaese-eier-molkerei/speisequark-4261310/alnatura-speisequark-magerstufe-000000000000764472ST",
+  "sortiment/kaese-eier-molkerei/speisequark-4261310/ja-speisequark-magerstufe-000000000000162155ST",
+  "sortiment/kochen-backen/getreide-griess-4262071/ahama-couscous-000000000000799782ST",
+  "sortiment/kochen-backen/getreide-griess-4262071/rewe-bio-bulgur-000000000002030733ST",
+  "sortiment/kochen-backen/getreide-griess-4262071/rewe-bio-couscous-000000000000548722ST",
+  "sortiment/kochen-backen/getreide-griess-4262071/suntat-bulgur-weizengruetze-grob-000000000000233031ST",
+  "sortiment/kochen-backen/getreide-koerner-4262069/rewe-bio-quinoa-tricolore-000000000002088606ST",
+  "sortiment/kochen-backen/getreide-koerner-4262069/tat-superfoods-quinoasamen-000000000002129549ST",
+  "sortiment/kochen-backen/getreide-mehl-4262068/ja-weizenmehl-type-405-000000000000238743ST",
+  "sortiment/kochen-backen/getreide-mehl-4262068/rewe-bio-weizenmehl-t405-000000000002126224ST",
+  "sortiment/kochen-backen/getreide-paniermehl-4262067/ja-paniermehl-000000000000259665ST",
+  "sortiment/kochen-backen/getreide-semmelbroesel-4262066/rewe-bio-vollkorn-semmelbroesel-000000000000548730ST",
+  "sortiment/kochen-backen/getreide-verdickungsmittel-4262064/alnatura-speisestaerke-000000000000250535ST",
+  "sortiment/kochen-backen/getreide-verdickungsmittel-4262064/ja-feine-speisestaerke-reine-maisstaerke-000000000001017024ST",
+  "sortiment/kochen-backen/huelsenfruechte-trocken-erbsen-trocken-4262062/muellers-muehle-gruene-schaelerbsen-000000000000149260ST",
+  "sortiment/kochen-backen/huelsenfruechte-trocken-linsen-trocken-4262059/rewe-bio-rote-linsen-000000000001060258ST",
+  "sortiment/kochen-backen/huelsenfruechte-trocken-linsen-trocken-4262059/tat-rote-linsen-000000000002129574ST",
+  "sortiment/kochen-backen/kartoffelprodukte-knoedel-kartoffelgnocchi-4262055/ja-gnocchi-di-patate-000000000000549305ST",
+  "sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/alnatura-huehnerbouillon-000000000002134675ST",
+  "sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/alnatura-rinderbouillon-6x11g-wuerfel-000000000000482642ST",
+  "sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/ja-klare-gemuesebruehe-000000000947575005ST",
+  "sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/ja-klare-huehnerbruehe-000000000947575007ST",
+  "sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/ja-klare-rinderbruehe-000000000947575006ST",
+  "sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/rewe-bio-gemuesebruehe-000000000002145050ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/alnatura-lasagne-000000000000705000ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/alnatura-penne-rigate-000000000000115279ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/ja-fusilli-000000001032702001ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/ja-maccheroni-000000000002137078ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/ja-penne-rigate-000000000000513398ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/ja-spaghetti-000000000000514929ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/rewe-bio-hartweizen-pasta-fusilli-000000000002034210ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/rewe-bio-spaghetti-aus-hartweizen-000000000002102968ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/rewe-bio-vollkorn-fusilli-000000002127455003ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/rewe-pasta-al-bronzo-lasagne-000000000000548872ST",
+  "sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/rewe-pasta-al-bronzo-tagliatelle-000000000000854531ST",
+  "sortiment/kochen-backen/nuesse-kerne-cashews-4262040/ja-cashewkerne-naturell-000000000000962959ST",
+  "sortiment/kochen-backen/nuesse-kerne-cashews-4262040/rewe-bio-cashewkerne-000000000000990842ST",
+  "sortiment/kochen-backen/nuesse-kerne-mandeln-4262155/ja-mandeln-ganz-000000000000502135ST",
+  "sortiment/kochen-backen/nuesse-kerne-mandeln-4262155/rewe-bio-mandeln-000000000001092343ST",
+  "sortiment/kochen-backen/nuesse-kerne-pinienkerne-4262152/biofarm-pinienkerne-000000000000328085ST",
+  "sortiment/kochen-backen/nuesse-kerne-pinienkerne-4262152/ja-pinienkerne-000000000000795743ST",
+  "sortiment/kochen-backen/nuesse-kerne-walnuesse-4262149/ja-walnusskerne-aus-kalifornien-000000000000502108ST",
+  "sortiment/kochen-backen/nuesse-kerne-walnuesse-4262149/rewe-bio-walnusskerne-000000000001093030ST",
+  "sortiment/kochen-backen/oelsaaten-sesam-4262141/rewe-bio-sesam-ungeschaelt-000000000001081111ST",
+  "sortiment/kochen-backen/reis-basmatireis-4262140/ja-basmati-reis-duftreis-000000000000957165ST",
+  "sortiment/kochen-backen/reis-basmatireis-4262140/rewe-bio-basmatireis-000000000002030754ST",
+  "sortiment/kochen-backen/reis-langkornreis-4262138/davert-langkornreis-000000000001100950ST",
+  "sortiment/kochen-backen/reis-langkornreis-4262138/ja-parboiled-spitzenreis-langkornreis-000000000000117928ST",
+  "sortiment/kochen-backen/reis-langkornreis-4262138/rewe-bio-naturreis-spitzen-langkorn-000000000002030737ST",
+  "sortiment/kochen-backen/reis-naturreis-4262136/oryza-natur-reis-langkorn-vollkorn-000000000107538002ST",
+  "sortiment/kochen-backen/reis-risottoreis-4262132/alnatura-risotto-reis-000000000000476740ST",
+  "sortiment/kochen-backen/reis-risottoreis-4262132/rewe-risottoreis-000000000000819689ST",
+  "sortiment/kochen-backen/zucker-alternativen-ruebenzucker-4262121/ja-raffinade-zucker-000000000000238748ST",
+  "sortiment/konserven-fertiggerichte/fischkonserven-thunfischkonserven-4261476/ja-thunfisch-in-dressing-000000000001132350ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/alnatura-weisse-bohnen-000000000000822207ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/davert-schwarze-bohnen-000000000001008969ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/ja-kidney-bohnen-000000000000500901ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/rewe-bio-kidney-bohnen-000000000002039018ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/rewe-schwarze-bohnen-000000000002130388ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/rewe-weisse-bohnen-000000000000548913ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-erbsenkonserven-4261461/ja-erbsen-sehr-fein-000000000000259790ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-erbsenkonserven-4261461/rewe-bio-nl-gartenerbsen-000000000002148339ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-kichererbsenkonserven-4261516/ja-kichererbsen-000000000001158476ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-kichererbsenkonserven-4261516/rewe-bio-kichererbsen-000000000000970464ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-linsenkonserven-4261571/rewe-bio-braune-linsen-000000000002053643ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-linsenkonserven-4261571/rewe-braune-linsen-000000000001076256ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-maiskonserven-4261570/ja-gemuesemais-supersweet-000000000000953548ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-maiskonserven-4261570/rewe-bio-mais-000000000002025225ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-sonstige-huelsenfruchtkonserven-4261562/hak-holl-braune-bohnen-000000000001091177ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/ja-fein-gehackte-tomaten-in-tomatensaft-000000000000514753ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/ja-tomaten-passiert-000000000000303764ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/ja-tomatenmark-2-fach-konzentriert-000000000002005443ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/rewe-bio-passierte-tomaten-000000000002122266ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/rewe-bio-tomaten-in-stuecken-000000000000549186ST",
+  "sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/rewe-bio-tomatenmark-2-fach-konzentriert-000000000002124328ST",
+  "sortiment/konserven-fertiggerichte/glas-dosen-fertiggerichte-gemuese-dosengerichte-4261403/alnatura-baked-beans-000000000000739657ST",
+  "sortiment/konserven-fertiggerichte/glas-dosen-fertiggerichte-gemuese-dosengerichte-4261403/rewe-baked-beans-in-tomatens-000000000000715537ST",
+  "sortiment/konserven-fertiggerichte/nass-suppen-gemuesesuppen-4261438/ja-tomatencreme-suppe-mit-sahne-verf-000000000000565177ST",
+  "sortiment/konserven-fertiggerichte/nass-suppen-gemuesesuppen-4261438/rewe-bio-tomatensuppe-000000000002101186ST",
+  "sortiment/konserven-fertiggerichte/obstkonserven-apfelkonserven-4261555/ja-apfelmus-000000000000221378ST",
+  "sortiment/konserven-fertiggerichte/obstkonserven-apfelkonserven-4261555/rewe-bio-apfelmus-000000000002069757ST",
+  "sortiment/konserven-fertiggerichte/sauerkonserven-gurkenkonserven-4261539/alnatura-gewuerzgurken-cornichons-000000000001067090ST",
+  "sortiment/konserven-fertiggerichte/sauerkonserven-gurkenkonserven-4261539/ja-cornichons-suess-sauer-000000000000456711ST",
+  "sortiment/konserven-fertiggerichte/sauerkonserven-rotkohlkonserven-4261535/ja-delikatess-rotkohl-mit-apfelstuecken-000000000000635165ST",
+  "sortiment/konserven-fertiggerichte/sauerkonserven-rotkohlkonserven-4261535/rewe-bio-apfelrotkohl-000000000002044631ST",
+  "sortiment/konserven-fertiggerichte/sauerkonserven-sauerkrautkonserven-4261533/ja-weinsauerkraut-000000000000152069ST",
+  "sortiment/konserven-fertiggerichte/sauerkonserven-sauerkrautkonserven-4261533/rewe-bio-sauerkraut-000000000002066965ST",
+  "sortiment/konserven-fertiggerichte/wurstkonserven-schweinefleisch-wurstkonserven-4261464/alnatura-grobe-bratwurst-000000000000943681ST",
+  "sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/bio-moehren-000000000000489528ST",
+  "sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/bio-zucchini-000000000002001956KG",
+  "sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/lauchzwiebeln-schalotten-000000000000100392ST",
+  "sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/mini-pak-choi-000000000000618091ST",
+  "sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/moehren-000000000000100484ST",
+  "sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/zucchini-000000000000100209ST",
+  "sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/zuckerschoten-000000000000100144ST",
+  "sortiment/obst-gemuese/frisches-gemuese-grobgemuese-4261963/bio-rote-bete-gekocht-000000000000102883ST",
+  "sortiment/obst-gemuese/frisches-gemuese-grobgemuese-4261963/bio-staudensellerie-000000000000257799ST",
+  "sortiment/obst-gemuese/frisches-gemuese-grobgemuese-4261963/rote-bete-gekocht-000000000000100419ST",
+  "sortiment/obst-gemuese/frisches-gemuese-grobgemuese-4261963/spitzkohl-000000000000100118KG",
+  "sortiment/obst-gemuese/frisches-gemuese-gurken-4261962/bio-gurke-000000000002001954ST",
+  "sortiment/obst-gemuese/frisches-gemuese-gurken-4261962/landgurken-000000000002030893ST",
+  "sortiment/obst-gemuese/frisches-gemuese-kartoffeln-4261961/bio-hit-speisekartoffeln-000000000000494793ST",
+  "sortiment/obst-gemuese/frisches-gemuese-kartoffeln-4261961/bio-suesskartoffeln-000000000002001698KG",
+  "sortiment/obst-gemuese/frisches-gemuese-kartoffeln-4261961/speisekartoffeln-drillinge-festkoch-000000000000364790ST",
+  "sortiment/obst-gemuese/frisches-gemuese-kartoffeln-4261961/speisekartoffeln-festkochend-000000000002143632ST",
+  "sortiment/obst-gemuese/frisches-gemuese-knoblauch-4261960/solo-knoblauch-000000000002079824ST",
+  "sortiment/obst-gemuese/frisches-gemuese-kuerbis-4261956/bio-kuerbis-hokkaido-000000000000248638ST",
+  "sortiment/obst-gemuese/frisches-gemuese-kuerbis-4261956/sunny-hokkaido-kuerbis-000000000000100564ST",
+  "sortiment/obst-gemuese/frisches-gemuese-paprika-4261955/bio-paprika-rot-400g-pk-000000000002130782ST",
+  "sortiment/obst-gemuese/frisches-gemuese-paprika-4261955/paprika-rot-000000000000100128ST",
+  "sortiment/obst-gemuese/frisches-gemuese-pepperoni-4261954/rote-peperoni-000000000000100518KG",
+  "sortiment/obst-gemuese/frisches-gemuese-pilze-4261953/bio-champignons-braun-000000000001003215ST",
+  "sortiment/obst-gemuese/frisches-gemuese-salate-4261952/bio-baby-spinat-000000000000102867ST",
+  "sortiment/obst-gemuese/frisches-gemuese-salate-4261952/bio-eisbergsalat-000000000000103229ST",
+  "sortiment/obst-gemuese/frisches-gemuese-salate-4261952/bio-rucola-000000000000691599ST",
+  "sortiment/obst-gemuese/frisches-gemuese-salate-4261952/chicoree-000000000000100326ST",
+  "sortiment/obst-gemuese/frisches-gemuese-salate-4261952/eisbergsalat-000000000000100399ST",
+  "sortiment/obst-gemuese/frisches-gemuese-salate-4261952/endivien-salat-000000000000100400ST",
+  "sortiment/obst-gemuese/frisches-gemuese-salate-4261952/rucola-salat-000000000000100335ST",
+  "sortiment/obst-gemuese/frisches-gemuese-sprossen-4261950/bio-mungobohnen-sprossen-000000000000217471ST",
+  "sortiment/obst-gemuese/frisches-gemuese-tomaten-4261948/bio-cherrydattel-tomaten-000000000001104593ST",
+  "sortiment/obst-gemuese/frisches-gemuese-tomaten-4261948/bio-strauchtomaten-000000000002001706ST",
+  "sortiment/obst-gemuese/frisches-gemuese-tomaten-4261948/hit-gourmet-cocktailrispentomaten-000000000000479592ST",
+  "sortiment/obst-gemuese/frisches-gemuese-tomaten-4261948/strauch-rispentomaten-000000000000100129ST",
+  "sortiment/obst-gemuese/frisches-gemuese-zwiebeln-4261947/bananenschalotten-000000000000644628ST",
+  "sortiment/obst-gemuese/frisches-gemuese-zwiebeln-4261947/bio-hit-rote-zwiebeln-000000000000538772ST",
+  "sortiment/obst-gemuese/frisches-gemuese-zwiebeln-4261947/bio-zwiebeln-000000000000598970ST",
+  "sortiment/obst-gemuese/frisches-gemuese-zwiebeln-4261947/zwiebeln-gelb-000000000000332792ST",
+  "sortiment/obst-gemuese/frisches-gemuese-zwiebeln-4261947/zwiebeln-rot-000000000000102752ST",
+  "sortiment/obst-gemuese/frisches-obst-apfel-4261945/aepfel-suess-000000000000743287ST",
+  "sortiment/obst-gemuese/frisches-obst-apfel-4261945/bio-aepfel-suess-saeuerlich-000000000000102876ST",
+  "sortiment/obst-gemuese/frisches-obst-banane-4261944/bio-bananen-de-oeko-001-000000000000100590KG",
+  "sortiment/obst-gemuese/frisches-obst-banane-4261944/chiquita-bananen-000000000000100589KG",
+  "sortiment/obst-gemuese/frisches-obst-birne-4261942/bio-birnen-000000000000100659KG",
+  "sortiment/obst-gemuese/frisches-obst-exoten-4261941/bio-avocado-000000000000946430ST",
+  "sortiment/obst-gemuese/frisches-obst-exoten-4261941/bio-hit-ingwer-000000000000566743KG",
+  "sortiment/obst-gemuese/frisches-obst-kiwi-4261939/zespri-kiwi-000000000000100105ST",
+  "sortiment/obst-gemuese/frisches-obst-trauben-4261935/bio-trauben-hell-und-kernlos-000000000000592740ST",
+  "sortiment/obst-gemuese/frisches-obst-trauben-4261935/trauben-hell-kernlos-000000000000100562ST",
+  "sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/bio-clementinen-000000000000462514ST",
+  "sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/bio-zitronen-000000000002001708ST",
+  "sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/hit-gourmet-mandarinen-000000000000382697ST",
+  "sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/hit-gourmet-orangen-000000000000382708ST",
+  "sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/zitrone-suess-saeuerlich-000000000000100395ST",
+  "sortiment/obst-gemuese/kuechenfertig-florette-salate-4261972/florette-spinat-000000000000513065ST",
+  "sortiment/obst-gemuese/trockenfruechte-datteln-getrocknet-4261925/ja-soft-datteln-entsteint-getrocknet-000000000963288001ST",
+  "sortiment/obst-gemuese/trockenfruechte-rosinen-sultaninen-getrocknet-4261918/ja-sultaninen-000000000000502075ST",
+  "sortiment/obst-gemuese/trockenfruechte-rosinen-sultaninen-getrocknet-4261918/rewe-bio-sultaninen-000000000000990848ST",
+  "sortiment/suesses-salziges/salzgebaeck-tortilla-chips-4261703/ja-tortilla-chips-salz-000000000000892406ST",
+  "sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fertigerichte-fisch-4262207/ja-backfischstaebchen-000000000001121676ST",
+  "sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fertigerichte-fisch-4262207/ja-fischstaebchen-msc-000000000000365228ST",
+  "sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fertigerichte-fisch-4262207/rewe-bio-fischstaebchen-000000000002147270ST",
+  "sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fischfilets-4262206/ja-lachsfilets-2-filetportionen-000000000000229333ST",
+  "sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fischfilets-4262206/rewe-bio-lachsfilet-000000000001135571ST",
+  "sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fischfilets-4262206/rewe-rotbarschfilets-000000000002065718ST",
+  "sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-schalen-krustentiere-4262204/alnatura-origin-garnelen-000000000000811805ST",
+  "sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-schalen-krustentiere-4262204/ja-garnelen-natur-000000000002086946ST",
+  "sortiment/tiefkuehl/tiefkuehl-fleisch-tiefkuehl-huhn-4262194/ja-haehnchenschenkel-mit-rueckenstueck-000000000000754343ST",
+  "sortiment/tiefkuehl/tiefkuehl-fleisch-tiefkuehl-rind-4262190/ja-hamburger-patties-rindfleisch-000000000001044331ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ardo-markerbsen-sehr-fein-und-junge-moehren-000000000001059366ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/iglo-gruenkohl-000000000000110872ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-blattspinat-000000000001158752ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-blumenkohl-000000000001005304ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-broccoli-roeschen-000000000000952522ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-prinzessbohnen-000000000000970467ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-rosenkohl-000000000001002586ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-suppengemuese-000000000000780032ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-blattspinat-000000000000564280ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-brechbohnen-000000000000547809ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-broccoli-000000000000547811ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-edamame-000000000001041040ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-gruenkohl-000000000001122434ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-rosenkohl-000000000001041823ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-suppengemuese-000000000000770842ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-wok-mix-000000000000547782ST",
+  "sortiment/tiefkuehl/tiefkuehl-kartoffelprodukte-pommes-4262180/ja-pommes-frites-000000000002060754ST",
+  "sortiment/tiefkuehl/tiefkuehl-kartoffelprodukte-pommes-4262180/rewe-bio-pommes-frites-000000000000547773ST",
+  "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-erdbeeren-4261858/alnatura-erdbeeren-000000000000739716ST",
+  "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-erdbeeren-4261858/rewe-erdbeeren-000000000000954713ST",
+  "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-heidelbeeren-4261857/rewe-bio-heidelbeeren-000000000000751656ST",
+  "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-heidelbeeren-4261857/rewe-heidelbeeren-000000000000960537ST",
+  "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-himbeeren-4262036/rewe-bio-himbeeren-000000000000592741ST",
+  "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-himbeeren-4262036/rewe-himbeeren-000000000000940366ST"
+ ],
+ "globus": {
+  "brot-backwaren-fruehstueck/aufstriche/honig-sirup": [
+   "4000412017401",
+   "4306188041634",
+   "4306188051428"
+  ],
+  "brot-backwaren-fruehstueck/aufstriche/nuss-schokoaufstriche": [
+   "4055732632001",
+   "4104420258402"
+  ],
+  "brot-backwaren-fruehstueck/backzutaten/klassische-backzutaten": [
+   "4002809054020",
+   "4006363100148"
+  ],
+  "brot-backwaren-fruehstueck/backzutaten/mehl": [
+   "4104420241497",
+   "4306188420804"
+  ],
+  "brot-backwaren-fruehstueck/backzutaten/nuesse-zum-backen": [
+   "4104420055421",
+   "4304218729019",
+   "4306188053927",
+   "4306188068051"
+  ],
+  "brot-backwaren-fruehstueck/backzutaten/zucker-suessungsmittel": [
+   "4006544205006"
+  ],
+  "brot-backwaren-fruehstueck/brot-backwaren/backwaren": [
+   "4009097033706",
+   "4058077763140",
+   "4306188032793",
+   "4306188055167",
+   "4306188068150"
+  ],
+  "brot-backwaren-fruehstueck/brot-backwaren/brot-broetchen": [
+   "4000358051217",
+   "4000446016456",
+   "4009249002048"
+  ],
+  "brot-backwaren-fruehstueck/brot-backwaren/glutenfrei": [
+   "4022993300345"
+  ],
+  "brot-backwaren-fruehstueck/brot-backwaren/knaeckebrot-reiswaffeln-zwieback": [
+   "4104420016057",
+   "4304218732279",
+   "4306188431664"
+  ],
+  "brot-backwaren-fruehstueck/brot-backwaren/toast-toastbroetchen": [
+   "4009249019923"
+  ],
+  "brot-backwaren-fruehstueck/meisterbaeckerei/brot-broetchen": [
+   "2001609644006"
+  ],
+  "brot-backwaren-fruehstueck/muesli/dinkel-getreide-haferflocken": [
+   "4306188033936",
+   "4306188047223"
+  ],
+  "brot-backwaren-fruehstueck/muesli/muesli": [
+   "4104420225176",
+   "4306188055839"
+  ],
+  "essig-oel-gewuerze-sossen/essig-essigessenz": [
+   "4003894901107",
+   "4304218733719"
+  ],
+  "essig-oel-gewuerze-sossen/oele": [
+   "4104420248823",
+   "4306188036616",
+   "4306188065180"
+  ],
+  "essig-oel-gewuerze-sossen/oele/olivenoel": [
+   "4306188014607"
+  ],
+  "essig-oel-gewuerze-sossen/sossen-gewuerze": [
+   "8710448534044"
+  ],
+  "essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen": [
+   "4002624003593",
+   "4002624004170",
+   "4002624004507",
+   "4002624004798",
+   "4002674044935",
+   "4002674073287",
+   "4021155218214",
+   "4021155218238",
+   "4021155218252",
+   "4104420028326",
+   "4104420028388",
+   "4104420028500",
+   "4104420030947",
+   "4104420031609",
+   "4104420032927",
+   "4104420180451",
+   "4104420206113",
+   "4104420228733"
+  ],
+  "essig-oel-gewuerze-sossen/sossen-gewuerze/ketchup": [
+   "4400191061549"
+  ],
+  "essig-oel-gewuerze-sossen/sossen-gewuerze/mayonnaise-remoulade": [
+   "4104420028166",
+   "5900783010881",
+   "8715700125817"
+  ],
+  "essig-oel-gewuerze-sossen/sossen-gewuerze/pasten-wuerzsossen": [
+   "4104420180918",
+   "4306188347910"
+  ],
+  "essig-oel-gewuerze-sossen/sossen-gewuerze/senf-senfsossen": [
+   "4104420209152",
+   "4400191060771"
+  ],
+  "essig-oel-gewuerze-sossen/sossen-gewuerze/sossen-bindemittel": [
+   "4008100168558",
+   "4046612740107",
+   "4104420031326",
+   "4104420213470",
+   "4306188000921"
+  ],
+  "fertiggerichte/antipasti": [
+   "9120061931004"
+  ],
+  "fertiggerichte/fertigteig": [
+   "4104420213715",
+   "4306188407935"
+  ],
+  "fertiggerichte/fleischprodukte": [
+   "4132500002577",
+   "4132500002645"
+  ],
+  "fertiggerichte/vegetarisch-vegan": [
+   "4104420250680",
+   "4104420266827",
+   "4270003485555",
+   "4306188052098",
+   "5411188115496",
+   "5411188138099"
+  ],
+  "fisch/fisch-meeresfruechte": [
+   "4041388669539"
+  ],
+  "fisch/fisch-meeresfruechte/meeresfruechte": [
+   "8712671192718"
+  ],
+  "fisch/fisch-meeresfruechte/raeucherfisch": [
+   "4260046743200",
+   "4304218433251"
+  ],
+  "fisch/fischtheke": [
+   "281004"
+  ],
+  "fleisch-wurst/fleisch-wurstersatz/fleischersatz": [
+   "7630294507096"
+  ],
+  "fleisch-wurst/fleisch/gefluegel": [
+   "284643",
+   "284710",
+   "4011752558516",
+   "4304218432674",
+   "4304218432919",
+   "4304218433039",
+   "4304218436603"
+  ],
+  "fleisch-wurst/fleischtheke/rind": [
+   "prd-service-20200107",
+   "prd-service-20200172",
+   "prd-service-2020061"
+  ],
+  "fleisch-wurst/fleischtheke/schwein": [
+   "prd-service-20200102",
+   "prd-service-20200171",
+   "prd-service-202002",
+   "prd-service-20230433"
+  ],
+  "fleisch-wurst/wurst-aufschnitt/kochschinken-braten": [
+   "4016402791176",
+   "4306188002079"
+  ],
+  "fleisch-wurst/wurst-aufschnitt/roher-schinken-speck": [
+   "4104420204072",
+   "4260043513110",
+   "4306188066019",
+   "4306188075158"
+  ],
+  "fleisch-wurst/wurst-aufschnitt/salami-paprikawurst": [
+   "8410843116578"
+  ],
+  "fleisch-wurst/wurst-aufschnitt/streichwurst-aufschnitt": [
+   "4025374119994"
+  ],
+  "fleisch-wurst/wursttheke/wiener-brueh-bratwurst": [
+   "prd-service-20200539"
+  ],
+  "internationale-kueche/china": [
+   "4002442819048",
+   "4104420031722",
+   "4104420243781",
+   "4304218736390",
+   "4304218736796",
+   "4316734074009"
+  ],
+  "internationale-kueche/indien": [
+   "4013200860691"
+  ],
+  "internationale-kueche/indonesien": [
+   "4013200881825",
+   "4316734083988"
+  ],
+  "internationale-kueche/marokko": [
+   "4104420229761",
+   "4104420241275",
+   "8690804006401"
+  ],
+  "internationale-kueche/mexiko": [
+   "4000446015497",
+   "4013200780005",
+   "9120090282207"
+  ],
+  "internationale-kueche/thailand": [
+   "4002442816474",
+   "4104420028647",
+   "4104420257863",
+   "4306188398653",
+   "8858826302196"
+  ],
+  "internationale-kueche/tuerkei": [
+   "8690804000010",
+   "8690804264504"
+  ],
+  "milchprodukte-eier/eier": [
+   "4006358009227",
+   "4011996916240"
+  ],
+  "milchprodukte-eier/kaese/feta-hirtenkaese": [
+   "4002468134361",
+   "4002468209526"
+  ],
+  "milchprodukte-eier/kaese/frischkaese": [
+   "4019300162130",
+   "4104420076945",
+   "4104420174917",
+   "4104420182080",
+   "4306188364054"
+  ],
+  "milchprodukte-eier/kaese/grill-ofenkaese": [
+   "4002566114050",
+   "5200112027406"
+  ],
+  "milchprodukte-eier/kaese/kaesescheiben": [
+   "4306188004080",
+   "4306188035626"
+  ],
+  "milchprodukte-eier/kaese/mozzarella": [
+   "4104420145665",
+   "4306188390565"
+  ],
+  "milchprodukte-eier/kaese/parmesan": [
+   "4104420076921",
+   "8001230001302"
+  ],
+  "milchprodukte-eier/kaese/reibekaese": [
+   "4104420076686",
+   "4306188433088"
+  ],
+  "milchprodukte-eier/kaese/weichkaese": [
+   "4306188041542"
+  ],
+  "milchprodukte-eier/laktosefrei": [
+   "8712100728044"
+  ],
+  "milchprodukte-eier/margarine-butter-fette/butter": [
+   "4306188381099"
+  ],
+  "milchprodukte-eier/milch-molkereiprodukte/frische-milch": [
+   "4306188357803"
+  ],
+  "milchprodukte-eier/milch-molkereiprodukte/h-milch": [
+   "4306188049210"
+  ],
+  "milchprodukte-eier/milch-molkereiprodukte/naturjoghurts": [
+   "4104060025921",
+   "4104420267008",
+   "4306188069744",
+   "4306188069966"
+  ],
+  "milchprodukte-eier/milch-molkereiprodukte/quark": [
+   "4104420239463",
+   "4306188367345"
+  ],
+  "milchprodukte-eier/milch-molkereiprodukte/sahne": [
+   "4012268003125",
+   "4101530010296",
+   "4104420073746",
+   "4104420077980",
+   "4306188376989"
+  ],
+  "milchprodukte-eier/milchersatz/milchersatz-joghurts": [
+   "4104420172869"
+  ],
+  "nudeln-reis-konserven/frische-teigwaren": [
+   "4009337855082"
+  ],
+  "nudeln-reis-konserven/konserven-feinkost/antipasti-feinkost": [
+   "42298601",
+   "4304218734396",
+   "4304218737519",
+   "4306188011927"
+  ],
+  "nudeln-reis-konserven/konserven-feinkost/dosengerichte": [
+   "4037300115048",
+   "4306188022916"
+  ],
+  "nudeln-reis-konserven/konserven-feinkost/fischkonserven": [
+   "4021900006332",
+   "4306188009313"
+  ],
+  "nudeln-reis-konserven/konserven-feinkost/fleisch-wurstkonserven": [
+   "4104420205345"
+  ],
+  "nudeln-reis-konserven/konserven-feinkost/gemuesekonserven": [
+   "4000286217006",
+   "4002442821379",
+   "4016435001181",
+   "4102590003891",
+   "4104420033849",
+   "4104420033986",
+   "4104420034082",
+   "4104420187894",
+   "4104420187931",
+   "4104420187979",
+   "4104420230972",
+   "4104420249905",
+   "4104420265219",
+   "4260335838556",
+   "4304218734235",
+   "4304218737434",
+   "4306188035527",
+   "4306188035534",
+   "4306188036586",
+   "4306188039815",
+   "4306188040248",
+   "4306188072553",
+   "4306188347736",
+   "4306188407874",
+   "4306188424086",
+   "9001458021266"
+  ],
+  "nudeln-reis-konserven/konserven-feinkost/obstkonserven": [
+   "4104420228030",
+   "4306188050346"
+  ],
+  "nudeln-reis-konserven/nudeln-reis-getreide/getreide": [
+   "4000286233563",
+   "4104420241244",
+   "4104420269873"
+  ],
+  "nudeln-reis-konserven/nudeln-reis-getreide/kartoffelprodukte": [
+   "4306188377375"
+  ],
+  "nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta": [
+   "4005496224011",
+   "4006040074328",
+   "4013423918056",
+   "4104420236912",
+   "4104420240407",
+   "4304218738271",
+   "4306188007418",
+   "4306188421627",
+   "4306188421719",
+   "4306188421757",
+   "4306188422044",
+   "4306188431978",
+   "4306188432012",
+   "4306188432074",
+   "8076809529457"
+  ],
+  "nudeln-reis-konserven/nudeln-reis-getreide/paniermehl-panade": [
+   "4000186011032",
+   "4000186014408"
+  ],
+  "nudeln-reis-konserven/nudeln-reis-getreide/reis": [
+   "4104420260214",
+   "4104420262058",
+   "4104420268043",
+   "4260266397283",
+   "4304218733078",
+   "4304218733115",
+   "4306188033141",
+   "4306188056225"
+  ],
+  "obst-gemuese/frische-kraeuter-gewuerze": [
+   "2000747883001",
+   "2070000610194"
+  ],
+  "obst-gemuese/frisches-gemuese/gurken": [
+   "2070000662001",
+   "8495924001080"
+  ],
+  "obst-gemuese/frisches-gemuese/kartoffeln": [
+   "2000547785000",
+   "2070000417595"
+  ],
+  "obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli": [
+   "2000491459002",
+   "2000491746003",
+   "2000492955008",
+   "2070000056343",
+   "2070000389465",
+   "4019501212122"
+  ],
+  "obst-gemuese/frisches-gemuese/paprika-chili": [
+   "2000489204003",
+   "2070000639119",
+   "4327475100582"
+  ],
+  "obst-gemuese/frisches-gemuese/pilze": [
+   "2000573308006"
+  ],
+  "obst-gemuese/frisches-gemuese/salat": [
+   "2000491177005",
+   "2000491181002",
+   "2000491266006",
+   "4016414997726"
+  ],
+  "obst-gemuese/frisches-gemuese/tomaten": [
+   "2000489760004",
+   "2000491047001",
+   "2070000556331"
+  ],
+  "obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese": [
+   "2000491227007",
+   "2000491229001",
+   "2000491733003",
+   "2000491951001",
+   "2070000652859",
+   "4000007047653",
+   "4015696132801",
+   "4019501217004"
+  ],
+  "obst-gemuese/frisches-gemuese/wurzelgemuese": [
+   "3304360000104"
+  ],
+  "obst-gemuese/frisches-gemuese/zucchini-auberginen": [
+   "2070000729360"
+  ],
+  "obst-gemuese/frisches-gemuese/zwiebeln-knoblauch": [
+   "2070000092501",
+   "2070000417434",
+   "2070000650367",
+   "2070000696488"
+  ],
+  "obst-gemuese/frisches-obst/aepfel": [
+   "2070000594357",
+   "2070000734036"
+  ],
+  "obst-gemuese/frisches-obst/bananen": [
+   "2000373085008",
+   "2000485528004"
+  ],
+  "obst-gemuese/frisches-obst/birnen": [
+   "2070000221741"
+  ],
+  "obst-gemuese/frisches-obst/exotisches-obst": [
+   "2070000203259",
+   "2070000326064",
+   "2070000346253",
+   "2070000398726",
+   "2070000742277"
+  ],
+  "obst-gemuese/frisches-obst/kiwis": [
+   "2070000744486"
+  ],
+  "obst-gemuese/frisches-obst/trauben": [
+   "2070000358324"
+  ],
+  "obst-gemuese/frisches-obst/zitrusfruechte": [
+   "2000485555000",
+   "2000494105005",
+   "4019501630087",
+   "4019501632005",
+   "4327475101435",
+   "8423417045006"
+  ],
+  "obst-gemuese/trockenobst-nuesse-kerne/kerne-nuesse-samen": [
+   "4008088023498",
+   "4008088520591",
+   "4104420222083"
+  ],
+  "obst-gemuese/trockenobst-nuesse-kerne/trockenobst": [
+   "4104420024762",
+   "4104420249967",
+   "4104420253582",
+   "4104420253629",
+   "4104420262850",
+   "4306188045748",
+   "4306188051268",
+   "4306188062288",
+   "4306188063032"
+  ],
+  "suesses-salziges/snacks-knabberzeug/chips": [
+   "4306188068372"
+  ],
+  "tiefkuehlprodukte/tiefkuehl-fertiggerichte/backofengerichte": [
+   "8901552022255"
+  ],
+  "tiefkuehlprodukte/tiefkuehl-fertiggerichte/kartoffelprodukte": [
+   "4104420217843",
+   "4306188029304"
+  ],
+  "tiefkuehlprodukte/tiefkuehl-fertiggerichte/mikrowellengerichte": [
+   "4004860513409",
+   "4009286154403",
+   "4306188062417"
+  ],
+  "tiefkuehlprodukte/tiefkuehl-fisch": [
+   "4028855006448",
+   "4028855011244",
+   "4104420246515",
+   "4260630710823",
+   "4306188035374",
+   "4306188347293"
+  ],
+  "tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen": [
+   "4104420244221",
+   "4104420256149",
+   "4304218429834",
+   "4304218429872",
+   "4304218429896",
+   "4304218429957",
+   "4304218432438",
+   "4304218433176",
+   "4306188340140",
+   "4306188340201",
+   "4306188404859",
+   "4306188405948",
+   "4306188423348",
+   "5411361163504"
+  ],
+  "tiefkuehlprodukte/tiefkuehl-obst": [
+   "4009884411953",
+   "4304218430878",
+   "4304218430892"
+  ]
+ }
+}

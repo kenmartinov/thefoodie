@@ -2,7 +2,7 @@
 Usage: python3 fetch_prices.py <checkjebon supermarkets.json> <data.json to write> [previous data.json]
 Looks up every chosen product by exact name and pack size. If a product is gone, keeps last week's price and marks it 'stale'."""
 import json,sys,datetime,re
-from foodie_data import ING,REC,BLURB,KEYS,STEPS,IMG,ALLERGENS,HALAL,PACK
+from foodie_data import ING,REC,BLURB,KEYS,LAND,STEPS,IMG,ALLERGENS,HALAL,PACK
 src={s['n']:s for s in json.load(open(sys.argv[1]))}
 prev={};pread={}
 if len(sys.argv)>3:
@@ -18,7 +18,7 @@ def find(shop,name,price,g,pack=None,note=None):
     so the name alone is not enough (Albert Heijn's 175 g of mince once counted as 500 g).
     pack = the shop's own size text, from PACK, where our grams are not the size on the pack (drained, peeled, per piece).
     Two packs of the same size: the one closest to last week's price."""
-    s=src[shop]; hits=[p for p in s['d'] if p['n']==name]
+    s=src.get(shop) or {'d':[],'u':''}; hits=[p for p in s['d'] if p['n']==name]
     if pack: hits=[p for p in hits if (p.get('s') or '').strip().lower()==pack.lower()]
     else:
         same=[p for p in hits if size(p.get('s')) and abs(size(p['s'])-g)<=.03*g]
@@ -27,6 +27,16 @@ def find(shop,name,price,g,pack=None,note=None):
         elif len(hits)>1 or (hits and size(hits[0].get('s')) and not note): hits=[]
     if not hits: return (None,None)
     return (min(hits,key=lambda p:abs(p['p']-price)),s['u'])
+def kept(shop,item,old,p):
+    """German shops often hide the normal price of a product that is on offer (the reader marks it "o"). Then the last normal price we know stays,
+    with its date in "since"; when we never saw one, the offer price counts and is marked. A price that is gone also keeps its date."""
+    if LAND[shop]!='de': return item
+    known=old and old.get('n')==item['n'] and old.get('g')==item['g'] and not old.get('offer')
+    if p and p.get('o'):
+        if known: item['p']=old['p']; item['since']=old.get('since') or pread.get(shop) or _p['date']
+        else: item['offer']=1
+    elif not p and old and not old.get('since') and pread.get(shop): item['since']=pread[shop]
+    return item
 def slug(t): return re.sub(r'[^a-z0-9]+','-',t.lower()).strip('-')
 ing={};stale=[]
 for iid,nm,kcal,picks in ING:
@@ -42,12 +52,14 @@ for iid,nm,kcal,picks in ING:
             else:
                 old=prev.get(iid,{}).get(shop,{}).get(kind)
                 item=dict(old or {"n":name,"p":price,"g":g,"u":""}); item["stale"]=True; stale.append(f"{shop} {name}")
+            item=kept(shop,item,prev.get(iid,{}).get(shop,{}).get(kind),p)
             if len(pk)>3: item["note"]=pk[3]
             e[shop][kind]=item
     for shop in KEYS:
         if not e[shop]:
-            for other in KEYS:
-                if other!=shop and e[other]:
+            # another shop in the same country first; a Dutch price for a German shop only when no German shop has the product (the page says so)
+            for other in sorted((k for k in KEYS if LAND[k] in (LAND[shop],'nl')),key=lambda k:LAND[k]!=LAND[shop]):
+                if other!=shop and e[other] and not (LAND[shop]!='nl' and (e[other].get("r") or {}).get("est")):
                     src_item=e[other].get("r") or e[other].get("b")
                     e[shop]["r"]={"n":src_item["n"],"p":src_item["p"],"g":src_item["g"],"u":"","est":other}
                     break
@@ -60,8 +72,8 @@ for iid,nm,kcal,picks in ING:
         e.setdefault("h",{})[shop]=item
     ing[iid]=e
 dinners=[{"id":slug(n),"name":n,"blurb":BLURB.get(n,""),"lines":[[i,g] for i,g in lines],"min":STEPS.get(n,(0,[]))[0],"steps":STEPS.get(n,(0,[]))[1],"img":IMG.get(n)} for n,lines in REC]
-# shops that are read once a week (vomar_spar.py): the day of the last reading
-read={k:src[k].get("read") or pread.get(k) for k in ("vomar","spar","dekamarkt") if k in src}
+# shops that are read once a week (vomar_spar.py, german_shops.py): the day of the last reading
+read={k:src[k].get("read") or pread.get(k) for k in ("vomar","spar","dekamarkt","hit","globus") if k in src}
 out={"date":datetime.date.today().isoformat(),"read":{k:v for k,v in read.items() if v},"ing":ing,"dinners":dinners}
 json.dump(out,open(sys.argv[2],'w'),ensure_ascii=False,indent=1)
 print(f"wrote {sys.argv[2]}: {len(ing)} ingredients, {len(dinners)} dinners, {len(stale)} stale")
