@@ -5,7 +5,8 @@
   "spar": "2026-12-27",
   "dekamarkt": "2026-12-27",
   "hit": "2026-12-28",
-  "globus": "2026-12-28"
+  "globus": "2026-12-28",
+  "aldibe": "2026-12-28"
  },
  "ing": {
   "aardappelen": {
@@ -127,6 +128,15 @@
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kartoffeln/2070000417595/bio-demeter-speisekartoffeln-festkochend",
      "offer": 1
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kruimige aardappelen",
+     "p": 1.19,
+     "g": 1000,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "krieltjes": {
@@ -203,6 +213,15 @@
      "g": 1000,
      "u": "",
      "est": "hit"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gekookte aardappeltjes",
+     "p": 0.79,
+     "g": 500,
+     "u": "https://www.aldi.be/product/gekookte-aardappeltjes-6627.html",
+     "note": "voorgekookt"
     }
    }
   },
@@ -316,6 +335,15 @@
      "p": 1.59,
      "g": 1000,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/4019501212122/bio-moehren-beutel"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Wortels",
+     "p": 0.89,
+     "g": 1000,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -437,6 +465,15 @@
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/zwiebeln-knoblauch/2070000417434/zwiebeln-gelb-netz"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gele uien",
+     "p": 0.89,
+     "g": 1000,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "runderlappen": {
@@ -515,6 +552,14 @@
      "p": 1.19,
      "g": 100,
      "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/rind/prd-service-2020061/rindergulasch"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Rundsstoofvlees",
+     "p": 7.49,
+     "g": 500,
+     "u": "https://www.aldi.be/product/rundsstoofvlees-7111.html"
     }
    }
   },
@@ -631,6 +676,14 @@
      "g": 250,
      "u": "https://produkte.globus.de/milchprodukte-eier/margarine-butter-fette/butter/4306188381099/deutsche-markenbutter-mildgesaeuert"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Melkerijboter",
+     "p": 1.89,
+     "g": 250,
+     "u": "https://www.aldi.be/product/melkerijboter-6599.html"
+    }
    }
   },
   "boerenkool": {
@@ -723,6 +776,15 @@
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/5411361163504/gruenkohl-tiefgekuehlt",
      "note": "diepvries"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Boerenkool fijn",
+     "p": 1.99,
+     "g": 500,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "rookworst": {
@@ -812,6 +874,15 @@
      "p": 2.89,
      "g": 300,
      "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/streichwurst-aufschnitt/4025374119994/raeuchermettenden"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gelderse rookworst",
+     "p": 1.33,
+     "g": 275,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -936,6 +1007,20 @@
      "g": 1000,
      "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/h-milch/4306188049210/bio-frische-fettarme-milch-1-5"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Halfvolle melk",
+     "p": 0.85,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/halfvolle-melk-0602.html"
+    },
+    "b": {
+     "n": "Halfvolle biomelk",
+     "p": 1.29,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/halfvolle-biomelk-0591.html"
+    }
    }
   },
   "spekjes": {
@@ -1036,6 +1121,14 @@
      "p": 3.99,
      "g": 80,
      "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/roher-schinken-speck/4260043513110/bio-schinkenwuerfel"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Spekreepjes, 2-pack",
+     "p": 2.25,
+     "g": 200,
+     "u": "https://www.aldi.be/product/spekreepjes-2-pack-6790.html"
     }
    }
   },
@@ -1155,6 +1248,14 @@
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188431978/bio-spaghetti"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Spaghetti",
+     "p": 0.47,
+     "g": 500,
+     "u": "https://www.aldi.be/product/spaghetti-1905.html"
+    }
    }
   },
   "rundergehakt": {
@@ -1247,14 +1348,6 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/447686"
     }
    },
-   "h": {
-    "ah": {
-     "n": "Marhaba Rundvlees gehakt",
-     "p": 7.69,
-     "g": 500,
-     "u": "https://www.ah.nl/producten/product/wi593391/marhaba-rundvlees-gehakt"
-    }
-   },
    "hit": {
     "r": {
      "n": "DieMarke der Bauern Hackfleisch vom Rind",
@@ -1275,6 +1368,22 @@
      "p": 1.29,
      "g": 100,
      "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/rind/prd-service-20200172/rinderhackfleisch"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Black Angus-gehakt",
+     "p": 5.79,
+     "g": 400,
+     "u": "https://www.aldi.be/product/black-angus-gehakt-3014978.html"
+    }
+   },
+   "h": {
+    "ah": {
+     "n": "Marhaba Rundvlees gehakt",
+     "p": 7.69,
+     "g": 500,
+     "u": "https://www.ah.nl/producten/product/wi593391/marhaba-rundvlees-gehakt"
     }
    }
   },
@@ -1393,6 +1502,14 @@
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420265219/bio-tomaten-stuecke-natur",
      "note": "blik van 400 g"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Tomatenblokjes",
+     "p": 0.6,
+     "g": 400,
+     "u": "https://www.aldi.be/product/tomatenblokjes-1897.html"
+    }
    }
   },
   "knoflook": {
@@ -1493,6 +1610,15 @@
      "g": 220,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/zwiebeln-knoblauch/2070000696488/knoblauch-weiss-220-g"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Knoflook",
+     "p": 0.99,
+     "g": 100,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "parmigiano": {
@@ -1590,6 +1716,14 @@
      "g": 125,
      "u": "https://produkte.globus.de/milchprodukte-eier/kaese/parmesan/4104420076921/bio-parmesankaese-parmigiano-reggiano-am-stueck"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Parmezaanse kaas",
+     "p": 4.39,
+     "g": 200,
+     "u": "https://www.aldi.be/product/parmezaanse-kaas-6406.html"
+    }
    }
   },
   "rijst": {
@@ -1686,6 +1820,14 @@
      "g": 1000,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4104420260214/bio-langkorn-reis-parboiled"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Snelkookrijst",
+     "p": 0.89,
+     "g": 500,
+     "u": "https://www.aldi.be/product/snelkookrijst-1911.html"
+    }
    }
   },
   "kipfilet": {
@@ -1766,20 +1908,6 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/445727"
     }
    },
-   "h": {
-    "ah": {
-     "n": "Wahid Halal kipfilet blokjes",
-     "p": 6.49,
-     "g": 400,
-     "u": "https://www.ah.nl/producten/product/wi519411/wahid-halal-kipfilet-blokjes"
-    },
-    "jumbo": {
-     "n": "Lezziz Kipfiletblokjes Halal 350 g",
-     "p": 5.66,
-     "g": 350,
-     "u": "https://www.jumbo.com/producten/lezziz-kipfiletblokjes-halal-350-g-623150TRA"
-    }
-   },
    "hit": {
     "r": {
      "n": "HIT Klassik Hähnchen-Brustfilet Teilstück",
@@ -1806,6 +1934,28 @@
      "p": 3.49,
      "g": 100,
      "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/284643/bio-haehnchenbrustfilet"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kippenborstfilet",
+     "p": 9.69,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/kippenborstfilet-3002427.html"
+    }
+   },
+   "h": {
+    "ah": {
+     "n": "Wahid Halal kipfilet blokjes",
+     "p": 6.49,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi519411/wahid-halal-kipfilet-blokjes"
+    },
+    "jumbo": {
+     "n": "Lezziz Kipfiletblokjes Halal 350 g",
+     "p": 5.66,
+     "g": 350,
+     "u": "https://www.jumbo.com/producten/lezziz-kipfiletblokjes-halal-350-g-623150TRA"
     }
    }
   },
@@ -1940,6 +2090,22 @@
      "u": "https://produkte.globus.de/milchprodukte-eier/eier/4011996916240/bio-eier",
      "note": "10 stuks, gewicht geschat"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Scharreleieren",
+     "p": 2.59,
+     "g": 720,
+     "u": "https://www.aldi.be/product/scharreleieren-3002728.html",
+     "note": "12 stuks, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio-eieren",
+     "p": 2.99,
+     "g": 360,
+     "u": "https://www.aldi.be/product/bio-eieren-0250.html",
+     "note": "6 stuks, gewicht geschat"
+    }
    }
   },
   "wokgroente": {
@@ -2011,6 +2177,14 @@
      "g": 750,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4306188423348/asia-gemuesepfanne",
      "note": "diepvries"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Wokgroenten soja",
+     "p": 1.59,
+     "g": 400,
+     "u": "https://www.aldi.be/product/wokgroenten-soja-3013248.html"
     }
    }
   },
@@ -2085,6 +2259,15 @@
      "p": 1.69,
      "g": 125,
      "u": "https://produkte.globus.de/internationale-kueche/indonesien/4013200881825/sojasauce-suess"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Ketjap manis",
+     "p": 1.48,
+     "g": 500,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -2190,6 +2373,14 @@
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4013423918056/bio-nudel-hoernchen"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Macaroni",
+     "p": 0.62,
+     "g": 500,
+     "u": "https://www.aldi.be/product/macaroni-1906.html"
+    }
    }
   },
   "hamblokjes": {
@@ -2289,6 +2480,14 @@
      "g": 80,
      "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/kochschinken-braten/4016402791176/bio-kochschinken",
      "note": "plakken, zelf snijden"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gekookte hamblokjes",
+     "p": 1.95,
+     "g": 200,
+     "u": "https://www.aldi.be/product/gekookte-hamblokjes-6767.html"
     }
    }
   },
@@ -2393,6 +2592,15 @@
      "p": 2.49,
      "g": 150,
      "u": "https://produkte.globus.de/milchprodukte-eier/kaese/reibekaese/4104420076686/bio-emmentaler-gerieben"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Geraspte pastakaas",
+     "p": 2.45,
+     "g": 200,
+     "u": "https://www.aldi.be/product/geraspte-pastakaas-6592.html",
+     "note": "mix van kazen"
     }
    }
   },
@@ -2501,6 +2709,14 @@
      "p": 1.49,
      "g": 200,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/pasten-wuerzsossen/4104420180918/bio-tomatenmark"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Tomatenpuree",
+     "p": 0.49,
+     "g": 140,
+     "u": "https://www.aldi.be/product/tomatenpuree-3009910.html"
     }
    }
   },
@@ -2629,6 +2845,15 @@
      "g": 400,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/paprika-chili/2000489204003/bio-paprika-rot"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Rode paprika",
+     "p": 0.99,
+     "g": 170,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "spliterwten": {
@@ -2698,6 +2923,15 @@
      "p": 1.49,
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4000286217006/gruene-schaelerbsen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Valle del sole Groene spliterwten",
+     "p": 2.49,
+     "g": 900,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -2792,6 +3026,15 @@
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/4019501217004/bio-lauch-bund"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Prei",
+     "p": 0.55,
+     "g": 250,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "knolselderij": {
@@ -2869,6 +3112,15 @@
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/2000491746003/knollensellerie-lose",
      "offer": 1
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Knolselder",
+     "p": 1.79,
+     "g": 700,
+     "u": "https://www.aldi.be/product/knolselder-1058.html",
+     "note": "1 stuk, gewicht geschat"
     }
    }
   },
@@ -2974,6 +3226,14 @@
      "g": 400,
      "u": "https://produkte.globus.de/internationale-kueche/thailand/4306188398653/bio-kokosmilch"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kokosmelk",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://www.aldi.be/product/kokosmelk-4310.html"
+    }
    }
   },
   "kerrie": {
@@ -3058,6 +3318,14 @@
      "p": 2.99,
      "g": 60,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420206113/bio-gewuerzmischung-curry-mild"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Currypoeder",
+     "p": 0.75,
+     "g": 45,
+     "u": "https://www.aldi.be/product/currypoeder-3000429.html"
     }
    }
   },
@@ -3175,6 +3443,20 @@
      "g": 1000,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/mehl/4104420241497/bio-weizenmehl-type-405"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Tarwebloem",
+     "p": 0.39,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/tarwebloem-0528.html"
+    },
+    "b": {
+     "n": "Biotarwebloem",
+     "p": 1.49,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/biotarwebloem-3013239.html"
+    }
    }
   },
   "stroop": {
@@ -3244,6 +3526,15 @@
      "p": 1.79,
      "g": 450,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/aufstriche/honig-sirup/4000412017401/zuckerruebensirup-fenner-harz"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Schenkstroop",
+     "p": 1.58,
+     "g": 500,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -3341,6 +3632,15 @@
      "p": 1.19,
      "g": 240,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420187894/bio-kidney-bohnen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Rode kidneybonen, 3-pack",
+     "p": 1.49,
+     "g": 225,
+     "u": "https://www.aldi.be/product/rode-kidneybonen-3-pack-2072.html",
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -3445,6 +3745,15 @@
      "g": 285,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188035534/bio-gemuesemais"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Zoete maïs",
+     "p": 0.79,
+     "g": 285,
+     "u": "https://www.aldi.be/product/zoete-mais-3005320.html",
+     "note": "uitgelekt gewicht"
+    }
    }
   },
   "zalmfilet": {
@@ -3543,6 +3852,14 @@
      "p": 5.59,
      "g": 200,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4028855006448/bio-lachsfilet-tiefgekuehlt"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Verse zalmfilet met vel, 3 st.",
+     "p": 7.95,
+     "g": 375,
+     "u": "https://www.aldi.be/product/verse-zalmfilet-met-vel-3-st-3006617.html"
     }
    }
   },
@@ -3660,6 +3977,15 @@
      "g": 300,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/2070000389465/bio-broccoli"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Broccoli",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/broccoli-3002381.html",
+     "note": "diepvries"
+    }
    }
   },
   "zuurkool": {
@@ -3769,6 +4095,15 @@
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420033849/bio-sauerkraut"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Zuurkool naturel",
+     "p": 0.51,
+     "g": 520,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "andijvie": {
@@ -3841,6 +4176,15 @@
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/salat/2000491181002/endiviensalat",
      "offer": 1,
      "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gesneden andijvie",
+     "p": 1.79,
+     "g": 400,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -3936,6 +4280,15 @@
      "p": 0.99,
      "g": 100,
      "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/schwein/prd-service-20200171/hackfleisch-gemischt"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Bereid gehakt rund/varken",
+     "p": 5.39,
+     "g": 500,
+     "u": "https://www.aldi.be/product/bereid-gehakt-rundvarken-3014062.html",
+     "note": "gekruid"
     }
    }
   },
@@ -4059,6 +4412,15 @@
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4104420244221/brechbohnen-erntefrisch-tiefefroren",
      "note": "diepvries"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Sperziebonen",
+     "p": 1.65,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/sperziebonen-3002382.html",
+     "note": "diepvries"
+    }
    }
   },
   "slavink": {
@@ -4160,6 +4522,15 @@
      "u": "https://produkte.globus.de/fertiggerichte/fleischprodukte/4132500002577/frikadellen-klassik",
      "note": "frikadellen in plaats van slavinken"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Blinde vinken",
+     "p": 7.99,
+     "g": 500,
+     "u": "https://www.aldi.be/product/blinde-vinken-5058.html",
+     "note": "blinde vinken in plaats van slavinken"
+    }
    }
   },
   "mie": {
@@ -4247,6 +4618,14 @@
      "g": 250,
      "u": "https://produkte.globus.de/internationale-kueche/china/4104420243781/bio-mie-nudeln"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Mienoedels",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://www.aldi.be/product/mienoedels-7589.html"
+    }
    }
   },
   "bamigroente": {
@@ -4318,6 +4697,14 @@
      "g": 750,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4306188423348/asia-gemuesepfanne",
      "note": "diepvries"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Wokgroenten soja",
+     "p": 1.59,
+     "g": 400,
+     "u": "https://www.aldi.be/product/wokgroenten-soja-3013248.html"
     }
    }
   },
@@ -4399,6 +4786,14 @@
      "g": 1000,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4304218432438/suppengemuese-tiefgefroren",
      "note": "diepvries"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Soepgroenten",
+     "p": 0.79,
+     "g": 500,
+     "u": "https://www.aldi.be/product/soepgroenten-6673.html"
     }
    }
   },
@@ -4484,6 +4879,15 @@
      "p": 2.99,
      "g": 450,
      "u": "https://produkte.globus.de/fertiggerichte/fleischprodukte/4132500002645/mini-frikadellen-original"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Soepballetjes",
+     "p": 3.49,
+     "g": 500,
+     "u": "https://www.aldi.be/product/soepballetjes-5335.html",
+     "note": "diepvries"
     }
    }
   },
@@ -4589,6 +4993,14 @@
      "g": 66,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420031609/bio-bruehwuerfel-gemuesebouillon"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Vetarme groentebouillon, 12 st.",
+     "p": 0.39,
+     "g": 120,
+     "u": "https://www.aldi.be/product/vetarme-groentebouillon-12-st-2303.html"
+    }
    }
   },
   "stokbrood": {
@@ -4680,6 +5092,14 @@
      "p": 1.49,
      "g": 250,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/backwaren/4009097033706/bio-steinofenbaguette-weizen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Wit stokbrood Parisienne",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://www.aldi.be/product/wit-stokbrood-parisienne-3016147.html"
     }
    }
   },
@@ -4778,6 +5198,15 @@
      "g": 150,
      "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/sahne/4104420077980/bio-creme-fraiche"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Zure room",
+     "p": 1.29,
+     "g": 200,
+     "u": "https://www.aldi.be/product/zure-room-3002722.html",
+     "note": "zure room, 30% vet"
+    }
    }
   },
   "kibbeling": {
@@ -4850,6 +5279,14 @@
      "p": 2.99,
      "g": 410,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4306188035374/backfischstaebchen-tiefgekuehlt"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kibbeling",
+     "p": 3.99,
+     "g": 400,
+     "u": "https://www.aldi.be/product/kibbeling-7152.html"
     }
    }
   },
@@ -4933,6 +5370,14 @@
      "g": 600,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fertiggerichte/kartoffelprodukte/4104420217843/bio-pommes-frites-tiefgekuehlt"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Ovenfrieten",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/ovenfrieten-3009362.html"
+    }
    }
   },
   "ijsbergsla": {
@@ -5012,6 +5457,14 @@
      "g": 400,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/salat/2000491177005/eisbergsalat-foliert",
      "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "IJsbergsla",
+     "p": 1.09,
+     "g": 250,
+     "u": "https://www.aldi.be/product/ijsbergsla-2376.html"
     }
    }
   },
@@ -5102,6 +5555,15 @@
      "p": 2.19,
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420249905/bio-rote-linsen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Linzen",
+     "p": 0.99,
+     "g": 400,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -5211,6 +5673,15 @@
      "g": 750,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4306188404859/bio-blattspinat"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Bladspinazie",
+     "p": 1.09,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/bladspinazie-3002378.html",
+     "note": "diepvries"
+    }
    }
   },
   "wraps": {
@@ -5291,6 +5762,14 @@
      "g": 225,
      "u": "https://produkte.globus.de/internationale-kueche/mexiko/4000446015497/italienische-bio-dinkel-wraps",
      "offer": 1
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Wraps, 6 st.",
+     "p": 1.49,
+     "g": 370,
+     "u": "https://www.aldi.be/product/wraps-6-st-7906.html"
     }
    }
   },
@@ -5389,6 +5868,14 @@
      "p": 1.69,
      "g": 250,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4104420236912/bio-lasagne-no.-76"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Lasagnebladen",
+     "p": 1.75,
+     "g": 500,
+     "u": "https://www.aldi.be/product/lasagnebladen-8576.html"
     }
    }
   },
@@ -5505,6 +5992,14 @@
      "g": 650,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420033986/bio-rotkohl"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Rodekool met appel",
+     "p": 0.96,
+     "g": 680,
+     "u": "https://www.aldi.be/product/rodekool-met-appel-3011551.html"
+    }
    }
   },
   "witlof": {
@@ -5581,6 +6076,14 @@
      "p": 1.49,
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/salat/2000491266006/chicoree-flowpack"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Witloof",
+     "p": 1.84,
+     "g": 500,
+     "u": "https://www.aldi.be/product/witloof-5095.html"
     }
    }
   },
@@ -5701,6 +6204,15 @@
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4104420256149/bio-junge-erbsen-tiefgekuehlt",
      "note": "diepvries"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Doperwten",
+     "p": 0.75,
+     "g": 265,
+     "u": "https://www.aldi.be/product/doperwten-4301.html",
+     "note": "uitgelekt gewicht"
+    }
    }
   },
   "drumsticks": {
@@ -5769,15 +6281,6 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/440288"
     }
    },
-   "h": {
-    "jumbo": {
-     "n": "Lezziz Kipdrumsticks Halal 4 Stuks",
-     "p": 3.47,
-     "g": 480,
-     "u": "https://www.jumbo.com/producten/lezziz-kipdrumsticks-halal-4-stuks-745479KGR",
-     "note": "gewicht geschat"
-    }
-   },
    "hit": {
     "r": {
      "n": "ja! Hähnchenschenkel mit Rückenstück",
@@ -5800,6 +6303,23 @@
      "g": 100,
      "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/284710/bio-haehnchen-schenkel",
      "note": "hele kippenpoten"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kippenonderbouten",
+     "p": 4.49,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/kippenonderbouten-3002635.html"
+    }
+   },
+   "h": {
+    "jumbo": {
+     "n": "Lezziz Kipdrumsticks Halal 4 Stuks",
+     "p": 3.47,
+     "g": 480,
+     "u": "https://www.jumbo.com/producten/lezziz-kipdrumsticks-halal-4-stuks-745479KGR",
+     "note": "gewicht geschat"
     }
    }
   },
@@ -5914,6 +6434,14 @@
      "g": 700,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/obstkonserven/4104420228030/bio-apfelmark"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Appelmousseline",
+     "p": 0.64,
+     "g": 710,
+     "u": "https://www.aldi.be/product/appelmousseline-4105.html"
+    }
    }
   },
   "risottorijst": {
@@ -5996,6 +6524,15 @@
      "p": 2.69,
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4104420268043/bio-risotto-reis"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Risotto",
+     "p": 1.86,
+     "g": 500,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -6098,6 +6635,14 @@
      "g": 400,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/pilze/2000573308006/champignons-braun-schale"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gesneden champignons",
+     "p": 2.39,
+     "g": 300,
+     "u": "https://www.aldi.be/product/gesneden-champignons-1152.html"
+    }
    }
   },
   "satesaus": {
@@ -6177,6 +6722,15 @@
      "p": 2.79,
      "g": 325,
      "u": "https://produkte.globus.de/internationale-kueche/thailand/4104420257863/erdnuss-sauce"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Satésaus kant & klaar",
+     "p": 1.19,
+     "g": 500,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -6290,6 +6844,14 @@
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188432012/bio-nudeln-penne"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Penne",
+     "p": 0.72,
+     "g": 500,
+     "u": "https://www.aldi.be/product/penne-1967.html"
+    }
    }
   },
   "couscous": {
@@ -6400,6 +6962,14 @@
      "p": 1.49,
      "g": 500,
      "u": "https://produkte.globus.de/internationale-kueche/marokko/4104420241275/bio-couscous-hartweizengriess"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Couscous",
+     "p": 2.25,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/couscous-3001056.html"
     }
    }
   },
@@ -6519,6 +7089,15 @@
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/2000491227007/zucchini-gruen-lose"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Courgette",
+     "p": 0.72,
+     "g": 300,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "bloemkool": {
@@ -6633,6 +7212,15 @@
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4304218429834/blumenkohl-tiefgekuehlt",
      "note": "diepvries"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Bloemkoolroosjes",
+     "p": 1.15,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/bloemkoolroosjes-3002383.html",
+     "note": "diepvries"
+    }
    }
   },
   "vissticks": {
@@ -6714,6 +7302,14 @@
      "g": 450,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4306188347293/fischstaebchen-tiefgekuehlt",
      "offer": 1
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Vissticks, 15 st.",
+     "p": 1.99,
+     "g": 450,
+     "u": "https://www.aldi.be/product/vissticks-15-st-5348.html"
     }
    }
   },
@@ -6824,6 +7420,14 @@
      "g": 130,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/sossen-bindemittel/4104420031326/bio-pesto-basilico"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Pesto",
+     "p": 1.19,
+     "g": 190,
+     "u": "https://www.aldi.be/product/pesto-4723.html"
+    }
    }
   },
   "kapucijners": {
@@ -6899,6 +7503,15 @@
      "g": 720,
      "u": "",
      "est": "hit"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Jonge kapucijners",
+     "p": 1.55,
+     "g": 720,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -7008,6 +7621,15 @@
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/tomaten/2000489760004/kumato-tomaten-lose"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Ronde tomaten",
+     "p": 1.89,
+     "g": 500,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "cherrytomaten": {
@@ -7102,6 +7724,14 @@
      "p": 1.99,
      "g": 250,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/tomaten/2070000556331/bio-cocktailrispentomaten"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Snoeptomaatjes",
+     "p": 3.19,
+     "g": 500,
+     "u": "https://www.aldi.be/product/snoeptomaatjes-6617.html"
     }
    }
   },
@@ -7238,6 +7868,15 @@
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/gurken/2070000662001/bio-gurke",
      "note": "1 stuk, ca. 400 g"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Komkommer",
+     "p": 0.69,
+     "g": 400,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "rucola": {
@@ -7340,6 +7979,14 @@
      "g": 125,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/salat/4016414997726/rucolasalat-schale"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Rucola",
+     "p": 0.75,
+     "g": 75,
+     "u": "https://www.aldi.be/product/rucola-2370.html"
+    }
    }
   },
   "verse spinazie": {
@@ -7429,6 +8076,15 @@
      "p": 2.99,
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/4000007047653/blattspinat-beutel"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Babyspinazie",
+     "p": 0.99,
+     "g": 100,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -7523,6 +8179,15 @@
      "u": "",
      "est": "hit"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Rode uien",
+     "p": 0.89,
+     "g": 750,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "sjalotten": {
@@ -7605,6 +8270,15 @@
      "p": 1.79,
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/zwiebeln-knoblauch/2070000650367/schalotten-premium"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Sjalotten",
+     "p": 1.39,
+     "g": 500,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -7690,6 +8364,15 @@
      "g": 350,
      "u": "",
      "est": "ah"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Aubergine",
+     "p": 0.79,
+     "g": 350,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -7784,6 +8467,14 @@
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/zucchini-auberginen/2070000729360/bio-speisekuerbis-hokkaido",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Butternutpompoen",
+     "p": 1.49,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/butternutpompoen-3002091.html"
+    }
    }
   },
   "zoete aardappel": {
@@ -7859,6 +8550,15 @@
      "p": 2.79,
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/exotisches-obst/2070000398726/bio-suesskartoffeln-schale"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Zoete aardappelen",
+     "p": 2.29,
+     "g": 750,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -7946,6 +8646,15 @@
      "g": 400,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/4015696132801/bio-staudensellerie"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Bleekselderij",
+     "p": 1.29,
+     "g": 400,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "venkel": {
@@ -8022,6 +8731,15 @@
      "p": 1.25,
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/2000491229001/fenchel-lose"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Venkel",
+     "p": 0.89,
+     "g": 300,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -8100,6 +8818,15 @@
      "p": 2.59,
      "g": 1000,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4304218429957/rosenkohl-tiefgekuehlt",
+     "note": "diepvries"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Spruiten",
+     "p": 1.39,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/spruiten-3002380.html",
      "note": "diepvries"
     }
    }
@@ -8212,6 +8939,15 @@
      "g": 220,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420034082/bio-rote-bete"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Rode bieten",
+     "p": 1.79,
+     "g": 340,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "peultjes": {
@@ -8282,6 +9018,15 @@
      "p": 2.99,
      "g": 250,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/2070000652859/kaiserschoten"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Sugar snaps",
+     "p": 2.75,
+     "g": 250,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -8365,6 +9110,14 @@
      "g": 180,
      "u": "https://produkte.globus.de/internationale-kueche/china/4002442819048/sojabohnenkeimlinge"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Sojascheuten",
+     "p": 0.99,
+     "g": 250,
+     "u": "https://www.aldi.be/product/sojascheuten-3012485.html"
+    }
    }
   },
   "paksoi": {
@@ -8440,6 +9193,15 @@
      "p": 1.99,
      "g": 300,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/2070000056343/mini-pak-choi"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Paksoi",
+     "p": 1.29,
+     "g": 200,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -8536,6 +9298,15 @@
      "p": 0.99,
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/2000492955008/spitzkohl-lose"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Spitskool",
+     "p": 1.69,
+     "g": 800,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -8635,6 +9406,15 @@
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/exotisches-obst/2070000326064/bio-avocado",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Avocado",
+     "p": 1.29,
+     "g": 170,
+     "u": "https://www.aldi.be/product/avocado-3461.html",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "lente-ui": {
@@ -8710,6 +9490,15 @@
      "g": 100,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/2000491951001/lauchzwiebeln-bund",
      "note": "1 bosje, gewicht geschat"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Bosui",
+     "p": 0.89,
+     "g": 120,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -8790,6 +9579,15 @@
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/exotisches-obst/2070000203259/bio-ingwer-lose",
      "offer": 1
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gember",
+     "p": 5.98,
+     "g": 1000,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "rode peper": {
@@ -8865,6 +9663,15 @@
      "p": 2.49,
      "g": 75,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/paprika-chili/2070000639119/cayenne-rot-schale"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "2-pack pepers",
+     "p": 0.99,
+     "g": 30,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -8970,6 +9777,15 @@
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/zitrusfruechte/4019501630087/bio-zitronen-netz"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Citroenen",
+     "p": 0.99,
+     "g": 500,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "limoen": {
@@ -9053,6 +9869,15 @@
      "offer": 1,
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Limoenen",
+     "p": 0.99,
+     "g": 250,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "verse kruiden": {
@@ -9132,6 +9957,15 @@
      "g": 25,
      "u": "https://produkte.globus.de/obst-gemuese/frische-kraeuter-gewuerze/2070000610194/bio-petersilie-glatt-topf",
      "note": "1 potje, gewicht geschat"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gehakte kruiden",
+     "p": 1.49,
+     "g": 20,
+     "u": "https://www.aldi.be/product/gehakte-kruiden-2923.html",
+     "note": "gehakte peterselie"
     }
    }
   },
@@ -9252,6 +10086,14 @@
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/aepfel/2070000734036/bio-tafelaepfel-rot-750-g-netz",
      "offer": 1
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Jonagold appel",
+     "p": 2.49,
+     "g": 1500,
+     "u": "https://www.aldi.be/product/jonagold-appel-3016710.html"
+    }
    }
   },
   "diepvries groente": {
@@ -9325,6 +10167,14 @@
      "p": 2.39,
      "g": 1000,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4306188340140/erbsen-moehrchen-tiefgekuehlt"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Erwten en wortelen",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/erwten-en-wortelen-3013266.html"
     }
    }
   },
@@ -9430,6 +10280,14 @@
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4104420240407/bio-fusilli-nudeln"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Fusilli",
+     "p": 0.47,
+     "g": 500,
+     "u": "https://www.aldi.be/product/fusilli-1908.html"
+    }
    }
   },
   "tagliatelle": {
@@ -9516,6 +10374,14 @@
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4006040074328/bio-tagliatelle-semola-pasta"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Verse tagliatelle",
+     "p": 2.85,
+     "g": 500,
+     "u": "https://www.aldi.be/product/verse-tagliatelle-3009006.html"
+    }
    }
   },
   "volkoren pasta": {
@@ -9593,6 +10459,14 @@
      "p": 0.85,
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188432074/bio-spaghetti-vollkorn"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Volkorenpenne",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.aldi.be/product/volkorenpenne-3010902.html"
     }
    }
   },
@@ -9695,6 +10569,15 @@
      "g": 250,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4104420262058/bio-naturreis-langkorn"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Zilvervliesrijst",
+     "p": 0.95,
+     "g": 1000,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "basmatirijst": {
@@ -9796,6 +10679,14 @@
      "g": 400,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4260266397283/bio-basmati-reis"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Basmatirijst",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/basmatirijst-3011332.html"
+    }
    }
   },
   "bulgur": {
@@ -9894,6 +10785,15 @@
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/getreide/4104420241244/bio-bulgur"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Duru Bulgur grof",
+     "p": 2.89,
+     "g": 1000,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "quinoa": {
@@ -9990,6 +10890,15 @@
      "p": 3.99,
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/getreide/4104420269873/quinoa"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Quinoa",
+     "p": 2.79,
+     "g": 400,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -10102,6 +11011,14 @@
      "g": 500,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/muesli/dinkel-getreide-haferflocken/4306188033936/bio-haferflocken-zart"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Havermout",
+     "p": 0.49,
+     "g": 500,
+     "u": "https://www.aldi.be/product/havermout-3001386.html"
+    }
    }
   },
   "rijstnoedels": {
@@ -10173,6 +11090,15 @@
      "p": 2.99,
      "g": 400,
      "u": "https://produkte.globus.de/internationale-kueche/china/4316734074009/reisnudeln-vermicelli"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Mihoen",
+     "p": 1.49,
+     "g": 250,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -10252,6 +11178,14 @@
      "p": 2.99,
      "g": 300,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/sossen-bindemittel/4046612740107/bio-gnocchi-natur"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gnocchi",
+     "p": 2.39,
+     "g": 600,
+     "u": "https://www.aldi.be/product/gnocchi-3013201.html"
     }
    }
   },
@@ -10334,6 +11268,14 @@
      "p": 2.99,
      "g": 250,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4005496224011/bio-tortellini-gemuese"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Tortelloni XXL",
+     "p": 3.49,
+     "g": 750,
+     "u": "https://www.aldi.be/product/tortelloni-xxl-3009154.html"
     }
    }
   },
@@ -10423,6 +11365,14 @@
      "g": 240,
      "u": "https://produkte.globus.de/fertiggerichte/fertigteig/4104420213715/bio-blaetterteig-rechteckig"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Bladerdeeg",
+     "p": 0.59,
+     "g": 230,
+     "u": "https://www.aldi.be/product/bladerdeeg-6632.html"
+    }
    }
   },
   "paneermeel": {
@@ -10507,6 +11457,14 @@
      "g": 200,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/paniermehl-panade/4000186011032/bio-semmelbroesel"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Paneermeel",
+     "p": 0.59,
+     "g": 400,
+     "u": "https://www.aldi.be/product/paneermeel-1737.html"
+    }
    }
   },
   "maizena": {
@@ -10588,6 +11546,14 @@
      "p": 2.29,
      "g": 400,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/klassische-backzutaten/4002809054020/bio-speisestaerke-feine-maisstaerke"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Bindmiddel Plus",
+     "p": 2.59,
+     "g": 400,
+     "u": "https://www.aldi.be/product/bindmiddel-plus-3003068.html"
     }
    }
   },
@@ -10677,6 +11643,14 @@
      "g": 1000,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/zucker-suessungsmittel/4006544205006/feinzucker"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kristalsuiker",
+     "p": 0.69,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/kristalsuiker-0506.html"
+    }
    }
   },
   "pita": {
@@ -10762,6 +11736,14 @@
      "g": 240,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/glutenfrei/4022993300345/bio-pita"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Pitabroodjes, 4 st.",
+     "p": 0.69,
+     "g": 320,
+     "u": "https://www.aldi.be/product/pitabroodjes-4-st-2050.html"
+    }
    }
   },
   "naan": {
@@ -10836,6 +11818,14 @@
      "p": 3.39,
      "g": 430,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fertiggerichte/backofengerichte/8901552022255/tandoori-naan-indisches-brot-tiefgekuehlt"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Naanbrood, 2 st.",
+     "p": 2.19,
+     "g": 260,
+     "u": "https://www.aldi.be/product/naanbrood-2-st-3003918.html"
     }
    }
   },
@@ -10917,6 +11907,14 @@
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/backwaren/4058077763140/hamburger-broetchen-mit-sesam",
      "offer": 1
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Hamburgerbroodjes, 6 st.",
+     "p": 1.29,
+     "g": 300,
+     "u": "https://www.aldi.be/product/hamburgerbroodjes-6-st-3009828.html"
+    }
    }
   },
   "tortillachips": {
@@ -10994,6 +11992,14 @@
      "g": 300,
      "u": "https://produkte.globus.de/suesses-salziges/snacks-knabberzeug/chips/4306188068372/tortilla-chips-salz"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Tortillachips",
+     "p": 0.89,
+     "g": 300,
+     "u": "https://www.aldi.be/product/tortillachips-3002434.html"
+    }
    }
   },
   "taco schelpen": {
@@ -11065,6 +12071,15 @@
      "p": 1.99,
      "g": 135,
      "u": "https://produkte.globus.de/internationale-kueche/mexiko/4013200780005/taco-shells"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Taco schelpen",
+     "p": 2.45,
+     "g": 158,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -11145,6 +12160,14 @@
      "p": 1.69,
      "g": 250,
      "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/sahne/4101530010296/bio-rahm-zum-kochen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Culinaire room",
+     "p": 0.89,
+     "g": 250,
+     "u": "https://www.aldi.be/product/culinaire-room-1226.html"
     }
    }
   },
@@ -11249,6 +12272,14 @@
      "g": 200,
      "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/sahne/4104420073746/schlagsahne-32-fett"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Volle room",
+     "p": 1.19,
+     "g": 250,
+     "u": "https://www.aldi.be/product/volle-room-6519.html"
+    }
    }
   },
   "griekse yoghurt": {
@@ -11338,6 +12369,14 @@
      "p": 1.79,
      "g": 400,
      "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/naturjoghurts/4104420267008/bio-sahne-joghurt-griechische-art"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Natuuryoghurt op Griekse wijze",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/natuuryoghurt-op-griekse-wijze-3007562.html"
     }
    }
   },
@@ -11448,6 +12487,14 @@
      "g": 500,
      "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/quark/4104420239463/bio-speisequark-mager"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Magere verse kaas",
+     "p": 1.09,
+     "g": 500,
+     "u": "https://www.aldi.be/product/magere-verse-kaas-6027.html"
+    }
    }
   },
   "roomkaas": {
@@ -11531,6 +12578,14 @@
      "p": 1.59,
      "g": 175,
      "u": "https://produkte.globus.de/milchprodukte-eier/kaese/frischkaese/4104420182080/bio-frischkaese-der-sahnige-natur"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Roomkaas",
+     "p": 1.79,
+     "g": 300,
+     "u": "https://www.aldi.be/product/roomkaas-3014352.html"
     }
    }
   },
@@ -11635,6 +12690,14 @@
      "g": 125,
      "u": "https://produkte.globus.de/milchprodukte-eier/kaese/mozzarella/4104420145665/bio-mozzarella-kugel",
      "offer": 1
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Mozzarella",
+     "p": 0.69,
+     "g": 125,
+     "u": "https://www.aldi.be/product/mozzarella-6586.html"
     }
    }
   },
@@ -11741,6 +12804,14 @@
      "g": 130,
      "u": "https://produkte.globus.de/milchprodukte-eier/kaese/feta-hirtenkaese/4002468209526/bio-feta-original"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Griekse fetakaas",
+     "p": 1.99,
+     "g": 200,
+     "u": "https://www.aldi.be/product/griekse-fetakaas-6411.html"
+    }
    }
   },
   "halloumi": {
@@ -11826,6 +12897,14 @@
      "p": 3.99,
      "g": 180,
      "u": "https://produkte.globus.de/milchprodukte-eier/kaese/grill-ofenkaese/5200112027406/bio-halloumi-grillkaese"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Halloumi",
+     "p": 2.99,
+     "g": 225,
+     "u": "https://www.aldi.be/product/halloumi-3005645.html"
     }
    }
   },
@@ -11917,6 +12996,14 @@
      "p": 1.99,
      "g": 200,
      "u": "https://produkte.globus.de/milchprodukte-eier/kaese/kaesescheiben/4306188035626/bio-kaesescheiben-gouda"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gouda Holland",
+     "p": 3.19,
+     "g": 450,
+     "u": "https://www.aldi.be/product/gouda-holland-2396.html"
     }
    }
   },
@@ -12045,6 +13132,15 @@
      "g": 400,
      "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/naturjoghurts/4104060025921/bio-joghurt-die-kleinen-natur"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Magere natuuryoghurt",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.aldi.be/product/magere-natuuryoghurt-5893.html",
+     "note": "mager"
+    }
    }
   },
   "kippendijen": {
@@ -12119,20 +13215,6 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/445729"
     }
    },
-   "h": {
-    "ah": {
-     "n": "Wahid Halal kipdijfilet",
-     "p": 5.39,
-     "g": 400,
-     "u": "https://www.ah.nl/producten/product/wi519410/wahid-halal-kipdijfilet"
-    },
-    "jumbo": {
-     "n": "Lezziz Kipdijfilet Halal 750 g",
-     "p": 8.62,
-     "g": 750,
-     "u": "https://www.jumbo.com/producten/lezziz-kipdijfilet-halal-750-g-623154TRA"
-    }
-   },
    "hit": {
     "r": {
      "n": "Hähnchen Oberschenkel ohne Knochen",
@@ -12147,6 +13229,28 @@
      "p": 3.29,
      "g": 400,
      "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/4304218436603/haehnchen-oberschenkel"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kippenboutfilet",
+     "p": 5.59,
+     "g": 500,
+     "u": "https://www.aldi.be/product/kippenboutfilet-6971.html"
+    }
+   },
+   "h": {
+    "ah": {
+     "n": "Wahid Halal kipdijfilet",
+     "p": 5.39,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi519410/wahid-halal-kipdijfilet"
+    },
+    "jumbo": {
+     "n": "Lezziz Kipdijfilet Halal 750 g",
+     "p": 8.62,
+     "g": 750,
+     "u": "https://www.jumbo.com/producten/lezziz-kipdijfilet-halal-750-g-623154TRA"
     }
    }
   },
@@ -12203,14 +13307,6 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/440293"
     }
    },
-   "h": {
-    "ah": {
-     "n": "Cucina Kipshoarma",
-     "p": 5.99,
-     "g": 400,
-     "u": "https://www.ah.nl/producten/product/wi569380/cucina-kipshoarma"
-    }
-   },
    "hit": {
     "r": {
      "n": "Chicken & Turkey Hähnchenpfanne Gyros",
@@ -12227,6 +13323,23 @@
      "g": 400,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fertiggerichte/mikrowellengerichte/4004860513409/pfannen-gyros-haehnchen-tiefgekuehlt",
      "note": "kipgyros"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kippengyros",
+     "p": 5.95,
+     "g": 500,
+     "u": "https://www.aldi.be/product/kippengyros-0633.html",
+     "note": "kipgyros"
+    }
+   },
+   "h": {
+    "ah": {
+     "n": "Cucina Kipshoarma",
+     "p": 5.99,
+     "g": 400,
+     "u": "https://www.ah.nl/producten/product/wi569380/cucina-kipshoarma"
     }
    }
   },
@@ -12289,14 +13402,6 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/476051"
     }
    },
-   "h": {
-    "ah": {
-     "n": "Wahid Kip gehakt",
-     "p": 4.39,
-     "g": 300,
-     "u": "https://www.ah.nl/producten/product/wi549284/wahid-kip-gehakt"
-    }
-   },
    "hit": {
     "r": {
      "n": "Wiesenhof Geflügel-Hackfleisch",
@@ -12312,6 +13417,23 @@
      "p": 1.75,
      "g": 400,
      "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/4011752558516/gefluegel-hackfleisch"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kippengehakt",
+     "p": 4.99,
+     "g": 600,
+     "u": "https://www.aldi.be/product/kippengehakt-0160.html",
+     "note": "gekruid"
+    }
+   },
+   "h": {
+    "ah": {
+     "n": "Wahid Kip gehakt",
+     "p": 4.39,
+     "g": 300,
+     "u": "https://www.ah.nl/producten/product/wi549284/wahid-kip-gehakt"
     }
    }
   },
@@ -12390,6 +13512,14 @@
      "g": 100,
      "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/schwein/prd-service-20200102/schweinebauchscheiben"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gesneden varkensspek",
+     "p": 2.89,
+     "g": 300,
+     "u": "https://www.aldi.be/product/gesneden-varkensspek-1516.html"
+    }
    }
   },
   "varkenshaas": {
@@ -12462,6 +13592,14 @@
      "p": 0.89,
      "g": 100,
      "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/schwein/prd-service-202002/schweinefilet-frisch"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Varkenshaasje natuur",
+     "p": 5.99,
+     "g": 500,
+     "u": "https://www.aldi.be/product/varkenshaasje-natuur-3013677.html"
     }
    }
   },
@@ -12539,6 +13677,14 @@
      "p": 0.49,
      "g": 100,
      "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/schwein/prd-service-20230433/stielkotelett-am-stueck"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Spieringkotelet, 3 st.",
+     "p": 3.15,
+     "g": 500,
+     "u": "https://www.aldi.be/product/spieringkotelet-3-st-3011048.html"
     }
    }
   },
@@ -12633,6 +13779,14 @@
      "p": 3.99,
      "g": 200,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/fleisch-wurstkonserven/4104420205345/bio-bratwurst-grob"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Boerenchipolata, 6 st.",
+     "p": 3.59,
+     "g": 400,
+     "u": "https://www.aldi.be/product/boerenchipolata-6-st-3002963.html"
     }
    }
   },
@@ -12735,6 +13889,14 @@
      "g": 80,
      "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/kochschinken-braten/4016402791176/bio-kochschinken"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Ambachtelijke ham",
+     "p": 2.29,
+     "g": 150,
+     "u": "https://www.aldi.be/product/ambachtelijke-ham-6776.html"
+    }
    }
   },
   "chorizo": {
@@ -12804,6 +13966,14 @@
      "p": 2.29,
      "g": 200,
      "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/salami-paprikawurst/8410843116578/chorizo-pikant"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Chorizo",
+     "p": 1.65,
+     "g": 150,
+     "u": "https://www.aldi.be/product/chorizo-6735.html"
     }
    }
   },
@@ -12886,14 +14056,6 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/447690"
     }
    },
-   "h": {
-    "ah": {
-     "n": "Wahid Hamburgers",
-     "p": 5.99,
-     "g": 360,
-     "u": "https://www.ah.nl/producten/product/wi507472/wahid-hamburgers"
-    }
-   },
    "hit": {
     "r": {
      "n": "ja! Hamburger Patties Rindfleisch",
@@ -12915,6 +14077,23 @@
      "g": 320,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fertiggerichte/mikrowellengerichte/4009286154403/bio-burger-rindfleisch",
      "offer": 1
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Beefburger",
+     "p": 11.99,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/beefburger-3002385.html",
+     "note": "diepvries"
+    }
+   },
+   "h": {
+    "ah": {
+     "n": "Wahid Hamburgers",
+     "p": 5.99,
+     "g": 360,
+     "u": "https://www.ah.nl/producten/product/wi507472/wahid-hamburgers"
     }
    }
   },
@@ -13007,6 +14186,14 @@
      "g": 100,
      "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/rind/prd-service-20200107/rinderhueftsteak"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gepelde steak, 4 st.",
+     "p": 9.19,
+     "g": 500,
+     "u": "https://www.aldi.be/product/gepelde-steak-4-st-3001834.html"
+    }
    }
   },
   "kalkoenfilet": {
@@ -13085,6 +14272,14 @@
      "g": 1000,
      "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/4304218432674/puten-brustfilet"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kalkoenborstfilet",
+     "p": 9.35,
+     "g": 800,
+     "u": "https://www.aldi.be/product/kalkoenborstfilet-3009317.html"
+    }
    }
   },
   "kabeljauw": {
@@ -13158,6 +14353,15 @@
      "u": "https://produkte.globus.de/fisch/fischtheke/281004/msc-kabeljaurueckenfilet",
      "offer": 1
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kabeljauwhaasjes",
+     "p": 9.99,
+     "g": 540,
+     "u": "https://www.aldi.be/product/kabeljauwhaasjes-3150.html",
+     "note": "diepvries"
+    }
    }
   },
   "witvis": {
@@ -13230,6 +14434,15 @@
      "p": 5.99,
      "g": 1000,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4028855011244/alaska-seelachs"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Alaskapollakfilets, 4 st.",
+     "p": 3.29,
+     "g": 400,
+     "u": "https://www.aldi.be/product/alaskapollakfilets-4-st-3008195.html",
+     "note": "diepvries"
     }
    }
   },
@@ -13310,6 +14523,15 @@
      "g": 150,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/fischkonserven/4306188009313/msc-thunfischfilets-in-aufguss",
      "offer": 1
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Tonijn in eigen nat",
+     "p": 1.25,
+     "g": 150,
+     "u": "https://www.aldi.be/product/tonijn-in-eigen-nat-3007721.html",
+     "note": "uitgelekt gewicht"
     }
    }
   },
@@ -13408,6 +14630,15 @@
      "p": 6.79,
      "g": 225,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4104420246515/bio-garnelen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gepelde scampi's",
+     "p": 8.95,
+     "g": 450,
+     "u": "https://www.aldi.be/product/gepelde-scampis-3288.html",
+     "note": "diepvries"
     }
    }
   },
@@ -13514,6 +14745,20 @@
      "g": 75,
      "u": "https://produkte.globus.de/fisch/fisch-meeresfruechte/raeucherfisch/4304218433251/bio-raeucherlachs"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Gerookte zalm",
+     "p": 4.39,
+     "g": 200,
+     "u": "https://www.aldi.be/product/gerookte-zalm-6652.html"
+    },
+    "b": {
+     "n": "Gerookte biozalm",
+     "p": 3.99,
+     "g": 100,
+     "u": "https://www.aldi.be/product/gerookte-biozalm-6623.html"
+    }
    }
   },
   "bacon": {
@@ -13602,6 +14847,14 @@
      "p": 2.49,
      "g": 80,
      "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/roher-schinken-speck/4104420204072/bio-bacon"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Ontbijtspek",
+     "p": 1.79,
+     "g": 150,
+     "u": "https://www.aldi.be/product/ontbijtspek-6731.html"
     }
    }
   },
@@ -13695,6 +14948,15 @@
      "g": 400,
      "u": "https://produkte.globus.de/fertiggerichte/vegetarisch-vegan/4306188052098/bio-tofu-natur"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Vivera Stevige tofu a la minute",
+     "p": 3.19,
+     "g": 400,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "tempeh": {
@@ -13770,6 +15032,15 @@
      "p": 3.29,
      "g": 200,
      "u": "https://produkte.globus.de/fertiggerichte/vegetarisch-vegan/4270003485555/bio-tempeh"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Tempeh blokjes",
+     "p": 1.85,
+     "g": 180,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -13885,6 +15156,15 @@
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420230972/bio-kichererbsen",
      "offer": 1
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kikkererwten of linzen, 3-pack",
+     "p": 1.35,
+     "g": 234,
+     "u": "https://www.aldi.be/product/kikkererwten-of-linzen-3-pack-2071.html",
+     "note": "uitlekgewicht geschat"
+    }
    }
   },
   "zwarte bonen": {
@@ -13975,6 +15255,15 @@
      "p": 0.99,
      "g": 240,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/9001458021266/schwarze-bohnen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Zwarte bonen",
+     "p": 0.99,
+     "g": 240,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -14076,6 +15365,15 @@
      "p": 1.29,
      "g": 240,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420187979/weisse-bohnen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Bruine bonen",
+     "p": 0.64,
+     "g": 340,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -14184,6 +15482,14 @@
      "g": 360,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4016435001181/bio-weisse-bohnen-in-tomatensosse"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Witte bonen in tomatensaus",
+     "p": 0.45,
+     "g": 400,
+     "u": "https://www.aldi.be/product/witte-bonen-in-tomatensaus-4317.html"
+    }
    }
   },
   "vegagehakt": {
@@ -14268,6 +15574,14 @@
      "p": 2.49,
      "g": 180,
      "u": "https://produkte.globus.de/fertiggerichte/vegetarisch-vegan/4104420250680/tofu-hack-vegan"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Vegan kruimgehakt",
+     "p": 1.29,
+     "g": 175,
+     "u": "https://www.aldi.be/product/vegan-kruimgehakt-4539.html"
     }
    }
   },
@@ -14366,6 +15680,15 @@
      "p": 1.29,
      "g": 265,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420187931/bio-linsen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kikkererwten of linzen, 3-pack",
+     "p": 1.35,
+     "g": 234,
+     "u": "https://www.aldi.be/product/kikkererwten-of-linzen-3-pack-2071.html",
+     "note": "uitlekgewicht geschat"
     }
    }
   },
@@ -14486,6 +15809,20 @@
      "g": 500,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/oele/4104420248823/alnatura-olivenoel-nativ-extra-500ml"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Extra vierge olijfolie",
+     "p": 6.99,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/extra-vierge-olijfolie-3177.html"
+    },
+    "b": {
+     "n": "Bio-olijfolie",
+     "p": 5.89,
+     "g": 500,
+     "u": "https://www.aldi.be/product/bio-olijfolie-9822.html"
+    }
    }
   },
   "zonnebloemolie": {
@@ -14581,6 +15918,14 @@
      "g": 500,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/oele/4306188065180/bio-sonnenblumenoel-nativ-kaltgepresst"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Zonnebloemolie",
+     "p": 2.19,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/zonnebloemolie-0858.html"
+    }
    }
   },
   "sojasaus": {
@@ -14667,6 +16012,14 @@
      "g": 250,
      "u": "https://produkte.globus.de/internationale-kueche/china/4104420031722/bio-soja-sauce-shoyu"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Sojasaus",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://www.aldi.be/product/sojasaus-3005168.html"
+    }
    }
   },
   "sambal": {
@@ -14737,6 +16090,15 @@
      "p": 1.7,
      "g": 200,
      "u": "https://produkte.globus.de/internationale-kueche/indonesien/4316734083988/sambal-oelek"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Sambal",
+     "p": 1.95,
+     "g": 550,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -14816,6 +16178,14 @@
      "p": 1.49,
      "g": 200,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/senf-senfsossen/4104420209152/bio-senf-mittelscharf"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Dijonmosterd",
+     "p": 1.09,
+     "g": 370,
+     "u": "https://www.aldi.be/product/dijonmosterd-4406.html"
     }
    }
   },
@@ -14915,6 +16285,14 @@
      "g": 250,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/mayonnaise-remoulade/4104420028166/bio-delikatess-mayonnaise"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Mayonaise met ei",
+     "p": 1.25,
+     "g": 500,
+     "u": "https://www.aldi.be/product/mayonaise-met-ei-0830.html"
+    }
    }
   },
   "ketchup": {
@@ -15004,6 +16382,14 @@
      "p": 1.49,
      "g": 500,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/mayonnaise-remoulade/8715700125817/bio-ketchup"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Ketchup",
+     "p": 0.59,
+     "g": 500,
+     "u": "https://www.aldi.be/product/ketchup-3011542.html"
     }
    }
   },
@@ -15104,6 +16490,20 @@
      "p": 2.49,
      "g": 350,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/aufstriche/honig-sirup/4306188051428/bio-bluetenhonig"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Honing",
+     "p": 1.85,
+     "g": 500,
+     "u": "https://www.aldi.be/product/honing-3008904.html"
+    },
+    "b": {
+     "n": "Biohoning",
+     "p": 2.59,
+     "g": 340,
+     "u": "https://www.aldi.be/product/biohoning-3008902.html"
     }
    }
   },
@@ -15211,6 +16611,20 @@
      "g": 500,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188039815/bio-passierte-tomaten"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Passata",
+     "p": 0.65,
+     "g": 500,
+     "u": "https://www.aldi.be/product/passata-7108.html"
+    },
+    "b": {
+     "n": "Biopassata",
+     "p": 1.65,
+     "g": 700,
+     "u": "https://www.aldi.be/product/biopassata-3971.html"
+    }
    }
   },
   "pastasaus": {
@@ -15317,6 +16731,14 @@
      "g": 350,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/sossen-bindemittel/4104420213470/tomatensauce-basilikum"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Rode pastasaus",
+     "p": 0.89,
+     "g": 420,
+     "u": "https://www.aldi.be/product/rode-pastasaus-3007599.html"
+    }
    }
   },
   "currypasta": {
@@ -15394,6 +16816,15 @@
      "p": 2.79,
      "g": 135,
      "u": "https://produkte.globus.de/internationale-kueche/thailand/4104420028647/bio-rote-thai-curry-paste"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Koh Thai Rode currypasta",
+     "p": 3.49,
+     "g": 225,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -15504,6 +16935,14 @@
      "g": 250,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/aufstriche/nuss-schokoaufstriche/4104420258402/bio-erdnussmus"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Pindakaas",
+     "p": 2.75,
+     "g": 600,
+     "u": "https://www.aldi.be/product/pindakaas-3005023.html"
+    }
    }
   },
   "pijnboompitten": {
@@ -15593,6 +17032,14 @@
      "p": 2.29,
      "g": 50,
      "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4306188051268/pinienkerne"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Pijnboompitten",
+     "p": 1.99,
+     "g": 50,
+     "u": "https://www.aldi.be/product/pijnboompitten-3013738.html"
     }
    }
   },
@@ -15696,6 +17143,14 @@
      "p": 4.49,
      "g": 300,
      "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/kerne-nuesse-samen/4104420222083/bio-cashewbruch"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Cashewnoten",
+     "p": 2.39,
+     "g": 200,
+     "u": "https://www.aldi.be/product/cashewnoten-3008253.html"
     }
    }
   },
@@ -15801,6 +17256,14 @@
      "g": 250,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/nuesse-zum-backen/4306188068051/bio-walnusskerne"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Walnootpitten",
+     "p": 3.19,
+     "g": 200,
+     "u": "https://www.aldi.be/product/walnootpitten-3010882.html"
+    }
    }
   },
   "kippenbouillon": {
@@ -15899,6 +17362,14 @@
      "g": 65,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420030947/bio-bruehwuerfel-huehnerbouillon"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Vetarme kippenbouillon, 12 st.",
+     "p": 0.39,
+     "g": 120,
+     "u": "https://www.aldi.be/product/vetarme-kippenbouillon-12-st-0365.html"
+    }
    }
   },
   "runderbouillon": {
@@ -15984,6 +17455,14 @@
      "g": 66,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420032927/bio-bruehwuerfel-rinderbruehe"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Vetarme runderbouillon, 12 st.",
+     "p": 0.45,
+     "g": 120,
+     "u": "https://www.aldi.be/product/vetarme-runderbouillon-12-st-2271.html"
+    }
    }
   },
   "paprikapoeder": {
@@ -16065,6 +17544,14 @@
      "p": 2.99,
      "g": 70,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420028388/bio-paprika-edelsuess"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Paprikapoeder",
+     "p": 0.85,
+     "g": 50,
+     "u": "https://www.aldi.be/product/paprikapoeder-3000432.html"
     }
    }
   },
@@ -16148,6 +17635,14 @@
      "p": 2.99,
      "g": 40,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420180451/kreuzkuemmel-gemahlen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kruiden in zakje",
+     "p": 1.95,
+     "g": 200,
+     "u": "https://www.aldi.be/product/kruiden-in-zakje-3001055.html"
     }
    }
   },
@@ -16233,6 +17728,15 @@
      "g": 35,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420028326/bio-kraeuter-italienisch"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Oregano",
+     "p": 0.6,
+     "g": 12,
+     "u": "https://www.aldi.be/product/oregano-3005067.html",
+     "note": "oregano"
+    }
    }
   },
   "kaneel": {
@@ -16315,6 +17819,15 @@
      "g": 50,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420028500/bio-ceylon-zimt-gemahlen"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kaneel",
+     "p": 0.59,
+     "g": 40,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "tacokruiden": {
@@ -16386,6 +17899,15 @@
      "p": 2.79,
      "g": 60,
      "u": "https://produkte.globus.de/internationale-kueche/mexiko/9120090282207/gewuerzmischung-taco-mix-original"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Taco of fajita specerijenmix",
+     "p": 0.39,
+     "g": 28,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -16487,6 +18009,15 @@
      "g": 180,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/antipasti-feinkost/4304218734396/gruene-oliven-ohne-stein"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Ontpitte groene olijven",
+     "p": 0.89,
+     "g": 170,
+     "u": "https://www.aldi.be/product/ontpitte-groene-olijven-9671.html",
+     "note": "uitgelekt gewicht"
+    }
    }
   },
   "augurken": {
@@ -16582,6 +18113,15 @@
      "p": 1.0,
      "g": 360,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4304218734235/gewuerzgurken"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Zoetzure augurken",
+     "p": 0.96,
+     "g": 290,
+     "u": "https://www.aldi.be/product/zoetzure-augurken-4407.html",
+     "note": "uitgelekt gewicht"
     }
    }
   },
@@ -16690,6 +18230,14 @@
      "p": 1.89,
      "g": 500,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/essig-essigessenz/4304218733719/apfelessig-naturtrueb"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Azijn",
+     "p": 0.45,
+     "g": 1500,
+     "u": "https://www.aldi.be/product/azijn-2005.html"
     }
    }
   },
@@ -16800,6 +18348,15 @@
      "g": 350,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/dosengerichte/4037300115048/tomatensuppe"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Rijkgevulde tomatensoep",
+     "p": 1.47,
+     "g": 800,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "sesamzaad": {
@@ -16886,6 +18443,15 @@
      "g": 400,
      "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4104420253629/bio-sesam-ungeschaelt"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Smaakt Sesamzaad gepeld",
+     "p": 3.55,
+     "g": 250,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "volkorenbrood": {
@@ -16969,6 +18535,14 @@
      "p": 1.89,
      "g": 500,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/toast-toastbroetchen/4009249019923/vollkorn-toastbrot"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Speciaal volkorenbrood",
+     "p": 1.49,
+     "g": 600,
+     "u": "https://www.aldi.be/product/speciaal-volkorenbrood-1806.html"
     }
    }
   },
@@ -17085,6 +18659,21 @@
      "p": 2.49,
      "g": 500,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/muesli/muesli/4104420225176/bio-dinkel-basis-muesli"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Vruchtenmuesli",
+     "p": 2.09,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/vruchtenmuesli-1901.html"
+    },
+    "b": {
+     "n": "Krokante biomuesli",
+     "p": 3.85,
+     "g": 500,
+     "u": "https://www.aldi.be/product/krokante-biomuesli-3011379.html",
+     "note": "krokante muesli"
     }
    }
   },
@@ -17215,6 +18804,15 @@
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/bananen/2000373085008/bio-banane-lose",
      "note": "gewicht zonder schil geschat"
     }
+   },
+   "aldibe": {
+    "b": {
+     "n": "Fairtrade-biobananen",
+     "p": 1.18,
+     "g": 325,
+     "u": "https://www.aldi.be/product/fairtrade-biobananen-9214.html",
+     "note": "gewicht zonder schil geschat"
+    }
    }
   },
   "blauwe bessen": {
@@ -17324,6 +18922,15 @@
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-obst/4304218430878/heidelbeeren-tiefgekuehlt",
      "note": "diepvries"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Diepvriesfruit",
+     "p": 2.99,
+     "g": 500,
+     "u": "https://www.aldi.be/product/diepvriesfruit-3008740.html",
+     "note": "diepvries"
+    }
    }
   },
   "mandarijn": {
@@ -17430,6 +19037,15 @@
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/zitrusfruechte/4019501632005/bio-clementinen",
      "note": "gewicht zonder schil geschat"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Clementines",
+     "p": 5.99,
+     "g": 1720,
+     "u": "https://www.aldi.be/product/clementines-6118.html",
+     "note": "gewicht zonder schil geschat"
+    }
    }
   },
   "peer": {
@@ -17513,6 +19129,15 @@
      "p": 1.75,
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/birnen/2070000221741/birne-xenia-lose"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Conference peren",
+     "p": 1.79,
+     "g": 1000,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -17604,6 +19229,14 @@
      "g": 200,
      "u": "https://produkte.globus.de/milchprodukte-eier/kaese/frischkaese/4104420076945/bio-koerniger-frischkaese-original"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Cottage Cheese",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://www.aldi.be/product/cottage-cheese-8665.html"
+    }
    }
   },
   "knackebrod": {
@@ -17690,6 +19323,15 @@
      "g": 250,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/knaeckebrot-reiswaffeln-zwieback/4104420016057/bio-knaeckebrot-delikatess"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Knäckebröd volkoren",
+     "p": 1.15,
+     "g": 375,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "hummus": {
@@ -17773,6 +19415,14 @@
      "p": 1.99,
      "g": 180,
      "u": "https://produkte.globus.de/internationale-kueche/marokko/4104420229761/bio-hummus-natur"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Hummus",
+     "p": 0.85,
+     "g": 200,
+     "u": "https://www.aldi.be/product/hummus-4886.html"
     }
    }
   },
@@ -17864,6 +19514,15 @@
      "p": 2.99,
      "g": 1450,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/zitrusfruechte/2000485555000/orangen-netz",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Sinaasappels",
+     "p": 3.19,
+     "g": 1450,
+     "u": "https://www.aldi.be/product/sinaasappels-6109.html",
      "note": "gewicht zonder schil geschat"
     }
    }
@@ -17959,6 +19618,15 @@
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/kiwis/2070000744486/kiwi-gruen-jumbo-zespri",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kiwi green",
+     "p": 0.65,
+     "g": 75,
+     "u": "https://www.aldi.be/product/kiwi-green-8146.html",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "druiven": {
@@ -18034,6 +19702,14 @@
      "p": 2.59,
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/trauben/2070000358324/trauben-mix-kernlos-schale"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Pitloze witte druiven",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.aldi.be/product/pitloze-witte-druiven-6129.html"
     }
    }
   },
@@ -18117,6 +19793,15 @@
      "p": 2.49,
      "g": 750,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-obst/4304218430892/erdbeeren-tiefgekuehlt",
+     "note": "diepvries"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Diepvriesfruit",
+     "p": 2.99,
+     "g": 750,
+     "u": "https://www.aldi.be/product/diepvriesfruit-3008740.html",
      "note": "diepvries"
     }
    }
@@ -18215,6 +19900,15 @@
      "p": 3.29,
      "g": 500,
      "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-obst/4009884411953/himbeeren-tiefgekuehlt",
+     "note": "diepvries"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Diepvriesfruit",
+     "p": 2.99,
+     "g": 500,
+     "u": "https://www.aldi.be/product/diepvriesfruit-3008740.html",
      "note": "diepvries"
     }
    }
@@ -18319,6 +20013,14 @@
      "g": 200,
      "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4104420262850/bio-datteln-entsteint"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Zachte dadels",
+     "p": 0.99,
+     "g": 250,
+     "u": "https://www.aldi.be/product/zachte-dadels-0854.html"
+    }
    }
   },
   "rozijnen": {
@@ -18418,6 +20120,14 @@
      "p": 3.99,
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4104420024762/bio-rosinen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Sultanarozijnen",
+     "p": 0.99,
+     "g": 250,
+     "u": "https://www.aldi.be/product/sultanarozijnen-3015104.html"
     }
    }
   },
@@ -18522,6 +20232,14 @@
      "g": 200,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/nuesse-zum-backen/4104420055421/bio-mandeln"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Amandelen",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://www.aldi.be/product/amandelen-3008520.html"
+    }
    }
   },
   "chiazaad": {
@@ -18601,6 +20319,15 @@
      "g": 500,
      "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4104420249967/bio-chia-samen"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Biologisch Chiazaad",
+     "p": 3.99,
+     "g": 275,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "sojadrink": {
@@ -18679,6 +20406,14 @@
      "p": 1.29,
      "g": 1000,
      "u": "https://produkte.globus.de/fertiggerichte/vegetarisch-vegan/4104420266827/bio-sojadrink-ungesuesst"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Ongezoete sojadrink",
+     "p": 0.78,
+     "g": 1000,
+     "u": "https://www.aldi.be/product/ongezoete-sojadrink-0730.html"
     }
    }
   },
@@ -18761,6 +20496,15 @@
      "g": 400,
      "u": "https://produkte.globus.de/milchprodukte-eier/milchersatz/milchersatz-joghurts/4104420172869/soja-joghurtalternative-natur-laktosefrei"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Sojagurt",
+     "p": 0.76,
+     "g": 500,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "edamame": {
@@ -18835,6 +20579,15 @@
      "p": 9.99,
      "g": 750,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4260335838556/edamame-bohnen"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Terra Gepelde edamame boontjes",
+     "p": 2.39,
+     "g": 450,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -18928,6 +20681,15 @@
      "p": 2.19,
      "g": 500,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/brot-broetchen/4000358051217/bio-barbara-ruetting-roggen-vollkornbrot"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Van Dijk Roggebrood",
+     "p": 1.29,
+     "g": 500,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -19032,6 +20794,14 @@
      "g": 100,
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/knaeckebrot-reiswaffeln-zwieback/4304218732279/globus-bio-reiswaffeln-mit-salz"
     }
+   },
+   "aldibe": {
+    "b": {
+     "n": "Biorijst- en biomaïswafels met zeezout",
+     "p": 0.82,
+     "g": 130,
+     "u": "https://www.aldi.be/product/biorijst-en-biomaiswafels-met-zeezout-3012661.html"
+    }
    }
   },
   "witte bollen": {
@@ -19121,6 +20891,14 @@
      "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/backwaren/4306188032793/bio-weizenbroetchen",
      "offer": 1
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Sandwiches, 10 st.",
+     "p": 1.19,
+     "g": 450,
+     "u": "https://www.aldi.be/product/sandwiches-10-st-1815.html"
+    }
    }
   },
   "haring": {
@@ -19198,6 +20976,14 @@
      "p": 3.69,
      "g": 300,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/fischkonserven/4021900006332/edle-matjesfilet-s-nordische-art"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Maatjes, 2 st.",
+     "p": 2.29,
+     "g": 130,
+     "u": "https://www.aldi.be/product/maatjes-2-st-0305.html"
     }
    }
   },
@@ -19279,6 +21065,15 @@
      "g": 250,
      "u": "https://produkte.globus.de/fisch/fisch-meeresfruechte/meeresfruechte/8712671192718/miesmuscheln-msc",
      "note": "1 kg met schelp, gewicht zonder schelp geschat"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Verse Zeeuwse \"Super\"-mosselen",
+     "p": 7.99,
+     "g": 500,
+     "u": "https://www.aldi.be/product/verse-zeeuwse-super-mosselen-6690.html",
+     "note": "2 kg met schelp, gewicht zonder schelp geschat"
     }
    }
   },
@@ -19371,6 +21166,14 @@
      "g": 140,
      "u": "https://produkte.globus.de/milchprodukte-eier/kaese/frischkaese/4104420174917/bio-ziegenfrischkaese"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Geitenkaasrolletje",
+     "p": 1.69,
+     "g": 180,
+     "u": "https://www.aldi.be/product/geitenkaasrolletje-6437.html"
+    }
    }
   },
   "radijs": {
@@ -19443,6 +21246,15 @@
      "g": 200,
      "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/2000491733003/radieschen-bund",
      "note": "gewicht geschat"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Radijs",
+     "p": 0.89,
+     "g": 250,
+     "u": "",
+     "est": "aldi"
     }
    }
   },
@@ -19534,6 +21346,15 @@
      "g": 200,
      "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4104420253582/bio-kuerbiskerne"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "AH Pompoenpitten",
+     "p": 3.29,
+     "g": 100,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "kappertjes": {
@@ -19624,6 +21445,15 @@
      "g": 90,
      "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/antipasti-feinkost/42298601/bio-kapern"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kappertjes",
+     "p": 0.48,
+     "g": 60,
+     "u": "",
+     "est": "aldi"
+    }
    }
   },
   "boemboe rendang": {
@@ -19695,6 +21525,15 @@
     }
    },
    "globus": {
+    "r": {
+     "n": "AH Boemboe rendang",
+     "p": 0.99,
+     "g": 95,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "aldibe": {
     "r": {
      "n": "AH Boemboe rendang",
      "p": 0.99,
@@ -19778,6 +21617,15 @@
      "u": "https://produkte.globus.de/internationale-kueche/indien/4013200860691/chapati-vollkorn-weizenfladen",
      "note": "chapati"
     }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Faja Lobi Surinaamse sandhia's roti",
+     "p": 3.09,
+     "g": 200,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "ras el hanout": {
@@ -19855,6 +21703,14 @@
      "p": 2.99,
      "g": 60,
      "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420228733/bio-gewuerzmischung-ras-el-hanout"
+    }
+   },
+   "aldibe": {
+    "r": {
+     "n": "Kruiden in zakje",
+     "p": 1.95,
+     "g": 200,
+     "u": "https://www.aldi.be/product/kruiden-in-zakje-3001055.html"
     }
    }
   }

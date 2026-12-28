@@ -28,9 +28,9 @@ def find(shop,name,price,g,pack=None,note=None):
     if not hits: return (None,None)
     return (min(hits,key=lambda p:abs(p['p']-price)),s['u'])
 def kept(shop,item,old,p):
-    """German shops often hide the normal price of a product that is on offer (the reader marks it "o"). Then the last normal price we know stays,
+    """German and Belgian shops often hide the normal price of a product that is on offer (the reader marks it "o"). Then the last normal price we know stays,
     with its date in "since"; when we never saw one, the offer price counts and is marked. A price that is gone also keeps its date."""
-    if LAND[shop]!='de': return item
+    if LAND[shop]=='nl': return item
     known=old and old.get('n')==item['n'] and old.get('g')==item['g'] and not old.get('offer')
     if p and p.get('o'):
         if known: item['p']=old['p']; item['since']=old.get('since') or pread.get(shop) or _p['date']
@@ -57,8 +57,9 @@ for iid,nm,kcal,picks in ING:
             e[shop][kind]=item
     for shop in KEYS:
         if not e[shop]:
-            # another shop in the same country first; a Dutch price for a German shop only when no German shop has the product (the page says so)
-            for other in sorted((k for k in KEYS if LAND[k] in (LAND[shop],'nl')),key=lambda k:LAND[k]!=LAND[shop]):
+            # another shop in the same country first; a Dutch price for a German or Belgian shop only when no shop there has the product (the page says so)
+            # Aldi Belgium asks Aldi in the Netherlands first
+            for other in sorted((k for k in KEYS if LAND[k] in (LAND[shop],'nl')),key=lambda k:(LAND[k]!=LAND[shop],shop=='aldibe' and not e[k].get("r"),shop=='aldibe' and k!='aldi')):
                 if other!=shop and e[other] and not (LAND[shop]!='nl' and (e[other].get("r") or {}).get("est")):
                     src_item=e[other].get("r") or e[other].get("b")
                     e[shop]["r"]={"n":src_item["n"],"p":src_item["p"],"g":src_item["g"],"u":"","est":other}
@@ -72,8 +73,8 @@ for iid,nm,kcal,picks in ING:
         e.setdefault("h",{})[shop]=item
     ing[iid]=e
 dinners=[{"id":slug(n),"name":n,"blurb":BLURB.get(n,""),"lines":[[i,g] for i,g in lines],"min":STEPS.get(n,(0,[]))[0],"steps":STEPS.get(n,(0,[]))[1],"img":IMG.get(n)} for n,lines in REC]
-# shops that are read once a week (vomar_spar.py, german_shops.py): the day of the last reading
-read={k:src[k].get("read") or pread.get(k) for k in ("vomar","spar","dekamarkt","hit","globus") if k in src}
+# shops that are read once a week (vomar_spar.py, german_shops.py, aldi_be.py): the day of the last reading
+read={k:src[k].get("read") or pread.get(k) for k in ("vomar","spar","dekamarkt","hit","globus","aldibe") if k in src}
 out={"date":datetime.date.today().isoformat(),"read":{k:v for k,v in read.items() if v},"ing":ing,"dinners":dinners}
 json.dump(out,open(sys.argv[2],'w'),ensure_ascii=False,indent=1)
 print(f"wrote {sys.argv[2]}: {len(ing)} ingredients, {len(dinners)} dinners, {len(stale)} stale")

@@ -56,7 +56,7 @@ assert set(NEAR['shops'])>=set(own_in('nl')),('run shops_near.py for the new sho
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
     d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['withmeat']=WITHMEAT;d['nothalal']=NOTHALAL+NOTVEGA;d['halal']=sorted(HALAL);d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE};d['aisle']=AISLE;d['alt']=ALT
-    for x in d['ing'].values(): # remarks at the German shops, in the visitor's language; "gs" = the weight is an estimate
+    for x in d['ing'].values(): # remarks at the German and Belgian shops, in the visitor's language; "gs" = the weight is an estimate
         for k in SHOPS:
             if LAND[k]!='nl':
                 for pr in x.get(k,{}).values():
@@ -84,24 +84,25 @@ for lang in LANGS:
             x['name'],x['blurb'],x['steps']=n,b,s
             if x.get('img'): x['img']['file']='../'+x['img']['file']
     date=date_txt(lang,d['date'])
+    NM={k:u.get('shop_'+k,v) for k,v in SHOPS.items()} # Aldi Belgium has a name per language
     join=lambda ks:', '.join(ks[:-1])+u['and']+ks[-1] if len(ks)>1 else ks[0]
     # one date when every shop is fresh, else a date per group; same rule as priceTxt() on the page
     def price_dates(ks):
         old={}
         for k in ks:
-            if HIST['shops'][k]['frozen']: old.setdefault(HIST['shops'][k]['frozen'],[]).append(SHOPS[k])
+            if HIST['shops'][k]['frozen']: old.setdefault(HIST['shops'][k]['frozen'],[]).append(NM[k])
         new={}
         for k in ks:
-            if not HIST['shops'][k]['frozen']: new.setdefault(READ.get(k,d['date']),[]).append(SHOPS[k])
+            if not HIST['shops'][k]['frozen']: new.setdefault(READ.get(k,d['date']),[]).append(NM[k])
         if old or len(new)>1: return '; '.join([u['pd_new'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(new.items(),reverse=True)]+[u['pd_old'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(old.items())])
         return u['prices_of'].replace('{date}',date_txt(lang,next(iter(new))))
-    lead=lambda p:u['all_lead'].replace('{prices}',p[0].lower()+p[1:] if lang in('nl','en','fr') and p.startswith(u['prices_of'].split(' ')[0]) else p)
+    lead=lambda p,l='nl':u.get('all_lead_'+l,u['all_lead']).replace('{prices}',p[0].lower()+p[1:] if lang in('nl','en','fr') and p.startswith(u['prices_of'].split(' ')[0]) else p)
     shops,prices=join([SHOPS[k] for k in own_in('nl')]),price_dates(own_in('nl'))
     # the same texts for the other countries with shops; the page puts them in place when the visitor picks that country
     d['lt']={}
     for l in lands[1:]:
         p=price_dates(own_in(l))
-        d['lt'][l]={'hero_p':u['hero_p'].replace('{shops}',join([SHOPS[k] for k in own_in(l)])),'prices':p,'all_lead':lead(p),'sources':u['sources_'+l],'cost_note':u['cost_note_'+l],
+        d['lt'][l]={'hero_p':u['hero_p'].replace('{shops}',join([NM[k] for k in own_in(l)])),'prices':p,'all_lead':lead(p,l),'sources':u['sources_'+l],'cost_note':u['cost_note_'+l],
             'next_txt':date_txt(lang,(datetime.date.fromisoformat(base['date'])+datetime.timedelta(days=7)).isoformat())}
     fill={k:html.escape(v,quote=True) for k,v in u.items()}
     for k in u:
