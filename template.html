@@ -376,8 +376,8 @@ header{border-bottom:1.5px dashed var(--line)}
 .eyebrow{color:var(--leaf);letter-spacing:.06em}
 /* all numbers in the clean sans */
 .big,.bp b,.tots b,.pr b,.stat b,.numrow b,.xrow b,.tipcard .r b,.dcard .dpr b,.steps b,.pav,.recipe li::before{font-family:Atkinson,system-ui,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
-/* red-pen margin notes */
-.note-r,.redn{font:400 23px/1.05 var(--hand),cursive;color:var(--red);transform:rotate(-2deg);display:inline-block;white-space:nowrap}
+/* red-pen margin notes: never nowrap, on a narrow card a long one takes a second line instead of being cut off */
+.note-r,.redn{font:400 23px/1.05 var(--hand),cursive;color:var(--red);transform:rotate(-2deg);display:inline-block;max-width:100%}
 /* index cards with a dog-eared corner */
 .card,.dcard,.wcard,.tipcard,.box:not(.dark),.badge,.pfav,.wtip,.wbask,.tots,.numrow li{border-radius:4px}
 .card,.dcard,.wcard{background:var(--card) var(--grain);border:1px solid light-dark(#EAE2CF,#2d382f);box-shadow:var(--shadow);clip-path:polygon(0 0,100% 0,100% calc(100% - 26px),calc(100% - 26px) 100%,0 100%)}
@@ -503,7 +503,8 @@ background-image:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px
 #goedkoper.one .eyebrow{margin:0;white-space:nowrap}
 #goedkoper.one h2{display:none}
 #goedkoper.one .lead{font-size:15px}
-.ctr{flex-basis:100%;order:3;font:400 21px/1.05 var(--hand),cursive;color:var(--red);transform:rotate(-2deg);transform-origin:left;white-space:nowrap}
+.ctr{flex-basis:100%;order:3;font:400 21px/1.05 var(--hand),cursive;color:var(--red);transform:rotate(-2deg);transform-origin:left}
+@media(max-width:600px){.ctr{font-size:16px}}
 .trend{font:400 24px/1.1 var(--hand),cursive;color:var(--red);transform:rotate(-1.5deg);transform-origin:left}
 .trend.dn,.trend.up{color:var(--red)}
 @media(max-width:600px){
@@ -637,7 +638,7 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 .pmean{margin:30px 0 26px}.pmean>h2{margin:0 0 4px}.pmean>p{margin:0 0 14px}.pm-g{display:flex;flex-wrap:wrap;gap:14px}.pm{flex:1 1 min(100%,300px);background:var(--card);border-radius:4px;box-shadow:var(--shadow);padding:16px 18px 14px;display:flex;flex-direction:column}.pm h3{margin:0;font-size:19px}.pm .n{font:700 25px/1.25 Fraunces,Georgia,serif;color:var(--leaf);margin:2px 0 6px}.pm p{margin:0 0 8px;font-size:16px;line-height:1.5}.pm .small{margin-top:auto;align-self:flex-start}
 .pm-c{overflow-x:auto;margin-top:14px;background:var(--card);border-radius:4px;box-shadow:var(--shadow);padding:16px 18px}.pm-c table{width:100%;border-collapse:collapse}.pm-c caption{text-align:left;padding:0 0 6px;margin:0}.pm-c caption b{display:block;font:700 19px Fraunces,Georgia,serif}.pm-c th,.pm-c td{padding:7px 0 7px 10px;border-top:1px solid var(--line);text-align:right}.pm-c th:first-child{text-align:left;padding-left:0;font-weight:400}.pm-c tbody th{font-size:16px;color:inherit;vertical-align:baseline}.pm-c thead td{border-top:0}.pm-c thead th{border-top:0;font-size:15px;color:var(--soft);font-weight:400}.pm-c td:nth-child(2){font-weight:700;color:var(--leaf)}.pmean>.pm-s{margin:12px 0 0}
 .bodyf{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:12px 16px;align-items:end;margin-top:6px}.bodyf label{display:block;font-weight:700}.bodyf .inp{display:block;width:100%;margin-top:4px;font-weight:400}.bodyf .wide{grid-column:1/-1}.bodyf [hidden]{display:none}.need{font:700 32px/1.2 Fraunces,Georgia,serif;color:var(--leaf)}.dy-need{margin:8px 0 0}.dy-need a{color:inherit}
-.card .ppe{margin-bottom:12px}@media(max-width:600px){.card .vg .meta{white-space:normal}.card .ppe{font-size:19px;white-space:normal}}
+.card .ppe{margin-bottom:12px;font-size:19px}.card .vg .meta{white-space:normal}
 /* step-by-step start (#start) */
 .heroMe{font-weight:700;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:14px 0 16px}.heroMe .btn{min-height:44px;padding:0 18px;font-size:16px}
 .wz{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px;align-items:start}.wz h1{margin:4px 0 6px}.wz h1:focus,.mebox h2:focus{outline:none}
