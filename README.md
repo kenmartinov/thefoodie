@@ -17,7 +17,7 @@ Everyday Dutch dinners with the price per portion at Albert Heijn, Jumbo, Aldi, 
 - Turkish: one file, `i18n_tr.py`, for all texts, dinners, ingredients, day meals, sides and Thermomix steps. A text that is missing there shows in English and the build prints its key, so new work never has to wait for Turkish. A text that *changes* in the other languages must be changed there by hand (the privacy page above all).
 - Dinners, grams per portion, chosen products, cooking steps, affiliate links: `foodie_data.py`
 - Vegetable sides on the dish page (names, steps, which side goes with which dinner): `sides.py`
-- Thermomix steps ("I have a Thermomix" on the dish page, 21 dinners, four languages): `thermomix.py`. The build stops if the languages do not match.
+- Thermomix steps ("I have a Thermomix" on the dish page, 40 dinners, five languages; Turkish in `i18n_tr.py`): `thermomix.py`. The build stops if the languages do not match.
 - Numbers line on the homepage: counted live by `nums()` in `template.html` (all recipes, all real products with a price) and rounded down to whole hundreds with a plus, so "100+" and "1.000+" are always true.
 - Look and text of the site: `template.html`
 - Tone of voice: the site is one character, an honest cook with dry Dutch humour who says "I" ("ik", "ich", "je"). One joke at most per text, never about the reader's body, diet, money or children. Allergy, health, privacy and delete texts stay plain. It never claims to have tasted or cooked a dish. Every dinner line (`BLURB` and the `DISH` lists) first says what is on the plate, then the joke.
