@@ -1,10 +1,10 @@
 """Build the site in five languages.
 Usage: python3 build_site.py data.json template.html site/index.html
 Writes site/index.html (Dutch) and site/de/, site/en/, site/fr/, site/tr/ index.html next to it."""
-import sys,json,os,copy,html,hashlib,subprocess
-from foodie_data import AFF,SHOPS,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,WITHMEAT,NOTHALAL,HALAL,STEP_ALLERGENS,FRUIT,EAT_SOON,FREEZE,AISLE,ALT,PORK
+import sys,json,os,copy,datetime,html,hashlib,subprocess
+from foodie_data import AFF,SHOPS,LAND,SUPA,OWNER,CONTACT,FEEDBACK,UNITS,VEG,FISH,MEAT,PLANT,NOTVEGA,WITHMEAT,NOTHALAL,HALAL,STEP_ALLERGENS,FRUIT,EAT_SOON,FREEZE,AISLE,ALT,PORK
 from day_data import MEALS
-from i18n_ui import UI,LANGS,LABEL,date_txt
+from i18n_ui import UI,LANGS,LABEL,NOTE,date_txt
 import i18n_de,i18n_en,i18n_fr,i18n_tr
 from sides import SIDES,FIT,DEFAULT
 import price_drop
@@ -17,7 +17,12 @@ out_nl=sys.argv[3]; root=os.path.dirname(out_nl)
 # shops that have their own prices (same rule as the page)
 own=[k for k in SHOPS if any(i.get(k) and ((i[k].get('r') and not i[k]['r'].get('est')) or i[k].get('b')) for i in base['ing'].values())]
 PREV=price_drop.same_weights(price_drop.previous(base['date']),base)
-DROP=price_drop.drops(base,own,prev=PREV)
+lands=[l for l in dict.fromkeys(LAND.values()) if any(LAND[k]==l for k in own)] # countries with shops, the Netherlands first
+own_in=lambda l:[k for k in own if LAND[k]==l]
+assert all(f"{k}:'{l}'" in tpl.split('const LANDOF={')[1].split('}')[0] for k,l in LAND.items()),'LANDOF in template.html differs from LAND in foodie_data.py'
+# best prices are compared within a country; the page shows the ones of the visitor's shops
+DROP=price_drop.drops(base,own_in('nl'),prev=PREV)
+for l in lands[1:]: DROP['list']+=price_drop.drops(base,own_in(l),prev=PREV)['list']
 HIST=price_drop.history(base,own)
 # shops read on an earlier day than the rest (Vomar and Spar are read once a week)
 READ={k:v for k,v in base.get('read',{}).items() if k in own and v!=base['date'] and not HIST['shops'][k]['frozen']}
@@ -47,10 +52,17 @@ for _k,_v in ALT.items():
         assert _k in _s or not set(_v)&set(_s),('ALT: swap is '+_n,_k,_v)
 # which shops are near each postcode (shops_near.py)
 NEAR=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'near.json')))
-assert set(NEAR['shops'])>=set(own),('run shops_near.py for the new shop',set(own)-set(NEAR['shops']))
+assert set(NEAR['shops'])>=set(own_in('nl')),('run shops_near.py for the new shop',set(own_in('nl'))-set(NEAR['shops']))
 for lang in LANGS:
     u={k:v[lang] for k,v in UI.items()}
     d=copy.deepcopy(base); d['aff']=AFF; d['lang']=lang; d['t']=u; d['units']=UNITS;d['veg']=VEG;d['fish']=FISH;d['meat']=MEAT;d['plant']=PLANT;d['notvega']=NOTVEGA;d['withmeat']=WITHMEAT;d['nothalal']=NOTHALAL+NOTVEGA;d['halal']=sorted(HALAL);d['fruit']=FRUIT;d['keep']={'f':EAT_SOON,'z':FREEZE};d['aisle']=AISLE;d['alt']=ALT
+    for x in d['ing'].values(): # remarks at the German shops, in the visitor's language; "gs" = the weight is an estimate
+        for k in SHOPS:
+            if LAND[k]!='nl':
+                for pr in x.get(k,{}).values():
+                    if pr.get('note'):
+                        if 'geschat' in pr['note']: pr['gs']=1
+                        pr['note']=NOTE[pr['note']][lang]
     d['meals']=[dict(m,name=m['name'][lang],how=m['how'][lang],img=dict(m['img'],file=('' if lang=='nl' else '../')+m['img']['file']) if m['img'] and os.path.exists(os.path.join('site',m['img']['file'])) else None) for m in MEALS]
     d['sides']={k:{'parts':v['parts'],'min':v['min'],'name':v[lang][0],'step':v[lang][1]} for k,v in SIDES.items()}; d['fit']=FIT; d['fit0']=DEFAULT
     d['drop']=dict(DROP,prev_txt=date_txt(lang,DROP['prev']) if DROP['prev'] else '',next_txt=date_txt(lang,DROP['next']))
@@ -71,25 +83,33 @@ for lang in LANGS:
             n,b,s=i18n_tr.pick(i18n_tr.DISH,x['name'],i18n_en.DISH[x['name']]) if lang=='tr' else TR[lang].DISH[x['name']]
             x['name'],x['blurb'],x['steps']=n,b,s
             if x.get('img'): x['img']['file']='../'+x['img']['file']
-    names=[SHOPS[k] for k in own]
-    shops=names[0] if len(names)==1 else ', '.join(names[:-1])+u['and']+names[-1]
     date=date_txt(lang,d['date'])
-    # one date when every shop is fresh, else a date per group; same rule as priceTxt() on the page
     join=lambda ks:', '.join(ks[:-1])+u['and']+ks[-1] if len(ks)>1 else ks[0]
-    old={}
-    for k in own:
-        if HIST['shops'][k]['frozen']: old.setdefault(HIST['shops'][k]['frozen'],[]).append(SHOPS[k])
-    new={}
-    for k in own:
-        if not HIST['shops'][k]['frozen']: new.setdefault(READ.get(k,d['date']),[]).append(SHOPS[k])
-    prices='; '.join([u['pd_new'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(new.items(),reverse=True)]+[u['pd_old'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(old.items())]) if old or len(new)>1 else u['prices_of'].replace('{date}',date)
+    # one date when every shop is fresh, else a date per group; same rule as priceTxt() on the page
+    def price_dates(ks):
+        old={}
+        for k in ks:
+            if HIST['shops'][k]['frozen']: old.setdefault(HIST['shops'][k]['frozen'],[]).append(SHOPS[k])
+        new={}
+        for k in ks:
+            if not HIST['shops'][k]['frozen']: new.setdefault(READ.get(k,d['date']),[]).append(SHOPS[k])
+        if old or len(new)>1: return '; '.join([u['pd_new'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(new.items(),reverse=True)]+[u['pd_old'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(old.items())])
+        return u['prices_of'].replace('{date}',date_txt(lang,next(iter(new))))
+    lead=lambda p:u['all_lead'].replace('{prices}',p[0].lower()+p[1:] if lang in('nl','en','fr') and p.startswith(u['prices_of'].split(' ')[0]) else p)
+    shops,prices=join([SHOPS[k] for k in own_in('nl')]),price_dates(own_in('nl'))
+    # the same texts for the other countries with shops; the page puts them in place when the visitor picks that country
+    d['lt']={}
+    for l in lands[1:]:
+        p=price_dates(own_in(l))
+        d['lt'][l]={'hero_p':u['hero_p'].replace('{shops}',join([SHOPS[k] for k in own_in(l)])),'prices':p,'all_lead':lead(p),'sources':u['sources_'+l],'cost_note':u['cost_note_'+l],
+            'next_txt':date_txt(lang,(datetime.date.fromisoformat(base['date'])+datetime.timedelta(days=7)).isoformat())}
     fill={k:html.escape(v,quote=True) for k,v in u.items()}
     for k in u:
         if k.startswith('hs_'): fill[k]=u[k] # these have <b> around button names
     fill['hs_i1']=u['hs_i1'].replace('</b>','</b> <svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 9.5H5.5v11h13v-11H16"/><path class="rp" d="M12 14.5V3.2M8.4 6.6L12 3l3.6 3.6"/></svg>',1) # the share icon, next to its name
     fill['hero_p']=html.escape(u['hero_p']).replace('{shops}',shops)
     fill['prices_of']=html.escape(prices)
-    fill['all_lead']=html.escape(u['all_lead']).replace('{prices}',prices[0].lower()+prices[1:] if lang in('nl','en','fr') and prices.startswith(u['prices_of'].split(' ')[0]) else prices)
+    fill['all_lead']=html.escape(lead(prices))
     fill['sources']=html.escape(u['sources']).replace('{link}','<a href="https://github.com/supermarkt/checkjebon">checkjebon</a>').replace('{date}',date)
     fill['lang']=lang
     fill['root']='' if lang=='nl' else '../'

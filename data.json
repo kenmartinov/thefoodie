@@ -3,7 +3,9 @@
  "read": {
   "vomar": "2026-12-27",
   "spar": "2026-12-27",
-  "dekamarkt": "2026-12-27"
+  "dekamarkt": "2026-12-27",
+  "hit": "2026-12-28",
+  "globus": "2026-12-28"
  },
  "ing": {
   "aardappelen": {
@@ -96,6 +98,35 @@
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/247812"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Speisekartoffeln festkochend",
+     "p": 2.79,
+     "g": 2000,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-kartoffeln-4261961/speisekartoffeln-festkochend-000000000002143632ST"
+    },
+    "b": {
+     "n": "Bio HIT Speisekartoffeln",
+     "p": 2.99,
+     "g": 1500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-kartoffeln-4261961/bio-hit-speisekartoffeln-000000000000494793ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Regional Speisekartoffeln festkochend, Beutel",
+     "p": 3.29,
+     "g": 2500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kartoffeln/2000547785000/speisekartoffeln-festkochend-beutel"
+    },
+    "b": {
+     "n": "Bio Demeter Speisekartoffeln festkochend",
+     "p": 2.99,
+     "g": 1500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kartoffeln/2070000417595/bio-demeter-speisekartoffeln-festkochend",
+     "offer": 1
+    }
    }
   },
   "krieltjes": {
@@ -155,6 +186,23 @@
      "p": 0.99,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/474121"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Speisekartoffeln Drillinge, festkoch.",
+     "p": 2.99,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-kartoffeln-4261961/speisekartoffeln-drillinge-festkoch-000000000000364790ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Speisekartoffeln Drillinge, festkoch.",
+     "p": 2.99,
+     "g": 1000,
+     "u": "",
+     "est": "hit"
     }
    }
   },
@@ -240,6 +288,34 @@
      "p": 1.49,
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/410728"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Möhren",
+     "p": 1.49,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/moehren-000000000000100484ST"
+    },
+    "b": {
+     "n": "Bio Möhren",
+     "p": 2.19,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/bio-moehren-000000000000489528ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Karotte, lose",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/2000491459002/karotte-lose"
+    },
+    "b": {
+     "n": "Bio Möhren, Beutel",
+     "p": 1.59,
+     "g": 1000,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/4019501212122/bio-moehren-beutel"
     }
    }
   },
@@ -333,6 +409,34 @@
      "g": 750,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268694"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Zwiebeln gelb",
+     "p": 1.49,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-zwiebeln-4261947/zwiebeln-gelb-000000000000332792ST"
+    },
+    "b": {
+     "n": "Bio Zwiebeln",
+     "p": 1.79,
+     "g": 750,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-zwiebeln-4261947/bio-zwiebeln-000000000000598970ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Zwiebeln gelb, lose",
+     "p": 1.25,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/zwiebeln-knoblauch/2070000092501/zwiebeln-gelb-lose"
+    },
+    "b": {
+     "n": "Demeter Zwiebeln gelb, Netz",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/zwiebeln-knoblauch/2070000417434/zwiebeln-gelb-netz"
+    }
    }
   },
   "runderlappen": {
@@ -395,6 +499,22 @@
      "p": 8.1,
      "g": 450,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/402648"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Rinder Backenfleisch",
+     "p": 1.99,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-theke-rind-theke-4262019/rinder-backenfleisch-000000000000987439KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Rindergulasch",
+     "p": 1.19,
+     "g": 100,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/rind/prd-service-2020061/rindergulasch"
     }
    }
   },
@@ -489,6 +609,28 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/440122"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Deuts. Markenbutter mild gesäuert",
+     "p": 0.85,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/butter-fette-butter-abgepackt-4261911/ja-deuts-markenbutter-mild-gesaeuert-000000000000320887ST"
+    },
+    "b": {
+     "n": "REWE BIO Süßrahm Butter",
+     "p": 2.69,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/butter-fette-butter-abgepackt-4261911/rewe-bio-suessrahm-butter-000000000000548010ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Deutsche Markenbutter, mildgesäuert",
+     "p": 0.85,
+     "g": 250,
+     "u": "https://produkte.globus.de/milchprodukte-eier/margarine-butter-fette/butter/4306188381099/deutsche-markenbutter-mildgesaeuert"
+    }
    }
   },
   "boerenkool": {
@@ -555,6 +697,31 @@
      "p": 1.99,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/455516"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Iglo Grünkohl",
+     "p": 2.89,
+     "g": 600,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/iglo-gruenkohl-000000000000110872ST",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "REWE BIO Grünkohl",
+     "p": 2.29,
+     "g": 600,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-gruenkohl-000000000001122434ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "ardo Grünkohl, tiefgekühlt",
+     "p": 1.99,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/5411361163504/gruenkohl-tiefgekuehlt",
+     "note": "diepvries"
     }
    }
   },
@@ -629,6 +796,22 @@
      "p": 3.6,
      "g": 240,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/447695"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! 4 Mettenden geräuchert",
+     "p": 2.69,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-rohwurst-4261825/ja-4-mettenden-geraeuchert-000000000000746368ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Thiers Räuchermettenden",
+     "p": 2.89,
+     "g": 300,
+     "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/streichwurst-aufschnitt/4025374119994/raeuchermettenden"
     }
    }
   },
@@ -725,6 +908,34 @@
      "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/melk-karnemelk/bio-halfvolle-melk/124817",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Fettarme Milch 1,5%",
+     "p": 0.85,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/milch-frischmilch-kuh-4261892/ja-fettarme-milch-15-000000000000843399ST"
+    },
+    "b": {
+     "n": "REWE BIO frische Weidemilch 1,5%",
+     "p": 1.25,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/milch-frischmilch-kuh-4261892/rewe-bio-frische-weidemilch-15-000000000000548014ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Fettarme Milch, 1,5% Fett länger haltbar",
+     "p": 0.85,
+     "g": 1000,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/frische-milch/4306188357803/fettarme-milch-1-5-fett-laenger-haltbar"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Frische fettarme Milch 1,5%",
+     "p": 0.9,
+     "g": 1000,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/h-milch/4306188049210/bio-frische-fettarme-milch-1-5"
+    }
    }
   },
   "spekjes": {
@@ -803,6 +1014,28 @@
      "p": 4.89,
      "g": 200,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/405306"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "HIT Delikatess Rohschinkenwürfel",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-speck-4261822/hit-delikatess-rohschinkenwuerfel-000000000001097995ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Bacon Streifen",
+     "p": 2.59,
+     "g": 250,
+     "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/roher-schinken-speck/4306188066019/bacon-streifen"
+    },
+    "b": {
+     "n": "Martinshof Bio Schinkenwürfel",
+     "p": 3.99,
+     "g": 80,
+     "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/roher-schinken-speck/4260043513110/bio-schinkenwuerfel"
     }
    }
   },
@@ -893,6 +1126,34 @@
      "p": 0.95,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/408119"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Spaghetti",
+     "p": 0.59,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/ja-spaghetti-000000000000514929ST"
+    },
+    "b": {
+     "n": "REWE BIO Spaghetti aus Hartweizen",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/rewe-bio-spaghetti-aus-hartweizen-000000000002102968ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Spaghetti",
+     "p": 0.59,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188421627/spaghetti"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Spaghetti",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188431978/bio-spaghetti"
     }
    }
   },
@@ -993,6 +1254,28 @@
      "g": 500,
      "u": "https://www.ah.nl/producten/product/wi593391/marhaba-rundvlees-gehakt"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "DieMarke der Bauern Hackfleisch vom Rind",
+     "p": 4.63,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-hackfleisch-4261916/diemarke-der-bauern-hackfleisch-vom-rind-000000000000793747ST"
+    },
+    "b": {
+     "n": "Altdorfer Bio Rinderhackfleisch",
+     "p": 9.49,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-hackfleisch-4261916/altdorfer-bio-rinderhackfleisch-000000000000650545ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Rinderhackfleisch",
+     "p": 1.29,
+     "g": 100,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/rind/prd-service-20200172/rinderhackfleisch"
+    }
    }
   },
   "tomatenblokjes": {
@@ -1080,6 +1363,36 @@
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/431398"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Fein gehackte Tomaten in Tomatensaft",
+     "p": 0.59,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/ja-fein-gehackte-tomaten-in-tomatensaft-000000000000514753ST"
+    },
+    "b": {
+     "n": "REWE BIO Tomaten in Stücken",
+     "p": 0.65,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/rewe-bio-tomaten-in-stuecken-000000000000549186ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Tomaten fein gehackt in Tomatensaft",
+     "p": 0.59,
+     "g": 400,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188347736/tomaten-fein-gehackt-in-tomatensaft",
+     "offer": 1
+    },
+    "b": {
+     "n": "Alnatura Bio Tomaten Stücke Natur",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420265219/bio-tomaten-stuecke-natur",
+     "note": "blik van 400 g"
+    }
    }
   },
   "knoflook": {
@@ -1164,6 +1477,22 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/247968"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Solo Knoblauch",
+     "p": 2.39,
+     "g": 150,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-knoblauch-4261960/solo-knoblauch-000000000002079824ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Knoblauch weiss, 220 g",
+     "p": 2.49,
+     "g": 220,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/zwiebeln-knoblauch/2070000696488/knoblauch-weiss-220-g"
+    }
    }
   },
   "parmigiano": {
@@ -1232,6 +1561,35 @@
      "g": 200,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/451142"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Parmigiano Reggiano 18 Monate gereift",
+     "p": 3.79,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-theke-hart-schnittkaese-4261798/parmigiano-reggiano-18-monate-gereift-000000000000719690KG"
+    },
+    "b": {
+     "n": "REWE BIO Parmigiano Reggiano",
+     "p": 4.49,
+     "g": 150,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-reibekaese-4261806/rewe-bio-parmigiano-reggiano-000000000001163910ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Giovanni Ferrari Parmesankäse Parmigiano Reggiano",
+     "p": 3.49,
+     "g": 150,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/parmesan/8001230001302/parmesankaese-parmigiano-reggiano",
+     "offer": 1
+    },
+    "b": {
+     "n": "Alnatura Bio-Parmesankäse Parmigiano Reggiano, am Stück",
+     "p": 4.99,
+     "g": 125,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/parmesan/4104420076921/bio-parmesankaese-parmigiano-reggiano-am-stueck"
+    }
    }
   },
   "rijst": {
@@ -1299,6 +1657,34 @@
      "p": 2.29,
      "g": 750,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/414428"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Parboiled Spitzenreis Langkornreis",
+     "p": 1.39,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kochen-backen/reis-langkornreis-4262138/ja-parboiled-spitzenreis-langkornreis-000000000000117928ST"
+    },
+    "b": {
+     "n": "Davert Langkornreis",
+     "p": 3.29,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/reis-langkornreis-4262138/davert-langkornreis-000000000001100950ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Parboiled Langkornreis",
+     "p": 1.39,
+     "g": 1000,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4306188033141/parboiled-langkornreis"
+    },
+    "b": {
+     "n": "Alnatura Bio Langkorn Reis, parboiled",
+     "p": 2.99,
+     "g": 1000,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4104420260214/bio-langkorn-reis-parboiled"
     }
    }
   },
@@ -1392,6 +1778,34 @@
      "p": 5.66,
      "g": 350,
      "u": "https://www.jumbo.com/producten/lezziz-kipfiletblokjes-halal-350-g-623150TRA"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "HIT Klassik Hähnchen-Brustfilet Teilstück",
+     "p": 5.66,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-haehnchen-4261915/hit-klassik-haehnchen-brustfilet-teilstueck-000000000001150623ST"
+    },
+    "b": {
+     "n": "HIT BIO Hähnchenbrustfilet",
+     "p": 2.49,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-haehnchen-4261915/hit-bio-haehnchenbrustfilet-000000000000246186KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Fräulein Heidemarie Hähnchen Brustfilet",
+     "p": 6.79,
+     "g": 600,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/4304218432919/haehnchen-brustfilet"
+    },
+    "b": {
+     "n": "GLOBUS Bio Bio Hähnchenbrustfilet",
+     "p": 3.49,
+     "g": 100,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/284643/bio-haehnchenbrustfilet"
     }
    }
   },
@@ -1494,6 +1908,38 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/427222",
      "note": "10 stuks, gewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Eier Bodenhaltung ohne Kükentöten Größe: M",
+     "p": 2.49,
+     "g": 600,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/eier-bodenhaltung-4261817/eier-bodenhaltung-ohne-kuekentoeten-groesse-m-000000000001123129ST",
+     "note": "10 stuks, gewicht geschat"
+    },
+    "b": {
+     "n": "Eier Bio Bruderhahn Größe: M-L braun",
+     "p": 3.99,
+     "g": 600,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/eier-bio-haltung-4261818/eier-bio-bruderhahn-groesse-m-l-braun-000000000001111814ST",
+     "note": "10 stuks, gewicht geschat"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Eier aus Bodenhaltung, Gr. S/L",
+     "p": 2.49,
+     "g": 600,
+     "u": "https://produkte.globus.de/milchprodukte-eier/eier/4006358009227/eier-aus-bodenhaltung-gr.-s-l",
+     "note": "10 stuks, gewicht geschat"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Eier",
+     "p": 3.89,
+     "g": 600,
+     "u": "https://produkte.globus.de/milchprodukte-eier/eier/4011996916240/bio-eier",
+     "note": "10 stuks, gewicht geschat"
+    }
    }
   },
   "wokgroente": {
@@ -1547,6 +1993,24 @@
      "p": 1.75,
      "g": 450,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/472689"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Wok-Mix",
+     "p": 1.99,
+     "g": 750,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-wok-mix-000000000000547782ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Asia-Gemüsepfanne",
+     "p": 1.99,
+     "g": 750,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4306188423348/asia-gemuesepfanne",
+     "note": "diepvries"
     }
    }
   },
@@ -1604,6 +2068,23 @@
      "p": 1.43,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/450648"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Lien Ying Sojasauce, süß",
+     "p": 1.69,
+     "g": 125,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Lien Ying Sojasauce, süß",
+     "p": 1.69,
+     "g": 125,
+     "u": "https://produkte.globus.de/internationale-kueche/indonesien/4013200881825/sojasauce-suess"
     }
    }
   },
@@ -1687,6 +2168,28 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/408117"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Maccheroni",
+     "p": 0.59,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/ja-maccheroni-000000000002137078ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Hörnchen Nudeln",
+     "p": 0.69,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188007418/hoernchen-nudeln"
+    },
+    "b": {
+     "n": "Riesa Bio Nudel-Hörnchen",
+     "p": 1.89,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4013423918056/bio-nudel-hoernchen"
+    }
    }
   },
   "hamblokjes": {
@@ -1754,6 +2257,38 @@
      "p": 3.95,
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/371562"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "HIT Hinterschinken gekocht",
+     "p": 1.99,
+     "g": 90,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-koch-garprodukte-4261828/hit-hinterschinken-gekocht-000000000001024841ST",
+     "note": "plakken, zelf snijden"
+    },
+    "b": {
+     "n": "Altdorfer Hinterschinken",
+     "p": 3.79,
+     "g": 75,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-koch-garprodukte-4261828/altdorfer-hinterschinken-000000000000321130ST",
+     "note": "plakken, zelf snijden"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Kochschinken, Prosciutto Cotto",
+     "p": 1.79,
+     "g": 200,
+     "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/kochschinken-braten/4306188002079/kochschinken-prosciutto-cotto",
+     "note": "plakken, zelf snijden"
+    },
+    "b": {
+     "n": "GLOBUS Regional Bio Kochschinken",
+     "p": 2.39,
+     "g": 80,
+     "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/kochschinken-braten/4016402791176/bio-kochschinken",
+     "note": "plakken, zelf snijden"
     }
    }
   },
@@ -1830,6 +2365,34 @@
      "p": 2.49,
      "g": 150,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/431987"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Gouda gerieben 48% Fett i.Tr.",
+     "p": 1.79,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-reibekaese-4261806/ja-gouda-gerieben-48-fett-itr-000000000001074808ST"
+    },
+    "b": {
+     "n": "REWE BIO Gouda gerieben",
+     "p": 1.59,
+     "g": 150,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-reibekaese-4261806/rewe-bio-gouda-gerieben-000000000001163649ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Gouda, gerieben",
+     "p": 1.79,
+     "g": 250,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/reibekaese/4306188433088/gouda-gerieben"
+    },
+    "b": {
+     "n": "Alnatura Bio-Emmentaler, gerieben",
+     "p": 2.49,
+     "g": 150,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/reibekaese/4104420076686/bio-emmentaler-gerieben"
     }
    }
   },
@@ -1910,6 +2473,34 @@
      "p": 2.69,
      "g": 185,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/428656"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Tomatenmark 2-fach konzentriert",
+     "p": 0.79,
+     "g": 140,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/ja-tomatenmark-2-fach-konzentriert-000000000002005443ST"
+    },
+    "b": {
+     "n": "REWE BIO Tomatenmark 2-fach konzentriert",
+     "p": 0.95,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/rewe-bio-tomatenmark-2-fach-konzentriert-000000000002124328ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Tomatenmark",
+     "p": 0.89,
+     "g": 200,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/pasten-wuerzsossen/4306188347910/tomatenmark"
+    },
+    "b": {
+     "n": "Alnatura Bio Tomatenmark",
+     "p": 1.49,
+     "g": 200,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/pasten-wuerzsossen/4104420180918/bio-tomatenmark"
     }
    }
   },
@@ -2010,6 +2601,34 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268665",
      "note": "gewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Paprika rot",
+     "p": 2.79,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-paprika-4261955/paprika-rot-000000000000100128ST"
+    },
+    "b": {
+     "n": "Bio Paprika rot 400g PK",
+     "p": 3.99,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-paprika-4261955/bio-paprika-rot-400g-pk-000000000002130782ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Paprika Mix, Beutel",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/paprika-chili/4327475100582/paprika-mix-beutel"
+    },
+    "b": {
+     "n": "Bio Paprika, rot",
+     "p": 2.99,
+     "g": 400,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/paprika-chili/2000489204003/bio-paprika-rot"
+    }
    }
   },
   "spliterwten": {
@@ -2063,6 +2682,22 @@
      "p": 0.99,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/378883"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Müller's Mühle Grüne Schälerbsen",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/huelsenfruechte-trocken-erbsen-trocken-4262062/muellers-muehle-gruene-schaelerbsen-000000000000149260ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Müller's Mühle Grüne Schälerbsen",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4000286217006/gruene-schaelerbsen"
     }
    }
   },
@@ -2133,6 +2768,30 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/247973",
      "note": "gewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "GLOBUS Porree in Scheiben, tiefgekühlt",
+     "p": 2.59,
+     "g": 1000,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Porree in Scheiben, tiefgekühlt",
+     "p": 2.59,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4304218433176/porree-in-scheiben-tiefgekuehlt",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "Bio Lauch, Bund",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/4019501217004/bio-lauch-bund"
+    }
    }
   },
   "knolselderij": {
@@ -2192,6 +2851,24 @@
      "g": 700,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/405160",
      "note": "gewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Knollensellerie, lose",
+     "p": 0.74,
+     "g": 500,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Knollensellerie, lose",
+     "p": 0.74,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/2000491746003/knollensellerie-lose",
+     "offer": 1
     }
    }
   },
@@ -2274,6 +2951,29 @@
      "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/bio-kokosmelk-18-vet/121466",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Yang Tse Kokosnussmilch",
+     "p": 1.19,
+     "g": 400,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Yang Tse Kokosnussmilch",
+     "p": 1.19,
+     "g": 400,
+     "u": "https://produkte.globus.de/internationale-kueche/thailand/4002442816474/kokosnussmilch"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Kokosmilch",
+     "p": 1.55,
+     "g": 400,
+     "u": "https://produkte.globus.de/internationale-kueche/thailand/4306188398653/bio-kokosmilch"
+    }
    }
   },
   "kerrie": {
@@ -2330,6 +3030,34 @@
      "p": 0.72,
      "g": 48,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/457275"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Curry gemahlen",
+     "p": 0.75,
+     "g": 45,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/ja-curry-gemahlen-000000000000866391ST"
+    },
+    "b": {
+     "n": "Alnatura Curry",
+     "p": 2.99,
+     "g": 60,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/alnatura-curry-000000000000585588ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Insula Curry, Englisch",
+     "p": 1.79,
+     "g": 100,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4002624004170/curry-englisch"
+    },
+    "b": {
+     "n": "Alnatura Bio Gewürzmischung Curry mild",
+     "p": 2.99,
+     "g": 60,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420206113/bio-gewuerzmischung-curry-mild"
     }
    }
   },
@@ -2419,6 +3147,34 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/401254",
      "note": "meel"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Weizenmehl Type 405",
+     "p": 0.59,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-mehl-4262068/ja-weizenmehl-type-405-000000000000238743ST"
+    },
+    "b": {
+     "n": "REWE BIO Weizenmehl T405",
+     "p": 0.85,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-mehl-4262068/rewe-bio-weizenmehl-t405-000000000002126224ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Weizenmehl Typ 405",
+     "p": 0.59,
+     "g": 1000,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/mehl/4306188420804/weizenmehl-typ-405"
+    },
+    "b": {
+     "n": "Alnatura Bio Weizenmehl Type 405",
+     "p": 1.49,
+     "g": 1000,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/mehl/4104420241497/bio-weizenmehl-type-405"
+    }
    }
   },
   "stroop": {
@@ -2472,6 +3228,22 @@
      "p": 1.53,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/127525"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Grafschafter Goldsaft Zuckerrübensirup",
+     "p": 1.79,
+     "g": 450,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/suesse-brotaufstriche-ruebenkraut-4262272/grafschafter-goldsaft-zuckerruebensirup-000000000000864449ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Grafschafter Zuckerrübensirup Fenner Harz",
+     "p": 1.79,
+     "g": 450,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/aufstriche/honig-sirup/4000412017401/zuckerruebensirup-fenner-harz"
     }
    }
   },
@@ -2539,6 +3311,36 @@
      "g": 240,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/445663",
      "note": "uitlekgewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Kidney Bohnen",
+     "p": 0.69,
+     "g": 255,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/ja-kidney-bohnen-000000000000500901ST",
+     "note": "uitgelekt gewicht"
+    },
+    "b": {
+     "n": "REWE BIO Kidney-Bohnen",
+     "p": 0.89,
+     "g": 255,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/rewe-bio-kidney-bohnen-000000000002039018ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Kidneybohnen",
+     "p": 0.69,
+     "g": 255,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/dosengerichte/4306188022916/kidneybohnen"
+    },
+    "b": {
+     "n": "Alnatura Bio Kidney Bohnen",
+     "p": 1.19,
+     "g": 240,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420187894/bio-kidney-bohnen"
     }
    }
   },
@@ -2613,6 +3415,36 @@
      "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groenteconserven/bio-mais/120221",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Gemüsemais supersweet",
+     "p": 0.89,
+     "g": 285,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-maiskonserven-4261570/ja-gemuesemais-supersweet-000000000000953548ST",
+     "note": "uitgelekt gewicht"
+    },
+    "b": {
+     "n": "REWE BIO Mais",
+     "p": 1.09,
+     "g": 230,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-maiskonserven-4261570/rewe-bio-mais-000000000002025225ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Sonnenmais",
+     "p": 0.89,
+     "g": 285,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188072553/sonnenmais"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Gemüsemais",
+     "p": 0.99,
+     "g": 285,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188035534/bio-gemuesemais"
+    }
    }
   },
   "zalmfilet": {
@@ -2683,6 +3515,34 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-vis/vis-marine-zalmfilet-2-st/121004",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Lachsfilets 2 Filetportionen",
+     "p": 4.99,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fischfilets-4262206/ja-lachsfilets-2-filetportionen-000000000000229333ST"
+    },
+    "b": {
+     "n": "REWE BIO Lachsfilet",
+     "p": 7.99,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fischfilets-4262206/rewe-bio-lachsfilet-000000000001135571ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Seafood4You Wildlachsfilet Natur, tiefgekühlt",
+     "p": 2.99,
+     "g": 250,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4260630710823/wildlachsfilet-natur-tiefgekuehlt"
+    },
+    "b": {
+     "n": "Icewind Bio Lachsfilet, tiefgekühlt",
+     "p": 5.59,
+     "g": 200,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4028855006448/bio-lachsfilet-tiefgekuehlt"
     }
    }
   },
@@ -2769,6 +3629,37 @@
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/344519"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Broccoli-Röschen",
+     "p": 2.39,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-broccoli-roeschen-000000000000952522ST",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "REWE BIO Broccoli",
+     "p": 1.89,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-broccoli-000000000000547811ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Brokkoli, tiefgekühlt",
+     "p": 2.59,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4304218429872/brokkoli-tiefgekuehlt",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "Bio Broccoli",
+     "p": 2.69,
+     "g": 300,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/2070000389465/bio-broccoli"
+    }
    }
   },
   "zuurkool": {
@@ -2848,6 +3739,36 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/409301"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Weinsauerkraut",
+     "p": 0.89,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/sauerkonserven-sauerkrautkonserven-4261533/ja-weinsauerkraut-000000000000152069ST",
+     "note": "uitgelekt gewicht"
+    },
+    "b": {
+     "n": "REWE BIO Sauerkraut",
+     "p": 1.99,
+     "g": 650,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/sauerkonserven-sauerkrautkonserven-4261533/rewe-bio-sauerkraut-000000000002066965ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Weinsauerkraut, mild",
+     "p": 0.79,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188035527/weinsauerkraut-mild"
+    },
+    "b": {
+     "n": "Alnatura Bio Sauerkraut",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420033849/bio-sauerkraut"
+    }
    }
   },
   "andijvie": {
@@ -2901,6 +3822,25 @@
      "p": 2.78,
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268376"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Endivien Salat",
+     "p": 2.59,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-salate-4261952/endivien-salat-000000000000100400ST",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Endiviensalat",
+     "p": 1.69,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/salat/2000491181002/endiviensalat",
+     "offer": 1,
+     "note": "1 stuk, gewicht geschat"
     }
    }
   },
@@ -2974,6 +3914,28 @@
      "g": 300,
      "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/gehakt-worst/dekavers-biologisch-half-om-half-gehakt/72209",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "DieMarke der Bauern Hackfleisch gemischt",
+     "p": 4.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-hackfleisch-4261916/diemarke-der-bauern-hackfleisch-gemischt-000000000000746814ST"
+    },
+    "b": {
+     "n": "Altdorfer Bio Hackfleisch gemischt",
+     "p": 8.79,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-hackfleisch-4261916/altdorfer-bio-hackfleisch-gemischt-000000000000650546ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Hackfleisch gemischt",
+     "p": 0.99,
+     "g": 100,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/schwein/prd-service-20200171/hackfleisch-gemischt"
     }
    }
   },
@@ -3065,6 +4027,38 @@
      "note": "diepvries",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Prinzessbohnen",
+     "p": 2.39,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-prinzessbohnen-000000000000970467ST",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "REWE BIO Brechbohnen",
+     "p": 1.89,
+     "g": 450,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-brechbohnen-000000000000547809ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Prinzessbohnen, tiefgekühlt",
+     "p": 2.39,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4306188405948/prinzessbohnen-tiefgekuehlt",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "Alnatura Brechbohnen, Erntefrisch Tiefefroren",
+     "p": 1.99,
+     "g": 450,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4104420244221/brechbohnen-erntefrisch-tiefefroren",
+     "note": "diepvries"
+    }
    }
   },
   "slavink": {
@@ -3148,6 +4142,24 @@
      "g": 200,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/464061"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Abbelen Frikadellen",
+     "p": 2.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-convenience-4261829/abbelen-frikadellen-000000000000690102ST",
+     "note": "frikadellen in plaats van slavinken"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Abbelen Frikadellen, Klassik",
+     "p": 2.79,
+     "g": 300,
+     "u": "https://produkte.globus.de/fertiggerichte/fleischprodukte/4132500002577/frikadellen-klassik",
+     "note": "frikadellen in plaats van slavinken"
+    }
    }
   },
   "mie": {
@@ -3212,6 +4224,29 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/480840"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "GLOBUS Mie-Nudeln ohne Ei",
+     "p": 1.29,
+     "g": 250,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Mie-Nudeln ohne Ei",
+     "p": 1.29,
+     "g": 250,
+     "u": "https://produkte.globus.de/internationale-kueche/china/4304218736390/mie-nudeln-ohne-ei"
+    },
+    "b": {
+     "n": "Alnatura Bio Mie Nudeln",
+     "p": 1.69,
+     "g": 250,
+     "u": "https://produkte.globus.de/internationale-kueche/china/4104420243781/bio-mie-nudeln"
+    }
    }
   },
   "bamigroente": {
@@ -3265,6 +4300,24 @@
      "p": 1.75,
      "g": 450,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/472689"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Wok-Mix",
+     "p": 1.99,
+     "g": 750,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-wok-mix-000000000000547782ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Asia-Gemüsepfanne",
+     "p": 1.99,
+     "g": 750,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4306188423348/asia-gemuesepfanne",
+     "note": "diepvries"
     }
    }
   },
@@ -3321,6 +4374,31 @@
      "p": 1.25,
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/454191"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Suppengemüse",
+     "p": 1.79,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-suppengemuese-000000000000780032ST",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "REWE BIO Suppengemüse",
+     "p": 1.89,
+     "g": 450,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-suppengemuese-000000000000770842ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Suppengemüse tiefgefroren",
+     "p": 2.49,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4304218432438/suppengemuese-tiefgefroren",
+     "note": "diepvries"
     }
    }
   },
@@ -3390,6 +4468,22 @@
      "p": 4.81,
      "g": 275,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/447692"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Frikadellenbällchen",
+     "p": 2.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-convenience-4261829/ja-frikadellenbaellchen-000000000000510855ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Abbelen Mini-Frikadellen Original",
+     "p": 2.99,
+     "g": 450,
+     "u": "https://produkte.globus.de/fertiggerichte/fleischprodukte/4132500002645/mini-frikadellen-original"
     }
    }
   },
@@ -3467,6 +4561,34 @@
      "g": 60,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/405801"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Klare Gemüsebrühe",
+     "p": 0.99,
+     "g": 126,
+     "u": "https://www.hit.de/sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/ja-klare-gemuesebruehe-000000000947575005ST"
+    },
+    "b": {
+     "n": "REWE BIO Gemüsebrühe",
+     "p": 1.39,
+     "g": 126,
+     "u": "https://www.hit.de/sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/rewe-bio-gemuesebruehe-000000000002145050ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Cassian Klare Gemüsebrühe",
+     "p": 0.99,
+     "g": 140,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4021155218214/klare-gemuesebruehe"
+    },
+    "b": {
+     "n": "Alnatura Bio Brühwürfel, Gemüsebouillon",
+     "p": 1.19,
+     "g": 66,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420031609/bio-bruehwuerfel-gemuesebouillon"
+    }
    }
   },
   "stokbrood": {
@@ -3530,6 +4652,34 @@
      "p": 1.29,
      "g": 440,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/448481"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Baguettebrötchen 6 Stück",
+     "p": 0.59,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/ja-baguettebroetchen-6-stueck-000000000000520006ST"
+    },
+    "b": {
+     "n": "REWE BIO Steinofenbaguette Kernig",
+     "p": 1.39,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/rewe-bio-steinofenbaguette-kernig-000000000002087534ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Meisterbäckerei Baguette 250g",
+     "p": 0.79,
+     "g": 250,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/meisterbaeckerei/brot-broetchen/2001609644006/baguette-250g"
+    },
+    "b": {
+     "n": "Sinnack Bio Steinofenbaguette Weizen",
+     "p": 1.49,
+     "g": 250,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/backwaren/4009097033706/bio-steinofenbaguette-weizen"
     }
    }
   },
@@ -3600,6 +4750,34 @@
      "g": 125,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/473677"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Crème Fraiche Classic 30%",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/sahne-4261308/ja-creme-fraiche-classic-30-000000000001083204ST"
+    },
+    "b": {
+     "n": "REWE BIO Creme Fraiche 30% Fett",
+     "p": 1.09,
+     "g": 150,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/sahne-4261308/rewe-bio-creme-fraiche-30-fett-000000000001157120ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Crème Fraîche, 30% Fett",
+     "p": 0.79,
+     "g": 200,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/sahne/4306188376989/creme-fraiche-30-fett"
+    },
+    "b": {
+     "n": "Alnatura Bio Crème Fraîche",
+     "p": 1.29,
+     "g": 150,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/sahne/4104420077980/bio-creme-fraiche"
+    }
    }
   },
   "kibbeling": {
@@ -3657,6 +4835,22 @@
      "g": 350,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/401567"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Backfischstäbchen",
+     "p": 2.99,
+     "g": 405,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fertigerichte-fisch-4262207/ja-backfischstaebchen-000000000001121676ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Backfischstäbchen, tiefgekühlt",
+     "p": 2.99,
+     "g": 410,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4306188035374/backfischstaebchen-tiefgekuehlt"
+    }
    }
   },
   "friet": {
@@ -3711,6 +4905,34 @@
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/467287"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Pommes Frites",
+     "p": 1.59,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-kartoffelprodukte-pommes-4262180/ja-pommes-frites-000000000002060754ST"
+    },
+    "b": {
+     "n": "REWE BIO Pommes Frites",
+     "p": 2.69,
+     "g": 750,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-kartoffelprodukte-pommes-4262180/rewe-bio-pommes-frites-000000000000547773ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Pommes Frites Feinschnitt",
+     "p": 1.59,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fertiggerichte/kartoffelprodukte/4306188029304/pommes-frites-feinschnitt"
+    },
+    "b": {
+     "n": "Alnatura Bio Pommes Frites, tiefgekühlt",
+     "p": 2.49,
+     "g": 600,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fertiggerichte/kartoffelprodukte/4104420217843/bio-pommes-frites-tiefgekuehlt"
+    }
    }
   },
   "ijsbergsla": {
@@ -3764,6 +4986,31 @@
      "p": 1.05,
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268578",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Eisbergsalat",
+     "p": 1.49,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-salate-4261952/eisbergsalat-000000000000100399ST",
+     "note": "1 stuk, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio Eisbergsalat",
+     "p": 2.49,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-salate-4261952/bio-eisbergsalat-000000000000103229ST",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Eisbergsalat, foliert",
+     "p": 1.11,
+     "g": 400,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/salat/2000491177005/eisbergsalat-foliert",
      "note": "1 stuk, gewicht geschat"
     }
    }
@@ -3827,6 +5074,34 @@
      "p": 1.99,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268714"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "tat Rote Linsen",
+     "p": 2.49,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kochen-backen/huelsenfruechte-trocken-linsen-trocken-4262059/tat-rote-linsen-000000000002129574ST"
+    },
+    "b": {
+     "n": "REWE BIO Rote Linsen",
+     "p": 1.45,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/huelsenfruechte-trocken-linsen-trocken-4262059/rewe-bio-rote-linsen-000000000001060258ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Rote Linsen",
+     "p": 1.89,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4304218737434/rote-linsen"
+    },
+    "b": {
+     "n": "Alnatura Bio Rote Linsen",
+     "p": 2.19,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420249905/bio-rote-linsen"
     }
    }
   },
@@ -3908,6 +5183,34 @@
      "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-groente/g-woon-gesneden-bladspinazie-deelblokjes/121132",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Blattspinat",
+     "p": 2.39,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-blattspinat-000000000001158752ST"
+    },
+    "b": {
+     "n": "REWE BIO Blattspinat",
+     "p": 2.49,
+     "g": 600,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-blattspinat-000000000000564280ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Blattspinat, tiefgekühlt",
+     "p": 2.39,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4304218429896/blattspinat-tiefgekuehlt"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Blattspinat",
+     "p": 2.69,
+     "g": 750,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4306188404859/bio-blattspinat"
+    }
    }
   },
   "wraps": {
@@ -3965,6 +5268,29 @@
      "p": 0.94,
      "g": 370,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/456661"
+    }
+   },
+   "hit": {
+    "b": {
+     "n": "Mestemacher Italienische Bio Dinkel Wraps",
+     "p": 2.99,
+     "g": 225,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/mestemacher-italienische-bio-dinkel-wraps-000000000001073750ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Tortilla Wraps, Classic",
+     "p": 1.11,
+     "g": 370,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/backwaren/4306188068150/tortilla-wraps-classic"
+    },
+    "b": {
+     "n": "Mestemacher Italienische Bio Dinkel Wraps",
+     "p": 2.79,
+     "g": 225,
+     "u": "https://produkte.globus.de/internationale-kueche/mexiko/4000446015497/italienische-bio-dinkel-wraps",
+     "offer": 1
     }
    }
   },
@@ -4035,6 +5361,34 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/452121",
      "note": "volkoren"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Pasta al Bronzo Lasagne",
+     "p": 1.89,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/rewe-pasta-al-bronzo-lasagne-000000000000548872ST"
+    },
+    "b": {
+     "n": "Alnatura Lasagne",
+     "p": 1.69,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/alnatura-lasagne-000000000000705000ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Lasagne",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188422044/lasagne"
+    },
+    "b": {
+     "n": "Alnatura Bio Lasagne, No. 76",
+     "p": 1.69,
+     "g": 250,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4104420236912/bio-lasagne-no.-76"
     }
    }
   },
@@ -4121,6 +5475,36 @@
      "g": 340,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/401256"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Delikatess Rotkohl mit Apfelstücken",
+     "p": 1.19,
+     "g": 650,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/sauerkonserven-rotkohlkonserven-4261535/ja-delikatess-rotkohl-mit-apfelstuecken-000000000000635165ST",
+     "note": "uitgelekt gewicht"
+    },
+    "b": {
+     "n": "REWE BIO Apfelrotkohl",
+     "p": 1.69,
+     "g": 650,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/sauerkonserven-rotkohlkonserven-4261535/rewe-bio-apfelrotkohl-000000000002044631ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Delikatess Rotkohl",
+     "p": 1.14,
+     "g": 650,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188407874/delikatess-rotkohl"
+    },
+    "b": {
+     "n": "Alnatura Bio Rotkohl",
+     "p": 1.99,
+     "g": 650,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420033986/bio-rotkohl"
+    }
    }
   },
   "witlof": {
@@ -4181,6 +5565,22 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/hollandse-witlof/4429",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Chicorée",
+     "p": 2.69,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-salate-4261952/chicoree-000000000000100326ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Chicoree Flowpack",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/salat/2000491266006/chicoree-flowpack"
     }
    }
   },
@@ -4269,6 +5669,38 @@
      "note": "diepvries",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Erbsen sehr fein",
+     "p": 0.89,
+     "g": 280,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-erbsenkonserven-4261461/ja-erbsen-sehr-fein-000000000000259790ST",
+     "note": "uitgelekt gewicht"
+    },
+    "b": {
+     "n": "REWE BIO NL Gartenerbsen",
+     "p": 1.55,
+     "g": 215,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-erbsenkonserven-4261461/rewe-bio-nl-gartenerbsen-000000000002148339ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Junge Erbsen, tiefgekühlt",
+     "p": 2.39,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4306188340201/junge-erbsen-tiefgekuehlt",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "Alnatura Bio Junge Erbsen, tiefgekühlt",
+     "p": 1.99,
+     "g": 450,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4104420256149/bio-junge-erbsen-tiefgekuehlt",
+     "note": "diepvries"
+    }
    }
   },
   "drumsticks": {
@@ -4344,6 +5776,30 @@
      "g": 480,
      "u": "https://www.jumbo.com/producten/lezziz-kipdrumsticks-halal-4-stuks-745479KGR",
      "note": "gewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Hähnchenschenkel mit Rückenstück",
+     "p": 3.99,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-fleisch-tiefkuehl-huhn-4262194/ja-haehnchenschenkel-mit-rueckenstueck-000000000000754343ST",
+     "note": "hele kippenpoten"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Fräulein Heidemarie Hähnchen Unterschenkel HKL A",
+     "p": 3.99,
+     "g": 600,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/4304218433039/haehnchen-unterschenkel-hkl-a"
+    },
+    "b": {
+     "n": "GLOBUS Bio Hähnchen Schenkel",
+     "p": 1.59,
+     "g": 100,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/284710/bio-haehnchen-schenkel",
+     "note": "hele kippenpoten"
     }
    }
   },
@@ -4430,6 +5886,34 @@
      "g": 360,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/399735"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Apfelmus",
+     "p": 0.99,
+     "g": 710,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/obstkonserven-apfelkonserven-4261555/ja-apfelmus-000000000000221378ST"
+    },
+    "b": {
+     "n": "REWE BIO Apfelmus",
+     "p": 0.89,
+     "g": 360,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/obstkonserven-apfelkonserven-4261555/rewe-bio-apfelmus-000000000002069757ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Apfelmark",
+     "p": 0.99,
+     "g": 710,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/obstkonserven/4306188050346/apfelmark"
+    },
+    "b": {
+     "n": "Alnatura Bio Apfelmark",
+     "p": 1.79,
+     "g": 700,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/obstkonserven/4104420228030/bio-apfelmark"
+    }
    }
   },
   "risottorijst": {
@@ -4484,6 +5968,34 @@
      "p": 1.59,
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/447006"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Risottoreis",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/reis-risottoreis-4262132/rewe-risottoreis-000000000000819689ST"
+    },
+    "b": {
+     "n": "Alnatura Risotto Reis",
+     "p": 2.69,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/reis-risottoreis-4262132/alnatura-risotto-reis-000000000000476740ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Risottoreis",
+     "p": 2.19,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4304218733115/risottoreis"
+    },
+    "b": {
+     "n": "Alnatura Bio Risotto Reis",
+     "p": 2.69,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4104420268043/bio-risotto-reis"
     }
    }
   },
@@ -4570,6 +6082,22 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/434202"
     }
+   },
+   "hit": {
+    "b": {
+     "n": "Bio Champignons braun",
+     "p": 2.79,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-pilze-4261953/bio-champignons-braun-000000000001003215ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Champignons braun, Schale",
+     "p": 1.99,
+     "g": 400,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/pilze/2000573308006/champignons-braun-schale"
+    }
    }
   },
   "satesaus": {
@@ -4626,6 +6154,29 @@
      "p": 1.72,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/453516"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Remia Satésauce",
+     "p": 2.19,
+     "g": 325,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Remia Satésauce",
+     "p": 2.19,
+     "g": 325,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/8710448534044/satesauce"
+    },
+    "b": {
+     "n": "Alnatura Erdnuss Sauce",
+     "p": 2.79,
+     "g": 325,
+     "u": "https://produkte.globus.de/internationale-kueche/thailand/4104420257863/erdnuss-sauce"
     }
    }
   },
@@ -4711,6 +6262,34 @@
      "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/bio-penne/125598",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Penne Rigate",
+     "p": 0.59,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/ja-penne-rigate-000000000000513398ST"
+    },
+    "b": {
+     "n": "Alnatura Penne Rigate",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/alnatura-penne-rigate-000000000000115279ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Penne",
+     "p": 0.59,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188421757/penne"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Nudeln Penne",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188432012/bio-nudeln-penne"
+    }
    }
   },
   "couscous": {
@@ -4793,6 +6372,34 @@
      "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/bio-couscous-volkoren/126097",
      "note": "volkoren",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "AHAMA Couscous",
+     "p": 1.89,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-griess-4262071/ahama-couscous-000000000000799782ST"
+    },
+    "b": {
+     "n": "REWE BIO Couscous",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-griess-4262071/rewe-bio-couscous-000000000000548722ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "SUNTAT Couscous",
+     "p": 3.89,
+     "g": 1000,
+     "u": "https://produkte.globus.de/internationale-kueche/marokko/8690804006401/couscous"
+    },
+    "b": {
+     "n": "Alnatura Bio Couscous Hartweizengrieß",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://produkte.globus.de/internationale-kueche/marokko/4104420241275/bio-couscous-hartweizengriess"
     }
    }
   },
@@ -4890,6 +6497,28 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/347405",
      "note": "gewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Zucchini",
+     "p": 2.79,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/zucchini-000000000000100209ST"
+    },
+    "b": {
+     "n": "Bio Zucchini",
+     "p": 2.5,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/bio-zucchini-000000000002001956KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Zucchini grün, lose",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/2000491227007/zucchini-gruen-lose"
+    }
    }
   },
   "bloemkool": {
@@ -4986,6 +6615,24 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268561",
      "note": "gewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Blumenkohl",
+     "p": 2.39,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-blumenkohl-000000000001005304ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Blumenkohl, tiefgekühlt",
+     "p": 2.59,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4304218429834/blumenkohl-tiefgekuehlt",
+     "note": "diepvries"
+    }
    }
   },
   "vissticks": {
@@ -5044,6 +6691,29 @@
      "p": 1.45,
      "g": 450,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/402685"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Fischstäbchen MSC",
+     "p": 2.99,
+     "g": 450,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fertigerichte-fisch-4262207/ja-fischstaebchen-msc-000000000000365228ST"
+    },
+    "b": {
+     "n": "REWE Bio Fischstäbchen",
+     "p": 4.29,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fertigerichte-fisch-4262207/rewe-bio-fischstaebchen-000000000002147270ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Fischstäbchen, tiefgekühlt",
+     "p": 2.49,
+     "g": 450,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4306188347293/fischstaebchen-tiefgekuehlt",
+     "offer": 1
     }
    }
   },
@@ -5126,6 +6796,34 @@
      "g": 140,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/410156"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Pesto alla Genovese",
+     "p": 0.99,
+     "g": 190,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/pastasaucen-pesto-gruenes-pesto-4261512/ja-pesto-alla-genovese-000000001019956002ST"
+    },
+    "b": {
+     "n": "REWE BIO Pesto Verde",
+     "p": 2.49,
+     "g": 130,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/pastasaucen-pesto-gruenes-pesto-4261512/rewe-bio-pesto-verde-000000000002015459ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Pesto, alla Genovese",
+     "p": 0.99,
+     "g": 190,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/sossen-bindemittel/4306188000921/pesto-alla-genovese"
+    },
+    "b": {
+     "n": "Alnatura Bio Pesto Basilico",
+     "p": 1.99,
+     "g": 130,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/sossen-bindemittel/4104420031326/bio-pesto-basilico"
+    }
    }
   },
   "kapucijners": {
@@ -5183,6 +6881,24 @@
      "g": 715,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/333803",
      "note": "pot"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "HAK Holl. braune Bohnen",
+     "p": 2.49,
+     "g": 720,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-sonstige-huelsenfruchtkonserven-4261562/hak-holl-braune-bohnen-000000000001091177ST",
+     "note": "pot bruine bonen in plaats van kapucijners"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "HAK Holl. braune Bohnen",
+     "p": 2.49,
+     "g": 720,
+     "u": "",
+     "est": "hit"
     }
    }
   },
@@ -5270,6 +6986,28 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/246015"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Strauch-/ Rispentomaten",
+     "p": 3.79,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-tomaten-4261948/strauch-rispentomaten-000000000000100129ST"
+    },
+    "b": {
+     "n": "Bio Strauchtomaten",
+     "p": 3.19,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-tomaten-4261948/bio-strauchtomaten-000000000002001706ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Kumato Tomaten, lose",
+     "p": 2.5,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/tomaten/2000489760004/kumato-tomaten-lose"
+    }
    }
   },
   "cherrytomaten": {
@@ -5336,6 +7074,34 @@
      "p": 0.99,
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268342"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Hit Gourmet Cocktailrispentomaten",
+     "p": 3.79,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-tomaten-4261948/hit-gourmet-cocktailrispentomaten-000000000000479592ST"
+    },
+    "b": {
+     "n": "Bio Cherrydattel- tomaten",
+     "p": 2.19,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-tomaten-4261948/bio-cherrydattel-tomaten-000000000001104593ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Cherry-Rispentomaten, Schale",
+     "p": 2.79,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/tomaten/2000491047001/cherry-rispentomaten-schale"
+    },
+    "b": {
+     "n": "Bio Cocktailrispentomaten",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/tomaten/2070000556331/bio-cocktailrispentomaten"
     }
    }
   },
@@ -5440,6 +7206,38 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268651",
      "note": "1 stuk, ca. 400 g"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Landgurken",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-gurken-4261962/landgurken-000000000002030893ST",
+     "note": "1 stuk, ca. 400 g"
+    },
+    "b": {
+     "n": "Bio Gurke",
+     "p": 1.99,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-gurken-4261962/bio-gurke-000000000002001954ST",
+     "note": "1 stuk, ca. 400 g"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Gurken groß",
+     "p": 1.69,
+     "g": 400,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/gurken/8495924001080/gurken-gross",
+     "note": "1 stuk, ca. 400 g"
+    },
+    "b": {
+     "n": "GLOBUS Bio Bio Gurke",
+     "p": 1.59,
+     "g": 400,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/gurken/2070000662001/bio-gurke",
+     "note": "1 stuk, ca. 400 g"
+    }
    }
   },
   "rucola": {
@@ -5520,6 +7318,28 @@
      "g": 40,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/412561"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Rucola Salat",
+     "p": 1.49,
+     "g": 125,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-salate-4261952/rucola-salat-000000000000100335ST"
+    },
+    "b": {
+     "n": "Bio Rucola",
+     "p": 1.99,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-salate-4261952/bio-rucola-000000000000691599ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Rucolasalat, Schale",
+     "p": 0.99,
+     "g": 125,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/salat/4016414997726/rucolasalat-schale"
+    }
    }
   },
   "verse spinazie": {
@@ -5587,6 +7407,28 @@
      "p": 1.79,
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/454196"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Florette Spinat",
+     "p": 2.99,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/kuechenfertig-florette-salate-4261972/florette-spinat-000000000000513065ST"
+    },
+    "b": {
+     "n": "Bio Baby Spinat",
+     "p": 1.99,
+     "g": 125,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-salate-4261952/bio-baby-spinat-000000000000102867ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Blattspinat, Beutel",
+     "p": 2.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/4000007047653/blattspinat-beutel"
     }
    }
   },
@@ -5658,6 +7500,29 @@
      "u": "https://www.dekamarkt.nl/producten/aardappelen-groente-fruit/groente/rode-uien-los/82683",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Zwiebeln rot",
+     "p": 1.39,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-zwiebeln-4261947/zwiebeln-rot-000000000000102752ST"
+    },
+    "b": {
+     "n": "Bio HIT Rote Zwiebeln",
+     "p": 1.79,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-zwiebeln-4261947/bio-hit-rote-zwiebeln-000000000000538772ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Zwiebeln rot",
+     "p": 1.39,
+     "g": 500,
+     "u": "",
+     "est": "hit"
+    }
    }
   },
   "sjalotten": {
@@ -5725,6 +7590,22 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/470204"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Bananenschalotten",
+     "p": 1.39,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-zwiebeln-4261947/bananenschalotten-000000000000644628ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Schalotten Premium",
+     "p": 1.79,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/zwiebeln-knoblauch/2070000650367/schalotten-premium"
+    }
    }
   },
   "aubergine": {
@@ -5791,6 +7672,24 @@
      "g": 350,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268463",
      "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "AH Aubergine",
+     "p": 0.59,
+     "g": 350,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "AH Aubergine",
+     "p": 0.59,
+     "g": 350,
+     "u": "",
+     "est": "ah"
     }
    }
   },
@@ -5860,6 +7759,31 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/443825",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Sunny Hokkaido Kürbis",
+     "p": 1.99,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-kuerbis-4261956/sunny-hokkaido-kuerbis-000000000000100564ST",
+     "note": "1 stuk, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio Kürbis Hokkaido",
+     "p": 2.49,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-kuerbis-4261956/bio-kuerbis-hokkaido-000000000000248638ST",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "globus": {
+    "b": {
+     "n": "Bio Speisekürbis Hokkaido",
+     "p": 2.49,
+     "g": 1000,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/zucchini-auberginen/2070000729360/bio-speisekuerbis-hokkaido",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "zoete aardappel": {
@@ -5913,6 +7837,28 @@
      "p": 2.78,
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268549"
+    }
+   },
+   "hit": {
+    "b": {
+     "n": "Bio Süßkartoffeln",
+     "p": 2.5,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-kartoffeln-4261961/bio-suesskartoffeln-000000000002001698KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Süßkartoffel lila, lose",
+     "p": 2.0,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/exotisches-obst/2070000346253/suesskartoffel-lila-lose"
+    },
+    "b": {
+     "n": "Bio Süßkartoffeln, Schale",
+     "p": 2.79,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/exotisches-obst/2070000398726/bio-suesskartoffeln-schale"
     }
    }
   },
@@ -5983,6 +7929,23 @@
      "note": "1 stuk, gewicht geschat",
      "stale": true
     }
+   },
+   "hit": {
+    "b": {
+     "n": "Bio Staudensellerie",
+     "p": 2.49,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-grobgemuese-4261963/bio-staudensellerie-000000000000257799ST",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "globus": {
+    "b": {
+     "n": "Bio Staudensellerie",
+     "p": 2.49,
+     "g": 400,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/4015696132801/bio-staudensellerie"
+    }
    }
   },
   "venkel": {
@@ -6043,6 +8006,23 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/269172",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Fenchel, lose",
+     "p": 1.25,
+     "g": 500,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Fenchel, lose",
+     "p": 1.25,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/2000491229001/fenchel-lose"
+    }
    }
   },
   "spruitjes": {
@@ -6096,6 +8076,31 @@
      "p": 1.99,
      "g": 750,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/457675"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Rosenkohl",
+     "p": 2.39,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ja-rosenkohl-000000000001002586ST",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "REWE BIO Rosenkohl",
+     "p": 2.49,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-rosenkohl-000000000001041823ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Rosenkohl, tiefgekühlt",
+     "p": 2.59,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4304218429957/rosenkohl-tiefgekuehlt",
+     "note": "diepvries"
     }
    }
   },
@@ -6179,6 +8184,34 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/100966"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Rote Bete gekocht",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-grobgemuese-4261963/rote-bete-gekocht-000000000000100419ST"
+    },
+    "b": {
+     "n": "Bio Rote Bete gekocht",
+     "p": 1.79,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-grobgemuese-4261963/bio-rote-bete-gekocht-000000000000102883ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Rote Bete gekocht, Beutel",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/wurzelgemuese/3304360000104/rote-bete-gekocht-beutel"
+    },
+    "b": {
+     "n": "Alnatura Bio Rote Bete",
+     "p": 1.29,
+     "g": 220,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420034082/bio-rote-bete"
+    }
    }
   },
   "peultjes": {
@@ -6233,6 +8266,22 @@
      "p": 2.69,
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/439330"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Zuckerschoten",
+     "p": 3.49,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/zuckerschoten-000000000000100144ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Kaiserschoten",
+     "p": 2.99,
+     "g": 250,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/2070000652859/kaiserschoten"
     }
    }
   },
@@ -6300,6 +8349,22 @@
      "g": 100,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/434777"
     }
+   },
+   "hit": {
+    "b": {
+     "n": "Bio Mungobohnen- Sprossen",
+     "p": 2.29,
+     "g": 180,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-sprossen-4261950/bio-mungobohnen-sprossen-000000000000217471ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Yang Tse Sojabohnenkeimlinge",
+     "p": 0.89,
+     "g": 180,
+     "u": "https://produkte.globus.de/internationale-kueche/china/4002442819048/sojabohnenkeimlinge"
+    }
    }
   },
   "paksoi": {
@@ -6359,6 +8424,22 @@
      "g": 200,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/452991",
      "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Mini Pak Choi",
+     "p": 2.19,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/mini-pak-choi-000000000000618091ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Mini Pak Choi",
+     "p": 1.99,
+     "g": 300,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/2070000056343/mini-pak-choi"
     }
    }
   },
@@ -6440,6 +8521,22 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/453714",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Spitzkohl",
+     "p": 1.2,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-grobgemuese-4261963/spitzkohl-000000000000100118KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Spitzkohl, lose",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/kohlgemuese-brokkoli/2000492955008/spitzkohl-lose"
+    }
    }
   },
   "avocado": {
@@ -6513,6 +8610,31 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/248058",
      "note": "1 stuk, gewicht geschat"
     }
+   },
+   "hit": {
+    "b": {
+     "n": "Bio Avocado",
+     "p": 1.99,
+     "g": 170,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-exoten-4261941/bio-avocado-000000000000946430ST",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Gold Avocado",
+     "p": 1.49,
+     "g": 170,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/exotisches-obst/2070000742277/avocado",
+     "note": "1 stuk, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio Avocado",
+     "p": 2.29,
+     "g": 170,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/exotisches-obst/2070000326064/bio-avocado",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "lente-ui": {
@@ -6569,6 +8691,24 @@
      "p": 0.79,
      "g": 100,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268456",
+     "note": "1 bosje, gewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Lauchzwiebeln/ Schalotten",
+     "p": 1.19,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/lauchzwiebeln-schalotten-000000000000100392ST",
+     "note": "1 bosje, gewicht geschat"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Lauchzwiebeln, Bund",
+     "p": 0.59,
+     "g": 100,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/2000491951001/lauchzwiebeln-bund",
      "note": "1 bosje, gewicht geschat"
     }
    }
@@ -6633,6 +8773,23 @@
      "g": 150,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/248011"
     }
+   },
+   "hit": {
+    "b": {
+     "n": "Bio HIT Ingwer",
+     "p": 0.79,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-exoten-4261941/bio-hit-ingwer-000000000000566743KG"
+    }
+   },
+   "globus": {
+    "b": {
+     "n": "Bio Ingwer, lose",
+     "p": 0.59,
+     "g": 100,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/exotisches-obst/2070000203259/bio-ingwer-lose",
+     "offer": 1
+    }
    }
   },
   "rode peper": {
@@ -6692,6 +8849,22 @@
      "g": 30,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/248234",
      "note": "2 stuks, gewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Rote Peperoni",
+     "p": 1.59,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-pepperoni-4261954/rote-peperoni-000000000000100518KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Cayenne rot, Schale",
+     "p": 2.49,
+     "g": 75,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/paprika-chili/2070000639119/cayenne-rot-schale"
     }
    }
   },
@@ -6767,6 +8940,36 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/268669"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Zitrone süß-säuerlich",
+     "p": 0.79,
+     "g": 120,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/zitrone-suess-saeuerlich-000000000000100395ST",
+     "note": "1 stuk, gewicht geschat"
+    },
+    "b": {
+     "n": "Bio Zitronen",
+     "p": 0.99,
+     "g": 120,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/bio-zitronen-000000000002001708ST",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Zitronen, Netz",
+     "p": 1.11,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/zitrusfruechte/8423417045006/zitronen-netz"
+    },
+    "b": {
+     "n": "Bio Zitronen , Netz",
+     "p": 1.79,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/zitrusfruechte/4019501630087/bio-zitronen-netz"
+    }
    }
   },
   "limoen": {
@@ -6831,6 +9034,25 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/455218",
      "note": "3 stuks, gewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Limette, lose",
+     "p": 0.49,
+     "g": 70,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Limette, lose",
+     "p": 0.49,
+     "g": 70,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/zitrusfruechte/2000494105005/limette-lose",
+     "offer": 1,
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "verse kruiden": {
@@ -6885,6 +9107,31 @@
      "p": 1.19,
      "g": 30,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/438300"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Petersilie glatt, Bund",
+     "p": 1.29,
+     "g": 25,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Petersilie glatt, Bund",
+     "p": 1.29,
+     "g": 25,
+     "u": "https://produkte.globus.de/obst-gemuese/frische-kraeuter-gewuerze/2000747883001/petersilie-glatt-bund",
+     "note": "1 bosje, gewicht geschat"
+    },
+    "b": {
+     "n": "GLOBUS Bio Bio Petersilie glatt Topf",
+     "p": 1.79,
+     "g": 25,
+     "u": "https://produkte.globus.de/obst-gemuese/frische-kraeuter-gewuerze/2070000610194/bio-petersilie-glatt-topf",
+     "note": "1 potje, gewicht geschat"
     }
    }
   },
@@ -6976,6 +9223,35 @@
      "note": "4 stuks, gewicht geschat",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Äpfel , süß",
+     "p": 2.69,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-apfel-4261945/aepfel-suess-000000000000743287ST"
+    },
+    "b": {
+     "n": "Bio Äpfel , süß-säuerlich",
+     "p": 2.99,
+     "g": 600,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-apfel-4261945/bio-aepfel-suess-saeuerlich-000000000000102876ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Regional Apfel Braeburn",
+     "p": 3.79,
+     "g": 2000,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/aepfel/2070000594357/apfel-braeburn"
+    },
+    "b": {
+     "n": "Bio Tafeläpfel, rot, 750 g Netz",
+     "p": 2.99,
+     "g": 750,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/aepfel/2070000734036/bio-tafelaepfel-rot-750-g-netz",
+     "offer": 1
+    }
    }
   },
   "diepvries groente": {
@@ -7033,6 +9309,22 @@
      "g": 450,
      "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-groente/g-woon-hollandse-groente/121045",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Ardo Markerbsen sehr fein und junge Möhren",
+     "p": 2.39,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ardo-markerbsen-sehr-fein-und-junge-moehren-000000000001059366ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Erbsen & Möhrchen, tiefgekühlt",
+     "p": 2.39,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-gemuese/gemuesemischungen/4306188340140/erbsen-moehrchen-tiefgekuehlt"
     }
    }
   },
@@ -7110,6 +9402,34 @@
      "u": "https://www.dekamarkt.nl/producten/voorraadkast/pasta-pasta-sauzen/bio-fusilli/125597",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Fusilli",
+     "p": 0.59,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/ja-fusilli-000000001032702001ST"
+    },
+    "b": {
+     "n": "REWE BIO Hartweizen-Pasta Fusilli",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/rewe-bio-hartweizen-pasta-fusilli-000000000002034210ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Fusilli",
+     "p": 0.59,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188421719/fusilli"
+    },
+    "b": {
+     "n": "Alnatura Bio Fusilli Nudeln",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4104420240407/bio-fusilli-nudeln"
+    }
    }
   },
   "tagliatelle": {
@@ -7174,6 +9494,28 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/464712"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Pasta al Bronzo Tagliatelle",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/rewe-pasta-al-bronzo-tagliatelle-000000000000854531ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Tagliatelle al Bronzo",
+     "p": 1.19,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4304218738271/tagliatelle-al-bronzo"
+    },
+    "b": {
+     "n": "Rapunzel Bio Tagliatelle Semola, Pasta",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4006040074328/bio-tagliatelle-semola-pasta"
+    }
    }
   },
   "volkoren pasta": {
@@ -7229,6 +9571,28 @@
      "p": 0.87,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/407893"
+    }
+   },
+   "hit": {
+    "b": {
+     "n": "REWE BIO Vollkorn Fusilli",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-hartweizen-pasta-4262045/rewe-bio-vollkorn-fusilli-000000002127455003ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Barilla Vollkorn Fusilli, Pasta",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/8076809529457/vollkorn-fusilli-pasta"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Spaghetti, Vollkorn",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4306188432074/bio-spaghetti-vollkorn"
     }
    }
   },
@@ -7303,6 +9667,34 @@
      "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/bio-zilvervliesrijst/123410",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ORYZA Natur-Reis Langkorn Vollkorn",
+     "p": 2.99,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kochen-backen/reis-naturreis-4262136/oryza-natur-reis-langkorn-vollkorn-000000000107538002ST"
+    },
+    "b": {
+     "n": "REWE BIO Naturreis Spitzen-Langkorn",
+     "p": 2.49,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kochen-backen/reis-langkornreis-4262138/rewe-bio-naturreis-spitzen-langkorn-000000000002030737ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Spitzen Parboiled Naturreis",
+     "p": 1.59,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4304218733078/spitzen-parboiled-naturreis"
+    },
+    "b": {
+     "n": "Alnatura Bio Naturreis Langkorn",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4104420262058/bio-naturreis-langkorn"
+    }
    }
   },
   "basmatirijst": {
@@ -7376,6 +9768,34 @@
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/410169"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Basmati Reis Duftreis",
+     "p": 2.49,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kochen-backen/reis-basmatireis-4262140/ja-basmati-reis-duftreis-000000000000957165ST"
+    },
+    "b": {
+     "n": "REWE BIO Basmatireis",
+     "p": 3.79,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kochen-backen/reis-basmatireis-4262140/rewe-bio-basmatireis-000000000002030754ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Basmati Reis",
+     "p": 2.49,
+     "g": 1000,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4306188056225/basmati-reis"
+    },
+    "b": {
+     "n": "Reishunger Bio Basmati Reis",
+     "p": 1.99,
+     "g": 400,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/reis/4260266397283/bio-basmati-reis"
+    }
    }
   },
   "bulgur": {
@@ -7446,6 +9866,34 @@
      "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/bio-bulgur-volkoren/126098",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Suntat Bulgur-Weizengruetze grob",
+     "p": 1.59,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-griess-4262071/suntat-bulgur-weizengruetze-grob-000000000000233031ST"
+    },
+    "b": {
+     "n": "REWE BIO Bulgur",
+     "p": 1.39,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-griess-4262071/rewe-bio-bulgur-000000000002030733ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "SUNTAT Bulgur-Weizengrütze",
+     "p": 1.69,
+     "g": 500,
+     "u": "https://produkte.globus.de/internationale-kueche/tuerkei/8690804000010/bulgur-weizengruetze"
+    },
+    "b": {
+     "n": "Alnatura Bio Bulgur",
+     "p": 1.79,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/getreide/4104420241244/bio-bulgur"
+    }
    }
   },
   "quinoa": {
@@ -7514,6 +9962,34 @@
      "g": 300,
      "u": "https://www.dekamarkt.nl/producten/voorraadkast/rijst-couscous-quinoa/bio-quinoa/126577",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "tat Superfoods Quinoasamen",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-koerner-4262069/tat-superfoods-quinoasamen-000000000002129549ST"
+    },
+    "b": {
+     "n": "REWE Bio Quinoa Tricolore",
+     "p": 2.59,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-koerner-4262069/rewe-bio-quinoa-tricolore-000000000002088606ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Müller's Mühle Quinoa",
+     "p": 2.29,
+     "g": 250,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/getreide/4000286233563/quinoa"
+    },
+    "b": {
+     "n": "Alnatura Quinoa",
+     "p": 3.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/getreide/4104420269873/quinoa"
     }
    }
   },
@@ -7597,6 +10073,35 @@
      "u": "https://www.dekamarkt.nl/producten/voorraadkast/muesli-cereals-pap/bio-havermout-fijn/124917",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Haferflocken zart",
+     "p": 0.69,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/muesli-cerealien-haferflocken-4262247/ja-haferflocken-zart-000000000000248981ST"
+    },
+    "b": {
+     "n": "HIT BIO Haferflocken Feinblatt",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/muesli-cerealien-haferflocken-4262247/hit-bio-haferflocken-feinblatt-000000000001064372ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Haferflocken, zart",
+     "p": 0.69,
+     "g": 500,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/muesli/dinkel-getreide-haferflocken/4306188047223/haferflocken-zart",
+     "offer": 1
+    },
+    "b": {
+     "n": "Jeden Tag Bio Haferflocken, zart",
+     "p": 0.85,
+     "g": 500,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/muesli/dinkel-getreide-haferflocken/4306188033936/bio-haferflocken-zart"
+    }
    }
   },
   "rijstnoedels": {
@@ -7651,6 +10156,23 @@
      "p": 1.23,
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/440206"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Ricefield Reisnudeln Vermicelli",
+     "p": 2.99,
+     "g": 400,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Ricefield Reisnudeln Vermicelli",
+     "p": 2.99,
+     "g": 400,
+     "u": "https://produkte.globus.de/internationale-kueche/china/4316734074009/reisnudeln-vermicelli"
     }
    }
   },
@@ -7709,6 +10231,28 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/341078"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Gnocchi Di Patate",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/kartoffelprodukte-knoedel-kartoffelgnocchi-4262055/ja-gnocchi-di-patate-000000000000549305ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Gnocchi",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/kartoffelprodukte/4306188377375/gnocchi"
+    },
+    "b": {
+     "n": "Andechser Bio Gnocchi, Natur",
+     "p": 2.99,
+     "g": 300,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/sossen-bindemittel/4046612740107/bio-gnocchi-natur"
+    }
    }
   },
   "tortellini": {
@@ -7766,6 +10310,30 @@
      "p": 2.59,
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/415626"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Casa Pietra Tortellini, Käse",
+     "p": 1.59,
+     "g": 400,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Casa Pietra Tortellini, Käse",
+     "p": 1.59,
+     "g": 400,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/frische-teigwaren/4009337855082/tortellini-kaese",
+     "offer": 1
+    },
+    "b": {
+     "n": "D'Angelo Bio Tortellini Gemüse",
+     "p": 2.99,
+     "g": 250,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/nudeln-pasta/4005496224011/bio-tortellini-gemuese"
     }
    }
   },
@@ -7826,6 +10394,35 @@
      "g": 450,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/467188"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Frischer Blätterteig",
+     "p": 0.95,
+     "g": 275,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-backwaren-gekuehlt-4262162/ja-frischer-blaetterteig-000000000001108307ST"
+    },
+    "b": {
+     "n": "Alnatura Frischer Blätterteig",
+     "p": 2.69,
+     "g": 240,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-backwaren-gekuehlt-4262162/alnatura-frischer-blaetterteig-000000000001012599ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Frischer Blätterteig",
+     "p": 0.79,
+     "g": 275,
+     "u": "https://produkte.globus.de/fertiggerichte/fertigteig/4306188407935/frischer-blaetterteig",
+     "offer": 1
+    },
+    "b": {
+     "n": "Alnatura Bio Blätterteig, rechteckig",
+     "p": 2.69,
+     "g": 240,
+     "u": "https://produkte.globus.de/fertiggerichte/fertigteig/4104420213715/bio-blaetterteig-rechteckig"
+    }
    }
   },
   "paneermeel": {
@@ -7882,6 +10479,34 @@
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/127600"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Paniermehl",
+     "p": 1.49,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-paniermehl-4262067/ja-paniermehl-000000000000259665ST"
+    },
+    "b": {
+     "n": "REWE BIO Vollkorn Semmelbrösel",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-semmelbroesel-4262066/rewe-bio-vollkorn-semmelbroesel-000000000000548730ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Leimer Paniermehl",
+     "p": 0.99,
+     "g": 400,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/paniermehl-panade/4000186014408/paniermehl"
+    },
+    "b": {
+     "n": "Leimer Bio Semmelbrösel",
+     "p": 1.29,
+     "g": 200,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/nudeln-reis-getreide/paniermehl-panade/4000186011032/bio-semmelbroesel"
+    }
    }
   },
   "maizena": {
@@ -7935,6 +10560,34 @@
      "p": 0.77,
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/359598"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Feine Speisestärke reine Maisstärke",
+     "p": 0.79,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-verdickungsmittel-4262064/ja-feine-speisestaerke-reine-maisstaerke-000000000001017024ST"
+    },
+    "b": {
+     "n": "Alnatura Speisestärke",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kochen-backen/getreide-verdickungsmittel-4262064/alnatura-speisestaerke-000000000000250535ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Küchenmeister Speisestärke",
+     "p": 0.79,
+     "g": 400,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/klassische-backzutaten/4006363100148/speisestaerke"
+    },
+    "b": {
+     "n": "RUF Bio Speisestärke, feine Maisstärke",
+     "p": 2.29,
+     "g": 400,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/klassische-backzutaten/4002809054020/bio-speisestaerke-feine-maisstaerke"
     }
    }
   },
@@ -8008,6 +10661,22 @@
      "g": 750,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/250738"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Raffinade Zucker",
+     "p": 0.99,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/kochen-backen/zucker-alternativen-ruebenzucker-4262121/ja-raffinade-zucker-000000000000238748ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Südzucker Feinzucker",
+     "p": 1.19,
+     "g": 1000,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/zucker-suessungsmittel/4006544205006/feinzucker"
+    }
    }
   },
   "pita": {
@@ -8070,6 +10739,29 @@
      "u": "https://www.dekamarkt.nl/producten/brood-beleg-koek/afbakbrood/g-woon-pitabroodjes-2-x-5-st/123141",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Pita Brot",
+     "p": 1.89,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/rewe-pita-brot-000000000001068299ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Mestemacher Pita Brot, Weizen",
+     "p": 2.09,
+     "g": 400,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/brot-broetchen/4000446016456/pita-brot-weizen",
+     "offer": 1
+    },
+    "b": {
+     "n": "Schnitzer Bio Pita",
+     "p": 4.39,
+     "g": 240,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/glutenfrei/4022993300345/bio-pita"
+    }
    }
   },
   "naan": {
@@ -8128,6 +10820,22 @@
      "p": 2.95,
      "g": 240,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/449230"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Mestemacher Naan Brot Klassisch",
+     "p": 2.29,
+     "g": 240,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/mestemacher-naan-brot-klassisch-000000000955658001ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Ashoka Tandoori Naan, indisches Brot, tiefgekühlt",
+     "p": 3.39,
+     "g": 430,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fertiggerichte/backofengerichte/8901552022255/tandoori-naan-indisches-brot-tiefgekuehlt"
     }
    }
   },
@@ -8192,6 +10900,23 @@
      "note": "4 stuks, gewicht geschat",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Hamburger Brötchen Natur",
+     "p": 0.99,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/ja-hamburger-broetchen-natur-000000000001109079ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jaus Hamburger-Brötchen mit Sesam",
+     "p": 0.99,
+     "g": 300,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/backwaren/4058077763140/hamburger-broetchen-mit-sesam",
+     "offer": 1
+    }
    }
   },
   "tortillachips": {
@@ -8253,6 +10978,22 @@
      "u": "https://www.dekamarkt.nl/producten/snacks-snoep/chips/g-woon-tortilla-chips-naturel/85979",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Tortilla Chips Salz",
+     "p": 1.19,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/suesses-salziges/salzgebaeck-tortilla-chips-4261703/ja-tortilla-chips-salz-000000000000892406ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Tortilla Chips, Salz",
+     "p": 1.19,
+     "g": 300,
+     "u": "https://produkte.globus.de/suesses-salziges/snacks-knabberzeug/chips/4306188068372/tortilla-chips-salz"
+    }
    }
   },
   "taco schelpen": {
@@ -8307,6 +11048,23 @@
      "p": 1.99,
      "g": 150,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/456664"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "DON ENRICO Taco Shells",
+     "p": 1.99,
+     "g": 135,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "DON ENRICO Taco Shells",
+     "p": 1.99,
+     "g": 135,
+     "u": "https://produkte.globus.de/internationale-kueche/mexiko/4013200780005/taco-shells"
     }
    }
   },
@@ -8365,6 +11123,28 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/slagroom-kookroom/melkan-kookroom-20-vet/121012",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Kochcreme 7%/15%",
+     "p": 0.89,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/sahne-4261308/rewe-kochcreme-715-000000002127050001ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Rama Sahne Cremefine Zum Kochen 15% Fett",
+     "p": 0.99,
+     "g": 250,
+     "u": "https://produkte.globus.de/milchprodukte-eier/laktosefrei/8712100728044/sahne-cremefine-zum-kochen-15-fett"
+    },
+    "b": {
+     "n": "Berchtesgadener Land Bio Rahm zum Kochen",
+     "p": 1.69,
+     "g": 250,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/sahne/4101530010296/bio-rahm-zum-kochen"
     }
    }
   },
@@ -8441,6 +11221,34 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/440799"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Schlagsahne 30%",
+     "p": 0.89,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/sahne-4261308/ja-schlagsahne-30-000000000000162151ST"
+    },
+    "b": {
+     "n": "REWE BIO Schlagsahne 30%",
+     "p": 1.19,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/sahne-4261308/rewe-bio-schlagsahne-30-000000000000548025ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Thüringer Land Frische Schlagsahne 32% Fett",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/sahne/4012268003125/frische-schlagsahne-32-fett"
+    },
+    "b": {
+     "n": "Alnatura Schlagsahne 32% Fett",
+     "p": 1.39,
+     "g": 200,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/sahne/4104420073746/schlagsahne-32-fett"
+    }
    }
   },
   "griekse yoghurt": {
@@ -8502,6 +11310,34 @@
      "p": 2.25,
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/466273"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Joghurt Natur griechische Art",
+     "p": 1.39,
+     "g": 600,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/joghurt-4261329/ja-joghurt-natur-griechische-art-000000000001095811ST"
+    },
+    "b": {
+     "n": "REWE BIO Sahne Joghurt nach griech. Art",
+     "p": 1.39,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/joghurt-4261329/rewe-bio-sahne-joghurt-nach-griech-art-000000000002013273ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Naturjoghurt griechische Art",
+     "p": 2.19,
+     "g": 1000,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/naturjoghurts/4306188069966/naturjoghurt-griechische-art"
+    },
+    "b": {
+     "n": "Alnatura Bio Sahne-Joghurt, griechische Art",
+     "p": 1.79,
+     "g": 400,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/naturjoghurts/4104420267008/bio-sahne-joghurt-griechische-art"
     }
    }
   },
@@ -8584,6 +11420,34 @@
      "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/yoghurt-kwark-pap/bio-magere-kwark-bio/125346",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Speisequark Magerstufe",
+     "p": 1.19,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/speisequark-4261310/ja-speisequark-magerstufe-000000000000162155ST"
+    },
+    "b": {
+     "n": "Alnatura Speisequark Magerstufe",
+     "p": 1.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/speisequark-4261310/alnatura-speisequark-magerstufe-000000000000764472ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Speisequark Magerstufe",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/quark/4306188367345/speisequark-magerstufe"
+    },
+    "b": {
+     "n": "Alnatura Bio Speisequark, Mager",
+     "p": 1.69,
+     "g": 500,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/quark/4104420239463/bio-speisequark-mager"
+    }
    }
   },
   "roomkaas": {
@@ -8639,6 +11503,34 @@
      "p": 2.95,
      "g": 200,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/373153"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Frischkäse Natur",
+     "p": 1.69,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/ja-frischkaese-natur-000000000000779717ST"
+    },
+    "b": {
+     "n": "REWE BIO Frischkäse",
+     "p": 1.39,
+     "g": 175,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/rewe-bio-frischkaese-000000000000548129ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Exquisa Frischkäse, Natur Sahnig",
+     "p": 0.88,
+     "g": 175,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/frischkaese/4019300162130/frischkaese-natur-sahnig"
+    },
+    "b": {
+     "n": "Alnatura Bio-Frischkäse der Sahnige, Natur",
+     "p": 1.59,
+     "g": 175,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/frischkaese/4104420182080/bio-frischkaese-der-sahnige-natur"
     }
    }
   },
@@ -8711,6 +11603,38 @@
      "g": 125,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/475382",
      "note": "uitlekgewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Mozzarella 45% Fett i.Tr.",
+     "p": 0.89,
+     "g": 125,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-pasta-filata-4261807/ja-mozzarella-45-fett-itr-000000000001091560ST",
+     "note": "uitgelekt gewicht"
+    },
+    "b": {
+     "n": "REWE BIO Mozzarella 45% Fett i.Tr.",
+     "p": 1.29,
+     "g": 125,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-pasta-filata-4261807/rewe-bio-mozzarella-45-fett-itr-000000000000548127ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Mozzarella, Classic",
+     "p": 0.69,
+     "g": 125,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/mozzarella/4306188390565/mozzarella-classic",
+     "offer": 1
+    },
+    "b": {
+     "n": "Alnatura Bio-Mozzarella Kugel",
+     "p": 0.99,
+     "g": 125,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/mozzarella/4104420145665/bio-mozzarella-kugel",
+     "offer": 1
     }
    }
   },
@@ -8787,6 +11711,36 @@
      "g": 150,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/431577"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Hirtenkäse 45% Fett i.Tr.",
+     "p": 1.59,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-fetakaese-4261811/ja-hirtenkaese-45-fett-itr-000000000000851012ST",
+     "note": "witte kaas van koemelk"
+    },
+    "b": {
+     "n": "REWE BIO Feta 45%",
+     "p": 2.99,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-fetakaese-4261811/rewe-bio-feta-45-000000000002028857ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Patros Feta aus griechischer Schafsmilch, Original",
+     "p": 1.69,
+     "g": 150,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/feta-hirtenkaese/4002468134361/feta-aus-griechischer-schafsmilch-original",
+     "offer": 1
+    },
+    "b": {
+     "n": "Patros Bio Feta Original",
+     "p": 3.29,
+     "g": 130,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/feta-hirtenkaese/4002468209526/bio-feta-original"
+    }
    }
   },
   "halloumi": {
@@ -8844,6 +11798,34 @@
      "p": 1.99,
      "g": 225,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/482987"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Marka Hellas Grillkäse aus Zypern",
+     "p": 2.89,
+     "g": 225,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-back-grillkaese-4261812/marka-hellas-grillkaese-aus-zypern-000000000002033947ST"
+    },
+    "b": {
+     "n": "REWE BIO Halloumi",
+     "p": 3.89,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-back-grillkaese-4261812/rewe-bio-halloumi-000000000002119664ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Gazi Halloumi Natur",
+     "p": 3.59,
+     "g": 225,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/grill-ofenkaese/4002566114050/halloumi-natur"
+    },
+    "b": {
+     "n": "Greco BIO Halloumi Grillkäse",
+     "p": 3.99,
+     "g": 180,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/grill-ofenkaese/5200112027406/bio-halloumi-grillkaese"
     }
    }
   },
@@ -8907,6 +11889,34 @@
      "g": 400,
      "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/kaas-stuk/dekavers-bio-jong-belegen-stuk/110264",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Gouda Holland Jung 48% Fett i.Tr.",
+     "p": 3.79,
+     "g": 450,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-hart-schnittkaese-4261809/ja-gouda-holland-jung-48-fett-itr-000000000000804499ST"
+    },
+    "b": {
+     "n": "REWE BIO Gouda Holland jung",
+     "p": 2.89,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-hart-schnittkaese-4261809/rewe-bio-gouda-holland-jung-000000000002016157ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Käsescheiben Gouda 48% Fett i. Tr.",
+     "p": 2.45,
+     "g": 400,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/kaesescheiben/4306188004080/kaesescheiben-gouda-48-fett-i.-tr."
+    },
+    "b": {
+     "n": "Jeden Tag Bio Käsescheiben, Gouda",
+     "p": 1.99,
+     "g": 200,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/kaesescheiben/4306188035626/bio-kaesescheiben-gouda"
     }
    }
   },
@@ -9006,6 +12016,35 @@
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/427453"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Berchtesgadener Land Cremiger Joghurt mild 4%",
+     "p": 1.39,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/joghurt-4261329/berchtesgadener-land-cremiger-joghurt-mild-4-000000000000657436ST"
+    },
+    "b": {
+     "n": "REWE BIO Joghurt Mild 0,1%",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/joghurt-4261329/rewe-bio-joghurt-mild-01-000000000002030725ST",
+     "note": "mager"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Joghurt mild, 3,5 % Fett",
+     "p": 0.89,
+     "g": 500,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/naturjoghurts/4306188069744/joghurt-mild-3-5-fett"
+    },
+    "b": {
+     "n": "Andechser Bio Joghurt, Die Kleinen, natur",
+     "p": 2.19,
+     "g": 400,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milch-molkereiprodukte/naturjoghurts/4104060025921/bio-joghurt-die-kleinen-natur"
+    }
    }
   },
   "kippendijen": {
@@ -9093,6 +12132,22 @@
      "g": 750,
      "u": "https://www.jumbo.com/producten/lezziz-kipdijfilet-halal-750-g-623154TRA"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Hähnchen Oberschenkel ohne Knochen",
+     "p": 1.69,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-theke-haehnchen-theke-4262013/haehnchen-oberschenkel-ohne-knochen-000000000002125606KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Hähnchen Oberschenkel",
+     "p": 3.29,
+     "g": 400,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/4304218436603/haehnchen-oberschenkel"
+    }
    }
   },
   "kipshoarma": {
@@ -9154,6 +12209,24 @@
      "p": 5.99,
      "g": 400,
      "u": "https://www.ah.nl/producten/product/wi569380/cucina-kipshoarma"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Chicken & Turkey Hähnchenpfanne Gyros",
+     "p": 2.19,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-theke-haehnchen-theke-4262013/chicken-turkey-haehnchenpfanne-gyros-000000000000598212KG",
+     "note": "kipgyros"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Sprehe Feinkost Pfannen-Gyros, Hähnchen, tiefgekühlt",
+     "p": 3.69,
+     "g": 400,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fertiggerichte/mikrowellengerichte/4004860513409/pfannen-gyros-haehnchen-tiefgekuehlt",
+     "note": "kipgyros"
     }
    }
   },
@@ -9223,6 +12296,23 @@
      "g": 300,
      "u": "https://www.ah.nl/producten/product/wi549284/wahid-kip-gehakt"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Wiesenhof Geflügel-Hackfleisch",
+     "p": 1.75,
+     "g": 400,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Wiesenhof Geflügel-Hackfleisch",
+     "p": 1.75,
+     "g": 400,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/4011752558516/gefluegel-hackfleisch"
+    }
    }
   },
   "speklappen": {
@@ -9283,6 +12373,23 @@
      "g": 280,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/243376"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Schweinebauchscheiben",
+     "p": 0.59,
+     "g": 100,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Schweinebauchscheiben",
+     "p": 0.59,
+     "g": 100,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/schwein/prd-service-20200102/schweinebauchscheiben"
+    }
    }
   },
   "varkenshaas": {
@@ -9338,6 +12445,23 @@
      "g": 320,
      "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/varkensvlees/dekavers-varkenshaas-culinair/9733",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Schweinefilet frisch",
+     "p": 0.89,
+     "g": 100,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Schweinefilet frisch",
+     "p": 0.89,
+     "g": 100,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/schwein/prd-service-202002/schweinefilet-frisch"
     }
    }
   },
@@ -9398,6 +12522,23 @@
      "p": 4.23,
      "g": 510,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/422302"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Stielkotelett am Stück",
+     "p": 0.49,
+     "g": 100,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Stielkotelett am Stück",
+     "p": 0.49,
+     "g": 100,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/schwein/prd-service-20230433/stielkotelett-am-stueck"
     }
    }
   },
@@ -9464,6 +12605,34 @@
      "p": 4.69,
      "g": 540,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/397440"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Die Marke der Bauern Grillbratwurst",
+     "p": 3.79,
+     "g": 540,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-bruehwurst-4261830/die-marke-der-bauern-grillbratwurst-000000000002004071ST"
+    },
+    "b": {
+     "n": "Alnatura Grobe Bratwurst",
+     "p": 3.99,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/wurstkonserven-schweinefleisch-wurstkonserven-4261464/alnatura-grobe-bratwurst-000000000000943681ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Bratwurst grob*",
+     "p": 0.59,
+     "g": 100,
+     "u": "https://produkte.globus.de/fleisch-wurst/wursttheke/wiener-brueh-bratwurst/prd-service-20200539/bratwurst-grob"
+    },
+    "b": {
+     "n": "Alnatura Bio Bratwurst, grob",
+     "p": 3.99,
+     "g": 200,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/fleisch-wurstkonserven/4104420205345/bio-bratwurst-grob"
     }
    }
   },
@@ -9538,6 +12707,34 @@
      "g": 150,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/474692"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "HIT Hinterschinken gekocht",
+     "p": 1.99,
+     "g": 90,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-koch-garprodukte-4261828/hit-hinterschinken-gekocht-000000000001024841ST"
+    },
+    "b": {
+     "n": "Altdorfer Hinterschinken",
+     "p": 3.79,
+     "g": 75,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-koch-garprodukte-4261828/altdorfer-hinterschinken-000000000000321130ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Kochschinken, Prosciutto Cotto",
+     "p": 1.79,
+     "g": 200,
+     "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/kochschinken-braten/4306188002079/kochschinken-prosciutto-cotto"
+    },
+    "b": {
+     "n": "GLOBUS Regional Bio Kochschinken",
+     "p": 2.39,
+     "g": 80,
+     "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/kochschinken-braten/4016402791176/bio-kochschinken"
+    }
    }
   },
   "chorizo": {
@@ -9591,6 +12788,22 @@
      "p": 2.96,
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/420739"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Pere Porxas Pairó SL Chorizo Cular Extra Pikant",
+     "p": 2.99,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-theke-rohwurst-theke-4261988/pere-porxas-pairo-sl-chorizo-cular-extra-pikant-000000000000748506KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Elpozo Chorizo, pikant",
+     "p": 2.29,
+     "g": 200,
+     "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/salami-paprikawurst/8410843116578/chorizo-pikant"
     }
    }
   },
@@ -9680,6 +12893,29 @@
      "g": 360,
      "u": "https://www.ah.nl/producten/product/wi507472/wahid-hamburgers"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Hamburger Patties Rindfleisch",
+     "p": 13.98,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-fleisch-tiefkuehl-rind-4262190/ja-hamburger-patties-rindfleisch-000000000001044331ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Hamburger, tiefgekühlt",
+     "p": 5.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fertiggerichte/mikrowellengerichte/4306188062417/hamburger-tiefgekuehlt"
+    },
+    "b": {
+     "n": "Block House Bio Burger, Rindfleisch",
+     "p": 10.99,
+     "g": 320,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fertiggerichte/mikrowellengerichte/4009286154403/bio-burger-rindfleisch",
+     "offer": 1
+    }
    }
   },
   "biefstuk": {
@@ -9754,6 +12990,23 @@
      "g": 150,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/447684"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "USA Rinderhüfte",
+     "p": 3.99,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-theke-rind-theke-4262019/usa-rinderhuefte-000000000000862205KG",
+     "offer": 1
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Fachmetzgerei Rinderhüftsteak",
+     "p": 1.89,
+     "g": 100,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleischtheke/rind/prd-service-20200107/rinderhueftsteak"
+    }
    }
   },
   "kalkoenfilet": {
@@ -9815,6 +13068,23 @@
      "g": 100,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/470480"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Fräulein Heidemarie Puten Brustfilet",
+     "p": 9.69,
+     "g": 1000,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Fräulein Heidemarie Puten Brustfilet",
+     "p": 9.69,
+     "g": 1000,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleisch/gefluegel/4304218432674/puten-brustfilet"
+    }
    }
   },
   "kabeljauw": {
@@ -9870,6 +13140,23 @@
      "p": 5.49,
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/400688"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "MSC Kabeljau-Rückenf ohne Haut 200g+",
+     "p": 4.99,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fisch-theke-kabeljau-4262029/msc-kabeljau-rueckenf-ohne-haut-200g-000000000000787067KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Fischtheke MSC Kabeljaurückenfilet",
+     "p": 2.99,
+     "g": 100,
+     "u": "https://produkte.globus.de/fisch/fischtheke/281004/msc-kabeljaurueckenfilet",
+     "offer": 1
     }
    }
   },
@@ -9927,6 +13214,22 @@
      "p": 2.69,
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/400686"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Rotbarschfilets",
+     "p": 6.99,
+     "g": 475,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-fischfilets-4262206/rewe-rotbarschfilets-000000000002065718ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Icewind Alaska Seelachs",
+     "p": 5.99,
+     "g": 1000,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4028855011244/alaska-seelachs"
     }
    }
   },
@@ -9989,6 +13292,24 @@
      "g": 112,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/389218",
      "note": "160 g, uitgelekt ca. 112 g"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Thunfisch in Dressing",
+     "p": 1.29,
+     "g": 150,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/fischkonserven-thunfischkonserven-4261476/ja-thunfisch-in-dressing-000000000001132350ST",
+     "note": "in dressing, uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag MSC Thunfischfilets in Aufguss",
+     "p": 1.29,
+     "g": 150,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/fischkonserven/4306188009313/msc-thunfischfilets-in-aufguss",
+     "offer": 1
     }
    }
   },
@@ -10058,6 +13379,35 @@
      "g": 450,
      "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-vis/vis-marine-wok-garnalen-rauw-en-gepeld/82500",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Garnelen Natur",
+     "p": 2.99,
+     "g": 225,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-schalen-krustentiere-4262204/ja-garnelen-natur-000000000002086946ST"
+    },
+    "b": {
+     "n": "Alnatura Origin Garnelen",
+     "p": 6.79,
+     "g": 225,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-schalen-krustentiere-4262204/alnatura-origin-garnelen-000000000000811805ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Seawork Vannamei-Garnelen, tiefgekühlt",
+     "p": 6.9,
+     "g": 400,
+     "u": "https://produkte.globus.de/fisch/fisch-meeresfruechte/4041388669539/vannamei-garnelen-tiefgekuehlt",
+     "offer": 1
+    },
+    "b": {
+     "n": "Alnatura Bio Garnelen",
+     "p": 6.79,
+     "g": 225,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-fisch/4104420246515/bio-garnelen"
     }
    }
   },
@@ -10135,6 +13485,35 @@
      "g": 100,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/457159"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Norfisk Räucherlachs",
+     "p": 4.29,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fisch-raeucherlachs-4261834/norfisk-raeucherlachs-000000000000691596ST"
+    },
+    "b": {
+     "n": "Norfisk Bio Räucherlachs",
+     "p": 6.99,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fisch-raeucherlachs-4261834/norfisk-bio-raeucherlachs-000000000000811997ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Norfisk Räucherlachs",
+     "p": 3.69,
+     "g": 200,
+     "u": "https://produkte.globus.de/fisch/fisch-meeresfruechte/raeucherfisch/4260046743200/raeucherlachs",
+     "offer": 1
+    },
+    "b": {
+     "n": "GLOBUS Bio Bio Räucherlachs",
+     "p": 3.99,
+     "g": 75,
+     "u": "https://produkte.globus.de/fisch/fisch-meeresfruechte/raeucherfisch/4304218433251/bio-raeucherlachs"
+    }
    }
   },
   "bacon": {
@@ -10201,6 +13580,28 @@
      "g": 200,
      "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vleeswaren/dekavers-ontbijtspek/120507",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Küper Bacon",
+     "p": 1.39,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/wurst-speck-4261822/kueper-bacon-000000000001073742ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Bacon Scheiben, geräuchert",
+     "p": 1.69,
+     "g": 150,
+     "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/roher-schinken-speck/4306188075158/bacon-scheiben-geraeuchert"
+    },
+    "b": {
+     "n": "Alnatura Bio Bacon",
+     "p": 2.49,
+     "g": 80,
+     "u": "https://produkte.globus.de/fleisch-wurst/wurst-aufschnitt/roher-schinken-speck/4104420204072/bio-bacon"
     }
    }
   },
@@ -10277,6 +13678,23 @@
      "g": 550,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/468977"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Jeden Tag Bio Tofu Natur",
+     "p": 1.9,
+     "g": 400,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "b": {
+     "n": "Jeden Tag Bio Tofu Natur",
+     "p": 1.9,
+     "g": 400,
+     "u": "https://produkte.globus.de/fertiggerichte/vegetarisch-vegan/4306188052098/bio-tofu-natur"
+    }
    }
   },
   "tempeh": {
@@ -10335,6 +13753,23 @@
      "g": 395,
      "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vegetarisch/go-vega-tempeh-blok/124580",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "BetterNature Bio Tempeh",
+     "p": 3.29,
+     "g": 200,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "b": {
+     "n": "BetterNature Bio Tempeh",
+     "p": 3.29,
+     "g": 200,
+     "u": "https://produkte.globus.de/fertiggerichte/vegetarisch-vegan/4270003485555/bio-tempeh"
     }
    }
   },
@@ -10419,6 +13854,37 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/422886",
      "note": "uitlekgewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Kichererbsen",
+     "p": 0.59,
+     "g": 240,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-kichererbsenkonserven-4261516/ja-kichererbsen-000000000001158476ST",
+     "note": "uitlekgewicht geschat"
+    },
+    "b": {
+     "n": "REWE BIO Kichererbsen",
+     "p": 0.85,
+     "g": 215,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-kichererbsenkonserven-4261516/rewe-bio-kichererbsen-000000000000970464ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Kichererbsen",
+     "p": 0.59,
+     "g": 265,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188040248/kichererbsen"
+    },
+    "b": {
+     "n": "Alnatura Bio Kichererbsen",
+     "p": 1.19,
+     "g": 240,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420230972/bio-kichererbsen",
+     "offer": 1
+    }
    }
   },
   "zwarte bonen": {
@@ -10485,6 +13951,30 @@
      "g": 240,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/461683",
      "note": "uitlekgewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Schwarze Bohnen",
+     "p": 1.59,
+     "g": 265,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/rewe-schwarze-bohnen-000000000002130388ST",
+     "note": "uitgelekt gewicht"
+    },
+    "b": {
+     "n": "Davert Schwarze Bohnen",
+     "p": 1.65,
+     "g": 240,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/davert-schwarze-bohnen-000000000001008969ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "LeBaron Schwarze Bohnen",
+     "p": 0.99,
+     "g": 240,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/9001458021266/schwarze-bohnen"
     }
    }
   },
@@ -10556,6 +14046,36 @@
      "g": 340,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/474856",
      "note": "pot"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Weisse Bohnen",
+     "p": 1.99,
+     "g": 460,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/rewe-weisse-bohnen-000000000000548913ST",
+     "note": "uitgelekt gewicht"
+    },
+    "b": {
+     "n": "Alnatura Weisse Bohnen",
+     "p": 1.49,
+     "g": 240,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-bohnen-konserven-4261462/alnatura-weisse-bohnen-000000000000822207ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Hellriegel Cannellini Bohnen",
+     "p": 1.29,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4102590003891/cannellini-bohnen"
+    },
+    "b": {
+     "n": "Alnatura Weiße Bohnen",
+     "p": 1.29,
+     "g": 240,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420187979/weisse-bohnen"
     }
    }
   },
@@ -10636,6 +14156,34 @@
      "g": 360,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/399972"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Baked Beans in Tomatens.",
+     "p": 1.49,
+     "g": 420,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/glas-dosen-fertiggerichte-gemuese-dosengerichte-4261403/rewe-baked-beans-in-tomatens-000000000000715537ST"
+    },
+    "b": {
+     "n": "Alnatura Baked Beans",
+     "p": 1.79,
+     "g": 360,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/glas-dosen-fertiggerichte-gemuese-dosengerichte-4261403/alnatura-baked-beans-000000000000739657ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Iska Gebackene Bohnen in Tomatensauce",
+     "p": 0.99,
+     "g": 420,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4002442821379/gebackene-bohnen-in-tomatensauce"
+    },
+    "b": {
+     "n": "Thüringer Landgarten Bio Weiße Bohnen in Tomatensoße",
+     "p": 1.79,
+     "g": 360,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4016435001181/bio-weisse-bohnen-in-tomatensosse"
+    }
    }
   },
   "vegagehakt": {
@@ -10692,6 +14240,34 @@
      "p": 1.59,
      "g": 200,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/467869"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Rügenwalder Mühle Veganes Hack",
+     "p": 3.49,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-vegetarisch-vegan-4261847/ruegenwalder-muehle-veganes-hack-000000000001040928ST"
+    },
+    "b": {
+     "n": "Alnatura Veganes Hack",
+     "p": 2.49,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/pflanzliche-alternativen-pflanzliche-fleischalternativen-4261820/alnatura-veganes-hack-000000000001154335ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Planted Veganes Hack",
+     "p": 3.99,
+     "g": 320,
+     "u": "https://produkte.globus.de/fleisch-wurst/fleisch-wurstersatz/fleischersatz/7630294507096/veganes-hack"
+    },
+    "b": {
+     "n": "Alnatura Tofu Hack, vegan",
+     "p": 2.49,
+     "g": 180,
+     "u": "https://produkte.globus.de/fertiggerichte/vegetarisch-vegan/4104420250680/tofu-hack-vegan"
     }
    }
   },
@@ -10766,6 +14342,30 @@
      "g": 240,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/365627",
      "note": "uitlekgewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Braune Linsen",
+     "p": 1.39,
+     "g": 265,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-linsenkonserven-4261571/rewe-braune-linsen-000000000001076256ST",
+     "note": "uitgelekt gewicht"
+    },
+    "b": {
+     "n": "REWE BIO Braune Linsen",
+     "p": 1.59,
+     "g": 265,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-linsenkonserven-4261571/rewe-bio-braune-linsen-000000000002053643ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "b": {
+     "n": "Alnatura Bio Linsen",
+     "p": 1.29,
+     "g": 265,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4104420187931/bio-linsen"
     }
    }
   },
@@ -10858,6 +14458,34 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/470529"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Natives Olivenöl Extra",
+     "p": 5.49,
+     "g": 750,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/speiseoel-olivenoel-4261493/ja-natives-olivenoel-extra-000000000000367881ST"
+    },
+    "b": {
+     "n": "REWE BIO Natives Olivenöl extra",
+     "p": 6.45,
+     "g": 750,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/speiseoel-olivenoel-4261493/rewe-bio-natives-olivenoel-extra-000000000001160225ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Olivenöl nativ extra 750ml",
+     "p": 5.49,
+     "g": 750,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/oele/olivenoel/4306188014607/jeden-tag-olivenoel-nativ-extra-750ml"
+    },
+    "b": {
+     "n": "Alnatura Olivenöl nativ extra 500ml",
+     "p": 5.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/oele/4104420248823/alnatura-olivenoel-nativ-extra-500ml"
+    }
    }
   },
   "zonnebloemolie": {
@@ -10931,6 +14559,28 @@
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/460819"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Reines Sonnenblumenöl",
+     "p": 1.89,
+     "g": 1000,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/speiseoel-sonnenblumenoel-4261489/ja-reines-sonnenblumenoel-000000000000158405ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Sonnenblumenöl",
+     "p": 1.89,
+     "g": 1000,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/oele/4306188036616/sonnenblumenoel"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Sonnenblumenöl nativ, kaltgepresst",
+     "p": 1.45,
+     "g": 500,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/oele/4306188065180/bio-sonnenblumenoel-nativ-kaltgepresst"
+    }
    }
   },
   "sojasaus": {
@@ -10994,6 +14644,29 @@
      "g": 150,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/355871"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "GLOBUS Asia Sojasauce",
+     "p": 0.99,
+     "g": 150,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Asia Sojasauce",
+     "p": 0.99,
+     "g": 150,
+     "u": "https://produkte.globus.de/internationale-kueche/china/4304218736796/asia-sojasauce"
+    },
+    "b": {
+     "n": "Alnatura Bio Soja Sauce, Shoyu",
+     "p": 2.99,
+     "g": 250,
+     "u": "https://produkte.globus.de/internationale-kueche/china/4104420031722/bio-soja-sauce-shoyu"
+    }
    }
   },
   "sambal": {
@@ -11047,6 +14720,23 @@
      "p": 1.28,
      "g": 425,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/417481"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Bonasia Sambal Oelek",
+     "p": 1.7,
+     "g": 200,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Bonasia Sambal Oelek",
+     "p": 1.7,
+     "g": 200,
+     "u": "https://produkte.globus.de/internationale-kueche/indonesien/4316734083988/sambal-oelek"
     }
    }
   },
@@ -11103,6 +14793,29 @@
      "p": 0.98,
      "g": 370,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/438998"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Esina Senf, mittelscharf",
+     "p": 0.69,
+     "g": 200,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Esina Senf, mittelscharf",
+     "p": 0.69,
+     "g": 200,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/senf-senfsossen/4400191060771/senf-mittelscharf"
+    },
+    "b": {
+     "n": "Alnatura Bio Senf, mittelscharf",
+     "p": 1.49,
+     "g": 200,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/senf-senfsossen/4104420209152/bio-senf-mittelscharf"
     }
    }
   },
@@ -11179,6 +14892,29 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/477146"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Heinz Mayonnaise",
+     "p": 1.49,
+     "g": 400,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Heinz Mayonnaise",
+     "p": 1.49,
+     "g": 400,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/mayonnaise-remoulade/5900783010881/mayonnaise"
+    },
+    "b": {
+     "n": "Alnatura Bio Delikatess Mayonnaise",
+     "p": 2.49,
+     "g": 250,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/mayonnaise-remoulade/4104420028166/bio-delikatess-mayonnaise"
+    }
    }
   },
   "ketchup": {
@@ -11245,6 +14981,29 @@
      "p": 0.99,
      "g": 910,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/447368"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Born Tomaten Ketchup",
+     "p": 2.79,
+     "g": 1000,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Born Tomaten Ketchup",
+     "p": 2.79,
+     "g": 1000,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/ketchup/4400191061549/tomaten-ketchup"
+    },
+    "b": {
+     "n": "Heinz Bio Ketchup",
+     "p": 1.49,
+     "g": 500,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/mayonnaise-remoulade/8715700125817/bio-ketchup"
     }
    }
   },
@@ -11317,6 +15076,34 @@
      "p": 2.69,
      "g": 350,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/405757"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Blütenhonig flüssig",
+     "p": 3.29,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/suesse-brotaufstriche-honig-4262271/ja-bluetenhonig-fluessig-000000000001131812ST"
+    },
+    "b": {
+     "n": "REWE BIO Blütenhonig",
+     "p": 2.55,
+     "g": 350,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/suesse-brotaufstriche-honig-4262271/rewe-bio-bluetenhonig-000000000000990840ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Blütenhonig, flüssig",
+     "p": 2.69,
+     "g": 500,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/aufstriche/honig-sirup/4306188041634/bluetenhonig-fluessig"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Blütenhonig",
+     "p": 2.49,
+     "g": 350,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/aufstriche/honig-sirup/4306188051428/bio-bluetenhonig"
     }
    }
   },
@@ -11396,6 +15183,34 @@
      "g": 690,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/461895"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Tomaten passiert",
+     "p": 0.65,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/ja-tomaten-passiert-000000000000303764ST"
+    },
+    "b": {
+     "n": "REWE BIO Passierte Tomaten",
+     "p": 0.69,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/gemuese-huelsenfruchtkonserven-tomatenkonserven-4261564/rewe-bio-passierte-tomaten-000000000002122266ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Passierte Tomaten",
+     "p": 0.65,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188424086/passierte-tomaten"
+    },
+    "b": {
+     "n": "Jeden Tag Bio passierte Tomaten",
+     "p": 0.69,
+     "g": 500,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188039815/bio-passierte-tomaten"
+    }
    }
   },
   "pastasaus": {
@@ -11474,6 +15289,34 @@
      "g": 350,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/414083"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Pasta Sauce Tomate-Basilikum",
+     "p": 1.45,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/pastasaucen-pesto-tomatensauce-4261795/ja-pasta-sauce-tomate-basilikum-000000000000953600ST"
+    },
+    "b": {
+     "n": "Alnatura Tomatensauce Basilikum",
+     "p": 1.99,
+     "g": 350,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/pastasaucen-pesto-tomatensauce-4261795/alnatura-tomatensauce-basilikum-000000000000715965ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Oro Di Parma Sugo Tomatensauce, Tradizionale",
+     "p": 1.69,
+     "g": 400,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/sossen-bindemittel/4008100168558/sugo-tomatensauce-tradizionale"
+    },
+    "b": {
+     "n": "Alnatura Tomatensauce, Basilikum",
+     "p": 1.99,
+     "g": 350,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/sossen-bindemittel/4104420213470/tomatensauce-basilikum"
+    }
    }
   },
   "currypasta": {
@@ -11528,6 +15371,29 @@
      "p": 3.35,
      "g": 225,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/330743"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Cock Currypaste, rot",
+     "p": 2.79,
+     "g": 200,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Cock Currypaste, rot",
+     "p": 2.79,
+     "g": 200,
+     "u": "https://produkte.globus.de/internationale-kueche/thailand/8858826302196/currypaste-rot"
+    },
+    "b": {
+     "n": "Alnatura Bio rote Thai-Curry Paste",
+     "p": 2.79,
+     "g": 135,
+     "u": "https://produkte.globus.de/internationale-kueche/thailand/4104420028647/bio-rote-thai-curry-paste"
     }
    }
   },
@@ -11610,6 +15476,34 @@
      "g": 350,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/443723"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Erdnussbutter creamy",
+     "p": 1.75,
+     "g": 350,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/suesse-brotaufstriche-sonstige-brotaufstriche-cremes-4262263/ja-erdnussbutter-creamy-000000000002083911ST"
+    },
+    "b": {
+     "n": "REWE BIO Erdnussbutter Creamy",
+     "p": 1.99,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/suesse-brotaufstriche-sonstige-brotaufstriche-cremes-4262263/rewe-bio-erdnussbutter-creamy-000000000000549034ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Bill & John Creamy Erdnussbutter, Aufstrich",
+     "p": 2.99,
+     "g": 350,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/aufstriche/nuss-schokoaufstriche/4055732632001/creamy-erdnussbutter-aufstrich"
+    },
+    "b": {
+     "n": "Alnatura Bio Erdnussmus",
+     "p": 2.49,
+     "g": 250,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/aufstriche/nuss-schokoaufstriche/4104420258402/bio-erdnussmus"
+    }
    }
   },
   "pijnboompitten": {
@@ -11677,6 +15571,28 @@
      "p": 4.99,
      "g": 100,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/420009"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Pinienkerne",
+     "p": 2.69,
+     "g": 50,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nuesse-kerne-pinienkerne-4262152/ja-pinienkerne-000000000000795743ST"
+    },
+    "b": {
+     "n": "Biofarm Pinienkerne",
+     "p": 4.59,
+     "g": 50,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nuesse-kerne-pinienkerne-4262152/biofarm-pinienkerne-000000000000328085ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Pinienkerne",
+     "p": 2.29,
+     "g": 50,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4306188051268/pinienkerne"
     }
    }
   },
@@ -11752,6 +15668,34 @@
      "p": 2.99,
      "g": 150,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/480248"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Cashewkerne naturell",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nuesse-kerne-cashews-4262040/ja-cashewkerne-naturell-000000000000962959ST"
+    },
+    "b": {
+     "n": "REWE BIO Cashewkerne",
+     "p": 3.99,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nuesse-kerne-cashews-4262040/rewe-bio-cashewkerne-000000000000990842ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Cashewkerne",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4306188062288/cashewkerne"
+    },
+    "b": {
+     "n": "Alnatura Bio Cashewbruch",
+     "p": 4.49,
+     "g": 300,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/kerne-nuesse-samen/4104420222083/bio-cashewbruch"
     }
    }
   },
@@ -11829,6 +15773,34 @@
      "g": 110,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/461682"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Walnusskerne aus Kalifornien",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nuesse-kerne-walnuesse-4262149/ja-walnusskerne-aus-kalifornien-000000000000502108ST"
+    },
+    "b": {
+     "n": "REWE BIO Walnusskerne",
+     "p": 2.99,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nuesse-kerne-walnuesse-4262149/rewe-bio-walnusskerne-000000000001093030ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Kalifornische Walnusskerne",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/nuesse-zum-backen/4306188053927/kalifornische-walnusskerne"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Walnusskerne",
+     "p": 2.75,
+     "g": 250,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/nuesse-zum-backen/4306188068051/bio-walnusskerne"
+    }
    }
   },
   "kippenbouillon": {
@@ -11899,6 +15871,34 @@
      "g": 60,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/405802"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Klare Hühnerbrühe",
+     "p": 0.99,
+     "g": 126,
+     "u": "https://www.hit.de/sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/ja-klare-huehnerbruehe-000000000947575007ST"
+    },
+    "b": {
+     "n": "Alnatura Hühnerbouillon",
+     "p": 2.29,
+     "g": 117,
+     "u": "https://www.hit.de/sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/alnatura-huehnerbouillon-000000000002134675ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Cassian Klare Hühnerbrühe",
+     "p": 0.99,
+     "g": 140,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4021155218238/klare-huehnerbruehe"
+    },
+    "b": {
+     "n": "Alnatura Bio Brühwürfel, Hühnerbouillon",
+     "p": 1.29,
+     "g": 65,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420030947/bio-bruehwuerfel-huehnerbouillon"
+    }
    }
   },
   "runderbouillon": {
@@ -11956,6 +15956,34 @@
      "g": 120,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/448648"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Klare Rinderbrühe",
+     "p": 0.99,
+     "g": 126,
+     "u": "https://www.hit.de/sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/ja-klare-rinderbruehe-000000000947575006ST"
+    },
+    "b": {
+     "n": "Alnatura Rinderbouillon 6x11g Würfel",
+     "p": 1.89,
+     "g": 66,
+     "u": "https://www.hit.de/sortiment/kochen-backen/kochhilfen-bruehen-bouillon-4261528/alnatura-rinderbouillon-6x11g-wuerfel-000000000000482642ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Cassian Klare Rinderbrühe",
+     "p": 0.99,
+     "g": 140,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4021155218252/klare-rinderbruehe"
+    },
+    "b": {
+     "n": "Alnatura Bio Brühwürfel, Rinderbrühe",
+     "p": 1.89,
+     "g": 66,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420032927/bio-bruehwuerfel-rinderbruehe"
+    }
    }
   },
   "paprikapoeder": {
@@ -12009,6 +16037,34 @@
      "p": 0.74,
      "g": 48,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/455880"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Paprika edelsüß",
+     "p": 0.75,
+     "g": 50,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/ja-paprika-edelsuess-000000000000844833ST"
+    },
+    "b": {
+     "n": "Alnatura Paprika edelsuess",
+     "p": 2.99,
+     "g": 70,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/alnatura-paprika-edelsuess-000000000000585629ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Insula Paprikapulver, edelsüß",
+     "p": 1.11,
+     "g": 100,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4002624004507/paprikapulver-edelsuess"
+    },
+    "b": {
+     "n": "Alnatura Bio Paprika, edelsüß",
+     "p": 2.99,
+     "g": 70,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420028388/bio-paprika-edelsuess"
     }
    }
   },
@@ -12065,6 +16121,34 @@
      "g": 37,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/148518"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Ostmann Kreuzkümmel gemahlen",
+     "p": 2.59,
+     "g": 35,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/ostmann-kreuzkuemmel-gemahlen-000000000106951037ST"
+    },
+    "b": {
+     "n": "Alnatura Kreuzkümmel gemahlen",
+     "p": 2.99,
+     "g": 40,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/alnatura-kreuzkuemmel-gemahlen-000000000000854515ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Ostmann Kreuzkümmel, gemahlen",
+     "p": 3.99,
+     "g": 80,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4002674073287/kreuzkuemmel-gemahlen"
+    },
+    "b": {
+     "n": "Alnatura Kreuzkümmel, gemahlen",
+     "p": 2.99,
+     "g": 40,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420180451/kreuzkuemmel-gemahlen"
+    }
    }
   },
   "italiaanse kruiden": {
@@ -12118,6 +16202,36 @@
      "p": 0.99,
      "g": 15,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/455889"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Oregano gerebelt",
+     "p": 0.55,
+     "g": 12,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/ja-oregano-gerebelt-000000000001156705ST",
+     "note": "oregano"
+    },
+    "b": {
+     "n": "Alnatura Oregano",
+     "p": 1.69,
+     "g": 15,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/alnatura-oregano-000000000000248531ST",
+     "note": "oregano"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Insula Gewürzmischung Italienische Kräuter",
+     "p": 1.99,
+     "g": 50,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4002624003593/gewuerzmischung-italienische-kraeuter"
+    },
+    "b": {
+     "n": "Alnatura Bio Kräuter, italienisch",
+     "p": 1.99,
+     "g": 35,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420028326/bio-kraeuter-italienisch"
     }
    }
   },
@@ -12173,6 +16287,34 @@
      "g": 40,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/461629"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Zimt gemahlen",
+     "p": 0.59,
+     "g": 40,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/ja-zimt-gemahlen-000000000000844836ST"
+    },
+    "b": {
+     "n": "Alnatura Ceylon Zimt",
+     "p": 2.79,
+     "g": 50,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-monogewuerze-4262114/alnatura-ceylon-zimt-000000000000585635ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Insula Zimt, gemahlen",
+     "p": 1.49,
+     "g": 100,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4002624004798/zimt-gemahlen"
+    },
+    "b": {
+     "n": "Alnatura Bio Ceylon Zimt, gemahlen",
+     "p": 2.79,
+     "g": 50,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420028500/bio-ceylon-zimt-gemahlen"
+    }
    }
   },
   "tacokruiden": {
@@ -12227,6 +16369,23 @@
      "p": 0.39,
      "g": 28,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/468817"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Gewürzmischung Taco Mix Original",
+     "p": 2.79,
+     "g": 60,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Gewürzmischung Taco Mix Original",
+     "p": 2.79,
+     "g": 60,
+     "u": "https://produkte.globus.de/internationale-kueche/mexiko/9120090282207/gewuerzmischung-taco-mix-original"
     }
    }
   },
@@ -12305,6 +16464,29 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/428333",
      "note": "pot, met vocht"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Jeden Tag Oliven grün, entsteint im Glas",
+     "p": 1.21,
+     "g": 160,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Oliven grün, entsteint im Glas",
+     "p": 1.21,
+     "g": 160,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/antipasti-feinkost/4306188011927/oliven-gruen-entsteint-im-glas"
+    },
+    "b": {
+     "n": "GLOBUS Bio Grüne Oliven ohne Stein",
+     "p": 2.69,
+     "g": 180,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/antipasti-feinkost/4304218734396/gruene-oliven-ohne-stein"
+    }
    }
   },
   "augurken": {
@@ -12369,6 +16551,37 @@
      "g": 670,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/448205",
      "note": "pot, met vocht"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Cornichons süß-sauer",
+     "p": 1.29,
+     "g": 370,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/sauerkonserven-gurkenkonserven-4261539/ja-cornichons-suess-sauer-000000000000456711ST",
+     "note": "uitgelekt gewicht"
+    },
+    "b": {
+     "n": "Alnatura Gewürzgurken Cornichons",
+     "p": 3.49,
+     "g": 360,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/sauerkonserven-gurkenkonserven-4261539/alnatura-gewuerzgurken-cornichons-000000000001067090ST",
+     "note": "uitgelekt gewicht"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Cornichons",
+     "p": 1.29,
+     "g": 370,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4306188036586/cornichons",
+     "offer": 1
+    },
+    "b": {
+     "n": "GLOBUS Bio Gewürzgurken",
+     "p": 1.0,
+     "g": 360,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4304218734235/gewuerzgurken"
     }
    }
   },
@@ -12454,6 +16667,29 @@
      "p": 0.93,
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/381700"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Feldmann Branntwein Essig",
+     "p": 0.59,
+     "g": 1000,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Feldmann Branntwein Essig",
+     "p": 0.59,
+     "g": 1000,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/essig-essigessenz/4003894901107/branntwein-essig"
+    },
+    "b": {
+     "n": "GLOBUS Bio Apfelessig naturtrüb",
+     "p": 1.89,
+     "g": 500,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/essig-essigessenz/4304218733719/apfelessig-naturtrueb"
     }
    }
   },
@@ -12542,6 +16778,28 @@
      "g": 570,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/417013"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Tomatencreme-Suppe mit Sahne verf.",
+     "p": 1.29,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/nass-suppen-gemuesesuppen-4261438/ja-tomatencreme-suppe-mit-sahne-verf-000000000000565177ST"
+    },
+    "b": {
+     "n": "REWE BIO Tomatensuppe",
+     "p": 1.99,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/konserven-fertiggerichte/nass-suppen-gemuesesuppen-4261438/rewe-bio-tomatensuppe-000000000002101186ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Erasco Tomatensuppe",
+     "p": 2.79,
+     "g": 350,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/dosengerichte/4037300115048/tomatensuppe"
+    }
    }
   },
   "sesamzaad": {
@@ -12605,6 +16863,28 @@
      "p": 3.36,
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/381654"
+    }
+   },
+   "hit": {
+    "b": {
+     "n": "REWE BIO Sesam ungeschält",
+     "p": 2.69,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/oelsaaten-sesam-4262141/rewe-bio-sesam-ungeschaelt-000000000001081111ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Kluth Sesamsaat, geschält",
+     "p": 2.99,
+     "g": 250,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/kerne-nuesse-samen/4008088520591/sesamsaat-geschaelt"
+    },
+    "b": {
+     "n": "Alnatura Bio Sesam, ungeschält",
+     "p": 2.79,
+     "g": 400,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4104420253629/bio-sesam-ungeschaelt"
     }
    }
   },
@@ -12673,6 +16953,22 @@
      "g": 800,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/466251",
      "note": "gewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Vollkorntoastbrot 7T",
+     "p": 0.89,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/ja-vollkorntoastbrot-7t-000000000001041056ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Golden Toast Vollkorn Toastbrot",
+     "p": 1.89,
+     "g": 500,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/toast-toastbroetchen/4009249019923/vollkorn-toastbrot"
     }
    }
   },
@@ -12761,6 +17057,34 @@
      "p": 1.95,
      "g": 400,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/413779"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Seitenbacher Müsli Fitness Mischung",
+     "p": 6.29,
+     "g": 750,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/muesli-cerealien-muesli-4262252/seitenbacher-muesli-fitness-mischung-000000000000187387ST"
+    },
+    "b": {
+     "n": "REWE BIO 5-Korn-Müsli",
+     "p": 1.69,
+     "g": 750,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/muesli-cerealien-muesli-4262252/rewe-bio-5-korn-muesli-000000000001149307ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Früchte-Müsli",
+     "p": 2.59,
+     "g": 1000,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/muesli/muesli/4306188055839/fruechte-muesli"
+    },
+    "b": {
+     "n": "Alnatura Bio Dinkel Basis Müsli",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/muesli/muesli/4104420225176/bio-dinkel-basis-muesli"
     }
    }
   },
@@ -12858,6 +17182,39 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/248045",
      "note": "5 stuks, gewicht zonder schil geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Chiquita Bananen",
+     "p": 0.99,
+     "g": 325,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-banane-4261944/chiquita-bananen-000000000000100589KG",
+     "offer": 1,
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Bio Bananen DE-ÖKO-001",
+     "p": 0.99,
+     "g": 325,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-banane-4261944/bio-bananen-de-oeko-001-000000000000100590KG",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Banane, lose",
+     "p": 0.49,
+     "g": 325,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/bananen/2000485528004/banane-lose",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Bio Banane lose",
+     "p": 0.84,
+     "g": 325,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/bananen/2000373085008/bio-banane-lose",
+     "note": "gewicht zonder schil geschat"
+    }
    }
   },
   "blauwe bessen": {
@@ -12942,6 +17299,31 @@
      "note": "diepvries",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Heidelbeeren",
+     "p": 3.29,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-heidelbeeren-4261857/rewe-heidelbeeren-000000000000960537ST",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "REWE BIO Heidelbeeren",
+     "p": 3.89,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-heidelbeeren-4261857/rewe-bio-heidelbeeren-000000000000751656ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Heidelbeeren, tiefgekühlt",
+     "p": 4.99,
+     "g": 750,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-obst/4304218430878/heidelbeeren-tiefgekuehlt",
+     "note": "diepvries"
+    }
    }
   },
   "mandarijn": {
@@ -13016,6 +17398,38 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/447701",
      "note": "gewicht zonder schil geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "HIT Gourmet Mandarinen",
+     "p": 2.99,
+     "g": 560,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/hit-gourmet-mandarinen-000000000000382697ST",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Bio Clementinen",
+     "p": 3.49,
+     "g": 560,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/bio-clementinen-000000000000462514ST",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Mandarinen im Netz",
+     "p": 1.49,
+     "g": 750,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/zitrusfruechte/4327475101435/mandarinen-im-netz",
+     "note": "gewicht zonder schil geschat"
+    },
+    "b": {
+     "n": "Bio Clementinen",
+     "p": 1.99,
+     "g": 375,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/zitrusfruechte/4019501632005/bio-clementinen",
+     "note": "gewicht zonder schil geschat"
+    }
    }
   },
   "peer": {
@@ -13084,6 +17498,22 @@
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/457010"
     }
+   },
+   "hit": {
+    "b": {
+     "n": "Bio Birnen",
+     "p": 2.5,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-birne-4261942/bio-birnen-000000000000100659KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Birne Xenia, lose",
+     "p": 1.75,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/birnen/2070000221741/birne-xenia-lose"
+    }
    }
   },
   "cottage cheese": {
@@ -13145,6 +17575,34 @@
      "p": 0.95,
      "g": 200,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/425987"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Körniger Frischkäse",
+     "p": 1.29,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/ja-koerniger-frischkaese-000000000000925098ST"
+    },
+    "b": {
+     "n": "REWE BIO Körniger Frischkäse 20%",
+     "p": 1.59,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/rewe-bio-koerniger-frischkaese-20-000000000000745401ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Frischkäse, körnig",
+     "p": 0.99,
+     "g": 200,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/frischkaese/4306188364054/frischkaese-koernig"
+    },
+    "b": {
+     "n": "Alnatura Bio-Körniger Frischkäse, Original",
+     "p": 1.59,
+     "g": 200,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/frischkaese/4104420076945/bio-koerniger-frischkaese-original"
     }
    }
   },
@@ -13209,6 +17667,29 @@
      "g": 375,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/442471"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Jeden Tag Vollkorn Knäckebrot",
+     "p": 1.29,
+     "g": 250,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Vollkorn Knäckebrot",
+     "p": 1.29,
+     "g": 250,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/knaeckebrot-reiswaffeln-zwieback/4306188431664/vollkorn-knaeckebrot"
+    },
+    "b": {
+     "n": "Alnatura Bio Knäckebrot, Delikatess",
+     "p": 1.69,
+     "g": 250,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/knaeckebrot-reiswaffeln-zwieback/4104420016057/bio-knaeckebrot-delikatess"
+    }
    }
   },
   "hummus": {
@@ -13270,6 +17751,28 @@
      "p": 1.39,
      "g": 200,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/457519"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Kugler Hummus natur",
+     "p": 1.79,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-theke-kaesesalate-4261797/kugler-hummus-natur-000000000000839725KG"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Deli Dip Hummus, natur",
+     "p": 1.79,
+     "g": 250,
+     "u": "https://produkte.globus.de/fertiggerichte/antipasti/9120061931004/hummus-natur"
+    },
+    "b": {
+     "n": "Alnatura Bio Hummus Natur",
+     "p": 1.99,
+     "g": 180,
+     "u": "https://produkte.globus.de/internationale-kueche/marokko/4104420229761/bio-hummus-natur"
     }
    }
   },
@@ -13343,6 +17846,24 @@
      "p": 3.19,
      "g": 1450,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/447703",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "HIT Gourmet Orangen",
+     "p": 3.99,
+     "g": 1090,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/hit-gourmet-orangen-000000000000382708ST",
+     "note": "gewicht zonder schil geschat"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Orangen, Netz",
+     "p": 2.99,
+     "g": 1450,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/zitrusfruechte/2000485555000/orangen-netz",
      "note": "gewicht zonder schil geschat"
     }
    }
@@ -13420,6 +17941,24 @@
      "note": "gewicht zonder schil geschat",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Zespri Kiwi",
+     "p": 0.79,
+     "g": 75,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-kiwi-4261939/zespri-kiwi-000000000000100105ST",
+     "note": "1 stuk, gewicht geschat"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Kiwi grün Jumbo Zespri",
+     "p": 0.99,
+     "g": 75,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/kiwis/2070000744486/kiwi-gruen-jumbo-zespri",
+     "note": "1 stuk, gewicht geschat"
+    }
    }
   },
   "druiven": {
@@ -13473,6 +18012,28 @@
      "p": 2.19,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/447091"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Trauben hell, kernlos",
+     "p": 2.49,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-trauben-4261935/trauben-hell-kernlos-000000000000100562ST"
+    },
+    "b": {
+     "n": "Bio Trauben hell und kernlos",
+     "p": 3.99,
+     "g": 400,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-trauben-4261935/bio-trauben-hell-und-kernlos-000000000000592740ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Trauben-Mix kernlos, Schale",
+     "p": 2.59,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-obst/trauben/2070000358324/trauben-mix-kernlos-schale"
     }
    }
   },
@@ -13531,6 +18092,31 @@
      "p": 3.39,
      "g": 750,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/469734",
+     "note": "diepvries"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Erdbeeren",
+     "p": 3.29,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-erdbeeren-4261858/rewe-erdbeeren-000000000000954713ST",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "Alnatura Erdbeeren",
+     "p": 3.99,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-erdbeeren-4261858/alnatura-erdbeeren-000000000000739716ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Erdbeeren, tiefgekühlt",
+     "p": 2.49,
+     "g": 750,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-obst/4304218430892/erdbeeren-tiefgekuehlt",
      "note": "diepvries"
     }
    }
@@ -13605,6 +18191,31 @@
      "u": "https://www.dekamarkt.nl/producten/diepvries/diepvries-fruit-deeg/bio-frambozen/120605",
      "note": "diepvries",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "REWE Himbeeren",
+     "p": 4.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-himbeeren-4262036/rewe-himbeeren-000000000000940366ST",
+     "note": "diepvries"
+    },
+    "b": {
+     "n": "REWE BIO Himbeeren",
+     "p": 3.89,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-himbeeren-4262036/rewe-bio-himbeeren-000000000000592741ST",
+     "note": "diepvries"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Golden Crown Himbeeren, tiefgekühlt",
+     "p": 3.29,
+     "g": 500,
+     "u": "https://produkte.globus.de/tiefkuehlprodukte/tiefkuehl-obst/4009884411953/himbeeren-tiefgekuehlt",
+     "note": "diepvries"
     }
    }
   },
@@ -13686,6 +18297,28 @@
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/354089"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Soft-Datteln entsteint & getrocknet",
+     "p": 2.29,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/trockenfruechte-datteln-getrocknet-4261925/ja-soft-datteln-entsteint-getrocknet-000000000963288001ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Soft Datteln",
+     "p": 2.25,
+     "g": 250,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4306188063032/soft-datteln"
+    },
+    "b": {
+     "n": "Alnatura Bio Datteln, entsteint",
+     "p": 1.99,
+     "g": 200,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4104420262850/bio-datteln-entsteint"
+    }
    }
   },
   "rozijnen": {
@@ -13757,6 +18390,34 @@
      "p": 1.75,
      "g": 250,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/468794"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Sultaninen",
+     "p": 1.29,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/trockenfruechte-rosinen-sultaninen-getrocknet-4261918/ja-sultaninen-000000000000502075ST"
+    },
+    "b": {
+     "n": "REWE BIO Sultaninen",
+     "p": 1.19,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/obst-gemuese/trockenfruechte-rosinen-sultaninen-getrocknet-4261918/rewe-bio-sultaninen-000000000000990848ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Sultaninen",
+     "p": 0.99,
+     "g": 250,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4306188045748/sultaninen"
+    },
+    "b": {
+     "n": "Alnatura Bio Rosinen",
+     "p": 3.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4104420024762/bio-rosinen"
     }
    }
   },
@@ -13833,6 +18494,34 @@
      "g": 150,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/480247"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "ja! Mandeln ganz",
+     "p": 2.49,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nuesse-kerne-mandeln-4262155/ja-mandeln-ganz-000000000000502135ST"
+    },
+    "b": {
+     "n": "REWE BIO Mandeln",
+     "p": 2.99,
+     "g": 200,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nuesse-kerne-mandeln-4262155/rewe-bio-mandeln-000000000001092343ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Mandeln, ganz",
+     "p": 1.79,
+     "g": 200,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/nuesse-zum-backen/4304218729019/mandeln-ganz"
+    },
+    "b": {
+     "n": "Alnatura Bio Mandeln",
+     "p": 3.69,
+     "g": 200,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/backzutaten/nuesse-zum-backen/4104420055421/bio-mandeln"
+    }
    }
   },
   "chiazaad": {
@@ -13890,6 +18579,28 @@
      "g": 275,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/474148"
     }
+   },
+   "hit": {
+    "b": {
+     "n": "REWE BIO Chia Samen schwarz",
+     "p": 1.85,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/kochen-backen/oelsaaten-chiasamen-4262145/rewe-bio-chia-samen-schwarz-000000000001162903ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Kluth Chia Samen",
+     "p": 6.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/kerne-nuesse-samen/4008088023498/chia-samen"
+    },
+    "b": {
+     "n": "Alnatura Bio Chia Samen",
+     "p": 3.99,
+     "g": 500,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4104420249967/bio-chia-samen"
+    }
    }
   },
   "sojadrink": {
@@ -13945,6 +18656,29 @@
      "p": 0.88,
      "g": 1000,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/475651"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Alpro Soja Drink, ungesüßt",
+     "p": 1.49,
+     "g": 1000,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Alpro Soja Drink, ungesüßt",
+     "p": 1.49,
+     "g": 1000,
+     "u": "https://produkte.globus.de/fertiggerichte/vegetarisch-vegan/5411188115496/soja-drink-ungesuesst"
+    },
+    "b": {
+     "n": "Alnatura Bio Sojadrink, ungesüßt",
+     "p": 1.29,
+     "g": 1000,
+     "u": "https://produkte.globus.de/fertiggerichte/vegetarisch-vegan/4104420266827/bio-sojadrink-ungesuesst"
     }
    }
   },
@@ -14002,6 +18736,30 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/producten/zuivel-kaas/yoghurt-kwark-pap/melkan-soja-yoghurt-naturel-original/125707",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Alpro Soja-Joghurtalternative Natur ungesüßt",
+     "p": 2.19,
+     "g": 400,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Alpro Soja-Joghurtalternative Natur ungesüßt",
+     "p": 2.19,
+     "g": 400,
+     "u": "https://produkte.globus.de/fertiggerichte/vegetarisch-vegan/5411188138099/soja-joghurtalternative-natur-ungesuesst",
+     "offer": 1
+    },
+    "b": {
+     "n": "Alnatura Soja Joghurtalternative Natur, laktosefrei",
+     "p": 1.79,
+     "g": 400,
+     "u": "https://produkte.globus.de/milchprodukte-eier/milchersatz/milchersatz-joghurts/4104420172869/soja-joghurtalternative-natur-laktosefrei"
     }
    }
   },
@@ -14061,6 +18819,22 @@
      "p": 3.15,
      "g": 300,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/421579"
+    }
+   },
+   "hit": {
+    "b": {
+     "n": "REWE BIO Edamame",
+     "p": 3.79,
+     "g": 300,
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/rewe-bio-edamame-000000000001041040ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "KoRo Edamame Bohnen",
+     "p": 9.99,
+     "g": 750,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/gemuesekonserven/4260335838556/edamame-bohnen"
     }
    }
   },
@@ -14131,6 +18905,29 @@
      "p": 2.29,
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/395258"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Kornmark Schwarzbrot",
+     "p": 0.89,
+     "g": 500,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Kornmark Schwarzbrot",
+     "p": 0.89,
+     "g": 500,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/brot-broetchen/4009249002048/schwarzbrot"
+    },
+    "b": {
+     "n": "PEMA Bio Barbara Rütting Roggen-Vollkornbrot",
+     "p": 2.19,
+     "g": 500,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/brot-broetchen/4000358051217/bio-barbara-ruetting-roggen-vollkornbrot"
     }
    }
   },
@@ -14218,6 +19015,23 @@
      "g": 100,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/425773"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Globus Bio Reiswaffeln mit Salz",
+     "p": 0.79,
+     "g": 100,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "b": {
+     "n": "Globus Bio Reiswaffeln mit Salz",
+     "p": 0.79,
+     "g": 100,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/knaeckebrot-reiswaffeln-zwieback/4304218732279/globus-bio-reiswaffeln-mit-salz"
+    }
    }
   },
   "witte bollen": {
@@ -14277,6 +19091,35 @@
      "p": 1.35,
      "g": 650,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/466506"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "HIT Sonntagsbrötchen 8er",
+     "p": 1.19,
+     "g": 560,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/hit-sonntagsbroetchen-8er-000000000001116657ST"
+    },
+    "b": {
+     "n": "REWE BIO Landbrötchen Weizen",
+     "p": 1.29,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-aufbackware-4262164/rewe-bio-landbroetchen-weizen-000000000002004386ST"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Weizenbrötchen zum Aufbacken",
+     "p": 1.09,
+     "g": 560,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/backwaren/4306188055167/weizenbroetchen-zum-aufbacken"
+    },
+    "b": {
+     "n": "Jeden Tag Bio Weizenbrötchen",
+     "p": 1.29,
+     "g": 250,
+     "u": "https://produkte.globus.de/brot-backwaren-fruehstueck/brot-backwaren/backwaren/4306188032793/bio-weizenbroetchen",
+     "offer": 1
     }
    }
   },
@@ -14338,6 +19181,23 @@
      "g": 175,
      "u": "",
      "est": "ah"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Nadler Edle Matjesfilet,s nordische Art",
+     "p": 3.69,
+     "g": 300,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Nadler Edle Matjesfilet,s nordische Art",
+     "p": 3.69,
+     "g": 300,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/fischkonserven/4021900006332/edle-matjesfilet-s-nordische-art"
     }
    }
   },
@@ -14401,6 +19261,24 @@
      "u": "https://www.dekamarkt.nl/producten/vlees(waren)-vis-vega/vis/vette-verhaart-mosselen-super/126763",
      "note": "1,8 kg met schelp, gewicht zonder schelp geschat",
      "stale": true
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "GLOBUS Fischtheke Miesmuscheln MSC",
+     "p": 3.49,
+     "g": 250,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Fischtheke Miesmuscheln MSC",
+     "p": 3.49,
+     "g": 250,
+     "u": "https://produkte.globus.de/fisch/fisch-meeresfruechte/meeresfruechte/8712671192718/miesmuscheln-msc",
+     "note": "1 kg met schelp, gewicht zonder schelp geschat"
     }
    }
   },
@@ -14470,6 +19348,29 @@
      "g": 125,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/465942"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Jeden Tag Ziegenweichkäserolle",
+     "p": 1.99,
+     "g": 180,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Jeden Tag Ziegenweichkäserolle",
+     "p": 1.99,
+     "g": 180,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/weichkaese/4306188041542/ziegenweichkaeserolle"
+    },
+    "b": {
+     "n": "Alnatura Bio-Ziegenfrischkäse",
+     "p": 2.99,
+     "g": 140,
+     "u": "https://produkte.globus.de/milchprodukte-eier/kaese/frischkaese/4104420174917/bio-ziegenfrischkaese"
+    }
    }
   },
   "radijs": {
@@ -14523,6 +19424,24 @@
      "p": 0.99,
      "g": 200,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/455488",
+     "note": "gewicht geschat"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Radieschen, Bund",
+     "p": 0.69,
+     "g": 200,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Radieschen, Bund",
+     "p": 0.69,
+     "g": 200,
+     "u": "https://produkte.globus.de/obst-gemuese/frisches-gemuese/verzehrfertiges-gemuese/2000491733003/radieschen-bund",
      "note": "gewicht geschat"
     }
    }
@@ -14592,6 +19511,29 @@
      "g": 500,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/426265"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "SUNTAT Kürbiskerne",
+     "p": 4.99,
+     "g": 400,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "SUNTAT Kürbiskerne",
+     "p": 4.99,
+     "g": 400,
+     "u": "https://produkte.globus.de/internationale-kueche/tuerkei/8690804264504/kuerbiskerne"
+    },
+    "b": {
+     "n": "Alnatura Bio Kürbiskerne",
+     "p": 2.99,
+     "g": 200,
+     "u": "https://produkte.globus.de/obst-gemuese/trockenobst-nuesse-kerne/trockenobst/4104420253582/bio-kuerbiskerne"
+    }
    }
   },
   "kappertjes": {
@@ -14659,6 +19601,29 @@
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/448890",
      "note": "uitgelekt gewicht geschat"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "GLOBUS Kapern Nonpareilles",
+     "p": 1.19,
+     "g": 60,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "GLOBUS Kapern Nonpareilles",
+     "p": 1.19,
+     "g": 60,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/antipasti-feinkost/4304218737519/kapern-nonpareilles"
+    },
+    "b": {
+     "n": "Alnatura Bio Kapern",
+     "p": 2.99,
+     "g": 90,
+     "u": "https://produkte.globus.de/nudeln-reis-konserven/konserven-feinkost/antipasti-feinkost/42298601/bio-kapern"
+    }
    }
   },
   "boemboe rendang": {
@@ -14719,6 +19684,24 @@
      "u": "https://www.dekamarkt.nl/producten/voorraadkast/internationale-keuken/sum-sam-boemboe-rendang-vlees/74324",
      "stale": true
     }
+   },
+   "hit": {
+    "r": {
+     "n": "AH Boemboe rendang",
+     "p": 0.99,
+     "g": 95,
+     "u": "",
+     "est": "ah"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "AH Boemboe rendang",
+     "p": 0.99,
+     "g": 95,
+     "u": "",
+     "est": "ah"
+    }
    }
   },
   "rotivellen": {
@@ -14777,6 +19760,24 @@
      "g": 280,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/401386"
     }
+   },
+   "hit": {
+    "r": {
+     "n": "Sabita Chapati, Vollkorn-Weizenfladen",
+     "p": 1.5,
+     "g": 370,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Sabita Chapati, Vollkorn-Weizenfladen",
+     "p": 1.5,
+     "g": 370,
+     "u": "https://produkte.globus.de/internationale-kueche/indien/4013200860691/chapati-vollkorn-weizenfladen",
+     "note": "chapati"
+    }
    }
   },
   "ras el hanout": {
@@ -14831,6 +19832,29 @@
      "p": 2.96,
      "g": 34,
      "u": "https://www.dekamarkt.nl/boodschappen/x/x/x/443190"
+    }
+   },
+   "hit": {
+    "r": {
+     "n": "Ostmann Ras el Hanout-Gewürz",
+     "p": 2.29,
+     "g": 35,
+     "u": "",
+     "est": "globus"
+    }
+   },
+   "globus": {
+    "r": {
+     "n": "Ostmann Ras el Hanout-Gewürz",
+     "p": 2.29,
+     "g": 35,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4002674044935/ras-el-hanout-gewuerz"
+    },
+    "b": {
+     "n": "Alnatura Bio Gewürzmischung Ras el Hanout",
+     "p": 2.99,
+     "g": 60,
+     "u": "https://produkte.globus.de/essig-oel-gewuerze-sossen/sossen-gewuerze/gewuerzmischungen/4104420228733/bio-gewuerzmischung-ras-el-hanout"
     }
    }
   }
