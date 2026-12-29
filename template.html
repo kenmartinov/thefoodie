@@ -856,6 +856,21 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 @keyframes pendraw{from{--pd:0deg}to{--pd:360deg}}
 .twk .nx i{animation:penspin 14s linear infinite}@keyframes penspin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.chip[aria-pressed=true]::after,.seg2 button[aria-pressed=true]::after,.seg button[aria-pressed=true]::after,.ptabs a[aria-current=true]::after,#day .dy-days [aria-pressed=true]::after,.twk .nx i{animation:none}}
+/* the flip */
+.flip{position:absolute;top:12px;right:64px;width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.18);display:inline-flex;align-items:center;justify-content:center;border:0}
+.flip:hover,.flip:focus-visible{color:var(--red)}
+.cback{position:absolute;inset:0;background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:18px 18px 16px;overflow:auto;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.35}
+.cback[hidden]{display:none}
+.cback .flip{right:12px}
+.cback .fk{margin:0;font:400 22px/1 Hand,cursive;color:var(--red);transform:rotate(-2deg);transform-origin:left}
+.cback h3{font-size:18px;margin:0 52px 4px 0}
+.cback dl{margin:0;display:grid;gap:7px}
+.cback dt{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--leaf)}
+.cback dd{margin:0;font-weight:400}.cback .fld{font-size:12px;margin-top:-3px}
+.cback .flmore{margin-top:auto;padding-top:6px;font-weight:700;color:var(--ink)}
+.cw.turn{animation:cwturn .34s ease-in-out}
+@keyframes cwturn{50%{transform:perspective(900px) rotateY(90deg)}}
+@media(max-width:600px){.flip{top:58px;right:12px;width:38px;height:38px;min-height:38px}.cback .flip{top:8px}.cback{padding:12px 10px;border-radius:18px;font-size:12.5px}.cback .flip{right:8px}.cback h3{font-size:15px;margin-right:44px}.cback .fk{font-size:19px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1460,7 +1475,37 @@ function card(x){
   const b=shown(x),v=vegG(x),fo=foc()||(sortBy==='ppe'?'prot':''),mp=(qf.has('prot')||qf.has('meat'))&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?ppeTxt(x,unsure(x,b.shop,b.on)):'';
   return `<div class="cw"><a class="card" href="#${x.id}">${cardBadge(b)}${img(x,'cimg')}<h3>${esc(x.name)}</h3>${sqTicks(x)}<p>${esc(x.blurb)}</p>
 <div class="bp">${cardPrice(x,b)}</div>
-<div class="vg"><b>${focLab(x,fo)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}${fo&&!v&&!x.t?' · '+lc1(T.no_veg):''}</span></div>${fo?(pe?`<span class="redn ppe">${pe}</span>`:''):!v?'':`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?HEARTF:HEART}</button></div>`;
+<div class="vg"><b>${focLab(x,fo)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}${fo&&!v&&!x.t?' · '+lc1(T.no_veg):''}</span></div>${fo?(pe?`<span class="redn ppe">${pe}</span>`:''):!v?'':`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?HEARTF:HEART}</button><button class="flip" data-flip="${x.id}" aria-expanded="false" aria-label="${esc(T.fl_btn)}" title="${esc(T.fl_btn)}">${FLIP}</button><div class="cback" hidden></div></div>`;
+}
+/* ---------- the flip (Vonk's idea 13): front = the price to act on, back = how I worked it out ---------- */
+const FLIP='<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.7"/><path d="M20 4v4.7h-4.7"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.3"/><path d="M4 20v-4.7h4.7"/></svg>';
+const whyShaky=(pr,shop)=>{const r=[];if(pr.est)r.push(tr('fl_r_est',{shop:SHORT[pr.est]||pr.est}));if(OLD[shop]||pr.stale||pr.since)r.push(T.fl_r_old);if(pr.offer)r.push(T.fl_r_offer);if(pr.gs||/geschat/.test(pr.note||''))r.push(T.fl_r_wt);return r.length?r:[T.approx_title.toLowerCase()]};
+const uc1=t=>t.charAt(0).toUpperCase()+t.slice(1);
+function backOf(x){
+  const b=shown(x),k0=base(x)[0][0],L=P[x.id][b.shop].L,use=l=>(b.on&&b.on.has(l.id))||l.base?l.bio:l.reg;
+  /* group the ≈ by reason; when a whole shop's list is old, say that once */
+  const G=new Map();for(const l of L){const pr=use(l);if(!shaky(pr,b.shop))continue;for(const r of whyShaky(pr,b.shop)){if(!G.has(r))G.set(r,[]);G.get(r).push(esc(l.name))}}
+  const sh=[...G].map(([r,a])=>`<b>${esc(uc1(r))}:</b> ${r===T.fl_r_old&&OLD[b.shop]?tr('fl_all',{shop:SH[b.shop]}):a.join(', ')}`);
+  const nb=b.share>0.004?L.filter(l=>!l.bio&&!l.base).map(l=>esc(l.name)):[];
+  const v=vegG(x),pc=prevCost(x,b.shop,b.on),df=pc==null?null:b.cost-pc;
+  const wk=df==null?(OLD[b.shop]?tr('fl_frozen',{shop:SH[b.shop],date:OLD[b.shop]}):T.fl_nowk):Math.abs(df)<0.05?T.fl_same:tr(df<0?'ct_down':'ct_up',{x:eur(Math.abs(df))});
+  const row=(k,v)=>`<dt>${k}</dt><dd>${v}</dd>`;
+  return `<p class="fk">${T.fl_h}</p><h3>${esc(x.name)}</h3><dl>`+
+    row(T.fl_now,`<b>${bioPrice(x)}</b> · ${SH[b.shop]}${b.share>0.004?` · ${pcs(Math.round(b.share*100))} ${T.bio}`:''}`)+
+    (k0!==b.shop||b.share>0.004?row(T.fl_reg,`${eur(cheapest(x))} · ${SH[k0]}`):'')+
+    `<dd class="meta fld">${esc(priceMix([...new Set([b.shop,k0])]))}</dd>`+
+    row(T.fl_approx,sh.length?sh.join('<br>'):T.fl_sure)+
+    (nb.length?row(tr('fl_nobio',{shop:SH[b.shop]}),nb.join(', ')):'')+
+    (x.t?'':row(T.fl_veg,tr('fl_veg_v',{g:v,day:vegDay()})))+
+    row(T.fl_week,wk)+
+    `</dl><a class="flmore" href="#${x.id}">${T.fl_more} →</a><button class="flip" data-flip="${x.id}" aria-expanded="true" aria-label="${esc(T.fl_back)}" title="${esc(T.fl_back)}">${FLIP}</button>`;
+}
+const RM=matchMedia('(prefers-reduced-motion: reduce)');
+function turn(w,id){
+  const bk=w.querySelector('.cback'),fr=w.querySelector('.card'),on=bk.hidden;
+  const swap=()=>{if(on)bk.innerHTML=backOf(byId(id));bk.hidden=!on;fr.inert=on;fr.style.visibility=on?'hidden':'';for(const h of w.querySelectorAll(':scope>.heart,:scope>.flip'))h.hidden=on;w.classList.toggle('fl',on);(on?bk.querySelector('.flip'):w.querySelector(':scope>.flip')).focus({preventScroll:true})};
+  if(RM.matches)return swap();
+  w.classList.add('turn');setTimeout(swap,170);setTimeout(()=>w.classList.remove('turn'),360);
 }
 /* ---------- the swipe card: fills the evenings of "Mijn week". st.sw = dinners swiped yes / no, kept on this device ----------
    No = never suggested again (undo, or the profile page, brings it back). Both also teach which kinds of dinner come first. */
@@ -2761,7 +2806,7 @@ function route(){
 function favUI(){const b=document.getElementById('dfav'),f=isFav(cur);b.setAttribute('aria-pressed',f);b.textContent=f?T.fav_on:T.fav_save}
 document.getElementById('dfav').addEventListener('click',()=>{toggleFav(cur);favUI()});
 document.getElementById('dcook').addEventListener('click',()=>{document.getElementById('dcookmsg').textContent=cooked(cur)?tr('cook_done',{n:10}):T.cook_today});
-document.getElementById('cards').addEventListener('click',e=>{const b=e.target.closest('.heart');if(!b)return;e.preventDefault();toggleFav(byId(b.dataset.f));home()});
+document.getElementById('cards').addEventListener('click',e=>{const f=e.target.closest('[data-flip]');if(f){e.preventDefault();turn(f.closest('.cw'),f.dataset.flip);return}const b=e.target.closest('.heart');if(!b)return;e.preventDefault();toggleFav(byId(b.dataset.f));home()});
 document.getElementById('algs').addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;const a=b.dataset.a;st.no=st.no.includes(a)?st.no.filter(z=>z!==a):[...st.no,a];save();home()});
 document.getElementById('onlyfav').addEventListener('click',()=>{st.onlyfav=!st.onlyfav;home()});
 const QS=[document.getElementById('q'),...document.querySelectorAll('[data-sb]')];
