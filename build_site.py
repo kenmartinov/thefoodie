@@ -69,6 +69,7 @@ for lang in LANGS:
     if PREVP: d['prev']=dict(PREVP,txt=date_txt(lang,PREVP['date']))
     d['date_txt']=date_txt(lang,base['date']); d['old_txt']={k:date_txt(lang,v['frozen']) for k,v in HIST['shops'].items() if v['frozen']}
     d['day_txt']={k:date_txt(lang,v) for k,v in READ.items()}
+    d['day_iso']=READ
     d['near']=NEAR
     d['hist']=dict(HIST,base=PREV['date'] if PREV else None)
     d['feedback']=FEEDBACK

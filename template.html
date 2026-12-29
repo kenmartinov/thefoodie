@@ -1504,7 +1504,7 @@ const about=n=>{const f=Math.floor(n/100)*100;return f?f.toLocaleString(T.locale
 function nums(){
   const prod=new Set();for(const i of Object.values(D.ing))for(const k of SK)for(const t of ['r','b']){const p=i[k]&&i[k][t];if(p&&!p.est)prod.add(p.u||p.n)}
   const all=[...D.dinners,...D.meals],nb=all.filter(x=>bioBest(x).share>=0.9).length;
-  const items=[[all.length,T.nums_dinners,1],[SK.length,T.nums_shops],[prod.size,T.nums_products,1],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(D.date)),Object.keys(OLD).length?tr('nums_date1',{shops:SK.filter(k=>!OLD[k]).map(k=>SHORT[k]).join(', ')}):T.nums_date]];
+  const items=[[all.length,T.nums_dinners,1],[SK.length,T.nums_shops],[prod.size,T.nums_products,1],[nb,T.nums_bio],[new Intl.DateTimeFormat(T.locale,{day:'numeric',month:'short'}).format(new Date(SK.filter(k=>!OLD[k]).map(k=>(D.day_iso||{})[k]||D.date).sort().pop()||D.date)),Object.keys(OLD).length?tr('nums_date1',{shops:SK.filter(k=>!OLD[k]).map(k=>SHORT[k]).join(', ')}):T.nums_date]];
   const IC=['<path d="M4 13h16M6 13a6 6 0 0 0 12 0"/><path d="M12 4v5M9 6l3-2 3 2"/>','<path d="M4 8h16l-1.5 11h-13z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>','<path d="M4 7h16M4 12h16M4 17h10"/>','<path d="M12 21c-5-3-8-7-8-11a5 5 0 0 1 8-3 5 5 0 0 1 8 3c0 4-3 8-8 11z"/>','<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/>'];
   document.getElementById('nums').innerHTML=items.map(([n,l,r])=>`<li><b>${typeof n==='number'?r?about(n):n.toLocaleString(T.locale):esc(n)}</b> ${esc(l)}</li>`).join('');
 }
