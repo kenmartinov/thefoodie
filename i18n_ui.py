@@ -1126,4 +1126,28 @@ UI.update({
 # Only for the page itself: "min" after a cooking time, and two-letter day names where the first two letters are not unique.
 UI["min"]=_t("min","min","min","min")
 UI["days2"]={l:"|".join(d[:2] for d in v.split("|")) for l,v in UI["days"].items()}
+
+# 2026-12-29 the flip: front of a dinner card = the price to act on, back = how I worked it out (Vonk's idea 13)
+UI.update({
+"fl_btn":_t("Draai om: zo kom ik aan deze prijs","Umdrehen: so komme ich auf diesen Preis","Flip it: how I got this price","Retourner : comment j'arrive à ce prix"),
+"fl_back":_t("Terugdraaien","Zurückdrehen","Flip back","Retourner"),
+"fl_h":_t("Zo reken ik","So rechne ich","How I worked it out","Mon calcul"),
+"fl_now":_t("Deze prijs","Dieser Preis","This price","Ce prix"),
+"fl_reg":_t("Gewoon","Normal","Regular","Normal"),
+"fl_approx":_t("Waar de ≈ voor staat","Wofür das ≈ steht","What the ≈ covers","Ce que couvre le ≈"),
+"fl_sure":_t("Geen ≈. Alles gewogen en van de laatste prijslijst.","Kein ≈. Alles gewogen und aus der neuesten Preisliste.","No ≈. Everything weighed and from the latest price list.","Pas de ≈. Tout est pesé et vient de la dernière liste de prix."),
+"fl_r_old":_t("oude prijs","alter Preis","old price","prix ancien"),
+"fl_r_est":_t("prijs van {shop}","Preis von {shop}","{shop}'s price","prix de {shop}"),
+"fl_r_offer":_t("aanbieding","Angebot","on offer","en promo"),
+"fl_r_wt":_t("gewicht geschat","Gewicht geschätzt","weight guessed","poids estimé"),
+"fl_nobio":_t("Niet bio bij {shop}","Nicht bio bei {shop}","Not organic at {shop}","Pas bio chez {shop}"),
+"fl_veg":_t("Groente","Gemüse","Veg","Légumes"),
+"fl_veg_v":_t("{g} g van de {day} g per dag","{g} g von {day} g am Tag","{g} g of the {day} g a day","{g} g sur {day} g par jour"),
+"fl_week":_t("Vorige week","Letzte Woche","Last week","Semaine dernière"),
+"fl_same":_t("Niet duidelijk goedkoper of duurder.","Nicht deutlich günstiger oder teurer.","Not clearly cheaper or dearer.","Ni nettement moins cher, ni plus cher."),
+"fl_nowk":_t("Nog niets om mee te vergelijken.","Noch nichts zum Vergleichen.","Nothing to compare with yet.","Rien à comparer pour l'instant."),
+"fl_all":_t("alles bij {shop}","alles bei {shop}","everything at {shop}","tout chez {shop}"),
+"fl_frozen":_t("{shop} heeft sinds {date} geen nieuwe prijzen gehad, dus vergelijken heeft geen zin.","{shop} hat seit dem {date} keine neuen Preise, Vergleichen bringt also nichts.","{shop} hasn't had new prices since {date}, so there's nothing to compare.","{shop} n'a pas de nouveaux prix depuis le {date}, comparer ne sert donc à rien."),
+"fl_more":_t("De hele berekening","Die ganze Rechnung","The full working","Le calcul complet"),
+})
 for _k,_v in UI.items(): _v["tr"]=i18n_tr.pick(i18n_tr.UI,_k,_v["en"])
