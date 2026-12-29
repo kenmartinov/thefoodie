@@ -3,7 +3,11 @@
 # 1. download AH/Jumbo prices  2. add Aldi, and Vomar, Spar and DekaMarkt and the German shops HIT and Globus (read once a week)  3. update data  4. build  5. publish via git
 set -e
 cd "$(dirname "$0")"
-git pull -q --rebase
+if [ -z "$FOODIE_PULLED" ]; then
+  git pull -q --rebase
+  # start again with the version that was just downloaded: sh keeps running the old one, and would skip a new shop's step
+  FOODIE_PULLED=1 exec sh ./update.sh "$@"
+fi
 curl -sf -A "thefoodie-price-check/0.1 (personal, weekly)" -o supermarkets.json \
   https://raw.githubusercontent.com/supermarkt/checkjebon/main/data/supermarkets.json
 python3 aldi_prices.py supermarkets.json

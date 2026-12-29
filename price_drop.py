@@ -5,7 +5,25 @@ shop the site shows for each dinner (same rules as the page's bioBest)."""
 import json,subprocess,datetime
 SHOP_ORDER=['ah','jumbo','aldi','vomar','spar','dekamarkt','hit','globus']
 
+# On 28 Dec 2026 update.sh skipped the reading of these shops and old prices from the public price file came in instead.
+# Their prices of that day are replaced by our own reading of the day before, or the site would report price changes that never happened.
+WRONG={'2026-12-28':('vomar','spar','dekamarkt')}
 def _snapshots():
+    """every data.json in git, newest first, with the WRONG days put right"""
+    held=[]
+    for s in _raw():
+        if s.get('date') in WRONG: held.append(s); continue
+        for h in held:
+            for iid,i in h['ing'].items():
+                for k in WRONG[h['date']]:
+                    good=(s['ing'].get(iid) or {}).get(k)
+                    if good: i[k]=good
+                    else: i.pop(k,None)
+            yield h
+        held=[]
+        yield s
+
+def _raw():
     try:
         hs=subprocess.run(['git','log','--format=%H','--','data.json'],capture_output=True,text=True,timeout=30).stdout.split()
     except Exception: return
