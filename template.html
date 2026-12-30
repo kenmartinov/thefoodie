@@ -598,7 +598,7 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 .seg2 button{cursor:pointer}
 @media(max-width:600px){#di-sort{grid-template-columns:1fr}.dnum th,.dnum td{padding-inline:4px}.dnum td.num{font-size:15px}.dnum td:first-child{font-size:15px}}
 /* day planner */
-#day,#week,#mine{--dyb:#D9A441;--dyl:light-dark(#2D5B8A,#7fb0e0);--dyd:light-dark(#2F5D3A,#6fb884);--dys:light-dark(#B4462F,#e58a73);--trk:light-dark(#ECE5D3,#2d382f)}
+#day,#week,#kies,#mine{--dyb:#D9A441;--dyl:light-dark(#2D5B8A,#7fb0e0);--dyd:light-dark(#2F5D3A,#6fb884);--dys:light-dark(#B4462F,#e58a73);--trk:light-dark(#ECE5D3,#2d382f)}
 .dy-top{display:flex;gap:18px 40px;align-items:end;justify-content:space-between;flex-wrap:wrap;margin-bottom:20px}.dy-top>div:first-child{flex:1 1 420px}.dy-top .lead{margin:10px 0 0;max-width:38em}
 #day button,#day select,#dy-dlg button{border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}#day button:hover,#dy-dlg button:hover{border-color:var(--mustard)}
 #day .btn{background:var(--kale);color:#fff;border-color:var(--kale)}#day .btn.o{background:transparent;color:var(--leaf);border-color:var(--leaf)}
@@ -623,7 +623,7 @@ body.dish #dish h1{margin-top:0}.back{margin:0}.dtop{margin-top:4px}
 .dy-sum .meta{margin:12px 0 0;font-size:15px}.dy-tip{display:flex;gap:10px;align-items:center;background:var(--mustard-bg);border-radius:4px;padding:10px 12px;margin-top:14px}.dy-tip span{flex:1}
 .dy-tot{flex-wrap:wrap;display:flex;align-items:end;justify-content:space-between;gap:10px;border-top:1.5px dashed var(--line);margin-top:16px;padding-top:12px}.dy-tot b{display:block;font-size:30px;line-height:1.15;color:var(--leaf);white-space:nowrap}.dy-tot small{font-size:15px;color:var(--soft)}.dy-tot>small{text-align:right;white-space:nowrap;margin-left:auto}
 .dy-w .btn{margin-top:12px}.dy-lh{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between}.dy-lh h2{margin:0;font-size:24px}#day .seg button{border:0}#dy-tot{margin:12px 0 4px}#dy-tot b{font-size:20px}
-.dy-eats{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:16px;font-size:16px}.dy-eats span{display:flex;flex-wrap:wrap;gap:8px}.dy-eats .chip::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;border:1.5px solid var(--c);margin-right:8px;vertical-align:-1px}.dy-eats .chip[aria-pressed=true]::before{background:var(--c)}.dy-eatp{margin:8px 0 0}#day .dy-eatp{margin-bottom:12px}.dy-eats [data-diet]::before{display:none}
+.dy-eats{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:16px;font-size:16px}.dy-eats span{display:flex;flex-wrap:wrap;gap:8px}.dy-eats .chip::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;border:1.5px solid var(--c);margin-right:8px;vertical-align:-1px}.dy-eats .chip[aria-pressed=true]::before{background:var(--c)}.dy-eatp{margin:8px 0 0}#day .dy-eatp{margin-bottom:12px}.dy-eats [data-diet]::before,.dy-eats [data-no]::before{display:none}
 #week .wgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))}
 .wday .b{padding:14px 16px 16px}.wday h3{margin:0;font-size:20px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}.wday h3 a{color:inherit;text-decoration:none}.wday h3 a:hover{text-decoration:underline}.wday h3 small{font:400 15px Atkinson,system-ui,sans-serif;color:var(--soft);white-space:nowrap}
 .wday ul{list-style:none;margin:0;padding:0;flex:1}.wday li{position:relative;display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:center;border-top:1px solid var(--line);padding:7px 0;min-height:66px}
@@ -887,6 +887,60 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 @keyframes cwturn{50%{transform:perspective(900px) rotateY(90deg)}}
 @media(max-width:600px){.cw{--ear:31px}.cw:has(.flip:hover),.cw:has(.flip:focus-visible){--ear:37px}.flip{width:52px;height:52px;min-height:52px}.cback .flmore{padding:4px 10px 4px 52px;font-size:12.5px}.cback .cbs{padding:12px 10px 4px}.cback{font-size:12.5px}.cback h3{font-size:15px}.cback .fk{font-size:19px}}
 @media(prefers-reduced-motion:reduce){.cw .card,.cback,.flip svg{transition:none}}
+/* sliding banner: the headline stays, the row under it moves; the neighbours peek in at the sides */
+.hero{padding-inline:0;padding-block:clamp(22px,3vw,40px) clamp(20px,2.6vw,36px)}
+.hero .wrap{display:block;padding-inline:max(5vw,16px);max-width:calc(1240px + 10vw)}
+.hero p.sub{margin:10px 0 0;max-width:none}
+.hb{margin-top:clamp(18px,2.2vw,28px)}
+.hb-t{--w:min(1040px,76vw);display:flex;gap:clamp(12px,1.6vw,22px);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;padding:6px calc((100% - var(--w))/2) 16px;position:relative}
+.hb-t::-webkit-scrollbar{display:none}
+.hb-s{--bg2:var(--card);flex:0 0 var(--w);scroll-snap-align:center;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,44px);min-height:clamp(330px,33vw,430px);padding:clamp(22px,3vw,44px);background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:6px;text-decoration:none;box-shadow:var(--shadow);opacity:.5;transform:scale(.965);transition:opacity .35s,transform .35s;overflow:hidden;user-select:none;-webkit-user-drag:none}
+.hb-s.on{opacity:1;transform:none}.jump .hb-s{transition:none}
+.hb-s:not(.on):hover{opacity:.75}
+.hb-s:focus-visible{outline-offset:-5px}
+.hb-x{display:flex;flex-direction:column;align-items:flex-start}
+.hb-h{font:600 clamp(27px,3.3vw,48px)/1.1 Fraunces,Georgia,serif;letter-spacing:-.01em;text-wrap:balance}
+.hb-p{margin:14px 0 22px;font-size:18px;line-height:1.5}
+.hb-x .btn{display:inline-flex;align-items:center}
+.hb-1,.hb-1 .eyebrow{color:#FBF7F0}.hb-1{--bg2:#24402b;border-color:transparent}.hb-1 .eyebrow{color:#A8D5B0}.hb-1 .hb-x .btn.btn:not(.o){background:#F6E7C2;border-color:#F6E7C2;color:#2B2A26}
+.hb-2{--bg2:var(--mustard-bg)}.hb-5{--bg2:var(--leaf-bg)}
+.hb-v{position:relative;display:flex;align-items:center;justify-content:center;height:100%}
+.pl{display:block;border-radius:50%;overflow:hidden;aspect-ratio:1;box-shadow:0 10px 26px rgba(30,20,5,.22)}
+.pl img{display:block;width:100%;height:100%;transform:scale(1.27)}
+.hb-1 .pl{width:min(100%,350px)}
+.hb-tag{position:absolute;right:0;bottom:2%;max-width:80%;padding:10px 16px;background:light-dark(#FFFEF9,#1b241d);color:var(--ink);border-radius:4px;box-shadow:0 10px 24px rgba(0,0,0,.25);transform:rotate(-3deg);font-weight:700;font-size:16px;line-height:1.3}
+.hb-tag b{display:inline-block;margin:0 5px 0 8px;font-size:24px;color:var(--leaf);white-space:nowrap}.hb-tag small{font-weight:400;font-size:14px}
+.hb-pl{display:grid;width:min(100%,360px);grid-template-columns:repeat(6,1fr)}.hb-pl .pl:nth-child(1){grid-area:1/1/2/4}.hb-pl .pl:nth-child(2){grid-area:1/4/2/7;margin-top:22%}.hb-pl .pl:nth-child(3){grid-area:2/2/3/5;margin-top:-16%}
+.hb-c{position:absolute;right:0;bottom:4%;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.hb-c em{font-style:normal;font-size:16px;line-height:1.3;padding:8px 18px;background:var(--card);border-radius:8px;box-shadow:var(--shadow)}.hb-c em.on{font-weight:700;background:var(--card) var(--oval) center/calc(100% - 4px) calc(100% - 4px) no-repeat}
+.hb-7{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 12px;width:min(100%,430px)}.hb-7>span{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:15px;font-weight:700;color:var(--soft)}.hb-7 .pl{width:100%;box-shadow:0 5px 14px rgba(30,20,5,.18)}
+.hb-l{width:min(100%,360px);padding:14px 20px 14px 62px;border:1px solid var(--line);background:linear-gradient(90deg,transparent 46px,rgba(180,70,47,.45) 46px 48px,transparent 48px),light-dark(#FFFEF9,#141c16);box-shadow:var(--shadow);transform:rotate(1.5deg)}
+.hb-l>span{display:block;position:relative;padding:9px 0;border-bottom:1px solid light-dark(#D3DEE8,#2a3640);font-size:18px;line-height:1.35}.hb-l>span:last-child{border:0}
+.hb-l>span::before{content:"";position:absolute;left:-49px;top:9px;width:22px;height:22px;border:1.6px solid #8C8475;border-radius:3px 5px 4px 3px}.hb-l .ok{color:var(--soft);text-decoration:line-through var(--red) 2px}.hb-l .ok::before{background:var(--tick) center/120% no-repeat}
+.hb-r{width:min(100%,400px);padding:10px 20px;background:light-dark(#FFFEF9,#141c16);box-shadow:var(--shadow);transform:rotate(-1.5deg)}
+.hb-r>span{display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:17px;line-height:1.3}.hb-r>span:last-child{border:0}.hb-r>span>span{flex:1}.hb-r small{display:block;font-size:14px;color:var(--soft)}.hb-r s{color:var(--soft);font-size:15px}.hb-r b{white-space:nowrap;font-variant-numeric:tabular-nums}.hb-r .dn{color:var(--leaf)}.hb-r .up{color:var(--red)}
+.hb-n{display:flex;align-items:center;justify-content:center;gap:10px}
+.hb-n .round{width:48px;height:48px;min-height:48px}
+.hb-d{display:flex}.hb-d button{width:32px;height:44px;padding:0;background:none;position:relative}.hb-d button::before{content:"";position:absolute;inset:0;margin:auto;width:11px;height:11px;border-radius:50%;border:1.5px solid var(--soft)}.hb-d button[aria-current=true]::before{background:var(--red);border-color:var(--red);width:14px;height:14px}
+.hb-pp{width:44px;padding:0;background:none;color:var(--soft);display:inline-flex;align-items:center;justify-content:center}.hb-pp[hidden]{display:none}
+@media(max-width:760px){.hb-t{--w:84vw}.hb-s{grid-template-columns:minmax(0,1fr);grid-template-rows:200px auto;gap:18px;padding:18px 20px 22px;align-items:start}.hb-v{order:-1;height:200px}.hb-x{height:100%}.hb-x .btn{margin-top:auto}.hb-p{font-size:17px;margin:10px 0 16px}.hb-x .eyebrow{margin-bottom:6px;font-size:14px}
+.hb-1 .pl{width:200px}.hb-tag{bottom:0;max-width:74%;font-size:15px;padding:8px 12px}.hb-pl{width:210px}.hb-c em{font-size:15px;padding:6px 14px}.hb-7{gap:6px 10px;width:min(100%,300px)}.hb-7>span{font-size:13px;gap:2px}.hb-l{padding-block:4px}.hb-l>span{font-size:16px;padding:6px 0}.hb-l>span::before{top:5px}.hb-l>span:nth-child(5){display:none}.hb-l>span:nth-child(4){border:0}.hb-r{padding:2px 16px}.hb-r>span{padding:5px 0;font-size:15px}.hb-r small{font-size:13px}}
+@media(max-width:340px){.hb-tag b{margin-left:0;display:block}}
+@media(prefers-reduced-motion:reduce){.hb-s{transition:none}}
+/* the choices, one step under the other, with the week as the last one */
+.kies{border-top:1.5px dashed var(--line)}
+.ks{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr);gap:14px clamp(24px,4vw,56px);padding:28px 0;position:relative}
+.ks+.ks{border-top:1px solid var(--line)}.kies .ks:first-of-type{margin-top:14px}
+.ks-t{display:flex;gap:16px;align-items:flex-start}.ks-t h3{font-size:25px;line-height:1.2}.ks-t p.meta{margin:6px 0 0}
+.ks-n{flex:none;display:grid;place-items:center;width:46px;height:42px;background:var(--oval) center/100% 100% no-repeat;font:700 21px/1 Atkinson,system-ui,sans-serif}
+.ks-b>*:first-child{margin-top:0}.ks-b .dy-eats>b{flex:0 0 100%}
+.kies .chip:not([aria-pressed=true]){border-color:var(--line);background:var(--card)}
+.ks-b .heroMe{margin:18px 0 0;font-weight:400}
+.ks-r{margin-top:20px;max-width:460px}.ks-r input{width:100%;accent-color:var(--leaf)}
+.ks-fit{font-weight:700;text-align:center;margin:0 0 18px}
+.weekc{margin:10px 0 0;font-weight:700}.weekc a{font-weight:400;margin-left:6px;white-space:nowrap}
+.numsp{margin:8px 0 0}#gerechten .search{margin-top:18px;max-width:760px}#gerechten .found{max-width:760px}
+@media(max-width:820px){.ks{grid-template-columns:minmax(0,1fr);padding:24px 0}.ks-t h3{font-size:22px}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -895,36 +949,45 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <nav><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#prijzen">{{nav_prices}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#mail" class="x">{{nav_news}}</a><a href="#hoe" class="x">{{nav_how}}</a><button id="acct" class="acct" hidden aria-haspopup="dialog" aria-expanded="false" aria-label="{{acct}}" title="{{acct}}"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5.2 19c.7-3.4 3.4-5.2 6.8-5.2s6.1 1.8 6.8 5.2"/><path class="rp" d="M4.2 21.3c4.6-.9 10.3-1 15.6-.3"/></svg></button><label class="land"><span class="flag" aria-hidden="true"></span><b id="land-n" aria-hidden="true">{{land_nl}}</b><select id="land" aria-label="{{land_label}}"><option value="nl">{{land_nl}}</option><option value="de">{{land_de}}</option><option value="be">{{land_be}}</option></select></label><select id="lang" class="lang" aria-label="{{lang_label}}">{{lang_options}}</select></nav></div><nav class="ptabs" aria-label="{{nav_sections}}"><a href="#gerechten">{{nav_dishes}}</a><a href="#dieten">{{nav_diets}}</a><a href="#prijzen">{{nav_prices}}</a><a href="#mijn-dag">{{nav_day}}</a><a href="#week">{{nav_week}}</a><a href="#winkel">{{sm_nav}}</a><a href="#mail">{{nav_news}}</a><a href="#hoe">{{nav_how}}</a></nav><p class="landno" id="landno" aria-live="polite" hidden></p></header>
 
 <main id="home">
-<section class="band hero"><div class="wrap">
-<div>
-<p class="eyebrow" id="heroe">{{eyebrow}}</p>
+<section class="band hero">
+<div class="wrap"><p class="eyebrow" id="heroe">{{eyebrow}}</p>
 <h1>{{h1}}</h1>
-<p class="sub"><span data-lt="hero_p">{{hero_p}}</span> <span id="heroc">{{hero_c}}</span> <b><span data-lt="prices">{{prices_of}}</span>.</b></p>
-<div class="meta meline" data-why="home" hidden></div>
-<div class="heroMe" id="heroMe"></div>
-<label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input id="q" type="search" placeholder="{{search_ph}}" data-short="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off" enterkeyhint="search"></label>
-<div class="found" id="found" hidden></div>
-<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="zero" aria-pressed="false">{{no_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="halal" aria-pressed="false" title="{{halal_def}}">{{di_halal_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
-<div class="pp"><label for="pers">{{persons_label}}</label>
-<select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
-<button type="button" class="shb" data-shd><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.6c-3.700-4.200-6-7.300-6-10.300a6 6 0 0 1 12 0c0 3-2.300 6.100-6 10.300z"/><path class="rp" d="M12 8.200c1.200 0 2.100.9 2.100 2.100s-.9 2.200-2.100 2.200-2.200-1-2.200-2.200.9-2.100 2.200-2.100"/></svg><span></span></button>
+<p class="sub">{{hero_s}} <span id="heroc">{{hero_c}}</span></p></div>
+<div class="hb" id="hb" role="region" aria-roledescription="carousel" aria-label="{{hb_l}}"><div class="hb-t" id="hb-t">
+<a class="hb-s hb-1" href="#gerechten" draggable="false"><span class="hb-x"><span class="eyebrow">{{hb1_e}}</span><span class="hb-h" role="heading" aria-level="2">{{hb1_h}}</span><span class="hb-p">{{hb1_p}}</span><span class="btn" data-hb="b1">{{hb1_b}}</span></span><span class="hb-v" data-hb="1" aria-hidden="true"></span></a>
+<a class="hb-s hb-2" href="#start" draggable="false"><span class="hb-x"><span class="eyebrow">{{hb2_e}}</span><span class="hb-h" role="heading" aria-level="2">{{hb2_h}}</span><span class="hb-p">{{hb2_p}}</span><span class="btn" data-hb="b2">{{hb2_b}}</span></span><span class="hb-v" data-hb="2" aria-hidden="true"></span></a>
+<a class="hb-s hb-3" href="#kies" draggable="false"><span class="hb-x"><span class="eyebrow">{{hb3_e}}</span><span class="hb-h" role="heading" aria-level="2">{{hb3_h}}</span><span class="hb-p">{{hb3_p}}</span><span class="btn" data-hb="b3">{{hb3_b}}</span></span><span class="hb-v" data-hb="3" aria-hidden="true"></span></a>
+<a class="hb-s hb-4" href="#winkel" draggable="false"><span class="hb-x"><span class="eyebrow">{{hb4_e}}</span><span class="hb-h" role="heading" aria-level="2">{{hb4_h}}</span><span class="hb-p">{{hb4_p}}</span><span class="btn" data-hb="b4">{{hb4_b}}</span></span><span class="hb-v" data-hb="4" aria-hidden="true"></span></a>
+<a class="hb-s hb-5" href="#prijzen" draggable="false"><span class="hb-x"><span class="eyebrow">{{hb5_e}}</span><span class="hb-h" role="heading" aria-level="2">{{hb5_h}}</span><span class="hb-p">{{hb5_p}}</span><span class="btn" data-hb="b5">{{hb5_b}}</span></span><span class="hb-v" data-hb="5" aria-hidden="true"></span></a>
 </div>
+<div class="hb-n" id="hb-n"><button type="button" class="round" id="hb-prev" aria-label="{{hb_prev}}"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5"/></svg></button><span class="hb-d" id="hb-d"></span><button type="button" class="hb-pp" id="hb-pp" hidden></button><button type="button" class="round" id="hb-next" aria-label="{{hb_next}}"><svg class="ic" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5"/></svg></button></div></div>
+</section>
+
+<section class="band kies" id="kies"><div class="wrap">
+<p class="eyebrow">{{ks_e}}</p><h2>{{ks_h}}</h2><p class="lead" style="margin:0">{{ks_p}}</p>
+<div class="meta meline" data-why="home" hidden></div>
+<div class="ks"><div class="ks-t"><b class="ks-n" aria-hidden="true">1</b><div><h3>{{ks1_h}}</h3><p class="meta">{{ks1_p}}</p></div></div><div class="ks-b"><div class="dy-eats" role="group" aria-label="{{dy_diet}}"><b>{{dy_diet}}</b><span data-diets></span></div>
+<div class="dy-eats" role="group" aria-label="{{me_no}}"><b>{{me_no}}</b><span id="ks-no"></span></div>
+<p class="meta dy-eatp" data-few aria-live="polite" hidden></p>
+<div class="heroMe" id="heroMe"></div></div></div>
+<div class="ks"><div class="ks-t"><b class="ks-n" aria-hidden="true">2</b><div><h3>{{ks2_h}}</h3><p class="meta">{{ks2_p}}</p></div></div><div class="ks-b"><div class="pp"><label for="pers">{{persons_label}}</label>
+<select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+<div class="dy-eats" role="group" aria-label="{{dy_eats}}"><b>{{dy_eats}}</b><span data-eats></span></div>
+<p class="meta dy-eatp">{{dy_eats_p}} <a href="#mijn-dag">{{dy_goal}}: <span id="wgoal"></span> kcal</a></p></div></div>
+<div class="ks"><div class="ks-t"><b class="ks-n" aria-hidden="true">3</b><div><h3>{{ks3_h}}</h3><p class="meta">{{ks3_p}}</p></div></div><div class="ks-b"><div class="pp"><label for="wshop">{{week_shop}}</label><select class="inp wsel" id="wshop"></select></div>
+<button type="button" class="shb" data-shd><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.6c-3.700-4.200-6-7.300-6-10.300a6 6 0 0 1 12 0c0 3-2.300 6.100-6 10.300z"/><path class="rp" d="M12 8.200c1.200 0 2.100.9 2.100 2.100s-.9 2.200-2.100 2.200-2.200-1-2.200-2.200.9-2.100 2.200-2.100"/></svg><span></span></button>
+<div class="ks-r"><label for="ks-r"><b>{{bl_h}}</b></label><input type="range" id="ks-r" min="0" max="10" step="1"><div class="ends"><span>{{cheapest}}</span><span>{{mostbio}}</span></div><p class="meta" id="ks-m" aria-live="polite"></p></div></div></div>
+<div class="ks ks-sw"><div class="ks-t"><b class="ks-n" aria-hidden="true">4</b><div><h3>{{ks4_h}}</h3><p class="meta">{{ks4_p}}</p></div></div><div class="ks-b"><p class="ks-fit" id="ks-fit" aria-live="polite"></p>
 <div class="tip"><div class="stack3" aria-live="polite"><a class="tipcard" id="tipcard" href="#"></a></div>
 <div class="tipbtns" id="tipbtns"><button class="round" id="tipno" aria-label="{{tip_no}}" title="{{tip_no}}"><svg class="ic" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7l10 10M17 7L7 17"/></svg></button><span class="meta" id="tipday"></span><button class="round yes" id="tipyes" aria-label="{{tip_yes}}" title="{{tip_yes}}"><svg class="ic" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="stroke-width:1.9"><path d="M5.5 12.5l4.2 4.2L18.5 7.5"/></svg></button></div>
 <a class="twk" id="tipweek" href="#week"></a>
 <p class="meta tipmsg" id="tipmsg" aria-live="polite"></p>
-<div class="tipact" id="tipact"></div></div>
+<div class="tipact" id="tipact"></div></div></div></div>
 </div></section>
-<div class="numsband"><div class="wrap"><ul class="numrow" id="nums" aria-label="{{nums_label}}"></ul></div></div>
-<div class="ticker" aria-label="{{ticker_label}}"><div class="in" id="ticker"></div></div>
 
 <section class="band week" id="week"><div class="wrap">
-<div class="headrow"><div><p class="eyebrow">{{week_eyebrow}}</p><h2>{{week_h}}</h2><p class="lead" id="weekp" style="margin:0">{{week_p}}</p><div class="meta meline" data-why="week" hidden></div></div>
-<div class="row"><label class="meta" for="wshop">{{week_shop}}</label><select class="inp wsel" id="wshop"></select><button class="btn" id="wauto" type="button">{{week_auto}}</button><button class="btn o" id="wclear" type="button">{{week_clear}}</button></div></div>
-<div class="dy-eats" role="group" aria-label="{{dy_diet}}"><b>{{dy_diet}}</b><span data-diets></span></div>
-<p class="meta dy-eatp" data-few aria-live="polite" hidden></p>
-<div class="dy-eats" role="group" aria-label="{{dy_eats}}"><b>{{dy_eats}}</b><span data-eats></span></div>
-<p class="meta dy-eatp">{{dy_eats_p}} <a href="#mijn-dag">{{dy_goal}}: <span id="wgoal"></span> kcal</a></p>
+<div class="headrow"><div><div class="ks-t"><b class="ks-n" aria-hidden="true">5</b><div><p class="eyebrow">{{week_eyebrow}}</p><h2>{{week_h}}</h2></div></div><p class="lead" id="weekp" style="margin:0">{{week_p}}</p><p class="weekc" id="weekc"></p><div class="meta meline" data-why="week" hidden></div></div>
+<div class="row"><button class="btn" id="wauto" type="button">{{week_auto}}</button><button class="btn o" id="wclear" type="button">{{week_clear}}</button></div></div>
 <div class="wgrid" id="wgrid"></div>
 <p class="meta small2 dy-cn">{{dy_cost_note}}</p>
 <div class="tots" id="wtots"></div>
@@ -941,6 +1004,9 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <p data-hs="pc" hidden>{{hs_pc}}</p><p data-hs="lost" hidden>{{hs_lost}}</p></div>
 <div class="hs-b"><button type="button" class="btn" id="hs-go"></button><button type="button" class="btn o" id="hs-no">{{hs_no}}</button></div></div></div></section>
 
+<div class="numsband"><div class="wrap"><ul class="numrow" id="nums" aria-label="{{nums_label}}"></ul><p class="meta numsp"><span data-lt="prices">{{prices_of}}</span>.</p></div></div>
+<div class="ticker" aria-label="{{ticker_label}}"><div class="in" id="ticker"></div></div>
+
 <section class="band drop" id="goedkoper"><div class="wrap">
 <p class="eyebrow">{{drop_eyebrow}}</p><h2>{{drop_h}}</h2><p class="lead" id="droplead" style="margin:0"></p>
 <div class="droprow" id="drops"></div>
@@ -950,6 +1016,9 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 <section class="band" id="gerechten"><div class="wrap">
 <div class="headrow"><div><h2>{{all_h}}</h2><p class="lead" style="margin:0" data-lt="all_lead">{{all_lead}}</p></div>
 <div class="seg2" role="group" aria-label="{{sort_label}}"><button data-s="veg" aria-pressed="true">{{sort_veg}}</button><button data-s="ppe" aria-pressed="false">{{me_s_ppe}}</button><button data-s="bio" aria-pressed="false">{{sort_bio}}</button><button data-s="price" aria-pressed="false">{{sort_price}}</button><button data-s="time" aria-pressed="false">{{sort_time}}</button></div></div>
+<label class="search"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="M15.4 15.4l4.6 4.6"/><path class="rp" d="M7.6 10.2c.1-1.5 1.1-2.6 2.6-2.8"/></svg><input id="q" type="search" placeholder="{{search_ph}}" data-short="{{search_ph_s}}" aria-label="{{search_ph}}" autocomplete="off" enterkeyhint="search"></label>
+<div class="found" id="found" hidden></div>
+<div class="quick" role="group" aria-label="{{quick_label}}"><button class="chip" data-q="bio" aria-pressed="false" title="{{bio_def}}">{{q_bio}}</button><button class="chip" data-q="veg" aria-pressed="false">{{q_veg}}</button><button class="chip" data-q="zero" aria-pressed="false">{{no_veg}}</button><button class="chip" data-q="vega" aria-pressed="false">{{q_vega}}</button><button class="chip" data-q="vegan" aria-pressed="false">{{di_vegan_h}}</button><button class="chip" data-q="pesc" aria-pressed="false" title="{{di_pesc_p}}">{{di_pesc_h}}</button><button class="chip" data-q="meat" aria-pressed="false" title="{{meat_def}}">{{di_meat_h}}</button><button class="chip" data-q="halal" aria-pressed="false" title="{{halal_def}}">{{di_halal_h}}</button><button class="chip" data-q="prot" aria-pressed="false" title="{{prot_def}}">{{di_prot_h}}</button><button class="chip" data-q="carb" aria-pressed="false" title="{{carb_def}}">{{q_carb}}</button><button class="chip" data-q="fast" aria-pressed="false">{{q_fast}}</button><a class="chip" href="#dieten">{{all_diets}}</a></div>
 <div class="meta meline" id="meline" data-why="list"></div>
 <div class="ctabs filters" id="course" role="group" aria-label="{{course_label}}"></div>
 <div class="filters" role="group" aria-label="Filter"><span class="fl">{{without}}</span><span id="algs" class="filters" style="margin:0"></span></div>
@@ -1750,7 +1819,7 @@ function week(){
   bioBar();
   dyInit();if(!loMsg)loUndo=null;const n=st.pers,days=T.days.split('|'),plan=st.dy.days.filter(isPlan),ws=plan.flatMap(dyList);
   const sel=document.getElementById('wshop');sel.innerHTML=`<option value="mix">${T.week_mix}</option>`+SK.map(k=>`<option value="${k}"${st.wshop===k?' selected':''}>${SH[k]}</option>`).join('');
-  eatUI();document.getElementById('weekp').textContent=T[{prot:'me_week_prot',carb:'me_week_carb'}[foc()]||(dyHas('meat')?'me_week_meat':'week_p')];
+  eatUI();weekc();document.getElementById('weekp').textContent=T[{prot:'me_week_prot',carb:'me_week_carb'}[foc()]||(dyHas('meat')?'me_week_meat':'week_p')];
   document.getElementById('wgrid').innerHTML=plan.length?st.dy.days.map((d,i)=>{
     const a=dyList(d),z=dySum(a),open=`data-w="open" data-i="${i}"`;
     const btn=(w,t,txt,lab)=>`<button type="button" class="ib" data-w="${w}" data-i="${i}" data-t="${t}" aria-label="${lab}" title="${lab}">${txt}</button>`;
@@ -1959,7 +2028,7 @@ document.getElementById('wz').addEventListener('input',e=>{
 });
 const fewP=()=>st.me.few===2?T.me_none_p:tr('me_few_p',{n:FEW_MAX}),setFew=v=>{const n=v==='2'?2:true;st.me.few=st.me.few===n?false:n};
 function heroMe(){
-  const m=st.me.made;document.getElementById('heroMe').innerHTML=m?`<span>${esc(st.name?tr('wz_hi',{name:st.name,cl:className()}):className())}</span><a class="btn" href="#mijn">${T.my_h}</a>`:`<span>${T.wz_hero}</span><a class="btn" href="#start">${T.wz_btn}</a>`;
+  const m=st.me.made;document.getElementById('heroMe').innerHTML=m?`<span>${esc(st.name?tr('wz_hi',{name:st.name,cl:className()}):className())}</span><a class="btn" href="#mijn">${T.my_h}</a>`:`<span>${T.ks_more}</span><a class="btn o" href="#start">${T.wz_btn}</a>`;
 }
 /* ---------- profile page: the week at a glance (#pweek) and what the choices mean (#pmean) ---------- */
 /* fibre: 12.6-14.6 g per 1000 kcal, ages 2 and up (Gezondheidsraad, July 2026). Protein: 0.83 g per kilo for adults, 1.08 when vegan (Voedingscentrum) */
@@ -2045,6 +2114,67 @@ document.addEventListener('click',e=>{
   st.me.off=b.dataset.me==='off';syncMe();dyInit();save();
   if(v.contains('v-day'))dayView();else if(v.contains('dish')){dishPills(cur);dish()}else home();
   scrollBy({top:w.getBoundingClientRect().top-y,behavior:'instant'});const n=w.querySelector('button');if(n)n.focus({preventScroll:true})});
+/* ---------- sliding banner on top of the home page. The pictures come from the visitor's own choices and today's prices ---------- */
+const hbE=i=>document.getElementById('hb'+i);
+function heros(){
+  const v=(n,h)=>{hbE('-t').querySelector(`.hb-s:not([data-c]) [data-hb="${n}"]`).innerHTML=h};
+  const a=mine(D.dinners).filter(x=>x.img),cheap=a.filter(x=>bioBest(x).share>=0.9).sort((p,q)=>bioBest(p).cost-bioBest(q).cost)[0]||a[0],mix=[...a].sort((p,q)=>dayRnd(p.id)-dayRnd(q.id)),pl=x=>`<i class="pl"><img src="${esc(x.img.file)}" alt="" draggable="false" width="800" height="800"></i>`;
+  const days=st.dy.days.map(d=>dyBy.get(d.d)),wk=days.map((m,i)=>m&&m.img?m:mix[i%mix.length]);
+  v(1,`${pl(cheap)}<span class="hb-tag">${esc(cheap.name)}<b>${bioPrice(cheap)}</b><small>${T.bio}</small></span>`);
+  v(2,`<span class="hb-pl">${mix.slice(7,10).map(pl).join('')}</span><span class="hb-c">${['vega','halal','prot'].map((k,i)=>`<em class="${dyHas(k)||!meSet()&&i===new Date().getDate()%3?'on':''}">${T['di_'+k+'_h']}</em>`).join('')}</span>`);
+  v('b2',st.me.made?T.my_h:T.hb2_b);hbE('-t').querySelector('.hb-2:not([data-c])').href=st.me.made?'#mijn':'#start';
+  v(3,`<span class="hb-7">${wk.map((m,i)=>`<span>${pl(m)}${T.days2.split('|')[i]}</span>`).join('')}</span>`);
+  const l=(days.find(Boolean)&&byId(days.find(Boolean).base)||mix[3]).lines.filter(([i])=>D.ing[i]).slice(0,5);
+  v(4,`<span class="hb-l">${l.map(([i],n)=>`<span class="${n<2?'ok':''}">${esc(D.ing[i].name)}</span>`).join('')}</span>`);
+  const mv=prMoves().filter(m=>SK.includes(m.k)&&(!halOn||!NOHAL.has(m.id)&&!HALI.some(h=>h[0]===m.id))&&(!dyHas('vega')&&!dyHas('vegan')||!D.meat.includes(m.id)&&!D.fish.includes(m.id))&&Math.abs(m.ch)<.6),two=f=>{const s=new Set;return mv.filter(f).filter(m=>!s.has(m.id)&&s.add(m.id)).slice(0,2)},mm=[...two(m=>m.ch<0),...two(m=>m.ch>0)];
+  v(5,`<span class="hb-r">${mm.length?mm.map(m=>`<span><span>${esc(D.ing[m.id].name)}<small>${SHORT[m.k]}</small></span><s>${eur(m.was)}</s><b class="${m.ch<0?'dn':'up'}">${eur(m.now)}</b></span>`).join(''):a.slice(0,4).map(x=>`<span><span>${esc(x.name)}</span><b>${bioPrice(x)}</b></span>`).join('')}</span>`);
+  hbClone();
+}
+/* a copy of the last slide in front and of the first one behind, so that something peeks in on both sides and the row never ends */
+function hbClone(){
+  const t=hbE('-t'),r=[...t.querySelectorAll('.hb-s:not([data-c])')],old=t.querySelectorAll('[data-c]').length;
+  const c=(e,n)=>{const q=e.cloneNode(true);q.dataset.c=n;q.tabIndex=-1;q.setAttribute('aria-hidden','true');q.classList.remove('on');const o=t.querySelector(`[data-c="${n}"]`);if(o)o.replaceWith(q);else n==='a'?t.prepend(q):t.append(q)};
+  c(r[r.length-1],'a');c(r[0],'z');if(!old)hbInit(r);
+}
+function hbInit(r){
+  const t=hbE('-t'),all=()=>[...t.children],still=matchMedia('(prefers-reduced-motion:reduce)');let at=0,run=!still.matches,hov=false,tm=0,w=0;
+  const pos=e=>{const a=e.getBoundingClientRect(),b=t.getBoundingClientRect();return t.scrollLeft+a.left+a.width/2-b.left-b.width/2},
+    to=(e,b)=>t.scrollTo({left:pos(e),behavior:b||(still.matches?'instant':'smooth')}),
+    near=()=>all().reduce((p,e)=>Math.abs(pos(e)-t.scrollLeft)<Math.abs(pos(p)-t.scrollLeft)?e:p),
+    idx=e=>e.dataset.c==='a'?r.length-1:e.dataset.c==='z'?0:r.indexOf(e);
+  const mark=()=>{const e=near(),i=idx(e);for(const q of all())q.classList.toggle('on',idx(q)===i&&(q===e||!q.dataset.c));at=i;[...hbE('-d').children].forEach((b,n)=>b.setAttribute('aria-current',n===i))};
+  const settle=()=>{const e=near();if(e.dataset.c){t.classList.add('jump');to(r[idx(e)],'instant');mark();requestAnimationFrame(()=>t.classList.remove('jump'))}};
+  const move=n=>{const a=all(),k=a.indexOf(near())+n;to(a[Math.max(0,Math.min(a.length-1,k))])};
+  hbE('-d').innerHTML=r.map((e,i)=>`<button type="button" aria-label="${esc(tr('hb_go',{n:i+1,t:e.querySelector('.hb-h').textContent}))}"></button>`).join('');
+  const pp=hbE('-pp'),ui=()=>{pp.hidden=still.matches;pp.innerHTML=`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${run?'M8.5 6v12M15.5 6v12':'M8 5.5l10 6.5-10 6.5z'}"/></svg>`;pp.setAttribute('aria-label',run?T.hb_pause:T.hb_play);pp.title=run?T.hb_pause:T.hb_play},stop=()=>{if(run){run=false;ui()}};
+  t.addEventListener('scroll',()=>{mark();clearTimeout(tm);tm=setTimeout(settle,140)},{passive:true});
+  /* a slide at the side comes to the middle first; the one in the middle is a link */
+  t.addEventListener('click',e=>{const s=e.target.closest('.hb-s');if(!s||s===near()&&!s.dataset.c)return;e.preventDefault();stop();to(s)});
+  t.addEventListener('focusin',e=>{const s=e.target.closest('.hb-s');if(s&&s.matches(':focus-visible')){stop();to(s)}});
+  t.addEventListener('keydown',e=>{if(e.key!=='ArrowLeft'&&e.key!=='ArrowRight')return;e.preventDefault();stop();const n=r[(at+(e.key==='ArrowLeft'?r.length-1:1))%r.length];n.focus({preventScroll:true});to(n)});
+  for(const v of ['pointerdown','wheel'])t.addEventListener(v,e=>{if(v!=='wheel'||Math.abs(e.deltaX)>Math.abs(e.deltaY))stop()},{passive:true});
+  hbE('').addEventListener('pointerenter',e=>{hov=e.pointerType==='mouse'});hbE('').addEventListener('pointerleave',()=>{hov=false});
+  hbE('-prev').addEventListener('click',()=>{stop();move(-1)});hbE('-next').addEventListener('click',()=>{stop();move(1)});
+  hbE('-d').addEventListener('click',e=>{const i=[...hbE('-d').children].indexOf(e.target.closest('button'));if(i>=0){stop();to(r[i])}});
+  pp.addEventListener('click',()=>{run=!run;ui();if(run)move(1)});
+  setInterval(()=>{const b=t.getBoundingClientRect();if(run&&!hov&&!document.hidden&&b.width&&b.bottom>120&&b.top<innerHeight)move(1)},7000);
+  /* also when the home page comes back into view: a hidden row has no width and forgets where it was */
+  new ResizeObserver(()=>{const q=t.clientWidth;if(q&&q!==w)to(r[at],'instant');w=q;if(q)mark()}).observe(t);
+  ui();
+}
+/* step 1 to 4: what you choose here counts for the swipe card, the week and the list */
+function choices(){
+  document.getElementById('ks-no').innerHTML=ALG.filter(a=>!Object.values(DYNO).includes(a)).map(a=>noChip('no',a)).join('');
+  document.getElementById('ks-fit').textContent=tr('me_fit',{a:D.dinners.filter(x=>ok(x)&&meDiet(x)).length,b:D.dinners.length});
+}
+function weekc(){
+  const no=noAll().filter(a=>!Object.values(DYNO).includes(a)),e=[per(st.pers),...DIETS.map(d=>d[0]).filter(dyHas).map(k=>T[k==='glu'||k==='milk'?'dy_no_'+k:'di_'+k+'_h']),...(no.length?[`${T.wz_r_no.toLowerCase()} ${no.map(a=>T['alg_'+a]).join(', ')}`]:[]),SK.includes(st.wshop)?SH[st.wshop]:T.week_mix];
+  document.getElementById('weekc').innerHTML=`${esc(e.join(' · '))} <a href="#kies">${T.me_change}</a>`;
+}
+document.getElementById('kies').addEventListener('click',e=>{
+  const b=e.target.closest('[data-diet],[data-no],[data-eat]');if(!b)return;const {diet,no,eat}=b.dataset;
+  if(eat)setEat(eat);else{st.me.off=false;if(diet)setDiet(diet);else{st.no=st.no.includes(no)?st.no.filter(a=>a!==no):[...st.no,no];refit()}}
+  save();home();const n=document.querySelector(`#kies [data-${diet?'diet':no?'no':'eat'}="${diet||no||eat}"]`);if(n)n.focus({preventScroll:true})});
 function home(){
   halSync();
   const sorted0=pick(),sorted=st.onlyfav?sorted0.filter(isFav):sorted0;
@@ -2057,7 +2187,7 @@ function home(){
   document.getElementById('count').textContent=tr('count',{a:sorted.length,b:coursePool().length});
   document.getElementById('course').innerHTML=(sq().length?['a',...COURSES]:COURSES).map(c=>`<button class="chip" data-c="${c}" aria-pressed="${c===course}">${c==='a'?T.se_every:T['dy_'+c]} <small>${sq().length?pick(poolOf(c)).filter(x=>!st.onlyfav||isFav(x)).length:poolOf(c).length}</small></button>`).join('');
   document.getElementById('cards').innerHTML=sorted.map(card).join('')||`<p class="meta">${st.onlyfav&&!st.fav.length?T.nofav:sqNone()}</p>`;
-  found();tip();ticker();extras();week();nums();drops();
+  found();heros();choices();tip();ticker();extras();week();nums();drops();
 }
 
 /* dish page: nutrition ring, share of the day, veg sides, also try */
@@ -2921,8 +3051,9 @@ function bioBar(){
   const share=has?bioShare(B):D.dinners.reduce((a,x)=>a+shown(x).share,0)/D.dinners.length;
   const price=has?ap(rough(B),eur(now)):'≈ '+eur(now),pct=PCT.format(share);
   blEl('pill').innerHTML=`<svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h7.4M16.6 8H20M4 16h3.4M12.6 16H20"/><path class="rp" d="M14 5.3c1.6-.1 2.8 1.2 2.8 2.7 0 1.6-1.3 2.8-2.9 2.8-1.5-.1-2.7-1.3-2.6-2.9.1-1.5 1.2-2.5 2.7-2.6"/><circle cx="10" cy="16" r="2.6"/></svg><span><b>${price}</b> ${has?T.bl_pw:T.bl_pp}<span class="bb"> · ${pct} ${T.bio}</span></span>`;
-  blEl('r').value=st.bio;blEl('r').setAttribute('aria-valuetext',`${eur(now)}, ${pct} ${T.bio}`);
+  for(const r of [blEl('r'),document.getElementById('ks-r')])r.value=st.bio,r.setAttribute('aria-valuetext',`${eur(now)}, ${pct} ${T.bio}`);
   blEl('sum').innerHTML=`<b>${price}</b><span class="meta">${has?tr('bl_week',{n:plan.length,persons:per(st.pers)}):T.bl_avg}<br>${pct} ${T.bio}</span>`;
+  document.getElementById('ks-m').innerHTML=`${price} ${has?T.bl_pw:T.bl_pp} · ${pct} ${T.bio}`;
   const save=val(10)-now,more=now-val(0),was=has&&save>=0.01?atWeek(ws,10).items.filter(e=>e.buy&&e.bio):[],bioNow=new Set(has?B.items.filter(e=>e.bio).map(e=>e.id):[]),reg=[...new Map(was.filter(e=>!bioNow.has(e.id)).sort((a,b)=>b.cost-a.cost).map(e=>[e.id,inText(e.name)])).values()];
   blEl('msg').textContent=[save>=0.01?tr(has?'bl_save':'bl_savep',{x:eur(save)}):'',st.bio===10&&more>=0.01?tr(has?'bl_can':'bl_canp',{x:eur(more)}):'',reg.length?tr('bl_reg',{list:reg.slice(0,3).join(', ')+(reg.length>3?' '+tr('bl_more',{n:reg.length-3}):'')}):''].filter(Boolean).join(' ');
   const S=has?['mix',...SK].map(k=>[k,tot(st.bio,k)]):[],lo=Math.min(...S.map(z=>z[1]));blEl('sh').hidden=!has;
@@ -2944,6 +3075,7 @@ blEl('r').addEventListener('input',e=>{
   if(document.body.classList.contains('v-home'))for(const a of document.querySelectorAll('#cards .card')){const x=byId(a.getAttribute('href').slice(1)),b=shown(x);a.querySelector('.biob').outerHTML=cardBadge(b);a.querySelector('.bp').innerHTML=cardPrice(x,b)}
 });
 blEl('r').addEventListener('change',()=>{save();bioView()});
+{const r=document.getElementById('ks-r');for(const v of ['input','change'])r.addEventListener(v,()=>{blEl('r').value=r.value;blEl('r').dispatchEvent(new Event(v))})}
 blEl('shops').addEventListener('click',e=>{const b=e.target.closest('[data-sh]');if(!b)return;const k=b.dataset.sh;st.wshop=k;save();bioView();const n=blEl('shops').querySelector(`[data-sh="${k}"]`);if(n)n.focus({preventScroll:true})});
 for(const s of Object.keys(SH0))document.getElementById('s-'+s).hidden=!SK.includes(s);document.getElementById('s-ah').parentNode.classList.toggle('many',SK.length>4); /* more than four: rows of three */
 if(!SK.includes(st.shop))st.shop=SK[0];
@@ -3143,9 +3275,9 @@ document.getElementById('lgoo-b').addEventListener('click',async()=>{
    the round buttons too, and on phones for the whole top of the home page, which has its own search field */
 {const by=i=>document.getElementById(i),ck=by('ck'),bl=by('bl'),all=q=>[...document.querySelectorAll(q)],days='#tipbtns,#tipweek,#dy-days',small=matchMedia('(max-width:820px)');let q=0;
   const hit=(e,sel)=>{const r=e.getBoundingClientRect();return !e.querySelector(':focus-visible')&&!!r.height&&all(sel).some(z=>{const k=z.getBoundingClientRect();return k.height>0&&k.top<r.bottom+4&&k.bottom>r.top-4&&k.left<r.right&&k.right>r.left})};
-  const f=()=>{q=0;const off=hit(ck,'.hero .search,'+days);ck.classList.toggle('dodge',off);
+  const f=()=>{q=0;const off=hit(ck,'#gerechten .search,#hb-n,'+days);ck.classList.toggle('dodge',off);
     document.body.style.setProperty('--ckh',ck.hidden||off?'0px':ck.offsetHeight+4+'px');
-    bl.classList.toggle('dodge',blEl('panel').hidden&&hit(bl,(small.matches?'.hero,':'.hero .search,')+days))};
+    bl.classList.toggle('dodge',blEl('panel').hidden&&hit(bl,(small.matches?'.hero,#kies,':'#gerechten .search,#hb-n,')+days))};
   const go=()=>{q=q||requestAnimationFrame(f)};addEventListener('scroll',go,{passive:true});addEventListener('resize',go);for(const e of [document.body,bl,ck])new ResizeObserver(go).observe(e);bl.addEventListener('focusin',go);bl.addEventListener('focusout',go)}
 document.getElementById('dlg-x').addEventListener('click',()=>menuClose(true));
 dlg.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;menuClose();if(a.hash===location.hash){if(a.hash==='#eten')document.getElementById('me').scrollIntoView();else scrollTo(0,0)}});
