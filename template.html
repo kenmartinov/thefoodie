@@ -2117,9 +2117,8 @@ document.addEventListener('click',e=>{
 /* ---------- sliding banner on top of the home page. The pictures come from the visitor's own choices and today's prices ---------- */
 const hbE=i=>document.getElementById('hb'+i);
 function heros(){
-  /* the photo of the plain pancakes shows bacon: not for people who do not eat that */
   const v=(n,h)=>{hbE('-t').querySelector(`.hb-s:not([data-c]) [data-hb="${n}"]`).innerHTML=h};
-  const a=mine(D.dinners).filter(x=>x.img),cheap=a.filter(x=>bioBest(x).share>=0.9&&!(x.id==='pannenkoeken'&&(halYes()||['vega','vegan','pesc'].some(dyHas)))).sort((p,q)=>bioBest(p).cost-bioBest(q).cost)[0]||a[0],mix=[...a].sort((p,q)=>dayRnd(p.id)-dayRnd(q.id)),pl=x=>`<i class="pl"><img src="${esc(x.img.file)}" alt="" draggable="false" width="800" height="800"></i>`;
+  const a=mine(D.dinners).filter(x=>x.img),cheap=a.filter(x=>bioBest(x).share>=0.9).sort((p,q)=>bioBest(p).cost-bioBest(q).cost)[0]||a[0],mix=[...a].sort((p,q)=>dayRnd(p.id)-dayRnd(q.id)),pl=x=>`<i class="pl"><img src="${esc(x.img.file)}" alt="" draggable="false" width="800" height="800"></i>`;
   const days=st.dy.days.map(d=>dyBy.get(d.d)),wk=days.map((m,i)=>m&&m.img?m:mix[i%mix.length]);
   v(1,`${pl(cheap)}<span class="hb-tag">${esc(cheap.name)}<b>${bioPrice(cheap)}</b><small>${T.bio}</small></span>`);
   v(2,`<span class="hb-pl">${mix.slice(7,10).map(pl).join('')}</span><span class="hb-c">${['vega','halal','prot'].map((k,i)=>`<em class="${dyHas(k)||!meSet()&&i===new Date().getDate()%3?'on':''}">${T['di_'+k+'_h']}</em>`).join('')}</span>`);
