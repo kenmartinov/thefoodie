@@ -1585,10 +1585,10 @@ function drops(){
   document.getElementById('drops').innerHTML=list.map(([d,x])=>`<div class="dw"><a class="dcard" href="#${x.id}"><span class="pct">−${pcs(Math.round((1-d.now/d.was)*100))}</span>${img(x,'')}<div class="b"><span class="n">${esc(x.name)}</span><span class="dpr"><b>${eur(d.now)}</b><s>${T.drop_was} ${eur(d.was)}</s></span><span class="meta">${SH0[d.shop]}</span>${gapLine(d)}</div></a><button class="small dadd" data-add="${x.id}" aria-pressed="${weekHas(x.id)}">${weekHas(x.id)?T.drop_in:T.drop_add}</button></div>`).join('');
 }
 /* dinners that fit the saved diet and allergens; everything when too few are left for a list */
-const meDiet=x=>st.me.off||dyDiet(x);
+const meDiet=x=>halFit(x)&&(st.me.off||dyDiet(x));
 /* halal (saved, or the filter button) always counts, also when few dinners are left */
-const halYes=()=>qf.has('halal')||!st.me.off&&dyHas('halal');
-const mine=a=>{if(halYes())a=a.filter(isHalal);const b=a.filter(x=>ok(x)&&meDiet(x));return b.filter(x=>bioBest(x).share>=0.9).length>=5?b:a};
+const halYes=()=>qf.has('halal')||!st.me.off&&dyHas('halal'),halFit=x=>!halYes()||isHalal(x);
+const mine=a=>{a=a.filter(halFit);const b=a.filter(x=>ok(x)&&meDiet(x));return b.filter(x=>bioBest(x).share>=0.9).length>=5?b:a};
 function ticker(){
   const a=mine(D.dinners).filter(x=>bioBest(x).share>=0.9).sort((a,b)=>bioBest(a).cost-bioBest(b).cost).slice(0,10);
   const one=a.map(x=>`<a href="#${x.id}">${esc(x.name)} <em>${eur(bioBest(x).cost)}</em></a>`).join('');
@@ -1714,7 +1714,7 @@ function wtips(B){
   if(!st.dy.days.some(d=>dyOn(d,'d')&&!d.d))return [];
   const out=[],seen=new Set();
   for(const e of B.items.filter(e=>!e.stock&&!NOTIP.has(e.id)&&e.left>=e.pr.g*0.25&&e.leftV>=0.4).sort((a,b)=>b.leftV-a.leftV)){
-    const x=D.dinners.filter(x=>x.img&&ok(x)&&dyDiet(x)&&!weekHas(x.id)&&!isNope(x.id)&&!seen.has(x.id)&&x.lines.some(([id])=>id===e.id)).sort((a,b)=>wscore(a)-wscore(b))[0];
+    const x=D.dinners.filter(x=>x.img&&ok(x)&&dyDiet(x)&&halFit(x)&&!weekHas(x.id)&&!isNope(x.id)&&!seen.has(x.id)&&x.lines.some(([id])=>id===e.id)).sort((a,b)=>wscore(a)-wscore(b))[0];
     if(!x)continue;seen.add(x.id);out.push({e,x});if(out.length>=3)break}
   return out;
 }
@@ -1895,7 +1895,7 @@ function sheet(){
 }
 function wizard(n){
   dyInit();n=Math.min(WZN+1,n);const el=document.getElementById('wz'),b=st.me.b||{};
-  const pic=(f,p)=>{const x=D.dinners.filter(z=>z.img&&f(z)).sort(p||(()=>0))[0];return x?`<img src="${esc(x.img.file)}" alt="" loading="lazy">`:''};
+  const pic=(f,p)=>{const x=D.dinners.filter(z=>z.img&&f(z)&&halFit(z)).sort(p||(()=>0))[0];return x?`<img src="${esc(x.img.file)}" alt="" loading="lazy">`:''};
   const card=(a,v,on,im,h,t)=>`<button type="button" class="wz-o" data-${a}="${v}" aria-pressed="${on}">${im}<span><b>${h}</b>${t}</span></button>`,chip=(a,v,on,t)=>`<button type="button" class="chip" data-${a}="${v}" aria-pressed="${on}">${t}</button>`;
   const opt=(a,on)=>a.map(([k,t])=>`<option value="${k}"${String(on)===String(k)?' selected':''}>${esc(t)}</option>`).join(''),sexes=[['v',T.bd_v],['m',T.bd_m],['x',T.bd_x]];
   let h='',body='';
@@ -2092,7 +2092,8 @@ function prChart(el,k,span){
   el.onkeydown=e=>{const s={ArrowLeft:-1,ArrowRight:1}[e.key];if(s){e.preventDefault();show(Math.max(0,Math.min(n-1,cur+s)))}};
 }
 function pricesView(){
-  const a=prMoves(),q=i=>document.getElementById(i),live=SK.filter(k=>HI.shops[k]&&!HI.shops[k].frozen&&HI.dates.length>1&&HI.shops[k].n),d0=HI.dates[0];
+  /* with halal on: no pork, and not the prices of the regular meat that halSync() has swapped */
+  const a=prMoves().filter(m=>!halOn||!NOHAL.has(m.id)&&!HALI.some(h=>h[0]===m.id)),q=i=>document.getElementById(i),live=SK.filter(k=>HI.shops[k]&&!HI.shops[k].frozen&&HI.dates.length>1&&HI.shops[k].n),d0=HI.dates[0];
   q('pr-mv').innerHTML=HI.base&&SK.some(k=>HI0[k])?prBox('dn',a.filter(m=>m.ch<0))+prBox('up',a.filter(m=>m.ch>0)):'';
   q('pr-sp').textContent=d0&&SK.some(k=>HI0[k])?tr('pr_shops_p',{date:prLong(d0)}):'';
   const now=k=>{const v=HI.shops[k].ix;return v[v.length-1]};
@@ -2298,15 +2299,15 @@ const DIETS=[['vega',isVega,()=>qf.add('vega')],['vegan',isVegan,()=>qf.add('veg
 const addNo=a=>{if(!st.no.includes(a))st.no=[...st.no,a];save()};
 let diSort='c';
 function diets(){
-  const no=document.getElementById('di-no'),na=noAll();no.hidden=!na.length;no.textContent=na.length?tr('di_no',{list:na.map(a=>T['alg_'+a]).join(', ')}):'';
-  document.getElementById('di-cards').innerHTML=DIETS.map(([k,f,go])=>{const a=D.dinners.filter(ok).filter(f);if(k==='pesc')a.sort((x,y)=>noMeat(x)-noMeat(y));const show=a.slice(0,4);
+  const no=document.getElementById('di-no'),na=noAll(),pool=D.dinners.filter(x=>ok(x)&&halFit(x));no.hidden=!na.length&&!halYes();no.textContent=[na.length?tr('di_no',{list:na.map(a=>T['alg_'+a]).join(', ')}):'',halYes()?T.halal_def:''].filter(Boolean).join(' ');
+  document.getElementById('di-cards').innerHTML=DIETS.map(([k,f,go])=>{const a=pool.filter(f);if(!a.length)return '';if(k==='pesc')a.sort((x,y)=>noMeat(x)-noMeat(y));const show=a.slice(0,4);
     return `<section class="diet"><h2>${T['di_'+k+'_h']}</h2><span class="n">${tr(a.length===1?'di_n1':'di_n',{n:a.length})}</span><p>${T['di_'+k+'_p']}</p><ul>${show.map(x=>`<li><a href="#${x.id}">${img(x,'')}<span>${esc(x.name)}</span></a></li>`).join('')}</ul>${a.length>show.length?`<button class="btn o" data-d="${k}">${tr('di_all',{n:a.length})}</button>`:''}</section>`}).join('');
   for(const b of document.querySelectorAll('#di-sort button'))b.setAttribute('aria-pressed',b.dataset.k===diSort);
-  const g=v=>`${v} g`,rows=D.dinners.filter(ok).map(x=>[x,macOf(x)]).sort((a,b)=>a[1].miss-b[1].miss||(diSort==='b'?b[1].b-a[1].b:a[1][diSort]-b[1][diSort]));
+  const g=v=>`${v} g`,rows=pool.map(x=>[x,macOf(x)]).sort((a,b)=>a[1].miss-b[1].miss||(diSort==='b'?b[1].b-a[1].b:a[1][diSort]-b[1][diSort]));
   document.getElementById('di-rows').innerHTML=rows.map(([x,m])=>`<tr><td><a href="#${x.id}">${esc(x.name)}</a></td>${m.miss?`<td class="num" colspan="3">${T.di_unknown}</td>`:`<td class="num">${g(m.c)}</td><td class="num">${g(m.s)}</td><td class="num">${g(m.b)}</td>`}</tr>`).join('');
 }
 document.getElementById('di-sort').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){diSort=b.dataset.k;diets()}});
-document.getElementById('di-cards').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;qf.clear();setQuery('');qSync();st.onlyfav=false;DIETS.find(d=>d[0]===b.dataset.d)[2]();location.hash='gerechten'});
+document.getElementById('di-cards').addEventListener('click',e=>{const b=e.target.closest('[data-d]');if(!b)return;const h=halYes();qf.clear();if(h)qf.add('halal');setQuery('');qSync();st.onlyfav=false;DIETS.find(d=>d[0]===b.dataset.d)[2]();location.hash='gerechten'});
 /* ---------- day planner (#mijn-dag): whole days against a calorie goal. Kept on this device only. ---------- */
 const FRUIT=new Set(D.fruit||[]),DYT=['b','l','d'];
 const goal=()=>st.goal||need()||2000;
@@ -2363,7 +2364,7 @@ const noChip=(attr,a)=>tabChip(attr,a,T['alg_'+a],st.no.includes(a),st.me.fam.fi
 const leaves=(di,no)=>[...di.map(k=>T['di_'+k+'_h']),no.length?tr('fa_wo',{list:no.map(a=>T['alg_'+a]).join(', ')}):''].filter(Boolean).join(' · ');
 const dyDiet=m=>(!dyHas('vegan')||isVegan(m))&&(!dyHas('vega')||isVega(m))&&(!dyHas('pesc')||isPesc(m))&&(!dyHas('meat')||isMeat(m))&&(!dyHas('halal')||isHalal(m))&&(!dyHas('prot')||m.t==='s'||hiProt(m))&&(!dyHas('carb')||lowCarb(m))&&(!few()||isFew(m));
 const dyFits=m=>ok(m)&&dyDiet(m);
-const dyAll=t=>DM.filter(m=>m.t===t&&!m.miss&&m.img&&dyFits(m)); /* a meal without a photo or without all nutrition values can only be added by hand */
+const dyAll=t=>DM.filter(m=>m.t===t&&!m.miss&&m.img&&dyFits(m)&&halFit(m)); /* a meal without a photo or without all nutrition values can only be added by hand */
 /* the same without the dinners swiped away, unless nothing else is left */
 const dyOf=t=>{const a=dyAll(t),b=t==='d'&&st.sw.no.length?a.filter(m=>!isNope(m.base)):a;return b.length?b:a};
 const dyList=d=>[...DYT.map(t=>d[t]),...d.s].map(i=>dyBy.get(i)).filter(Boolean);
