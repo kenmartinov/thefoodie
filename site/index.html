@@ -861,25 +861,41 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 @keyframes pendraw{from{--pd:0deg}to{--pd:360deg}}
 .twk .nx i{animation:penspin 14s linear infinite}@keyframes penspin{to{transform:rotate(360deg)}}
 @media(prefers-reduced-motion:reduce){.chip[aria-pressed=true]::after,.seg2 button[aria-pressed=true]::after,.seg button[aria-pressed=true]::after,.ptabs a[aria-current=true]::after,#day .dy-days [aria-pressed=true]::after,.twk .nx i{animation:none}}
-/* the flip */
-.flip{position:absolute;top:12px;right:64px;width:44px;height:44px;min-height:44px;padding:0;border-radius:50%;background:var(--card);color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.18);display:inline-flex;align-items:center;justify-content:center;border:0}
-.flip:hover,.flip:focus-visible{color:var(--red)}
-.cback{position:absolute;inset:0;background:var(--card);border-radius:22px;box-shadow:var(--shadow);padding:18px 18px 16px;overflow:auto;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.35}
+/* the flip: the dog-eared corner of the card is the button; it lifts a little under the finger or mouse */
+.cw{--ear:36px}
+.cw .card{clip-path:polygon(0 0,100% 0,100% calc(100% - var(--ear)),calc(100% - var(--ear)) 100%,0 100%);transition:clip-path .18s ease-out}
+.cback{clip-path:polygon(0 0,100% 0,100% 100%,var(--ear) 100%,0 calc(100% - var(--ear)));transition:clip-path .18s ease-out}
+.cw .card::after{display:none}
+.cw .card>.vbar:last-child,.cw .card>.mac:last-child,.cw .card>.redn:last-child{margin-right:calc(var(--ear) + 2px)}
+.cw .card .vbar{margin-right:calc(var(--ear) + 26px)}
+.flip{position:absolute;right:0;bottom:0;z-index:2;width:60px;height:60px;min-height:60px;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;cursor:pointer;color:light-dark(rgba(70,55,30,.55),rgba(230,225,210,.5))}
+.cback .flip{right:auto;left:0}
+.flip svg{display:block;width:100%;height:100%;overflow:visible;transform-origin:100% 100%;transition:transform .18s ease-out}
+.cback .flip svg{transform-origin:0 100%;transform:scaleX(-1) translateX(-100%)}
+.fdefs .c1{stop-color:light-dark(#FBF4E4,#4a5a4f)}.fdefs .c2{stop-color:light-dark(#D8C49A,#26302a)}
+.flip .fs{fill:rgba(40,30,10,.28);filter:blur(2px)}
+.flip .fe{fill:none;stroke:light-dark(rgba(90,70,30,.35),rgba(0,0,0,.45));stroke-width:.8}
+.cw:has(.flip:hover),.cw:has(.flip:focus-visible){--ear:42px}
+.flip:hover svg,.flip:focus-visible svg{transform:scale(1.18)}
+.cback .flip:hover svg,.cback .flip:focus-visible svg{transform:scale(-1.18,1.18) translateX(-100%)}
+.flip:focus-visible{outline:2px solid var(--red);outline-offset:-4px}
+.cback{position:absolute;inset:0;background:var(--card) var(--grain);border:1px solid light-dark(#EAE2CF,#2d382f);border-radius:4px;box-shadow:var(--shadow);padding:0;overflow:hidden;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.35}
+.cback .cbs{flex:1;min-height:0;overflow:auto;padding:18px 18px 4px;display:flex;flex-direction:column;gap:6px}
 .cback[hidden]{display:none}
-.cback .flip{right:12px}
 .cback .fk{margin:0;font:400 22px/1 Hand,cursive;color:var(--red);transform:rotate(-2deg);transform-origin:left}
-.cback h3{font-size:18px;margin:0 52px 4px 0}
+.cback h3{font-size:18px;margin:0 0 4px}
 .cback dl{margin:0;display:grid;gap:7px}
 .cback dt{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--leaf)}
 .cback dd{margin:0;font-weight:400}.cback .fld{font-size:12px;margin-top:-3px}
-.cback .flmore{margin-top:auto;padding-top:6px;font-weight:700;color:var(--ink)}
+.cback .flmore{flex:none;min-height:44px;display:flex;align-items:center;padding:4px 18px 4px 60px;border-top:1px dashed light-dark(#E2D6BC,#34403a);font-weight:700;color:var(--ink)}
 .cw.turn{animation:cwturn .34s ease-in-out}
 @keyframes cwturn{50%{transform:perspective(900px) rotateY(90deg)}}
-@media(max-width:600px){.flip{top:58px;right:12px;width:38px;height:38px;min-height:38px}.cback .flip{top:8px}.cback{padding:12px 10px;border-radius:18px;font-size:12.5px}.cback .flip{right:8px}.cback h3{font-size:15px;margin-right:44px}.cback .fk{font-size:19px}}
+@media(max-width:600px){.cw{--ear:31px}.cw:has(.flip:hover),.cw:has(.flip:focus-visible){--ear:37px}.flip{width:52px;height:52px;min-height:52px}.cback .flmore{padding:4px 10px 4px 52px;font-size:12.5px}.cback .cbs{padding:12px 10px 4px}.cback{font-size:12.5px}.cback h3{font-size:15px}.cback .fk{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.cw .card,.cback,.flip svg{transition:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
-<body>
+<body><svg class="fdefs" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><linearGradient id="fcg" x1="1" y1="1" x2=".3" y2=".3"><stop class="c1" offset="0"/><stop class="c2" offset="1"/></linearGradient></defs></svg>
 <header><div class="wrap"><a class="logo" href="#">thefoodie<span>.nl</span></a>
 <nav><a href="#gerechten">Gerechten</a><a href="#dieten">Diëten</a><a href="#prijzen">Prijzen</a><a href="#mijn-dag">Mijn dag</a><a href="#week">Mijn week</a><a href="#mail" class="x">Nieuwsbrief</a><a href="#hoe" class="x">Hoe het werkt</a><button id="acct" class="acct" hidden aria-haspopup="dialog" aria-expanded="false" aria-label="Account" title="Account"><svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5.2 19c.7-3.4 3.4-5.2 6.8-5.2s6.1 1.8 6.8 5.2"/><path class="rp" d="M4.2 21.3c4.6-.9 10.3-1 15.6-.3"/></svg></button><label class="land"><span class="flag" aria-hidden="true"></span><b id="land-n" aria-hidden="true">Nederland</b><select id="land" aria-label="Land waar je boodschappen doet"><option value="nl">Nederland</option><option value="de">Duitsland</option><option value="be">België</option></select></label><select id="lang" class="lang" aria-label="Taal"><option value="nl" selected>NL</option><option value="de">DE</option><option value="en">EN</option><option value="fr">FR</option><option value="tr">TR</option></select></nav></div><nav class="ptabs" aria-label="Onderdelen"><a href="#gerechten">Gerechten</a><a href="#dieten">Diëten</a><a href="#prijzen">Prijzen</a><a href="#mijn-dag">Mijn dag</a><a href="#week">Mijn week</a><a href="#winkel">In de winkel</a><a href="#mail">Nieuwsbrief</a><a href="#hoe">Hoe het werkt</a></nav><p class="landno" id="landno" aria-live="polite" hidden></p></header>
 
@@ -1476,14 +1492,14 @@ const besides=x=>st.bio===10?`${tr('reg_from',{price:eur(cheapest(x))})} · ${SH
 const atShop=b=>`<small class="at">${SHORT[b.shop]}</small>`;
 const cardPrice=(x,b)=>`<b>${bioPrice(x)}</b>${atShop(b)}<small>${besides(x)}</small>${cardTrend(x,b)}${b.extra>=0.2&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}`;
 const HEART='<svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.5s-7.5-4.4-7.5-9.7A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 2.2c0 5.3-7.5 9.7-7.5 9.7z"/></svg>',HEARTF=HEART.replace('<path ','<path fill="currentColor" ');
+const EAR='<svg viewBox="0 0 60 60" aria-hidden="true"><path class="fs" d="M60 24C52 31 42 35 33 35C35 44 31 53 24 60Z"/><path d="M60 24C53 29 44 32 36 32C33 32 31 33 31 36C31 44 28 53 24 60Q50 50 60 24Z" fill="url(#fcg)"/><path class="fe" d="M60 24C53 29 44 32 36 32C33 32 31 33 31 36C31 44 28 53 24 60"/><path d="M48 42Q43 42 40 38.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M35.5 34L43 36.5L38 41Z" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>',TAIL='<svg viewBox="0 0 60 60" aria-hidden="true"><path class="fs" d="M60 24C52 31 42 35 33 35C35 44 31 53 24 60Z"/><path d="M60 24C53 29 44 32 36 32C33 32 31 33 31 36C31 44 28 53 24 60Q50 50 60 24Z" fill="url(#fcg)"/><path class="fe" d="M60 24C53 29 44 32 36 32C33 32 31 33 31 36C31 44 28 53 24 60"/><path d="M38 44Q44 43.5 47.5 38.5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M47.3 38.7l-0.1 3.2M47.3 38.7l-3.1 1.0M45.9 40.6l-0.1 3.2M45.9 40.6l-3.1 1.0" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>';
 function card(x){
   const b=shown(x),v=vegG(x),fo=foc()||(sortBy==='ppe'?'prot':''),mp=(qf.has('prot')||qf.has('meat'))&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?ppeTxt(x,unsure(x,b.shop,b.on)):'';
   return `<div class="cw"><a class="card" href="#${x.id}">${cardBadge(b)}${img(x,'cimg')}<h3>${esc(x.name)}</h3>${sqTicks(x)}<p>${esc(x.blurb)}</p>
 <div class="bp">${cardPrice(x,b)}</div>
-<div class="vg"><b>${focLab(x,fo)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}${fo&&!v&&!x.t?' · '+lc1(T.no_veg):''}</span></div>${fo?(pe?`<span class="redn ppe">${pe}</span>`:''):!v?'':`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?HEARTF:HEART}</button><button class="flip" data-flip="${x.id}" aria-expanded="false" aria-label="${esc(T.fl_btn)}" title="${esc(T.fl_btn)}">${FLIP}</button><div class="cback" hidden></div></div>`;
+<div class="vg"><b>${focLab(x,fo)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}${fo&&!v&&!x.t?' · '+lc1(T.no_veg):''}</span></div>${fo?(pe?`<span class="redn ppe">${pe}</span>`:''):!v?'':`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?HEARTF:HEART}</button><button class="flip" data-flip="${x.id}" aria-expanded="false" aria-label="${esc(T.fl_btn)}" title="${esc(T.fl_btn)}">${EAR}</button><div class="cback" hidden></div></div>`;
 }
 /* ---------- the flip (Vonk's idea 13): front = the price to act on, back = how I worked it out ---------- */
-const FLIP='<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.7"/><path d="M20 4v4.7h-4.7"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.3"/><path d="M4 20v-4.7h4.7"/></svg>';
 const whyShaky=(pr,shop)=>{const r=[];if(pr.est)r.push(tr('fl_r_est',{shop:SHORT[pr.est]||pr.est}));if(OLD[shop]||pr.stale||pr.since)r.push(T.fl_r_old);if(pr.offer)r.push(T.fl_r_offer);if(pr.gs||/geschat/.test(pr.note||''))r.push(T.fl_r_wt);return r.length?r:[T.approx_title.toLowerCase()]};
 const uc1=t=>t.charAt(0).toUpperCase()+t.slice(1);
 function backOf(x){
@@ -1495,7 +1511,7 @@ function backOf(x){
   const v=vegG(x),pc=prevCost(x,b.shop,b.on),df=pc==null?null:b.cost-pc;
   const wk=df==null?(OLD[b.shop]?tr('fl_frozen',{shop:SH[b.shop],date:OLD[b.shop]}):T.fl_nowk):Math.abs(df)<0.05?T.fl_same:tr(df<0?'ct_down':'ct_up',{x:eur(Math.abs(df))});
   const row=(k,v)=>`<dt>${k}</dt><dd>${v}</dd>`;
-  return `<p class="fk">${T.fl_h}</p><h3>${esc(x.name)}</h3><dl>`+
+  return `<div class="cbs"><p class="fk">${T.fl_h}</p><h3>${esc(x.name)}</h3><dl>`+
     row(T.fl_now,`<b>${bioPrice(x)}</b> · ${SH[b.shop]}${b.share>0.004?` · ${pcs(Math.round(b.share*100))} ${T.bio}`:''}`)+
     (k0!==b.shop||b.share>0.004?row(T.fl_reg,`${eur(cheapest(x))} · ${SH[k0]}`):'')+
     `<dd class="meta fld">${esc(priceMix([...new Set([b.shop,k0])]))}</dd>`+
@@ -1503,7 +1519,7 @@ function backOf(x){
     (nb.length?row(tr('fl_nobio',{shop:SH[b.shop]}),nb.join(', ')):'')+
     (x.t?'':row(T.fl_veg,tr('fl_veg_v',{g:v,day:vegDay()})))+
     row(T.fl_week,wk)+
-    `</dl><a class="flmore" href="#${x.id}">${T.fl_more} →</a><button class="flip" data-flip="${x.id}" aria-expanded="true" aria-label="${esc(T.fl_back)}" title="${esc(T.fl_back)}">${FLIP}</button>`;
+    `</dl></div><a class="flmore" href="#${x.id}">${T.fl_more} →</a><button class="flip" data-flip="${x.id}" aria-expanded="true" aria-label="${esc(T.fl_back)}" title="${esc(T.fl_back)}">${TAIL}</button>`;
 }
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
 function turn(w,id){
