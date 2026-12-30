@@ -2725,11 +2725,11 @@
    },
    "hit": {
     "r": {
-     "n": "GLOBUS Porree in Scheiben, tiefgekühlt",
-     "p": 2.59,
+     "n": "Ardo Porree",
+     "p": 1.99,
      "g": 1000,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ardo-porree-000000000001050946ST",
+     "note": "diepvries"
     }
    },
    "globus": {
@@ -8883,12 +8883,12 @@
     }
    },
    "hit": {
-    "r": {
-     "n": "Limette, lose",
-     "p": 0.49,
+    "b": {
+     "n": "Bio Limetten aromatisch-herb",
+     "p": 0.69,
      "g": 70,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/bio-limetten-aromatisch-herb-000000000001015076ST",
+     "note": "1 stuk, gewicht geschat"
     }
    },
    "globus": {
@@ -8956,12 +8956,12 @@
     }
    },
    "hit": {
-    "r": {
-     "n": "Petersilie glatt, Bund",
-     "p": 1.29,
+    "b": {
+     "n": "Bio Petersilie Kraus Topf",
+     "p": 2.49,
      "g": 25,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-kraeuter-toepfe-4261957/bio-petersilie-kraus-topf-000000000001000036ST",
+     "note": "1 potje, gewicht geschat"
     }
    },
    "globus": {
@@ -10136,11 +10136,16 @@
    },
    "hit": {
     "r": {
-     "n": "Casa Pietra Tortellini, Käse",
-     "p": 1.59,
-     "g": 400,
-     "u": "",
-     "est": "globus"
+     "n": "REWE Tortellini Käse",
+     "p": 1.39,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-gefuellte-pasta-4262046/rewe-tortellini-kaese-000000000001019473ST"
+    },
+    "b": {
+     "n": "Alnatura Tortellini Gemuese",
+     "p": 2.29,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nudeln-pasta-gefuellte-pasta-4262046/alnatura-tortellini-gemuese-000000000000151948ST"
     }
    },
    "globus": {
@@ -12167,11 +12172,10 @@
    },
    "hit": {
     "r": {
-     "n": "GLOBUS Fachmetzgerei Schweinebauchscheiben",
-     "p": 0.59,
+     "n": "Schweinebauch in Scheiben",
+     "p": 0.99,
      "g": 100,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/schweinebauch-in-scheiben-000000000000101486KG"
     }
    },
    "globus": {
@@ -12238,11 +12242,10 @@
    },
    "hit": {
     "r": {
-     "n": "GLOBUS Fachmetzgerei Schweinefilet frisch",
-     "p": 0.89,
+     "n": "Schweinefilet frisch",
+     "p": 0.99,
      "g": 100,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/schweinefilet-frisch-000000000000943351KG"
     }
    },
    "globus": {
@@ -12314,11 +12317,10 @@
    },
    "hit": {
     "r": {
-     "n": "GLOBUS Fachmetzgerei Stielkotelett am Stück",
-     "p": 0.49,
-     "g": 100,
-     "u": "",
-     "est": "globus"
+     "n": "Die Marke der Bauern Schweine- Nackenkotelett",
+     "p": 4.29,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-schwein-4261848/die-marke-der-bauern-schweine-nackenkotelett-000000000001131163ST"
     }
    },
    "globus": {
@@ -12850,11 +12852,10 @@
    },
    "hit": {
     "r": {
-     "n": "Fräulein Heidemarie Puten Brustfilet",
-     "p": 9.69,
-     "g": 1000,
-     "u": "",
-     "est": "globus"
+     "n": "HIT Klassik Puten-Brustfilet",
+     "p": 1.0,
+     "g": 100,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fleisch-pute-4261850/hit-klassik-puten-brustfilet-000000000001153549KG"
     }
    },
    "globus": {
@@ -18348,12 +18349,11 @@
     }
    },
    "hit": {
-    "r": {
-     "n": "Alpro Soja Drink, ungesüßt",
-     "p": 1.49,
+    "b": {
+     "n": "REWE BIO +vegan Soja-Drink",
+     "p": 0.95,
      "g": 1000,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-milchalternative-4261879/rewe-bio-vegan-soja-drink-000000000000548964ST"
     }
    },
    "globus": {
@@ -18427,11 +18427,16 @@
    },
    "hit": {
     "r": {
-     "n": "Alpro Soja-Joghurtalternative Natur ungesüßt",
-     "p": 2.19,
-     "g": 400,
-     "u": "",
-     "est": "globus"
+     "n": "REWE Soja Natur ungesüsst",
+     "p": 0.99,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-joghurtalternative-joghurt-alternativen-4261881/rewe-soja-natur-ungesuesst-000000000001068301ST"
+    },
+    "b": {
+     "n": "REWE BIO +vegan Soja Natur",
+     "p": 1.39,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-joghurtalternative-joghurt-alternativen-4261881/rewe-bio-vegan-soja-natur-000000000000964384ST"
     }
    },
    "globus": {
@@ -18593,11 +18598,16 @@
    },
    "hit": {
     "r": {
-     "n": "Kornmark Schwarzbrot",
-     "p": 0.89,
+     "n": "ja! Pumpernickel",
+     "p": 1.49,
      "g": 500,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/ja-pumpernickel-000000000001144720ST"
+    },
+    "b": {
+     "n": "REWE BIO Pumpernickel",
+     "p": 1.09,
+     "g": 250,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/rewe-bio-pumpernickel-000000000000548712ST"
     }
    },
    "globus": {
@@ -18699,12 +18709,11 @@
     }
    },
    "hit": {
-    "r": {
-     "n": "Globus Bio Reiswaffeln mit Salz",
-     "p": 0.79,
+    "b": {
+     "n": "REWE BIO Reiswaffeln mit Meersalz",
+     "p": 0.69,
      "g": 100,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-trockenbrot-backwaren-4262158/rewe-bio-reiswaffeln-mit-meersalz-000000000001054221ST"
     }
    },
    "globus": {
@@ -18865,11 +18874,10 @@
    },
    "hit": {
     "r": {
-     "n": "Nadler Edle Matjesfilet,s nordische Art",
-     "p": 3.69,
-     "g": 300,
-     "u": "",
-     "est": "globus"
+     "n": "ja! Edle Matjesfilets nord. Art, in wenig Öl",
+     "p": 1.99,
+     "g": 256,
+     "u": "https://www.hit.de/sortiment/fleisch-wurst-fisch/fisch-matjes-4261836/ja-edle-matjesfilets-nord-art-in-wenig-oel-000000000000746340ST"
     }
    },
    "globus": {
@@ -19028,11 +19036,16 @@
    },
    "hit": {
     "r": {
-     "n": "Jeden Tag Ziegenweichkäserolle",
+     "n": "ja! Ziegenweichkäserolle",
      "p": 1.99,
      "g": 180,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-weichkaese-4261803/ja-ziegenweichkaeserolle-000000000001165201ST"
+    },
+    "b": {
+     "n": "REWE BIO Ziegen Frischkäse Natur",
+     "p": 2.39,
+     "g": 150,
+     "u": "https://www.hit.de/sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/rewe-bio-ziegen-frischkaese-natur-000000000000828736ST"
     }
    },
    "globus": {
@@ -19105,11 +19118,11 @@
    },
    "hit": {
     "r": {
-     "n": "Radieschen, Bund",
-     "p": 0.69,
+     "n": "Radieschen",
+     "p": 0.99,
      "g": 200,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/radieschen-000000000000100370ST",
+     "note": "gewicht geschat"
     }
    },
    "globus": {
@@ -19189,11 +19202,10 @@
    },
    "hit": {
     "r": {
-     "n": "SUNTAT Kürbiskerne",
-     "p": 4.99,
-     "g": 400,
-     "u": "",
-     "est": "globus"
+     "n": "Kluth Kürbiskerne",
+     "p": 7.49,
+     "g": 500,
+     "u": "https://www.hit.de/sortiment/kochen-backen/nuesse-kerne-kuerbiskerne-4262096/kluth-kuerbiskerne-000000000001117956ST"
     }
    },
    "globus": {
@@ -19434,11 +19446,11 @@
    },
    "hit": {
     "r": {
-     "n": "Sabita Chapati, Vollkorn-Weizenfladen",
-     "p": 1.5,
-     "g": 370,
-     "u": "",
-     "est": "globus"
+     "n": "Sabita Chapati Weizenfladen",
+     "p": 2.99,
+     "g": 320,
+     "u": "https://www.hit.de/sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/sabita-chapati-weizenfladen-000000000000252943ST",
+     "note": "chapati"
     }
    },
    "globus": {
@@ -19506,11 +19518,16 @@
    },
    "hit": {
     "r": {
-     "n": "Ostmann Ras el Hanout-Gewürz",
-     "p": 2.29,
+     "n": "Ostmann Gewürzmischung Ras el Hanout",
+     "p": 2.39,
      "g": 35,
-     "u": "",
-     "est": "globus"
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/ostmann-gewuerzmischung-ras-el-hanout-000000000998084004ST"
+    },
+    "b": {
+     "n": "Alnatura Ras el Hanout",
+     "p": 2.99,
+     "g": 60,
+     "u": "https://www.hit.de/sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/alnatura-ras-el-hanout-000000000001075531ST"
     }
    },
    "globus": {

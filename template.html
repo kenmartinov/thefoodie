@@ -2051,9 +2051,9 @@ const E0=new Intl.NumberFormat(T.locale,{style:'currency',currency:'EUR',maximum
 const HI=D.hist||{dates:[],shops:{}},prOpen={};
 const prDay=(d,o)=>new Intl.DateTimeFormat(T.locale,{timeZone:'UTC',...(o||{day:'numeric',month:'short'})}).format(new Date(d+'T00:00:00Z')),prLong=d=>prDay(d,{day:'numeric',month:'long'});
 const prT=HI.dates.map(d=>Date.parse(d+'T00:00:00Z')),prX=(j,w)=>prT.length<2?0:(prT[j]-prT[0])/(prT[prT.length-1]-prT[0])*w;
-/* products whose price differs from the date the rest of the site compares with, biggest change first */
+/* products whose price differs from the date the rest of the site compares with, biggest change first; only shops of the chosen country (SH) */
 const prMoves=()=>{const b=HI.dates.indexOf(HI.base);if(b<0)return[];
-  return Object.entries(HI.shops).flatMap(([k,s])=>s.items.map(([id,t,v])=>({k,id,t,v,was:v[b],now:v[v.length-1]}))).filter(m=>D.ing[m.id]&&m.was!=null&&m.now!=null&&m.was!==m.now).map(m=>({...m,ch:m.now/m.was-1})).sort((p,q)=>Math.abs(q.ch)-Math.abs(p.ch))};
+  return Object.entries(HI.shops).filter(([k])=>SH[k]).flatMap(([k,s])=>s.items.map(([id,t,v])=>({k,id,t,v,was:v[b],now:v[v.length-1]}))).filter(m=>D.ing[m.id]&&m.was!=null&&m.now!=null&&m.was!==m.now).map(m=>({...m,ch:m.now/m.was-1})).sort((p,q)=>Math.abs(q.ch)-Math.abs(p.ch))};
 function prSpark(v){
   const W=72,H=26,a=v.map((p,j)=>[j,p]).filter(z=>z[1]!=null),lo=Math.min(...a.map(z=>z[1])),hi=Math.max(...a.map(z=>z[1])),y=p=>hi===lo?H/2:H-3-(p-lo)/(hi-lo)*(H-6),pt=a.map(([j,p])=>[prX(j,W-8)+2,y(p)].map(n=>n.toFixed(1))),e=pt[pt.length-1];
   return `<svg class="pr-sp" viewBox="0 0 ${W} ${H}" width="100%" aria-hidden="true"><path d="M${pt.join('L')}"/><circle class="pr-dot" cx="${e[0]}" cy="${e[1]}" r="4"/></svg>`}
