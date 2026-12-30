@@ -96,7 +96,7 @@ for lang in LANGS:
             if not HIST['shops'][k]['frozen']: new.setdefault(READ.get(k,d['date']),[]).append(SHOPS[k])
         if old or len(new)>1: return '; '.join([u['pd_new'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(new.items(),reverse=True)]+[u['pd_old'].replace('{shops}',join(v)).replace('{date}',date_txt(lang,f)) for f,v in sorted(old.items())])
         return u['prices_of'].replace('{date}',date_txt(lang,next(iter(new))))
-    lead=lambda p:u['all_lead'].replace('{prices}',p[0].lower()+p[1:] if lang in('nl','en','fr') and p.startswith(u['prices_of'].split(' ')[0]) else p)
+    lead=lambda p:u['all_lead'].replace(' ({prices})','').replace(' ({prices})','')  # dates live on the card backs and in the footer
     shops,prices=join([SHOPS[k] for k in own_in('nl')]),price_dates(own_in('nl'))
     # the same texts for the other countries with shops; the page puts them in place when the visitor picks that country
     d['lt']={}
