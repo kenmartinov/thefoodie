@@ -861,12 +861,14 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 .cw .card,.cback{clip-path:polygon(0 0,100% 0,100% calc(100% - var(--ear)),calc(100% - var(--ear)) 100%,0 100%);transition:clip-path .18s ease-out}
 .cw .card::after{display:none}
 .cw .card>.vbar:last-child,.cw .card>.mac:last-child,.cw .card>.redn:last-child{margin-right:calc(var(--ear) + 2px)}
-.cw .card .vbar{margin-right:calc(var(--ear) + 2px)}
-.flip{position:absolute;right:0;bottom:0;z-index:2;width:48px;height:48px;min-height:48px;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;cursor:pointer}
-.flip::before{content:"";position:absolute;right:0;bottom:0;width:var(--ear);height:var(--ear);background:linear-gradient(135deg,light-dark(#E2D3B2,#34423a) 0 50%,transparent 50%);box-shadow:-3px -3px 6px rgba(60,45,20,.16);border-radius:0 0 0 4px;transition:width .18s ease-out,height .18s ease-out}
-.cw:has(.flip:hover),.cw:has(.flip:focus-visible){--ear:44px}
-.flip:focus-visible{outline:none}.flip:focus-visible::before{box-shadow:-3px -3px 6px rgba(60,45,20,.16),0 0 0 2px var(--red)}
-.cback{position:absolute;inset:0;background:var(--card) var(--grain);border:1px solid light-dark(#EAE2CF,#2d382f);border-radius:4px;box-shadow:var(--shadow);padding:18px 18px calc(var(--ear) + 8px);overflow:auto;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.35}
+.cw .card .vbar{margin-right:calc(var(--ear) + 26px)}
+.flip{position:absolute;right:0;bottom:0;z-index:2;width:60px;height:60px;min-height:60px;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;cursor:pointer;color:var(--red)}
+.flip svg{display:block;width:100%;height:100%;overflow:visible;transform-origin:100% 100%;transition:transform .18s ease-out}
+.flip .fp{fill:var(--leaf)}.flip .fo{stroke:var(--card)}
+.cw:has(.flip:hover),.cw:has(.flip:focus-visible){--ear:40px}
+.flip:hover svg,.flip:focus-visible svg{transform:scale(1.18)}
+.flip:focus-visible{outline:2px solid var(--red);outline-offset:-4px}
+.cback{position:absolute;inset:0;background:var(--card) var(--grain);border:1px solid light-dark(#EAE2CF,#2d382f);border-radius:4px;box-shadow:var(--shadow);padding:18px 18px 64px;overflow:auto;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.35}
 .cback[hidden]{display:none}
 .cback .fk{margin:0;font:400 22px/1 Hand,cursive;color:var(--red);transform:rotate(-2deg);transform-origin:left}
 .cback h3{font-size:18px;margin:0 0 4px}
@@ -876,8 +878,8 @@ html:not([lang=de]):not([lang=tr]) .hfx{font-style:italic}
 .cback .flmore{margin-top:auto;padding:6px 40px 0 0;font-weight:700;color:var(--ink)}
 .cw.turn{animation:cwturn .34s ease-in-out}
 @keyframes cwturn{50%{transform:perspective(900px) rotateY(90deg)}}
-@media(max-width:600px){.cw{--ear:28px}.cw:has(.flip:hover),.cw:has(.flip:focus-visible){--ear:34px}.flip{width:44px;height:44px;min-height:44px}.cback{padding:12px 10px calc(var(--ear) + 6px);font-size:12.5px}.cback h3{font-size:15px}.cback .fk{font-size:19px}}
-@media(prefers-reduced-motion:reduce){.cw .card,.cback,.flip::before{transition:none}}
+@media(max-width:600px){.cw{--ear:30px}.cw:has(.flip:hover),.cw:has(.flip:focus-visible){--ear:35px}.flip{width:53px;height:53px;min-height:53px}.cback{padding:12px 10px 56px;font-size:12.5px}.cback h3{font-size:15px}.cback .fk{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.cw .card,.cback,.flip svg{transition:none}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1478,11 +1480,12 @@ const besides=x=>st.bio===10?`${tr('reg_from',{price:eur(cheapest(x))})} · ${SH
 const atShop=b=>`<small class="at">${SHORT[b.shop]}</small>`;
 const cardPrice=(x,b)=>`<b>${bioPrice(x)}</b>${atShop(b)}<small>${besides(x)}</small>${cardTrend(x,b)}${b.extra>=0.2&&b.share>0.004?`<span class="redn">+${eur(b.extra)} ${T.bio}</span>`:''}`;
 const HEART='<svg class="ic" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19.5s-7.5-4.4-7.5-9.7A4.1 4.1 0 0 1 12 7.6a4.1 4.1 0 0 1 7.5 2.2c0 5.3-7.5 9.7-7.5 9.7z"/></svg>',HEARTF=HEART.replace('<path ','<path fill="currentColor" ');
+const EAR='<svg viewBox="0 0 60 60" aria-hidden="true"><path class="fp" d="M26 26H60L26 60Z"/><path class="fo" d="M39 44C37 37 33 32 27 29" fill="none" stroke-width="9" stroke-linecap="round"/><path class="fo" d="M17 23L31 21L25 35Z" fill="none" stroke-width="5" stroke-linejoin="round"/><path d="M39 44C37 37 33 32 27 29" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><path d="M17 23L31 21L25 35Z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>';
 function card(x){
   const b=shown(x),v=vegG(x),fo=foc()||(sortBy==='ppe'?'prot':''),mp=(qf.has('prot')||qf.has('meat'))&&fo!=='prot',mc=qf.has('carb')&&fo!=='carb',pe=fo==='prot'?ppeTxt(x,unsure(x,b.shop,b.on)):'';
   return `<div class="cw"><a class="card" href="#${x.id}">${cardBadge(b)}${img(x,'cimg')}<h3>${esc(x.name)}</h3>${sqTicks(x)}<p>${esc(x.blurb)}</p>
 <div class="bp">${cardPrice(x,b)}</div>
-<div class="vg"><b>${focLab(x,fo)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}${fo&&!v&&!x.t?' · '+lc1(T.no_veg):''}</span></div>${fo?(pe?`<span class="redn ppe">${pe}</span>`:''):!v?'':`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?HEARTF:HEART}</button><button class="flip" data-flip="${x.id}" aria-expanded="false" aria-label="${esc(T.fl_btn)}" title="${esc(T.fl_btn)}"></button><div class="cback" hidden></div></div>`;
+<div class="vg"><b>${focLab(x,fo)}</b><span class="meta">≈ ${kcalOf(x)} kcal${need()?` · ${tr('bd_pct',{p:PCT.format(kcalOf(x)/goal())})}`:''}${x.min?' · '+x.min+' '+T.min:''}${fo&&!v&&!x.t?' · '+lc1(T.no_veg):''}</span></div>${fo?(pe?`<span class="redn ppe">${pe}</span>`:''):!v?'':`<div class="vbar"><i class="${v<vegDay()*.8?'lo':''}" style="width:${Math.min(100,v/4)}%"></i><span class="mk"${vegDay()===250?'':` style="left:${vegDay()/4}%"`}><span>${vegDay()} g</span></span></div>`}${mp||mc?`<span class="mac">≈ ${[mp?`${T.mac_p} ${macOf(x).p} g`:'',mc?`${T.mac_c} ${macOf(x).c} g`:''].filter(Boolean).join(' · ')}</span>`:''}</a><button class="heart" data-f="${x.id}" aria-pressed="${isFav(x)}" aria-label="${tr(isFav(x)?'fav_rm_aria':'fav_add_aria',{name:esc(x.name)})}">${isFav(x)?HEARTF:HEART}</button><button class="flip" data-flip="${x.id}" aria-expanded="false" aria-label="${esc(T.fl_btn)}" title="${esc(T.fl_btn)}">${EAR}</button><div class="cback" hidden></div></div>`;
 }
 /* ---------- the flip (Vonk's idea 13): front = the price to act on, back = how I worked it out ---------- */
 const whyShaky=(pr,shop)=>{const r=[];if(pr.est)r.push(tr('fl_r_est',{shop:SHORT[pr.est]||pr.est}));if(OLD[shop]||pr.stale||pr.since)r.push(T.fl_r_old);if(pr.offer)r.push(T.fl_r_offer);if(pr.gs||/geschat/.test(pr.note||''))r.push(T.fl_r_wt);return r.length?r:[T.approx_title.toLowerCase()]};
@@ -1504,7 +1507,7 @@ function backOf(x){
     (nb.length?row(tr('fl_nobio',{shop:SH[b.shop]}),nb.join(', ')):'')+
     (x.t?'':row(T.fl_veg,tr('fl_veg_v',{g:v,day:vegDay()})))+
     row(T.fl_week,wk)+
-    `</dl><a class="flmore" href="#${x.id}">${T.fl_more} →</a><button class="flip" data-flip="${x.id}" aria-expanded="true" aria-label="${esc(T.fl_back)}" title="${esc(T.fl_back)}"></button>`;
+    `</dl><a class="flmore" href="#${x.id}">${T.fl_more} →</a><button class="flip" data-flip="${x.id}" aria-expanded="true" aria-label="${esc(T.fl_back)}" title="${esc(T.fl_back)}">${EAR}</button>`;
 }
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
 function turn(w,id){
