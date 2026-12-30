@@ -2226,9 +2226,9 @@ IMG={
 },
 "Pannenkoeken": {
 "file": "img/pannenkoeken.jpg",
-"author": "Takeaway",
-"license": "CC BY-SA 4.0",
-"url": "https://commons.wikimedia.org/wiki/File:2015_01_Spekpannenkoek.jpg"
+"author": "FotoosvanRobin",
+"license": "CC BY 2.0",
+"url": "https://commons.wikimedia.org/wiki/File:Pannenkoek_met_stroop.jpeg"
 },
 "Chili con carne": {
 "file": "img/chili-con-carne.jpg",
