@@ -1586,7 +1586,9 @@ function drops(){
 }
 /* dinners that fit the saved diet and allergens; everything when too few are left for a list */
 const meDiet=x=>st.me.off||dyDiet(x);
-const mine=a=>{const b=a.filter(x=>ok(x)&&meDiet(x));return b.filter(x=>bioBest(x).share>=0.9).length>=5?b:a};
+/* halal (saved, or the filter button) always counts, also when few dinners are left */
+const halYes=()=>qf.has('halal')||!st.me.off&&dyHas('halal');
+const mine=a=>{if(halYes())a=a.filter(isHalal);const b=a.filter(x=>ok(x)&&meDiet(x));return b.filter(x=>bioBest(x).share>=0.9).length>=5?b:a};
 function ticker(){
   const a=mine(D.dinners).filter(x=>bioBest(x).share>=0.9).sort((a,b)=>bioBest(a).cost-bioBest(b).cost).slice(0,10);
   const one=a.map(x=>`<a href="#${x.id}">${esc(x.name)} <em>${eur(bioBest(x).cost)}</em></a>`).join('');
