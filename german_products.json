@@ -276,94 +276,32 @@
   "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-heidelbeeren-4261857/rewe-bio-heidelbeeren-000000000000751656ST",
   "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-heidelbeeren-4261857/rewe-heidelbeeren-000000000000960537ST",
   "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-himbeeren-4262036/rewe-bio-himbeeren-000000000000592741ST",
-  "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-himbeeren-4262036/rewe-himbeeren-000000000000940366ST"
+  "sortiment/tiefkuehl/tiefkuehl-obst-tiefkuehl-himbeeren-4262036/rewe-himbeeren-000000000000940366ST",
+  "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ardo-porree-000000000001050946ST",
+  "sortiment/obst-gemuese/frisches-gemuese-kraeuter-toepfe-4261957/bio-petersilie-kraus-topf-000000000001000036ST",
+  "sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/bio-limetten-aromatisch-herb-000000000001015076ST",
+  "sortiment/kochen-backen/nudeln-pasta-gefuellte-pasta-4262046/rewe-tortellini-kaese-000000000001019473ST",
+  "sortiment/kochen-backen/nudeln-pasta-gefuellte-pasta-4262046/alnatura-tortellini-gemuese-000000000000151948ST",
+  "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/schweinebauch-in-scheiben-000000000000101486KG",
+  "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/schweinefilet-frisch-000000000000943351KG",
+  "sortiment/fleisch-wurst-fisch/fleisch-schwein-4261848/die-marke-der-bauern-schweine-nackenkotelett-000000000001131163ST",
+  "sortiment/fleisch-wurst-fisch/fleisch-pute-4261850/hit-klassik-puten-brustfilet-000000000001153549KG",
+  "sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-milchalternative-4261879/rewe-bio-vegan-soja-drink-000000000000548964ST",
+  "sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-joghurtalternative-joghurt-alternativen-4261881/rewe-soja-natur-ungesuesst-000000000001068301ST",
+  "sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-joghurtalternative-joghurt-alternativen-4261881/rewe-bio-vegan-soja-natur-000000000000964384ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/ja-pumpernickel-000000000001144720ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/rewe-bio-pumpernickel-000000000000548712ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-trockenbrot-backwaren-4262158/rewe-bio-reiswaffeln-mit-meersalz-000000000001054221ST",
+  "sortiment/fleisch-wurst-fisch/fisch-matjes-4261836/ja-edle-matjesfilets-nord-art-in-wenig-oel-000000000000746340ST",
+  "sortiment/kaese-eier-molkerei/kaese-weichkaese-4261803/ja-ziegenweichkaeserolle-000000000001165201ST",
+  "sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/rewe-bio-ziegen-frischkaese-natur-000000000000828736ST",
+  "sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/radieschen-000000000000100370ST",
+  "sortiment/kochen-backen/nuesse-kerne-kuerbiskerne-4262096/kluth-kuerbiskerne-000000000001117956ST",
+  "sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/sabita-chapati-weizenfladen-000000000000252943ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/ostmann-gewuerzmischung-ras-el-hanout-000000000998084004ST",
+  "sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/alnatura-ras-el-hanout-000000000001075531ST"
  ],
- "hit_try": {
-  "prei": [
-   "sortiment/tiefkuehl/tiefkuehl-gemuese-tiefkuehl-rohgemuese-4262184/ardo-porree-000000000001050946ST"
-  ],
-  "verse kruiden": [
-   "sortiment/obst-gemuese/frisches-gemuese-kraeuter-toepfe-4261957/bio-petersilie-kraus-topf-000000000001000036ST",
-   "sortiment/obst-gemuese/frisches-gemuese-kraeuter-schalen-4261958/basilikum-000000000000100147ST",
-   "sortiment/obst-gemuese/frisches-gemuese-kraeuter-schalen-4261958/schnittlauch-000000000000100386ST"
-  ],
-  "limoen": [
-   "sortiment/obst-gemuese/frisches-obst-zitrusfruechte-4261933/bio-limetten-aromatisch-herb-000000000001015076ST"
-  ],
-  "tortellini": [
-   "sortiment/kochen-backen/nudeln-pasta-gefuellte-pasta-4262046/rewe-tortellini-kaese-000000000001019473ST",
-   "sortiment/kochen-backen/nudeln-pasta-gefuellte-pasta-4262046/alnatura-tortellini-gemuese-000000000000151948ST"
-  ],
-  "speklappen": [
-   "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/schweinebauch-in-scheiben-000000000000101486KG",
-   "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/hanke-schweinebauch-frisch-000000000001084729KG",
-   "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/schweinebauch-am-stueck-000000000000101482KG"
-  ],
-  "varkenshaas": [
-   "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/schweinefilet-frisch-000000000000943351KG",
-   "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/schweinefilet-frisch-000000000001080247KG",
-   "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/frisches-schweinefilet-das-beste-vom-schwein-000000000000101420KG",
-   "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/altdorfer-bio-schweinefilet-000000000000762864KG"
-  ],
-  "karbonade": [
-   "sortiment/fleisch-wurst-fisch/fleisch-schwein-4261848/die-marke-der-bauern-schweine-nackenkotelett-000000000001131163ST",
-   "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/lummerkotelett-von-schwein-000000000000101382KG",
-   "sortiment/fleisch-wurst-fisch/fleisch-theke-schwein-theke-4262020/nackenkotelett-von-schwein-000000000001063295KG"
-  ],
-  "kalkoenfilet": [
-   "sortiment/fleisch-wurst-fisch/fleisch-pute-4261850/hit-klassik-puten-brustfilet-000000000001153549KG",
-   "sortiment/fleisch-wurst-fisch/fleisch-pute-4261850/hit-klassik-putenschnitzel-aus-dem-brustfilet-000000000001150625ST"
-  ],
-  "sojadrink": [
-   "sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-milchalternative-4261879/alpro-soya-drink-ohne-zucker-000000000000747037ST",
-   "sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-milchalternative-4261879/rewe-bio-vegan-soja-drink-000000000000548964ST"
-  ],
-  "sojayoghurt": [
-   "sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-joghurtalternative-joghurt-alternativen-4261881/rewe-soja-natur-ungesuesst-000000000001068301ST",
-   "sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-joghurtalternative-joghurt-alternativen-4261881/alpro-soya-joghurtalternative-natur-ohne-zucker-000000000002004937ST",
-   "sortiment/kaese-eier-molkerei/pflanzliche-alternativen-pflanzliche-joghurtalternative-joghurt-alternativen-4261881/rewe-bio-vegan-soja-natur-000000000000964384ST"
-  ],
-  "roggebrood": [
-   "sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/ja-pumpernickel-000000000001144720ST",
-   "sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/ja-roggenvollkornbrot-000000000002132935ST",
-   "sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/rewe-bio-pumpernickel-000000000000548712ST"
-  ],
-  "rijstwafels": [
-   "sortiment/brot-cerealien-aufstriche/brot-backwaren-trockenbrot-backwaren-4262158/rewe-bio-reiswaffeln-mit-meersalz-000000000001054221ST",
-   "sortiment/brot-cerealien-aufstriche/brot-backwaren-trockenbrot-backwaren-4262158/rewe-bio-reiswaffeln-ohne-salzzugabe-000000000001027410ST"
-  ],
-  "haring": [
-   "sortiment/fleisch-wurst-fisch/fisch-matjes-4261836/ja-edle-matjesfilets-nord-art-in-wenig-oel-000000000000746340ST",
-   "sortiment/fleisch-wurst-fisch/fisch-matjes-4261836/ruegenfisch-edle-matjesfilets-000000000000609179ST"
-  ],
-  "mosselen": [
-   "sortiment/fleisch-wurst-fisch/fisch-theke-schalen-krustentiere-4262006/dayseaday-frische-miesmuscheln-000000000001097508ST",
-   "sortiment/tiefkuehl/tiefkuehl-fisch-meeresfruechte-tiefkuehl-weichtiere-4262203/costa-miesmuscheln-classic-000000000000501342ST"
-  ],
-  "geitenkaas": [
-   "sortiment/kaese-eier-molkerei/kaese-weichkaese-4261803/ja-ziegenweichkaeserolle-000000000001165201ST",
-   "sortiment/kaese-eier-molkerei/kaese-frischkaese-4261810/rewe-bio-ziegen-frischkaese-natur-000000000000828736ST"
-  ],
-  "radijs": [
-   "sortiment/obst-gemuese/frisches-gemuese-feingemuese-4261964/radieschen-000000000000100370ST"
-  ],
-  "pompoenpitten": [
-   "sortiment/kochen-backen/nuesse-kerne-kuerbiskerne-4262096/hit-kuerbiskerne-000000000000928731ST",
-   "sortiment/kochen-backen/nuesse-kerne-kuerbiskerne-4262096/kluth-kuerbiskerne-000000000001117956ST",
-   "sortiment/kochen-backen/nuesse-kerne-kuerbiskerne-4262096/biofarm-bio-kuerbiskerne-000000000001013676ST"
-  ],
-  "boemboe rendang": [
-   "sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/heuschen-schrouff-wuerzpaste-rendang-curry-000000000000663283ST"
-  ],
-  "rotivellen": [
-   "sortiment/brot-cerealien-aufstriche/brot-backwaren-brotwaren-4262161/sabita-chapati-weizenfladen-000000000000252943ST"
-  ],
-  "ras el hanout": [
-   "sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/rewe-ras-el-hanout-000000000001076344ST",
-   "sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/ostmann-gewuerzmischung-ras-el-hanout-000000000998084004ST",
-   "sortiment/gewuerze-saucen-oel/gewuerze-gewuerzmischungen-4262116/alnatura-ras-el-hanout-000000000001075531ST"
-  ]
- },
+ "hit_try": {},
  "globus": {
   "brot-backwaren-fruehstueck/aufstriche/honig-sirup": [
    "4000412017401",
