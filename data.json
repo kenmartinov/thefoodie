@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "read": {
   "vomar": "2026-12-29",
   "spar": "2026-12-29",
@@ -1290,7 +1290,7 @@
    "aldi": {
     "r": {
      "n": "Tomatenblokjes",
-     "p": 0.39,
+     "p": 0.44,
      "g": 400,
      "u": "https://www.aldi.nl/product/tomatenblokjes-1229073.html"
     }
@@ -11482,7 +11482,7 @@
    "aldi": {
     "r": {
      "n": "Feta",
-     "p": 1.59,
+     "p": 1.79,
      "g": 200,
      "u": "https://www.aldi.nl/product/feta-1203449.html"
     }
@@ -17612,7 +17612,7 @@
    "aldi": {
     "r": {
      "n": "Groene kiwi's",
-     "p": 3.79,
+     "p": 3.99,
      "g": 870,
      "u": "https://www.aldi.nl/product/groene-kiwis-1220525.html",
      "note": "gewicht zonder schil geschat"
