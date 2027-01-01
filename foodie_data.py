@@ -398,7 +398,7 @@ BLURB={
 "Harira met brood":"Marokkaanse soep met linzen, kikkererwten en tomaat, met brood. Bekend van de ramadan, maar ook op een natte maandag prima.",
 }
 # Lidl is off the site since December 2026: it publishes no normal prices and the second-hand list stood still. How to bring it back: README, "Lidl".
-SHOPS={"ah":"Albert Heijn","jumbo":"Jumbo","aldi":"Aldi","vomar":"Vomar","spar":"Spar","dekamarkt":"DekaMarkt","hit":"HIT Mönchengladbach","globus":"Globus"}
+SHOPS={"ah":"Albert Heijn","jumbo":"Jumbo","aldi":"Aldi","vomar":"Vomar","spar":"Spar","dekamarkt":"DekaMarkt","hit":"HIT Köln / Mönchengladbach","globus":"Globus"}
 # the country of each shop; LANDOF in template.html must say the same. A shop only borrows prices from its own country, unless no shop there has the product
 LAND={"ah":"nl","jumbo":"nl","aldi":"nl","vomar":"nl","spar":"nl","dekamarkt":"nl","hit":"de","globus":"de"}
 KEYS={"ah":("ahr","ahb"),"jumbo":("jr","jb"),"aldi":("ar","ab"),"vomar":("vr","vb"),"spar":("sr","sb"),"dekamarkt":("dr","db"),"hit":("hr","hb"),"globus":("gr","gb")}
