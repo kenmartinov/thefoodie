@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "read": {
   "vomar": "2026-12-29",
   "spar": "2026-12-29",
@@ -43,7 +43,7 @@
    "aldi": {
     "r": {
      "n": "Kruimige aardappelen",
-     "p": 1.19,
+     "p": 1.29,
      "g": 1000,
      "u": "https://www.aldi.nl/product/kruimige-aardappelen-1220801.html"
     },
@@ -838,7 +838,7 @@
    "aldi": {
     "r": {
      "n": "Verse halfvolle melk",
-     "p": 1.69,
+     "p": 1.77,
      "g": 2000,
      "u": "https://www.aldi.nl/product/verse-halfvolle-melk-1219308.html"
     },
@@ -1061,7 +1061,8 @@
      "n": "Spaghetti",
      "p": 0.45,
      "g": 500,
-     "u": "https://www.aldi.nl/product/spaghetti-1211282.html"
+     "u": "https://www.aldi.nl/product/spaghetti-1211282.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -1602,7 +1603,8 @@
      "n": "Witte snelkook rijst",
      "p": 0.79,
      "g": 1000,
-     "u": "https://www.aldi.nl/product/witte-snelkook-rijst-1232970.html"
+     "u": "https://www.aldi.nl/product/witte-snelkook-rijst-1232970.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -2091,7 +2093,8 @@
      "n": "Macaroni",
      "p": 0.63,
      "g": 1000,
-     "u": "https://www.aldi.nl/product/macaroni-1224484.html"
+     "u": "https://www.aldi.nl/product/macaroni-1224484.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -3046,7 +3049,7 @@
    "aldi": {
     "r": {
      "n": "Fijngemalen patentbloem",
-     "p": 0.8,
+     "p": 0.85,
      "g": 1000,
      "u": "https://www.aldi.nl/product/fijngemalen-patentbloem-1211676.html"
     }
@@ -4127,7 +4130,8 @@
      "n": "Mie nestjes",
      "p": 1.17,
      "g": 500,
-     "u": "https://www.aldi.nl/product/mie-nestjes-1219686.html"
+     "u": "https://www.aldi.nl/product/mie-nestjes-1219686.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -5246,7 +5250,8 @@
      "n": "Lasagnebladen",
      "p": 1.59,
      "g": 500,
-     "u": "https://www.aldi.nl/product/lasagnebladen-1204097.html"
+     "u": "https://www.aldi.nl/product/lasagnebladen-1204097.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -5842,7 +5847,8 @@
      "p": 1.86,
      "g": 500,
      "u": "https://www.aldi.nl/product/risotto-1215791.html",
-     "note": "Arborio"
+     "note": "Arborio",
+     "stale": true
     }
    },
    "vomar": {
@@ -6109,7 +6115,8 @@
      "n": "Penne",
      "p": 0.69,
      "g": 500,
-     "u": "https://www.aldi.nl/product/penne-1211187.html"
+     "u": "https://www.aldi.nl/product/penne-1211187.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -8589,7 +8596,7 @@
    "aldi": {
     "r": {
      "n": "Gember",
-     "p": 5.98,
+     "p": 0.6,
      "g": 1000,
      "u": "https://www.aldi.nl/product/gember-1201500.html"
     }
@@ -8925,7 +8932,7 @@
    "aldi": {
     "r": {
      "n": "Verse kruiden",
-     "p": 0.79,
+     "p": 0.99,
      "g": 30,
      "u": "https://www.aldi.nl/product/verse-kruiden-1213048.html",
      "note": "20-40 g, soort wisselt"
@@ -9201,7 +9208,8 @@
      "n": "Fusilli",
      "p": 1.09,
      "g": 500,
-     "u": "https://www.aldi.nl/product/fusilli-1200653.html"
+     "u": "https://www.aldi.nl/product/fusilli-1200653.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -9305,7 +9313,8 @@
      "p": 1.79,
      "g": 600,
      "u": "https://www.aldi.nl/product/tagliatelle-of-gnocchi-1240624.html",
-     "note": "tagliatelle of gnocchi"
+     "note": "tagliatelle of gnocchi",
+     "stale": true
     }
    },
    "vomar": {
@@ -9382,7 +9391,8 @@
      "n": "Penne volkoren",
      "p": 0.79,
      "g": 500,
-     "u": "https://www.aldi.nl/product/penne-volkoren-1232004.html"
+     "u": "https://www.aldi.nl/product/penne-volkoren-1232004.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -9469,7 +9479,8 @@
      "n": "Zilvervliesrijst",
      "p": 0.95,
      "g": 1000,
-     "u": "https://www.aldi.nl/product/zilvervliesrijst-1232972.html"
+     "u": "https://www.aldi.nl/product/zilvervliesrijst-1232972.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -9562,7 +9573,8 @@
      "n": "Basmatirijst",
      "p": 1.59,
      "g": 1000,
-     "u": "https://www.aldi.nl/product/basmatirijst-1219749.html"
+     "u": "https://www.aldi.nl/product/basmatirijst-1219749.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -10028,7 +10040,8 @@
      "p": 1.79,
      "g": 600,
      "u": "https://www.aldi.nl/product/tagliatelle-of-gnocchi-1240624.html",
-     "note": "tagliatelle of gnocchi"
+     "note": "tagliatelle of gnocchi",
+     "stale": true
     }
    },
    "vomar": {
@@ -10107,7 +10120,8 @@
      "n": "Verse gevulde tortelloni",
      "p": 2.6,
      "g": 400,
-     "u": "https://www.aldi.nl/product/verse-gevulde-tortelloni-1237053.html"
+     "u": "https://www.aldi.nl/product/verse-gevulde-tortelloni-1237053.html",
+     "stale": true
     }
    },
    "vomar": {
@@ -11094,7 +11108,7 @@
    "aldi": {
     "r": {
      "n": "Griekse stijl yoghurt 10% vet",
-     "p": 1.55,
+     "p": 1.65,
      "g": 1000,
      "u": "https://www.aldi.nl/product/griekse-stijl-yoghurt-10percent-vet-1225758.html"
     }
@@ -13323,7 +13337,7 @@
    "aldi": {
     "r": {
      "n": "Ontbijtspek",
-     "p": 1.57,
+     "p": 1.69,
      "g": 150,
      "u": "https://www.aldi.nl/product/ontbijtspek-1221636.html"
     }
